@@ -30,7 +30,7 @@ export async function startAdaptive(doc,win,_id,_open,load=collect){
  <div id="error" role="alert" hidden></div>
  <section class="track"><div class="trial-top"><strong>Live trial</strong><span>Dec 30, 2026 – Mar 30, 2027</span></div>
  <div class="ecount" id="counts14"></div><div id="progress14" aria-live="polite">Verifying release evidence on ICP…</div></section>
- <div class="pair-mini"><a href="#case14">Explore a sequence ↓</a><a href="#challenge14">Synthetic results ↓</a><a href="#proof14">Evidence &amp; timing ↓</a><a id="week14">Weekly reports →</a><a id="design14">Protocol →</a><a href="/?differential">Phase 13 →</a></div>
+ <div class="pair-mini"><a href="#case14">Explore a sequence ↓</a><a href="#challenge14">Synthetic results ↓</a><a href="#proof14">Evidence &amp; timing ↓</a><a id="week14">Weekly reports →</a><a id="design14">Protocol →</a><a href="/?differential">Phase 13 →</a><a href="/?stateful">Phase 15 →</a></div>
  <section class="trial-panel">
  <div class="etop"><h2>Eight-way comparison</h2>
  <div class="htabs" role="group" aria-label="Forecast sample"><button id="live14">Live</button><button id="past14">Historical replay</button></div></div>

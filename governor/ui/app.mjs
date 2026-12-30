@@ -1,3 +1,4 @@
+import {startStateful} from './stateful.mjs';
 import {startAdaptive} from './adaptive.mjs';
 import {startDifferential} from './differential.mjs';
 import {startRegression} from './regression.mjs';
@@ -12,5 +13,5 @@ import {startRapid} from './rapid.mjs';
 import {startHybrid} from './hybrid.mjs';
 import {startPredict} from './predict.mjs';
 const params=new URLSearchParams(window.location.search);
-const page=params.has('adaptive')?startAdaptive:params.has('differential')?startDifferential:params.has('regression')?startRegression:params.has('rollback')?startRollback:params.has('evidence')?startEvidence:params.has('predict')?startPredict:params.has('hybrid')?startHybrid:params.has('rapid')?startRapid:params.has('impact')?startImpact:params.has('compare')?startCompare:params.has('trial')?startTrial:start;
+const page=params.has('stateful')?startStateful:params.has('adaptive')?startAdaptive:params.has('differential')?startDifferential:params.has('regression')?startRegression:params.has('rollback')?startRollback:params.has('evidence')?startEvidence:params.has('predict')?startPredict:params.has('hybrid')?startHybrid:params.has('rapid')?startRapid:params.has('impact')?startImpact:params.has('compare')?startCompare:params.has('trial')?startTrial:start;
 page(document,window,OBSERVER_ID,()=>connect(OBSERVER_ID));

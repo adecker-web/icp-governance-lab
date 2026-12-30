@@ -4,6 +4,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. Its public interfaces accept only queries. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 15 — State-aware upgrade tests
+
+[**Open the nine-way comparison**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?stateful) · [Source and reproduction](stateful/) · [Protocol](stateful/PROTOCOL.md) · [Opening results](stateful/reports/opening.md)
+
+A specialized model chooses the order of state changes before an application upgrade. Both the model and its fixed control caught all 39 known synthetic losses. Each caught three different cases in 18 unseen order-dependent tests. On 58 historical rollout stages, Phase 15 matched Phases 12 through 14 with two warnings from one incident and no false alarms. The live comparison excludes both experiments.
+
 ## Phase 14 — Adaptive AI test generation
 
 [**Open the eight-way comparison**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?adaptive) · [Source and reproduction](adaptive/) · [Protocol](adaptive/PROTOCOL.md) · [Opening results](adaptive/reports/opening.md)

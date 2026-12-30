@@ -2,6 +2,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 15 — State-aware upgrade tests
+
+[**Open the nine-way comparison**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?stateful) · [Source and reproduction](governor/stateful/) · [Protocol](governor/stateful/PROTOCOL.md) · [Opening results](governor/stateful/reports/opening.md)
+
+A specialized model chooses the order of state changes before an application upgrade. Both the model and its fixed control caught all 39 known synthetic losses. Each caught three different cases in 18 unseen order-dependent tests. On 58 historical rollout stages, Phase 15 matched Phases 12 through 14 with two warnings from one incident and no false alarms. The live comparison excludes both experiments.
+
 ## Phase 14 — Adaptive AI test generation
 
 [**Open the eight-way comparison**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?adaptive) · [Source and reproduction](governor/adaptive/) · [Protocol](governor/adaptive/PROTOCOL.md) · [Opening results](governor/adaptive/reports/opening.md)

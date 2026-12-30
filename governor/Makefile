@@ -372,3 +372,38 @@ verify14: bundles bundles5 bundles7 bundles8 bundles9 bundles10 bundles11 bundle
 	node tests/adaptive-ui.mjs --live
 	node adaptive/queue.mjs
 	node adaptive/publish.mjs --check
+
+.PHONY: reasoner refit15 replay15 stateful test15 bundles15 verify15
+reasoner: | build
+	python3 specialist/pack.py
+	OPENBLAS_NUM_THREADS=1 python3 stateful/train.py --fit
+
+refit15: reasoner
+
+replay15: reasoner composer
+	OPENBLAS_NUM_THREADS=1 python3 stateful/train.py --native --replay
+	python3 stateful/outputs.py
+	node stateful/baseline.mjs
+
+stateful: deps7 reasoner
+	python3 stateful/outputs.py
+	python3 stateful/build.py
+	sed 's/ *$$//' build/stateful.did | cmp stateful/stateful.did -
+
+test15: stateful build/14/workloads.wasm
+	moc --package core "$(CORE)" --package sha2 build/7/sha2.tar.gz-dir/src -r tests/Stateful.test.mo
+	node tests/reasoner.mjs
+	node tests/stateful.mjs
+	node tests/stateful-ui.mjs
+	node stateful/publish.mjs --offline
+
+bundles15: stateful dashboard
+	set -e; for app in reasoner stateful dashboard; do \
+	  (cd deploy/$$app && icp project bundle --output ../../build/$$app.tar.gz); \
+	done
+
+verify15: bundles bundles5 bundles7 bundles8 bundles9 bundles10 bundles11 bundles12 bundles13 bundles14 bundles15 build/14/workloads.wasm
+	node tests/deployed.mjs --phase5 --phase7 --phase8 --phase9 --phase10 --phase11 --phase12 --phase13 --phase14 --phase15
+	node tests/stateful-ui.mjs --live
+	node stateful/queue.mjs
+	node stateful/publish.mjs --check
