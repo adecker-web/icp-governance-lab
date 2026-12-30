@@ -4,6 +4,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. Its public interfaces accept only queries. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 20 — Seven-reviewer consensus
+
+[**Explore the seven votes**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?quorum#scenario20) · [Compare outcomes](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?quorum#compare20) · [Roster and source](quorum/) · [Protocol](quorum/PROTOCOL.md) · [Opening results](quorum/reports/opening.md)
+
+The read-only router selects seven reviewers from eight SSGI candidates. It commits before the NNS decision and reveals the votes afterward. The independent rule cannot approve while SSGI operates all seats. In the 58-stage replay, the panel held the same two reversed stages as the checks and one additional stage with no observed reversal. Changing one seat changed five decisions. Try proposal 144263 and choose R2 as the reserve.
+
 ## Phase 19 — Four governance systems
 
 [**Compare the four systems**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?veto) · [Try a simulated veto](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?veto#scenario19) · [Source and reproduction](veto/) · [Protocol](veto/PROTOCOL.md) · [Opening results](veto/reports/opening.md)

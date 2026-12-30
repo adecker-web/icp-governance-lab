@@ -513,3 +513,29 @@ verify19: bundles bundles5 bundles7 bundles8 bundles9 bundles10 bundles11 bundle
 	node tests/veto-live.mjs
 	node tests/veto-ui.mjs --live
 	node veto/publish.mjs --check
+
+.PHONY: quorum test20 replay20 bundles20 verify20
+quorum: deps7
+	python3 learning/times.py
+	python3 quorum/build.py
+	sed 's/ *$$//' build/quorum.did | cmp quorum/quorum.did -
+
+test20: quorum
+	moc --package core "$(CORE)" -r tests/Quorum.test.mo
+	node tests/quorum.mjs
+	node tests/quorum-ui.mjs
+	node quorum/publish.mjs --offline
+
+replay20: quorum
+	node tests/quorum-local.mjs
+
+bundles20: quorum dashboard
+	set -e; for app in quorum dashboard; do \
+	  (cd deploy/$$app && icp project bundle --output ../../build/$$app.tar.gz); \
+	done
+
+verify20: bundles bundles5 bundles7 bundles8 bundles9 bundles10 bundles11 bundles12 bundles13 bundles14 bundles15 bundles16 bundles17 bundles18 bundles19 bundles20
+	node tests/deployed.mjs --phase5 --phase7 --phase8 --phase9 --phase10 --phase11 --phase12 --phase13 --phase14 --phase15 --phase16 --phase17 --phase18 --phase19 --phase20
+	node tests/quorum-live.mjs
+	node tests/quorum-ui.mjs --live
+	node quorum/publish.mjs --check

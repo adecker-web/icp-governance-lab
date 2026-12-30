@@ -2,6 +2,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 20 — Seven-reviewer consensus
+
+[**Explore the seven votes**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?quorum#scenario20) · [Compare outcomes](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?quorum#compare20) · [Roster and source](governor/quorum/) · [Protocol](governor/quorum/PROTOCOL.md) · [Opening results](governor/quorum/reports/opening.md)
+
+The read-only router selects seven reviewers from eight SSGI candidates. It commits before the NNS decision and reveals the votes afterward. The independent rule cannot approve while SSGI operates all seats. In the 58-stage replay, the panel held the same two reversed stages as the checks and one additional stage with no observed reversal. Changing one seat changed five decisions. Try proposal 144263 and choose R2 as the reserve.
+
 ## Phase 19 — Four governance systems
 
 [**Compare the four systems**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?veto) · [Try a simulated veto](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?veto#scenario19) · [Source and reproduction](governor/veto/) · [Protocol](governor/veto/PROTOCOL.md) · [Opening results](governor/veto/reports/opening.md)

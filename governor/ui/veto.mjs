@@ -37,7 +37,7 @@ export async function startVeto(doc,win,_id,_open,load=collect){
  <div id="error" role="alert" hidden></div>
  <section class="track"><div class="trial-top"><strong>Live trial</strong><span>Dec 30, 2026 – Mar 30, 2027</span></div>
  <div class="ecount" id="counts19"></div><div id="progress19" aria-live="polite">Verifying the Phase 19 journal on ICP…</div></section>
- <div class="pair-mini"><a href="#compare19">Compare systems ↓</a><a href="#scenario19">Try a veto ↓</a><a id="week19">Reports →</a><a id="design19">Protocol →</a><a href="/?simulation">Phase 18 →</a></div>
+ <div class="pair-mini"><a href="#compare19">Compare systems ↓</a><a href="#scenario19">Try a veto ↓</a><a id="week19">Reports →</a><a id="design19">Protocol →</a><a href="/?simulation">Phase 18 →</a><a href="/?quorum">Phase 20 · Seven reviewers →</a></div>
  <section class="trial-panel" id="compare19">
  <div class="etop"><h2>Four-way comparison</h2>
  <div class="htabs" role="group" aria-label="Comparison sample"><button id="live19">Live</button><button id="past19">Historical replay</button></div></div>
