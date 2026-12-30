@@ -23,6 +23,7 @@ if(process.argv.includes('--phase13'))roles.push(['differential',target('differe
 if(process.argv.includes('--phase14'))roles.push(['adaptive',target('adaptive','ADAPTIVE_ID')],['composer',target('composer','COMPOSER_ID')]);
 if(process.argv.includes('--phase15'))roles.push(['stateful',target('stateful','STATEFUL_ID')],['reasoner',target('reasoner','REASONER_ID')]);
 if(process.argv.includes('--phase16'))roles.push(['lexical',target('lexical','LEXICAL_ID')],['trigram',target('trigram','TRIGRAM_ID')],['council',target('council','COUNCIL_ID')]);
+if(process.argv.includes('--phase17'))roles.push(['learner',target('learner','LEARNER_ID')]);
 for(const [role,canisterId] of roles){
   const path=StatePaths.canisterModuleHash(canisterId);
   const {values}=await agent.readState({canisterId},{paths:[path]});
