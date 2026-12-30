@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-rapid
+    build:
+      steps:
+        - type: pre-built
+          path: rapid.wasm

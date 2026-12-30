@@ -24,7 +24,7 @@ export async function startImpact(doc,win,id,open,open5=specialist,past=REPLAY6,
   <div class="impact-totals" id="counts"><p>Checking eligibility…</p></div>
   <div id="takeaway" aria-live="polite"></div>
  </div>
- <div class="pair-mini"><a href="#cases">Proposal evidence ↓</a><a href="/?compare">Compare governors →</a><a id="reports">Weekly reports ↗</a><a id="protocol">Study rules ↗</a></div>
+ <div class="pair-mini"><a href="#cases">Proposal evidence ↓</a><a href="/?rapid">Upgrade forecasts →</a><a href="/?compare">Compare governors →</a><a id="reports">Weekly reports ↗</a><a id="protocol">Study rules ↗</a></div>
  <section class="trial-panel past">
    <div class="trial-top"><div class="kicker">Historical test &nbsp; / &nbsp; Standard Cloud Engines</div><span class="demo-flag">Excluded from live scores</span></div>
    <h2>Could the model spot two failed upgrades?</h2>

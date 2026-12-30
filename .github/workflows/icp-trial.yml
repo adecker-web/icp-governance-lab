@@ -8,6 +8,7 @@ on:
     paths:
       - governor/trial/request.json
       - governor/impact/publish.mjs
+      - governor/rapid/publish.mjs
       - .github/workflows/icp-trial.yml
   workflow_dispatch:
 
@@ -111,5 +112,32 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Publish Phase 6 decision evidence through $(date -u +%F)"
+          gh auth setup-git
+          git push origin HEAD:main
+      # Keep the fast observer independent of the previous publications.
+      - name: Verify Phase 7 receipts and publish eligible forecasts
+        working-directory: governor
+        run: |
+          set -eu
+          node tests/rapid.mjs
+          for attempt in 1 2 3; do
+            if node rapid/publish.mjs; then break; fi
+            if [ "$attempt" = 3 ]; then exit 1; fi
+            sleep 25
+          done
+          node rapid/publish.mjs --check
+      - name: Publish only Phase 7 forecast reports
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          git add -- governor/rapid/reports/
+          if git diff --cached --quiet; then
+            echo "Forecast reports already current."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Publish Phase 7 forecast receipts through $(date -u +%F)"
           gh auth setup-git
           git push origin HEAD:main

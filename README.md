@@ -2,6 +2,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 7 — Upgrade forecasts
+
+[**Open the forecast dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?rapid) · [Code and replay](governor/rapid/) · [Study rules](governor/rapid/PROTOCOL.md) · [Certificates and reports](governor/rapid/reports/)
+
+A separate SSGI observer targets 15-second NNS scans. It compares a source-derived rollout rule with a specialized model using live registry state. Each arm receives a separate IC timestamp. Both identified the two failures in a 62-case historical replay. The model also flagged 54 of 60 successful upgrades. The rule flagged none. All historical cases stay out of prospective results. Neither system can vote.
+
 ## Phase 6 — Decision quality
 
 [**Inspect the evidence**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?impact) · [Protocol](governor/impact/PROTOCOL.md) · [Independent review kit](governor/impact/) · [Weekly evidence](governor/impact/reports/)

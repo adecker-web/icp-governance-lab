@@ -92,3 +92,38 @@ verify5: bundles bundles5
 test6:
 	node tests/impact.mjs
 	node tests/impact-ui.mjs
+
+.PHONY: deps7 analyst refit7 rapid test7 bundles7 verify7
+deps7: | build
+	python3 rapid/deps.py
+
+analyst: | build
+	python3 specialist/pack.py
+	python3 specialist/cases.py
+	python3 rapid/analyst.py
+
+refit7: analyst
+	python3 rapid/analyst.py --fit
+
+rapid: deps7
+	python3 rapid/build.py
+	sed 's/ *$$//' build/rapid.did | cmp rapid/rapid.did -
+
+test7: analyst rapid
+	moc --package core "$(CORE)" -r tests/Rapid.test.mo
+	node tests/analyst.mjs
+	node tests/rapid.mjs
+	node tests/rapid-ui.mjs
+	node rapid/publish.mjs --offline
+	node rapid/replay.mjs
+
+bundles7: analyst rapid dashboard
+	set -e; for app in analyst rapid dashboard; do \
+	  (cd deploy/$$app && icp project bundle --output ../../build/$$app.tar.gz); \
+	done
+
+verify7: bundles bundles5 bundles7
+	node tests/deployed.mjs --phase5 --phase7
+	node tests/rapid.mjs --live
+	node tests/rapid-ui.mjs --live
+	node rapid/publish.mjs --check

@@ -1,0 +1,95 @@
+type State =
+ record {
+   changed: nat64;
+   pair: Pair;
+   read: nat64;
+   version: nat64;
+ };
+type Score =
+ record {
+   at: nat64;
+   check: nat8;
+   instructions: nat64;
+   margin: nat8;
+   risk: nat8;
+   stance: nat8;
+   steps: nat8;
+   tokens: nat8;
+ };
+type Row =
+ record {
+   action: text;
+   deadline: nat64;
+   decided: nat64;
+   early: blob;
+   engine: bool;
+   example: bool;
+   executed: nat64;
+   failed: nat64;
+   filed: nat64;
+   id: nat64;
+   initial: int32;
+   issued: nat64;
+   prior: State;
+   requested: Pair;
+   score: Score;
+   seen: nat64;
+   signal: text;
+   slow: blob;
+   status: int32;
+   title: text;
+ };
+type Reward =
+ record {
+   actual_timestamp_seconds: nat64;
+   day_after_genesis: nat64;
+   distributed_e8s_equivalent: nat64;
+   rounds_since_last_distribution: opt nat64;
+   total_available_e8s_equivalent: nat64;
+ };
+type Pair =
+ record {
+   bp: nat;
+   next: text;
+   old: text;
+ };
+type Page =
+ record {
+   active: nat64;
+   backlog: bool;
+   clock: nat64;
+   close: nat64;
+   count: nat;
+   econ: opt Econ;
+   failedJobs: nat;
+   finish: nat64;
+   gaps: nat;
+   issues: vec text;
+   items: vec Row;
+   lastScan: nat64;
+   missed: nat;
+   model: text;
+   opened: nat64;
+   registry: State;
+   scans: nat;
+   unstamped: nat;
+   waiting: nat;
+ };
+type Econ =
+ record {
+   at: nat64;
+   reward: Reward;
+   supply: nat;
+ };
+service : {
+  check: () ->
+   (record {
+      issue: text;
+      message: text;
+      raw: blob;
+      registry: blob;
+    }) query;
+  simulate: (prior: Pair, requested: Pair) -> (text) query;
+  snapshot: (before: nat64) -> (Page) query;
+  witness: () -> (blob) query;
+}
