@@ -1,0 +1,72 @@
+type Score =
+ record {
+   at: nat64;
+   check: nat8;
+   instructions: nat64;
+   margin: nat8;
+   risk: nat8;
+   stance: nat8;
+   steps: nat8;
+   tokens: nat8;
+ };
+type Row =
+ record {
+   action: text;
+   base: nat;
+   candidate: Limit;
+   chance: nat;
+   context: text;
+   deadline: nat64;
+   example: bool;
+   filed: nat64;
+   forced: bool;
+   id: nat64;
+   issued: nat64;
+   previous: Limit;
+   prior: nat;
+   prompt: text;
+   receipt: blob;
+   ref: nat64;
+   requested: Pair;
+   rules: nat;
+   score: Score;
+   seen: nat64;
+   tests: blob;
+ };
+type Pair =
+ record {
+   bp: nat;
+   next: text;
+   old: text;
+ };
+type Page =
+ record {
+   active: nat64;
+   backlog: bool;
+   clock: nat64;
+   count: nat;
+   failedJobs: nat;
+   finish: nat64;
+   fit: text;
+   gaps: nat;
+   issues: vec text;
+   items: vec Row;
+   lastScan: nat64;
+   missed: nat;
+   model: text;
+   opened: nat64;
+   scans: nat;
+   source: text;
+   unstamped: nat;
+   waiting: nat;
+ };
+type Limit =
+ record {
+   at: nat64;
+   caps: vec nat;
+   digest: blob;
+ };
+service : {
+  snapshot: (before: nat64) -> (Page) query;
+  witness: () -> (blob) query;
+}

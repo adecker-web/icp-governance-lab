@@ -4,6 +4,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. Its public interfaces accept only queries. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 12 — AI regression testing
+
+[**Open the six-way comparison**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?regression) · [Source and reproduction](regression/) · [Protocol](regression/PROTOCOL.md) · [Reports](regression/reports/)
+
+A language model selects WebAssembly tests for proposed Standard Engine upgrades. A separate observer compares behavior under the previous and proposed configuration limits. In the 58-stage replay it moved five false alarms to a watchlist and flagged both stages of one known rollback. The checks without AI also caught both stages with zero false alarms. Live forecasts are scored separately alongside the original trial.
+
 ## Phase 11 — Rollback predictor
 
 [**Open the five-way comparison**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?rollback) · [Source and reproduction](rollback/) · [Protocol](rollback/PROTOCOL.md) · [Reports](rollback/reports/)

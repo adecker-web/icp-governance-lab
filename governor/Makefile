@@ -256,3 +256,43 @@ verify11: bundles bundles5 bundles7 bundles8 bundles9 bundles10 bundles11
 	node tests/deployed.mjs --phase5 --phase7 --phase8 --phase9 --phase10 --phase11
 	node tests/rollback-ui.mjs --live
 	node rollback/publish.mjs --check
+
+.PHONY: planner refit12 replay12 regression test12 bundles12 verify12
+planner: | build
+	python3 specialist/pack.py
+	OPENBLAS_NUM_THREADS=1 python3 regression/train.py
+
+refit12: planner
+	OPENBLAS_NUM_THREADS=1 python3 regression/train.py --fit
+
+replay12: planner
+	OPENBLAS_NUM_THREADS=1 python3 regression/train.py --native --replay
+	python3 regression/outputs.py
+
+regression: deps7 planner
+	python3 regression/outputs.py
+	python3 regression/build.py
+	sed 's/ *$$//' build/regression.did | cmp regression/regression.did -
+
+build/12/runner: regression/runner.cpp regression/fixtures.hpp
+	mkdir -p build/12
+	$(CXX) -std=c++20 -O2 -Wall -Wextra regression/runner.cpp -o $@
+
+test12: regression build/12/runner
+	moc --package core "$(CORE)" --package sha2 build/7/sha2.tar.gz-dir/src -r tests/Regression.test.mo
+	node tests/planner.mjs
+	node regression/replay.mjs
+	node tests/regression.mjs
+	node tests/regression-ui.mjs
+	node regression/publish.mjs --offline
+
+bundles12: regression dashboard
+	set -e; for app in planner regression dashboard; do \
+	  (cd deploy/$$app && icp project bundle --output ../../build/$$app.tar.gz); \
+	done
+
+verify12: bundles bundles5 bundles7 bundles8 bundles9 bundles10 bundles11 bundles12 build/12/runner
+	node tests/deployed.mjs --phase5 --phase7 --phase8 --phase9 --phase10 --phase11 --phase12
+	node tests/regression-ui.mjs --live
+	node regression/replay.mjs --live
+	node regression/publish.mjs --check

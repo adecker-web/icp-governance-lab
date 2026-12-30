@@ -23,7 +23,7 @@ export async function startRollback(doc,win,_id,_open,load=collect){
  <div id="error" role="alert" hidden></div>
  <section class="track"><div class="trial-top"><strong>Live trial</strong><span>Dec 30, 2026 – Mar 30, 2027</span></div>
  <div class="ecount" id="counts11"></div><div id="progress11" aria-live="polite">Checking Standard Engine rollouts on ICP…</div></section>
- <div class="pair-mini"><a href="#case11">Inspect a forecast ↓</a><a href="#proof11">Evidence &amp; timing ↓</a><a id="week11">Weekly results ↗</a><a id="design11">Study protocol ↗</a><a href="/?evidence">Phase 10 →</a></div>
+ <div class="pair-mini"><a href="#case11">Inspect a forecast ↓</a><a href="#proof11">Evidence &amp; timing ↓</a><a id="week11">Weekly results ↗</a><a id="design11">Study protocol ↗</a><a href="/?evidence">Phase 10 →</a><a href="/?regression">Phase 12 →</a></div>
  <section class="trial-panel">
  <div class="etop"><h2>Five-way comparison</h2>
  <div class="htabs" role="group" aria-label="Forecast sample"><button id="live11">Live</button><button id="past11">Historical replay</button></div></div>
@@ -71,7 +71,7 @@ export async function startRollback(doc,win,_id,_open,load=collect){
      if(x.election!==x.ref)detail.append(' · Parent ',link('#'+x.ref,proposal(x.ref)));
      detail.append(' · ',link('Previous configuration',source(x.old)),' → ',link('Candidate configuration',source(x.version)));
      detail.append(e('small','Compatibility check'),e('p',x.signal==='no new conflict'?'No newly conflicting limit in the six checks.':x.signal==='total exports capped at 1100'?'A new cap of 1,100 exports conflicts with the 2,048-export test profile.':x.signal),
-       e('p',x.passed+' prior subnet deployments executed and '+x.failed+' failed.'),
+       e('p',x.context),
        e('small','Same evidence without the LLM'),e('p',bp(x.rules)+' risk before language review. Phase 11 estimated '+bp(x.prob[4])+'.'));
    }
    if(x.example)detail.append(e('small','Historical reconstruction · no prospective credit'));

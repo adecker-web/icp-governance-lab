@@ -2,6 +2,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 12 — AI regression testing
+
+[**Open the six-way comparison**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?regression) · [Source and reproduction](governor/regression/) · [Protocol](governor/regression/PROTOCOL.md) · [Reports](governor/regression/reports/)
+
+A language model selects WebAssembly tests for proposed Standard Engine upgrades. A separate observer compares behavior under the previous and proposed configuration limits. In the 58-stage replay it moved five false alarms to a watchlist and flagged both stages of one known rollback. The checks without AI also caught both stages with zero false alarms. Live forecasts are scored separately alongside the original trial.
+
 ## Phase 11 — Rollback predictor
 
 [**Open the five-way comparison**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?rollback) · [Source and reproduction](governor/rollback/) · [Protocol](governor/rollback/PROTOCOL.md) · [Reports](governor/rollback/reports/)

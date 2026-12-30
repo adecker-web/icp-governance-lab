@@ -437,3 +437,32 @@
 .rollback .elabel{line-height:1.5}
 .rollback #record11{padding-top:12px}
 @media(max-width:900px){.rollback .eforecasts{grid-template-columns:repeat(2,minmax(0,1fr))}.rollback .eforecasts>div:last-child{grid-column:1/-1}}
+.phase-links .six-entry{grid-column:1/-1;background:#234b50;color:#fff}
+.phase-links .six-entry b,.phase-links .six-entry span+span{color:#c1f9ed}
+.regression .track{background:linear-gradient(113deg,#173744,#145846)}
+.regression .eforecasts{grid-template-columns:repeat(6,minmax(0,1fr))}
+.regression .eforecasts>div{padding:13px;font-size:13px}
+.regression .eforecasts>div:last-child{background:#def3e9}
+.regression .etable tbody tr:nth-child(6){background:#eff9f4}
+.regression .etable tr:nth-child(6) .etag{background:#196d58;color:white}
+.regression .etable tr:nth-child(5){background:white}
+.regression #short12{display:flex;gap:6px;flex-wrap:wrap;margin-top:15px}
+.regression #select12{min-width:0;max-width:100%;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:white;color:var(--ink);font:inherit;font-size:14px}
+.regression #added12{line-height:1.5;margin:15px 0}
+.regression #progress12{font-size:14px;color:#def4ee}
+.regression #record12{padding-top:6px}
+.regression #proof12,.regression #case12{scroll-margin-top:18px}
+.regression #basis12{font-size:14px}
+.regression .grid12{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:14px 0}
+.regression .result12{font-size:14px;line-height:1.55}
+.regression .result12 strong{font-size:13px;display:inline-block;background:#e4edf8;color:#244e70;border-radius:6px;padding:3px 8px;margin:0 10px 4px 0}
+.regression .set12{border:1px solid var(--line);padding:16px 20px 13px;border-radius:12px}
+.regression .set12 h4{font-size:19px;margin:4px 0 9px;letter-spacing:-.35px}
+.regression .set12 table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+.regression .set12 :is(td,th){text-align:right;border-top:1px solid var(--line);padding:8px 0}
+.regression .set12 :is(td,th):first-child{text-align:left}
+.regression .set12 th{border:0;font-size:12px;color:var(--muted)}
+.regression .set12 .positive12{color:#166347}
+.regression .set12 .negative12{color:#a13b15;font-weight:670}
+@media(max-width:1090px){.regression .eforecasts{grid-template-columns:repeat(3,minmax(0,1fr))}.regression .eforecasts>div:last-child{grid-column:auto}}
+@media(max-width:690px){.regression .grid12{grid-template-columns:1fr}.regression .eforecasts{grid-template-columns:repeat(2,minmax(0,1fr))}.regression .eforecasts>div{padding:10px;font-size:12px}.regression .set12{padding:13px}}

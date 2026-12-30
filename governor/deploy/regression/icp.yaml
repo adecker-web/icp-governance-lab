@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-regression
+    build:
+      steps:
+        - type: pre-built
+          path: regression.wasm

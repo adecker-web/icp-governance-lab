@@ -13,6 +13,7 @@ on:
       - governor/predict/publish.mjs
       - governor/evidence/publish.mjs
       - governor/rollback/publish.mjs
+      - governor/regression/publish.mjs
       - .github/workflows/icp-trial.yml
   workflow_dispatch:
 
@@ -315,5 +316,50 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Publish Phase 11 rollback receipts through $(date -u +%F)"
+          gh auth setup-git
+          git push origin HEAD:main
+
+  # Independently execute the public fixtures before issuing the six-way report.
+  regression:
+    needs: rollback
+    if: ${{ !cancelled() && github.repository == 'adecker-web/icp-governance-lab' && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Verify Phase 12 receipts and publish matched six-way forecasts
+        working-directory: governor
+        run: |
+          set -eu
+          npm ci --ignore-scripts --no-fund --no-audit --omit=dev
+          mkdir -p build/12
+          g++ -std=c++20 -O2 regression/runner.cpp -o build/12/runner
+          node tests/regression.mjs
+          for attempt in 1 2 3; do
+            if node regression/replay.mjs --live && node regression/publish.mjs; then break; fi
+            if [ "$attempt" = 3 ]; then exit 1; fi
+            sleep 25
+          done
+          node regression/publish.mjs --check
+      - name: Publish only Phase 12 regression reports
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          git add -- governor/regression/reports/
+          if git diff --cached --quiet; then
+            echo "Regression reports already current."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Publish Phase 12 regression receipts through $(date -u +%F)"
           gh auth setup-git
           git push origin HEAD:main

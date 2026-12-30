@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-planner
+    build:
+      steps:
+        - type: pre-built
+          path: planner.wasm
