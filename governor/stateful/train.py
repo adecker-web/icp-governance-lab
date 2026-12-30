@@ -1,6 +1,6 @@
 """Fit only an additive decision layer on a frozen quantized C++ SmolLM2 decoder."""
 from pathlib import Path as P
-import os,sys,shutil,subprocess as sp,re,json
+import os,sys,shutil,subprocess as sp,re,json,hashlib
 from lessons import lessons
 root=P.cwd()
 d=root/'build/15/model'
@@ -37,6 +37,7 @@ if '--fit' in sys.argv:
     csv=''.join(','.join(str(round(float.fromhex(q[:-1])*1e7)) for q in s.split(','))+'\n' for s in groups)
     if w.exists():assert csv==w.read_text()
     else:w.write_text(csv)
+assert hashlib.sha256(w.read_bytes()).hexdigest()=='29056ce68342179fbe3fcba1a30c8abb652267c121fb8245f5bbf4642bdf0c41', 'Reproduce the frozen decision layer before building'
 exec(P('specialist/restore.py').read_text().replace('specialist/adapter.csv','stateful/adapter.csv').replace('build/p5/adapter.hpp','build/15/model/build/p5/adapter.hpp'),{})
 if '--replay' in sys.argv:
     run(*flags,'-o','replay')

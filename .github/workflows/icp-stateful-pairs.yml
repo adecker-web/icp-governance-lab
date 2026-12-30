@@ -1,0 +1,78 @@
+name: Run state-aware tests for newly elected ICP runtimes
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/icp-stateful-pairs.yml
+      - governor/stateful/run.mjs
+  workflow_dispatch:
+  schedule:
+    - cron: '17,37,57 * 30-31 12 *'
+    - cron: '17,37,57 * * 1,2 *'
+    - cron: '17,37,57 * 1-30 3 *'
+permissions:
+  contents: read
+concurrency:
+  group: icp-stateful-pairs
+  cancel-in-progress: false
+jobs:
+  pairs:
+    if: github.repository == 'adecker-web/icp-governance-lab' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    permissions:
+      contents: write
+    steps:
+      - name: Enforce trial close regardless of schedule
+        id: window
+        run: |
+          if [ "$(date -u +%s)" -lt 1806388800 ]; then echo "active=yes" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        if: steps.window.outputs.active == 'yes'
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        if: steps.window.outputs.active == 'yes'
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Read the verified SSGI queue
+        if: steps.window.outputs.active == 'yes'
+        id: queue
+        working-directory: governor
+        run: |
+          set -eu
+          npm ci --ignore-scripts --no-fund --no-audit --omit=dev
+          node stateful/queue.mjs
+      - name: Run both sequence orders on two pinned runtimes
+        if: steps.queue.outputs.pending > 0 || (steps.window.outputs.active == 'yes' && github.event_name != 'schedule')
+        working-directory: governor
+        run: |
+          set -eu
+          npm ci --ignore-scripts --no-fund --no-audit
+          python3 -m pip install --target build/zig --quiet ziglang==0.13.0
+          PATH="$PWD/build/zig/ziglang:$PATH" python3 adaptive/fixture.py
+          if [ "$GITHUB_EVENT_NAME" = schedule ]; then
+            timeout 27m node stateful/run.mjs
+          else
+            timeout 27m node stateful/run.mjs --verify-example
+          fi
+      - name: Append new measurement packets only
+        if: always() && steps.queue.outputs.pending > 0
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          for f in governor/stateful/results/*.csv; do
+            [ -f "$f" ] || continue
+            if [[ ! "$f" =~ ^governor/stateful/results/[0-9]+-[a-f0-9]{40}-[a-f0-9]{40}\.csv$ ]]; then exit 1; fi
+            if git ls-files --error-unmatch "$f" >/dev/null 2>&1; then continue; fi
+            git add -- "$f"
+          done
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Append measured Phase 15 runtime pairs"
+          gh auth setup-git
+          git pull --rebase origin main
+          git push origin HEAD:main
