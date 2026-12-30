@@ -10,11 +10,11 @@ import Text "mo:core/Text";
 import Time "mo:core/Time";
 import Timer "mo:core/Timer";
 import P "Policy";
+import Trial "Trial";
 
 persistent actor Observer {
   type Id={id : Nat64};
-  type Meta={status:Int32;deadline_timestamp_seconds:?Nat64;decided_timestamp_seconds:Nat64;
-    executed_timestamp_seconds:Nat64;failed_timestamp_seconds:Nat64};
+  type Meta=Trial.Observation;
   type Info=Meta and {id:?Id;proposal_timestamp_seconds:Nat64;proposal:?P.Proposal};
   type Request={limit:Nat32;include_reward_status:[Int32];include_status:[Int32];exclude_topic:[Int32];
     before_proposal:?Id;include_all_manage_neuron_proposals:?Bool;omit_large_fields:?Bool;return_self_describing_action:?Bool};
@@ -30,7 +30,13 @@ persistent actor Observer {
     get_proposal_info : shared query Nat64 -> async ?Meta
   }= actor("rrkah-fqaaa-aaaaa-aaaaq-cai");
   transient let router : actor {classify: shared query [Text] -> async Blob}=actor("__MODEL_ID__");
-  transient let release="0.2.2";
+  transient let release="0.3.0";
+  transient let policyVersion="0.2.2";
+  let journal=Map.empty<Nat64,Trial.Row>();
+  var overflow=0;
+  var trialGaps=0;
+  var longestGap:Nat64=0;
+  var trialScans=0;
   transient let interval=180;
   let archive=Map.empty<Nat64,Review>();
   let pending=Map.empty<Nat64,Bool>();
@@ -52,7 +58,25 @@ persistent actor Observer {
     if(r.status==1 or r.status==3) Map.add(pending,Nat64.compare,r.id,true)
     else Map.remove(pending,Nat64.compare,r.id);
   };
+  func logReview(r:Review,m:Meta){
+    let t=now();
+    if(r.filed < Trial.start or r.reviewed >= Trial.finish or t >= Trial.settle)return;
+    switch(Map.get(journal,Nat64.compare,r.id)){
+      case null {
+        let first:Trial.First={id=r.id;filed=r.filed;reviewed=r.reviewed;firstStatus=r.firstStatus;
+          firstDeadline=r.deadline;call=r.advice.call;policy=r.policy;motion=r.action=="Motion"};
+        if(not Trial.inWindow(first))return;
+        if(Map.size(journal) >= Trial.limit){overflow:=1;return};
+        Map.add(journal,Nat64.compare,r.id,Trial.observe(Trial.create(first),m,t))
+      };
+      case (?prior) {
+        let next=Trial.observe(prior,m,t);
+        if(prior!=next)Map.add(journal,Nat64.compare,r.id,next)
+      }
+    }
+  };
   func refresh(r:Review,m:Meta){
+    logReview(r,m);
     // Preserve all first-observation fields on reconciliation.
     if (m.status >= r.status or r.status==1) store({r with status=m.status;
       deadline=value(m.deadline_timestamp_seconds);decided=m.decided_timestamp_seconds;
@@ -92,12 +116,15 @@ persistent actor Observer {
     for((c,p) in List.values(batch)){
       if(scores[i] > 4 or scores[i+1] > 100)throw Error.reject("Invalid model response");
       let advice=P.assess(c,scores[i],scores[i+1],if(c.action==P.rollout)references() else []);
-      if(not Map.containsKey(archive,Nat64.compare,c.id)) store({
+      if(not Map.containsKey(archive,Nat64.compare,c.id)){
+        let r:Review={
         id=c.id;title=c.title;excerpt=P.cut(c.summary,440);action=c.action;target=c.target;
         version=c.version;digest=c.digest;filed=c.filed;reviewed=now();firstStatus=p.status;
         deadline=value(p.deadline_timestamp_seconds);status=p.status;decided=p.decided_timestamp_seconds;
-        executed=p.executed_timestamp_seconds;failed=p.failed_timestamp_seconds;advice;policy=release
-      });
+        executed=p.executed_timestamp_seconds;failed=p.failed_timestamp_seconds;advice;policy=policyVersion
+        };
+        store(r);logReview(r,p)
+      };
       i+=2
     };
     while(Map.size(archive) > 6000) switch(Map.minEntry(archive)){
@@ -161,7 +188,21 @@ persistent actor Observer {
   func run(): async () {
     if(busy and now() < lastAttempt+900)return;
     busy:=true;lastAttempt:=now();
-    try {await* scan();lastSuccess:=now();lastError:="";polls+=1}
+    try {
+      await* scan();
+      let t=now();
+      if(t >= Trial.start and lastSuccess < Trial.settle){
+        let from=if(lastSuccess < Trial.start)Trial.start else lastSuccess;
+        let until=if(t > Trial.settle)Trial.settle else t;
+        if(until > from){
+          let gap=until-from;
+          if(gap > 600)trialGaps+=1;
+          if(gap > longestGap)longestGap:=gap
+        };
+        if(t < Trial.settle)trialScans+=1
+      };
+      lastSuccess:=t;lastError:="";polls+=1
+    }
     catch(e){lastError:=P.cut(Error.message(e),240)};
     busy:=false
   };
@@ -170,6 +211,15 @@ persistent actor Observer {
   func state():Status{
     {count=Map.size(archive);pending=Map.size(pending);lastAttempt;lastSuccess;lastError;polls;interval;
       schema=release;router="__MODEL_ID__";backlog=catchup!=null;skipped;pruned}
+  };
+  public query func trialPage(before:Nat64):async {
+    start:Nat64;finish:Nat64;settle:Nat64;clock:Nat64;size:Nat;overflow:Bool;
+    gaps:Nat;longestGap:Nat64;scans:Nat;info:Status;items:[Trial.Row]
+  }{
+    let it=if(before==0)Map.reverseEntries(journal) else Map.reverseEntriesFrom(journal,Nat64.compare,before-1);
+    let items=Iter.toArray(Iter.map<(Nat64,Trial.Row),Trial.Row>(Iter.take(it,250),func((_,r)){r}));
+    {start=Trial.start;finish=Trial.finish;settle=Trial.settle;clock=now();size=Map.size(journal);overflow=overflow!=0;
+      gaps=trialGaps;longestGap;scans=trialScans;info=state();items}
   };
   public query func status():async Status{state()};
   public query func review(id:Nat64):async ?Review{Map.get(archive,Nat64.compare,id)};

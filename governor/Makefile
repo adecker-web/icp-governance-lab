@@ -33,6 +33,8 @@ models: build/check build/router.wasm
 
 policy:
 	moc --package core "$(CORE)" -r tests/Policy.test.mo
+	moc --package core "$(CORE)" -r tests/Trial.test.mo
+	node tests/trial.mjs
 
 ui:
 	node tests/ui.mjs

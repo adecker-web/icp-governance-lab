@@ -1,3 +1,10 @@
+type Tally =
+ record {
+   no: nat64;
+   timestamp_seconds: nat64;
+   total: nat64;
+   yes: nat64;
+ };
 type Status =
  record {
    backlog: bool;
@@ -12,6 +19,26 @@ type Status =
    router: text;
    schema: text;
    skipped: nat;
+ };
+type Row =
+ record {
+   call: text;
+   decided: nat64;
+   executed: nat64;
+   executedSeen: nat64;
+   failed: nat64;
+   failedSeen: nat64;
+   filed: nat64;
+   firstDeadline: nat64;
+   firstStatus: int32;
+   id: nat64;
+   motion: bool;
+   outcome: int32;
+   policy: text;
+   reviewed: nat64;
+   seen: nat64;
+   tally: opt Tally;
+   tallySeen: nat64;
  };
 type Review =
  record {
@@ -59,4 +86,18 @@ service : {
       items: vec Review;
     }) query;
   status: () -> (Status) query;
+  trialPage: (before: nat64) ->
+   (record {
+      clock: nat64;
+      finish: nat64;
+      gaps: nat;
+      info: Status;
+      items: vec Row;
+      longestGap: nat64;
+      overflow: bool;
+      scans: nat;
+      settle: nat64;
+      size: nat;
+      start: nat64;
+    }) query;
 }
