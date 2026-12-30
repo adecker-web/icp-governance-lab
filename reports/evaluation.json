@@ -1,0 +1,174 @@
+{
+  "live": {
+    "standard": {
+      "seconds": 49.652,
+      "instructions": 45845927006,
+      "calls": 13,
+      "fingerprint": 2297676983
+    },
+    "nano": {
+      "seconds": 60.827,
+      "instructions": 45845927006,
+      "calls": 13,
+      "fingerprint": 2297676983
+    }
+  },
+  "all": {
+    "always_reject": {
+      "n": 108,
+      "tp": 0,
+      "tn": 83,
+      "fp": 0,
+      "fn": 25,
+      "accuracy": 0.76852,
+      "balanced_accuracy": 0.5,
+      "adopt_recall": 0.0,
+      "reject_recall": 1.0,
+      "brier": 0.23148
+    },
+    "always_adopt": {
+      "n": 108,
+      "tp": 25,
+      "tn": 0,
+      "fp": 83,
+      "fn": 0,
+      "accuracy": 0.23148,
+      "balanced_accuracy": 0.5,
+      "adopt_recall": 1.0,
+      "reject_recall": 0.0,
+      "brier": 0.76852
+    },
+    "naive_bayes": {
+      "n": 108,
+      "tp": 23,
+      "tn": 50,
+      "fp": 33,
+      "fn": 2,
+      "accuracy": 0.67593,
+      "balanced_accuracy": 0.7612,
+      "adopt_recall": 0.92,
+      "reject_recall": 0.60241,
+      "brier": 0.26039
+    },
+    "transformer": {
+      "n": 108,
+      "tp": 11,
+      "tn": 59,
+      "fp": 24,
+      "fn": 14,
+      "accuracy": 0.64815,
+      "balanced_accuracy": 0.57542,
+      "adopt_recall": 0.44,
+      "reject_recall": 0.71084,
+      "brier": 0.22323
+    }
+  },
+  "motions": {
+    "always_reject": {
+      "n": 97,
+      "tp": 0,
+      "tn": 83,
+      "fp": 0,
+      "fn": 14,
+      "accuracy": 0.85567,
+      "balanced_accuracy": 0.5,
+      "adopt_recall": 0.0,
+      "reject_recall": 1.0,
+      "brier": 0.14433
+    },
+    "always_adopt": {
+      "n": 97,
+      "tp": 14,
+      "tn": 0,
+      "fp": 83,
+      "fn": 0,
+      "accuracy": 0.14433,
+      "balanced_accuracy": 0.5,
+      "adopt_recall": 1.0,
+      "reject_recall": 0.0,
+      "brier": 0.85567
+    },
+    "naive_bayes": {
+      "n": 97,
+      "tp": 13,
+      "tn": 50,
+      "fp": 33,
+      "fn": 1,
+      "accuracy": 0.64948,
+      "balanced_accuracy": 0.76549,
+      "adopt_recall": 0.92857,
+      "reject_recall": 0.60241,
+      "brier": 0.28474
+    },
+    "transformer": {
+      "n": 97,
+      "tp": 4,
+      "tn": 59,
+      "fp": 24,
+      "fn": 10,
+      "accuracy": 0.64948,
+      "balanced_accuracy": 0.49828,
+      "adopt_recall": 0.28571,
+      "reject_recall": 0.71084,
+      "brier": 0.22754
+    }
+  },
+  "first_occurrence_only": {
+    "always_reject": {
+      "n": 105,
+      "tp": 0,
+      "tn": 80,
+      "fp": 0,
+      "fn": 25,
+      "accuracy": 0.7619,
+      "balanced_accuracy": 0.5,
+      "adopt_recall": 0.0,
+      "reject_recall": 1.0,
+      "brier": 0.2381
+    },
+    "always_adopt": {
+      "n": 105,
+      "tp": 25,
+      "tn": 0,
+      "fp": 80,
+      "fn": 0,
+      "accuracy": 0.2381,
+      "balanced_accuracy": 0.5,
+      "adopt_recall": 1.0,
+      "reject_recall": 0.0,
+      "brier": 0.7619
+    },
+    "naive_bayes": {
+      "n": 105,
+      "tp": 23,
+      "tn": 50,
+      "fp": 30,
+      "fn": 2,
+      "accuracy": 0.69524,
+      "balanced_accuracy": 0.7725,
+      "adopt_recall": 0.92,
+      "reject_recall": 0.625,
+      "brier": 0.24586
+    },
+    "transformer": {
+      "n": 105,
+      "tp": 11,
+      "tn": 56,
+      "fp": 24,
+      "fn": 14,
+      "accuracy": 0.6381,
+      "balanced_accuracy": 0.57,
+      "adopt_recall": 0.44,
+      "reject_recall": 0.7,
+      "brier": 0.22572
+    }
+  },
+  "next_word": {
+    "trials": 1293,
+    "unknown_targets": 377,
+    "loss": 4.863638276102088,
+    "hits": 346,
+    "unigram_loss": 4.790509516014821,
+    "unigram_hits": 377
+  }
+}

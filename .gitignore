@@ -1,0 +1,8 @@
+/build/
+/.icp/
+/cache/
+__pycache__/
+*.pem
+*.key
+.env*
+reports/newquery.jsonl

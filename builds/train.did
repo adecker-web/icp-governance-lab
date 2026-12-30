@@ -1,0 +1,8 @@
+service : {
+  run : (nat32, nat32, nat32, nat32) -> (text);
+  status : () -> (text) query;
+  forecast : () -> (text) query;
+  classify : (blob) -> (text) query;
+  evaluate : (blob) -> (text) query;
+  seal : () -> (text);
+}

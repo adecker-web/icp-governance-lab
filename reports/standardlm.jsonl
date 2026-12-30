@@ -1,0 +1,14 @@
+{"at":"2026-12-30T04:36:14.036553+00:00","method":"evaluate","args":[],"elapsed_s":3.877,"result":{"n":96,"correct":34,"avg_loss_micro":4485795},"engine":"Standard"}
+{"at":"2026-12-30T04:36:17.914276+00:00","method":"evaluate","args":[],"elapsed_s":4.436,"result":{"n":96,"correct":10,"avg_loss_micro":5640872},"engine":"Standard"}
+{"at":"2026-12-30T04:36:22.350977+00:00","method":"evaluate","args":[],"elapsed_s":3.663,"result":{"n":96,"correct":18,"avg_loss_micro":5025891},"engine":"Standard"}
+{"at":"2026-12-30T04:36:26.015916+00:00","method":"evaluate","args":[],"elapsed_s":4.184,"result":{"n":96,"correct":35,"avg_loss_micro":4169182},"engine":"Standard"}
+{"at":"2026-12-30T04:36:30.200665+00:00","method":"evaluate","args":[],"elapsed_s":3.635,"result":{"n":96,"correct":37,"avg_loss_micro":4479526},"engine":"Standard"}
+{"at":"2026-12-30T04:36:33.835940+00:00","method":"evaluate","args":[],"elapsed_s":3.079,"result":{"n":96,"correct":26,"avg_loss_micro":4916323},"engine":"Standard"}
+{"at":"2026-12-30T04:36:36.915552+00:00","method":"evaluate","args":[],"elapsed_s":3.571,"result":{"n":96,"correct":33,"avg_loss_micro":4479352},"engine":"Standard"}
+{"at":"2026-12-30T04:36:40.487398+00:00","method":"evaluate","args":[],"elapsed_s":2.619,"result":{"n":96,"correct":18,"avg_loss_micro":5395416},"engine":"Standard"}
+{"at":"2026-12-30T04:36:43.108104+00:00","method":"evaluate","args":[],"elapsed_s":3.416,"result":{"n":96,"correct":17,"avg_loss_micro":5400175},"engine":"Standard"}
+{"at":"2026-12-30T04:36:46.525235+00:00","method":"evaluate","args":[],"elapsed_s":3.271,"result":{"n":96,"correct":20,"avg_loss_micro":5114970},"engine":"Standard"}
+{"at":"2026-12-30T04:36:49.798570+00:00","method":"evaluate","args":[],"elapsed_s":3.907,"result":{"n":96,"correct":23,"avg_loss_micro":4839531},"engine":"Standard"}
+{"at":"2026-12-30T04:36:53.706271+00:00","method":"evaluate","args":[],"elapsed_s":3.544,"result":{"n":96,"correct":28,"avg_loss_micro":5039522},"engine":"Standard"}
+{"at":"2026-12-30T04:36:57.250432+00:00","method":"evaluate","args":[],"elapsed_s":3.568,"result":{"n":96,"correct":29,"avg_loss_micro":4671381},"engine":"Standard"}
+{"at":"2026-12-30T04:37:00.818863+00:00","method":"evaluate","args":[],"elapsed_s":3.929,"result":{"n":45,"correct":18,"avg_loss_micro":3944943},"engine":"Standard"}

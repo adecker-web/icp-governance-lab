@@ -1,2 +1,76 @@
-# icp-governance-lab
-C++ Transformer training inside Internet Computer canisters, with reproducible NNS governance experiments, capacity measurements and independent proposal checks. No live voting.
+# ICP Governance Lab
+
+**Can a model trained inside an Internet Computer canister help govern ICP?** We tested two questions separately. How big a next-token model can take a gradient step in one update? How well does a much smaller trained model anticipate NNS decisions?
+
+On December 29, 2026 (Eastern time), the same C++ trainer ran on two live four-node Open Cloud engines. **555,263,128 parameters completed two single-example updates on Standard. The next width failed.** The model we actually trained through a complete short schedule had **163,968 parameters**. Its performance on policy motions gives us no reason to delegate votes to it.
+
+This is an engineering experiment. No wallet, neuron, vote submission, proposal submission or autonomous control is part of the code.
+
+[Reproduce the trial](#reproduce-the-trial) · [Measurements](reports/scaling.csv) · [Every held-out decision](reports/holdout.csv) · [Methods](docs/methods.md) · [Interactive report](docs/trial.html) (download and open locally)
+
+## 1. What fit in one replicated training update?
+
+One block, one head, two input tokens, a 1,024-entry vocabulary, FP32, and in-place SGD with a single target. The variable is width d. The count is 8d² + 2,050d, including embeddings and output weights. Each successful row includes initialization, one gradient step, a separate repeat forward pass on the first example, then a second gradient step on another example. No GPU or external inference service was used by the canister.
+
+| Width | Parameters | Standard | Nano | First step, instructions through last sample |
+| ---: | ---: | :--- | :--- | ---: |
+| 256 | 1,049,088 | 2 steps | 2 steps | 58,290,549 |
+| 1,024 | 10,487,808 | 2 steps | 2 steps | 687,369,141 |
+| 2,048 | 37,752,832 | 2 steps | 2 steps | 2,596,463,533 |
+| 4,096 | 142,614,528 | 2 steps | 2 steps | 10,102,922,991 |
+| 5,632 | 265,300,992 | 2 steps | 2 steps | 18,961,795,664 |
+| 8,192 | 553,664,512 | 2 steps | untried | 39,876,213,504 |
+| 8,204 | 555,263,128 | 2 steps | untried | 39,992,534,497 |
+| 8,205 | 555,396,450 | initialized, step rejected | untried | over 40 billion |
+
+At width 8,204 the Wasm heap reached 2,222,260,224 bytes. Loss on the same example fell from 7.108992 to 6.946735 after one step. At width 8,205, the [replica rejected the step](reports/standardlimit.jsonl). The next status read matched the initialization record. This brackets the measured limit for this build and workload. A different compiler, context length, optimizer or splitting a step across messages could change it.
+
+**Two updates do not constitute a trained 555M governance model.** The rows say nothing about convergence at those sizes. We stopped increasing the Nano workload after a 153.3 s first step at 265.3M. Its second step took 10.8 s, illustrating the danger of drawing speed conclusions from two measurements.
+
+## 2. Did the small model predict proposals?
+
+We fetched 962 public records in the NNS Governance topic from the [ICP Dashboard API](https://docs.internetcomputer.org/references/ic-dashboard-api/). The time split yielded 605 training records decided before January 1, 2026 UTC and 108 eligible 2026 records. The input was title and summary text. We kept proposal IDs, tallies, authors and test labels out of the model inputs.
+
+The 64-wide Transformer learned to predict the next word in 6,980 windows, then learned to predict the ballot token for four passes over the 605 earlier decisions. Both engines produced the same 108 scores to six decimal places. The 13 training calls took 49.652 s on Standard and 60.827 s on Nano, including network and scheduling delays. These are single runs.
+
+| Method | Correct out of 108 | Adoptions found | Rejections found | Balanced accuracy |
+| --- | ---: | ---: | ---: | ---: |
+| Always reject | 83 | 0 / 25 | 83 / 83 | 50.0% |
+| Multinomial naive Bayes, local | 73 | 23 / 25 | 50 / 83 | 76.1% |
+| C++ Transformer, both engines | 70 | 11 / 25 | 59 / 83 | 57.5% |
+
+Balanced accuracy gives equal weight to the two outcome types. Restricted to the **97 motions**, the Transformer identified just **4 of 14** approvals and **59 of 83** rejections, for **49.8% balanced accuracy**. The model also lost to a simple unigram baseline on held-out word prediction. See [evaluation.json](reports/evaluation.json).
+
+## 3. What should an independent governor do?
+
+Historical agreement cannot tell us what was good for the network. Our proposed priorities are safety, availability and independent control, followed by durable utility and cost. A proposed change must also be independently checkable. Contradictory evidence warrants rejection under the prototype mandate. Missing evidence calls for abstention. These rules are research choices, independent of the Transformer.
+
+The [policy prototype](src/policy.hpp) checks the arithmetic of [motion 144944](https://dashboard.internetcomputer.org/proposal/144944) against [topology 143190](https://dashboard.internetcomputer.org/proposal/143190). It distinguishes 288 mainnet renewals from 48 optional Cloud Engine nodes. The model predicted adoption. The independent checks abstain with only these tables available. A dated placement plan and cost and resilience evidence would be needed for a defensible decision. This is a single hand-built test case, with no automatic evidence verification.
+
+An accountable next experiment would record recommendations before observing the tally, use independent replications, and revisit measurable network effects after 30 and 90 days. It should also test forged evidence, administrator capture, conflicts of interest and failures to reach a decision. [Current NNS rules](https://docs.internetcomputer.org/concepts/governance/) assign voting power to staked neurons. Replacing that authority would require NNS-approved protocol changes.
+
+## Reproduce the trial
+
+Requirements for offline checks are GNU Make, a C++20 compiler such as g++ 14 and Python 3.12. No network connection or keys are needed. Run from the repository root.
+
+```sh
+make test
+```
+
+This checks gradients numerically, exercises all 243 combinations of five three-state evidence checks, retrains the 163,968-parameter model natively, compares every recorded prediction and regenerates the summary metrics. Local replay cannot certify that a remote run took place. The logs are redacted measurements, not independently certified attestations.
+
+To compile and exercise the IC WebAssembly module, put Zig 0.13.0 and Node.js 24 on PATH. The test uses V8 with simulated IC host calls. It does not estimate instruction costs.
+
+```sh
+make wasm-test
+```
+
+To build the capacity tester separately, run `make trainer` or `make wide`. These commands compile only. [Methods and reproduction details](docs/methods.md) cover the canister API, data split, deployment boundaries and operating limits.
+
+## Related work
+
+Earlier projects include [Rust LSTM training in an IC canister](https://forum.dfinity.org/t/example-of-using-burn-deep-learning-framework-on-internet-computer-lstm-icp-price-prediction/44326), [C++ inference with llama.cpp](https://github.com/onicai/llama_cpp_canister), [AI-assisted NNS proposal review](https://forum.dfinity.org/t/ai-driven-governance-security-for-icp/57476) and [AI voting delegates on Polkadot](https://karimjedda.com/cybergov-what-i-learned-running-three-ai-agents-as-blockchain-governance-delegates/). This project makes no priority claim. Its contribution is a reproducible C++ experiment that separates training capacity, vote imitation and independent review.
+
+## License
+
+[MIT](LICENSE) for the code and original documentation. Public proposal inputs come from the Internet Computer Dashboard. Original proposal texts and referenced third-party materials remain with their respective authors.
