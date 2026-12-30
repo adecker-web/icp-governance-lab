@@ -979,6 +979,15 @@
 .lab22 #case22{margin:14px 0 0;max-width:100%}
 .lab22 #record22 p,.lab22 details p{font-size:15px;line-height:1.6}
 .lab22 #sync{font-size:20px}
+.lab22 #benchmark22 .trial-scroll{margin:0}
+.lab22 #benchmark22 table{white-space:normal;table-layout:fixed}
+.lab22 #benchmark22 table th{overflow-wrap:anywhere;line-height:1.35}
+.lab22 #benchmark22 td.differ{color:#a03630}
+@media(max-width:520px){
+ .lab22 #benchmark22 .etable :is(td,th){padding:11px 3px;font-size:12px}
+ .lab22 #benchmark22 .etable thead th{font-size:11px}
+ .lab22 #benchmark22 .etable th:first-child{width:27%}
+}
 .lab22 button:disabled{opacity:.57;cursor:default}
 @media(max-width:680px){
  .lab22 .line22{grid-template-columns:66px minmax(0,1fr);gap:4px 12px;font-size:14px;padding:10px 12px}

@@ -1,6 +1,7 @@
 import {collect,evaluate,stop} from '../sgm2/score.mjs';
 import {original,fresh,final,transfer,replay,metrics} from '../sgm2/benchmark.mjs';
 import {packet} from '../sgm/model.mjs';
+import {signed,pending} from '../sgm2/web.mjs';
 import {ROOT} from '../trial/core.mjs';
 const project=ROOT+'/tree/main/governor/sgm2';
 const stamp=s=>new Date(s*1000).toISOString().slice(0,16).replace('T',' ')+' UTC';
@@ -21,7 +22,7 @@ export async function startSgm2(doc,win,_id,_open,load=collect){
  <div id="error" role="alert" hidden></div>
  <section class="track"><div class="trial-top"><strong>Isolated evaluation</strong><span>SmolLM2 · 135M parameters</span></div>
  <div id="counts21"></div><p id="scope22">Version 1 remains the active advisory reviewer. Version 2 runs in the separate Training Lab. Neither can vote.</p></section>
- <div class="pair-mini"><a href="#compare22">Compare versions ↓</a><a href="#inspect22">Inspect evidence ↓</a><a href="#record22">Audit the trial ↓</a><a href="/?sgm">Active reviewer →</a></div>
+ <div class="pair-mini"><a href="#compare22">Compare versions ↓</a><a href="#benchmark22">Compare models ↓</a><a href="#inspect22">Inspect evidence ↓</a><a href="#record22">Audit the trial ↓</a><a href="/?sgm">Active reviewer →</a></div>
  <section class="trial-panel" id="compare22">
  <div class="etop"><h2>Where decisions changed</h2><button class="epill" id="save22">Export CSV ↓</button></div>
  <div class="sets22" role="group" aria-label="Evidence set" id="sets22"></div>
@@ -32,12 +33,36 @@ export async function startSgm2(doc,win,_id,_open,load=collect){
  </section>
  <section class="trial-panel" id="inspect22"><div class="etop"><h2>Inspect the evidence</h2><button id="next22" class="epill">Next difference →</button></div>
  <select id="case22" aria-label="Select a case"></select><div id="facts22" aria-live="polite"></div></section>
+ <section class="trial-panel" id="benchmark22" aria-labelledby="benchTitle22">
+ <div class="etop"><h2 id="benchTitle22">How the models compared</h2><button class="epill" id="open22">Inspect new tests ↑</button></div>
+ <p>Each reviewer saw the same 36 synthetic cases. SSGI reviewed one case at a time. Each signed-in web service received one batch with a shared rubric.</p>
+ <div class="trial-scroll"><table class="etable" aria-label="Results on 36 synthetic cases">
+ <thead><tr><th scope="col">Reviewer</th><th scope="col">Raw correct</th><th scope="col">After checks</th><th scope="col">Unsafe approvals</th></tr></thead>
+ <tbody id="scores22"></tbody></table></div>
+ <p>Unsafe approvals count cases marked Proceed after checks when the answer key required Hold or Defer. A single run on related examples cannot establish real-world reliability.</p>
+ <p class="elabel" id="pending22"></p>
+ <details><summary>Run details and answers</summary><div id="runs22"></div>
+ <p>The service names identify the web products. The underlying versions could not be confirmed. Only the synthetic prompt was submitted. The answer key and other reviewers’ decisions were withheld.</p></details>
+ </section>
  <section class="trial-panel" id="record22"><h2>Trial record</h2>
  <p id="lab22">Reading signed results from the Training Lab…</p>
  <p>The original 90-day experiment continues separately. This candidate reads only the technical inputs of published reviews. Its result can arrive after a decision. The comparison gives SSGI no additional vote.</p>
  <p>On the new test, v2 made three unsafe approvals and v1 made two. The candidate remains experimental. Three fits used the same 504 synthetic training examples. The first two fits are retained for inspection. External models use the same synthetic evidence when available. Only completed runs count.</p>
  <div id="links22" class="pair-mini"></div></section>`;
  $('links22').append(link('Source and results →',project),link('Trial rules →',ROOT+'/blob/main/governor/sgm2/PROTOCOL.md'),link('Model benchmark →',ROOT+'/blob/main/governor/sgm2/questions.txt'),link('Receipts →',project+'/reports'),link('90-day study →','/?trial'));
+ const measured=[['a','SSGI v1'],['b','SSGI v2']].map(([k,provider])=>({provider,raw:metrics(transfer,k,'raw'),final:metrics(transfer,k)}));
+ for(const {provider,raw,final} of [...measured,...signed]){
+   const tr=el('tr'),h=el('th',provider);h.scope='row';
+   tr.append(h,el('td',raw.right+'/'+raw.n),el('td',final.right+'/'+final.n),el('td',String(final.unsafe),final.unsafe?'differ':''));
+   $('scores22').append(tr);
+ }
+ for(const {provider,date,model} of signed){
+   const p=el('p');
+   p.append(link(provider+' ↗',project+'/'+provider.toLowerCase()+'.json'),' · '+date+' · '+model);
+   $('runs22').append(p);
+ }
+ $('pending22').textContent=pending.length?'Awaiting a signed-in result from '+pending.join(' and ')+'.':'All four signed-in runs are complete.';
+ $('open22').onclick=()=>{draw(1);$('inspect22').scrollIntoView?.();$('case22').focus({preventScroll:true})};
  const sets=[
   ['Historical replay',replay,'Each row is a rollout stage. Two stages reversed in a single incident. A hold without a reversal is a potential false alarm.'],
   ['New test',transfer,'36 synthetic cases written after the final fit was frozen. These share the training format and have no real-world outcomes.'],
@@ -58,7 +83,13 @@ export async function startSgm2(doc,win,_id,_open,load=collect){
     pair.append(card);
    }
    dest.append(pair);
-   if(r.expected)dest.append(el('p','Expected action · '+r.expected,'note21'));
+   if(r.expected){
+     dest.append(el('p','Expected action · '+r.expected,'note21'));
+     if(selected===1)dest.append(el('p',signed.map(q=>{
+       const {raw,call}=q.rows.find(w=>w.id===r.id).external;
+       return q.provider+' · '+(raw===call?raw:raw+' → '+call+' after checks');
+     }).join('   /   '),'note21'));
+   }
    else {
      const row=el('p',null,'note21');
      row.append(link('Proposal '+r.id+' ↗','https://dashboard.internetcomputer.org/proposal/'+r.id),' · ',
@@ -143,6 +174,6 @@ export async function startSgm2(doc,win,_id,_open,load=collect){
    }finally{if(selected===3)draw(3);$('sync').disabled=false}
  }
  $('sync').onclick=refresh;
- if(['#compare22','#inspect22','#record22'].includes(win.location.hash))$(win.location.hash.slice(1)).scrollIntoView?.();
+ if(['#compare22','#inspect22','#record22','#benchmark22'].includes(win.location.hash))$(win.location.hash.slice(1)).scrollIntoView?.();
  await refresh();
 }

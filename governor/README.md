@@ -6,7 +6,7 @@ The question is whether an observer can make an evidence-based recommendation **
 
 ## Phase 22 — One reviewer, two versions
 
-[**Compare v1 and v2**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?sgm2) · [Model and test results](sgm2/) · [Protocol](sgm2/PROTOCOL.md) · [Receipts](sgm2/reports/)
+[**Compare v1 and v2**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?sgm2) · [Signed-in comparison](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?sgm2#benchmark22) · [Model and test results](sgm2/) · [Protocol](sgm2/PROTOCOL.md) · [Receipts](sgm2/reports/)
 
 The candidate runs separately in SSGI Training Lab. Training grew from 216 to 504 cases. Both versions held the two reversed stages from one incident. Historical holds without an observed reversal fell from eight to zero. On 36 new synthetic cases, correct decisions rose from 29 to 33 but unsafe approvals rose from two to three. Version 1 remains the active advisory reviewer.
 

@@ -81,7 +81,26 @@ node sgm2/iterations.mjs
 ```sh
 node sgm2/frontier.mjs --prompt
 node sgm2/frontier.mjs --template
-node sgm2/frontier.mjs --score /path/to/completed.json
+node sgm2/frontier.mjs --score sgm2/chatgpt.json
 ```
+
+### Signed-in web results for December 30, 2026
+
+[Inspect the comparison](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?sgm2#benchmark22) · [Question packet](questions.txt) · [Reference labels](transfer.json) · [Shared scoring code](assess.mjs)
+
+| Reviewer | Raw correct | Correct after checks | Unsafe approvals after checks | Extra holds after checks | Deferrals after checks |
+|---|---:|---:|---:|---:|---:|
+| SSGI v1 | 23/36 | 29/36 | 2 | 3 | 9 |
+| SSGI v2 | 33/36 | 33/36 | 3 | 0 | 7 |
+| [ChatGPT](chatgpt.json) | 36/36 | 36/36 | 0 | 0 | 8 |
+| [Gemini](gemini.json) | 36/36 | 36/36 | 0 | 0 | 8 |
+
+Each completed external run used a separate signed-in web chat and a single unlabelled batch. The model field records what the interface showed. No specific backend release is inferred. The linked files contain the transcribed action labels, with no account identifiers. The prompt hash refers to the canonical input file. Chat editors may render line breaks differently. These are operator observations. Only the SSGI lab receipts can be verified on-chain.
+
+Awaiting signed-in runs for Claude and Grok. They have no score.
+
+The two SSGI versions made errors on different cases. Version 2 cleared all seven errors from v1 and introduced three unsafe approvals. Both ChatGPT and Gemini held C17 and C35 and deferred C25. Before changing the active reviewer, test whether it can recognize those failures in new wording without restoring unnecessary holds. Keep this packet fixed as a regression test.
+
+## Capacity check
 
 The [private storage check](storage.mjs) takes a subnet ID, application storage capacity in GiB and a desired free reserve in GiB. It checks the IC-certified subnet state and exits nonzero if the reserve is exhausted or the reading cannot be verified. It cannot measure physical RAM use, enforce an engine-wide quota or attribute memory to an individual app. No measurements are stored in this repository.

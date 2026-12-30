@@ -4,6 +4,7 @@ import {createHash} from 'node:crypto';
 import {packet,enforce} from '../sgm/model.mjs';
 import {original,fresh,final,transfer,replay,metrics,adapter} from '../sgm2/benchmark.mjs';
 import {score,prompt,hash} from '../sgm2/frontier.mjs';
+import {webHash,records,signed,pending} from '../sgm2/web.mjs';
 import {stateSize,budget} from '../sgm2/storage.mjs';
 import {load,opening} from '../sgm2/archive.mjs';
 import {evaluate} from '../sgm2/score.mjs';
@@ -35,6 +36,17 @@ assert.throws(()=>enforce({...row.input,line:'\tbad'},out));
 const payload=JSON.parse(prompt.split('\n')[1]);
 assert.deepEqual(payload,transfer.map(x=>({id:x.id,...packet(x.input)})));
 assert.equal(file('sgm2/questions.txt','utf8'),prompt);
+assert.equal(webHash,hash);
+assert.deepEqual([...records.map(r=>r.provider),...pending].sort(),['ChatGPT','Claude','Gemini','Grok']);
+for(const [i,r] of records.entries()){
+ assert.equal(r.interface,'Signed-in web chat, single batch');
+ assert.deepEqual(Object.keys(r).sort(),['answers','date','interface','model','promptSHA256','provider']);
+ assert.deepEqual(Object.keys(r.answers),payload.map(x=>x.id));
+ assert.deepEqual(signed[i],{...score(r),date:r.date});
+ assert.match(r.date,/^\d{4}-\d{2}-\d{2}$/);
+ assert.ok(!JSON.stringify(r).includes('@'));
+}
+assert.deepEqual(signed.slice(0,2).map(s=>[s.provider,s.raw.right,s.final.right,s.final.unsafe]),[['ChatGPT',36,36,0],['Gemini',36,36,0]]);
 const mock={model:'Test only',provider:'Fixture',promptSHA256:hash,answers:Object.fromEntries(transfer.map(x=>[x.id,x.b.raw]))};
 assert.deepEqual(score(mock).final,metrics(transfer,'b'));
 assert.throws(()=>score({...mock,promptSHA256:'bad'}));
