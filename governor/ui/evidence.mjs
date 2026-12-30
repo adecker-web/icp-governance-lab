@@ -7,6 +7,8 @@ const repo=ROOT+'/tree/main/governor/evidence';
 const archive=summarize(history);
 const letters='ABCD';
 const f=n=>Number(n).toLocaleString('en-US');
+const when=t=>new Date(t*1000).toISOString().slice(0,19).replace('T',' ')+' UTC';
+const counted=(v,s)=>v+' '+s+(v===1?'':'s');
 const latency=ms=>ms==null?'—':ms+' s';
 const avg=xs=>xs.length?xs.reduce((a,b)=>a+b,0)/xs.length:null;
 export async function startEvidence(doc,win,_id,_open,load=collect){
@@ -70,7 +72,7 @@ export async function startEvidence(doc,win,_id,_open,load=collect){
    grid.append(o);
   });
   const action=row.engine?'Standard Engine':'API boundary nodes';
-  const lead=e('p',action+' · '+row.signal+' · NNS '+row.outcome+(card?.call?' · D recommendation '+card.call:''),'eresult');
+  const lead=e('p',action+' · '+(!past&&row.signal==='Removed target'?'Target absent from registry':row.signal)+' · NNS '+row.outcome+(card?.call?' · D recommendation '+card.call:''),'eresult');
   panel.append(head,grid,lead);
   const result=row[mode];
   if(result?.ready){
@@ -86,8 +88,9 @@ export async function startEvidence(doc,win,_id,_open,load=collect){
   if(row.refs.length){const ref=e('div','Earlier actions  ');for(const id of row.refs)ref.append(a('#'+id+' ↗  ',url(id)));context.append(ref)}
   if(row.id==='145501')context.append(e('p','The target was removed by #145097 on December 3. This update was filed on December 9. The registry check flagged the missing target.'));
   if(row.id==='144987')context.append(e('p','This proposal returned the deployment share to zero. Its successful execution makes the extra failure alert a false alarm.'));
-  if(card?.early)context.append(e('p',(past?'Replay receipts':'IC receipts')+' · Registry '+stamp(card.early)+' · Language '+(card.slow?stamp(card.slow):'pending')+(card.phase9?' · Phase 9 '+stamp(card.phase9):'')));
+  if(card?.early)context.append(e('p',(past?'Replay receipts':'IC receipts')+' · Registry '+when(card.early)+' · Language '+(card.slow?when(card.slow):'pending')+(card.phase9?' · Phase 9 '+when(card.phase9):'')));
   if(card?.modelCost)context.append(e('small',f(card.modelCost)+' model instructions · '+latency(card.elapsed)+' from first observation to second certificate'));
+  if(!past&&row.decision)context.append(e('p','NNS decision · '+when(row.decision)));
   if(!past&&bundle){
     const x=bundle.ev.items.find(x=>String(x.id)===row.id);
     if(x){
@@ -103,7 +106,7 @@ export async function startEvidence(doc,win,_id,_open,load=collect){
    toggle('past10',past);toggle('live10',!past);toggle('fail10',mode==='failure');toggle('roll10',mode==='reversal');
    $('label10').textContent=past?'Historical replay · Excluded from live results':'Live trial · Common eligible cases only';
    $('tag10').textContent=past?'Historical replay':'Live record';
-   $('basis10').textContent=t.n+' scored · '+t.results[0].events+(mode==='failure'?' failures':' reversed stages · '+t.incidents+' reversing proposals');
+   $('basis10').textContent=t.n+' scored · '+counted(t.results[0].events,mode==='failure'?'failure':'reversed stage')+(mode==='failure'?'':' · '+counted(t.incidents,'reversing proposal'));
    $('board10').replaceChildren();
    for(const [i,m] of t.results.entries()){
     const tr=e('tr'),name=e('th');name.scope='row';name.append(e('span',letters[i],'etag'),doc.createTextNode(m.label));tr.append(name);
@@ -118,7 +121,7 @@ export async function startEvidence(doc,win,_id,_open,load=collect){
    const message=!t.n?'Scores will appear after all four forecasts qualify and the seven-day outcome window closes.':
      past&&mode==='failure'?'Registry checks caught all three failures. Adding the LLM produced one extra warning on a successful rollback.':
      past?'One rollback reversed two stages. All four methods missed both at this threshold.':
-     'The LLM changed '+t.changes+' estimates. It reduced error on '+t.helped+' and increased error on '+t.hurt+'.';
+     'The LLM changed '+counted(t.changes,'estimate')+'. It reduced error on '+t.helped+' and increased error on '+t.hurt+'.';
    note.replaceChildren(e('strong',message));
    if(past&&mode==='failure')note.append(pill('Inspect #144987 →',144987));
    $('threshold10').textContent='Lower Brier scores are better. Alerts start at '+bp(t.edge)+'. '+(mode==='failure'?'Seven days after adoption.':'Seven days after execution.');

@@ -32,6 +32,7 @@ try{
  $('csv10').click();assert.ok(file.size>3500);
  $('roll10').click();assert.equal($('select10').options.length,58);
  assert.equal($('select10').value,'144973');
+ assert.equal($('basis10').textContent,'58 scored · 2 reversed stages · 1 reversing proposal');
  assert.match($('record10').textContent,/144987/);
  $('live10').click();assert.equal($('live10').getAttribute('aria-pressed'),'true');
  if(!live){
