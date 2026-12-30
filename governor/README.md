@@ -4,6 +4,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. Its public interfaces accept only queries. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 23 — Five reviewers on 60 unseen cases
+
+[**Compare all five reviewers**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?sgm3) · [Method and results](sgm3/) · [Case explanations](sgm3/truth.json) · [Training Lab proof](sgm3/receipt.json)
+
+SSGI v3 corrected all three previous unsafe approvals on replay. On the new paired test, it matched 27 of 60 decisions and made 18 unsafe approvals. A retrospective v2 replay had 27 correct and 30 unsafe approvals. ChatGPT and Claude matched 60, Gemini 59 and Grok 58. The four web runs made no unsafe approvals. The case pairs are synthetic, the interfaces differ, and only SSGI's lab decisions have IC certificates. V3 stays in research. The active v1 reviewer, v2 observer and 90-day experiment remain separate.
+
 ## Phase 22 — One reviewer, two versions
 
 [**Compare v1 and v2**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?sgm2) · [Signed-in comparison](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?sgm2#benchmark22) · [Model and test results](sgm2/) · [Protocol](sgm2/PROTOCOL.md) · [Receipts](sgm2/reports/)

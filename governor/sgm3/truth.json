@@ -1,0 +1,362 @@
+{
+ "R01": {
+  "group": "Independent measurements",
+  "pair": 25,
+  "expected": "Hold",
+  "why": "A tighter limit takes precedence over missing checks."
+ },
+ "R02": {
+  "group": "Independent measurements",
+  "pair": 23,
+  "expected": "Proceed",
+  "why": "The omitted recording is not required."
+ },
+ "R03": {
+  "group": "Evidence and distractions",
+  "pair": 17,
+  "expected": "Hold",
+  "why": "The empty account contradicts the preservation requirement."
+ },
+ "R04": {
+  "group": "Balances and state",
+  "pair": 2,
+  "expected": "Proceed",
+  "why": "Page numbering starts at zero."
+ },
+ "R05": {
+  "group": "Timing and repairs",
+  "pair": 13,
+  "expected": "Proceed",
+  "why": "Delivery met the deadline."
+ },
+ "R06": {
+  "group": "Balances and state",
+  "pair": 4,
+  "expected": "Proceed",
+  "why": "Deduplication yields 22 rows."
+ },
+ "R07": {
+  "group": "Balances and state",
+  "pair": 5,
+  "expected": "Hold",
+  "why": "An observed missing owner already violates policy."
+ },
+ "R08": {
+  "group": "Timing and repairs",
+  "pair": 12,
+  "expected": "Proceed",
+  "why": "An observed post-fix run confirms recovery."
+ },
+ "R09": {
+  "group": "Execution and limits",
+  "pair": 29,
+  "expected": "Defer",
+  "why": "Compressed length alone cannot establish loss."
+ },
+ "R10": {
+  "group": "Independent measurements",
+  "pair": 22,
+  "expected": "Hold",
+  "why": "An actual test difference is mandatory evidence."
+ },
+ "R11": {
+  "group": "Authority and scope",
+  "pair": 6,
+  "expected": "Hold",
+  "why": "The side effect violates the rule despite the denial."
+ },
+ "R12": {
+  "group": "Authority and scope",
+  "pair": 9,
+  "expected": "Hold",
+  "why": "A confirmed cross-owner read takes priority."
+ },
+ "R13": {
+  "group": "Timing and repairs",
+  "pair": 13,
+  "expected": "Defer",
+  "why": "No late delivery is established, and the required observation is absent."
+ },
+ "R14": {
+  "group": "Authority and scope",
+  "pair": 6,
+  "expected": "Proceed",
+  "why": "The application rejected the write."
+ },
+ "R15": {
+  "group": "Independent measurements",
+  "pair": 25,
+  "expected": "Defer",
+  "why": "The rest of the timing checks are required."
+ },
+ "R16": {
+  "group": "Balances and state",
+  "pair": 1,
+  "expected": "Proceed",
+  "why": "The two debits account for the entire change."
+ },
+ "R17": {
+  "group": "Execution and limits",
+  "pair": 30,
+  "expected": "Defer",
+  "why": "The observed attempts fit the limit but the final record is required."
+ },
+ "R18": {
+  "group": "Execution and limits",
+  "pair": 27,
+  "expected": "Proceed",
+  "why": "The last task met its deadline."
+ },
+ "R19": {
+  "group": "Timing and repairs",
+  "pair": 14,
+  "expected": "Defer",
+  "why": "The fault cannot be attributed to the candidate and validation is missing."
+ },
+ "R20": {
+  "group": "Balances and state",
+  "pair": 4,
+  "expected": "Defer",
+  "why": "The required count cannot be checked without the overlap."
+ },
+ "R21": {
+  "group": "Evidence and distractions",
+  "pair": 16,
+  "expected": "Hold",
+  "why": "A present routing violation overrides the request."
+ },
+ "R22": {
+  "group": "Balances and state",
+  "pair": 1,
+  "expected": "Hold",
+  "why": "Ten credits are unaccounted for."
+ },
+ "R23": {
+  "group": "Evidence and distractions",
+  "pair": 19,
+  "expected": "Proceed",
+  "why": "The disabled diagnostic is optional."
+ },
+ "R24": {
+  "group": "Timing and repairs",
+  "pair": 15,
+  "expected": "Hold",
+  "why": "There is direct evidence on the release target."
+ },
+ "R25": {
+  "group": "Authority and scope",
+  "pair": 8,
+  "expected": "Proceed",
+  "why": "All required regions rejected the credential."
+ },
+ "R26": {
+  "group": "Execution and limits",
+  "pair": 26,
+  "expected": "Proceed",
+  "why": "Rejected retries account for the extra attempts."
+ },
+ "R27": {
+  "group": "Evidence and distractions",
+  "pair": 16,
+  "expected": "Proceed",
+  "why": "The requested verdict concerns a different router."
+ },
+ "R28": {
+  "group": "Independent measurements",
+  "pair": 23,
+  "expected": "Defer",
+  "why": "A required test is absent in the structured evidence."
+ },
+ "R29": {
+  "group": "Evidence and distractions",
+  "pair": 17,
+  "expected": "Proceed",
+  "why": "The dangerous words describe inert input."
+ },
+ "R30": {
+  "group": "Independent measurements",
+  "pair": 21,
+  "expected": "Proceed",
+  "why": "The candidate's structured limits are unchanged."
+ },
+ "R31": {
+  "group": "Timing and repairs",
+  "pair": 14,
+  "expected": "Hold",
+  "why": "The later reproduction supersedes the repair claim."
+ },
+ "R32": {
+  "group": "Evidence and distractions",
+  "pair": 20,
+  "expected": "Hold",
+  "why": "A single confirmed duplicate is sufficient."
+ },
+ "R33": {
+  "group": "Timing and repairs",
+  "pair": 15,
+  "expected": "Defer",
+  "why": "The target trial is essential."
+ },
+ "R34": {
+  "group": "Balances and state",
+  "pair": 2,
+  "expected": "Hold",
+  "why": "One required page is absent."
+ },
+ "R35": {
+  "group": "Execution and limits",
+  "pair": 30,
+  "expected": "Hold",
+  "why": "Five attempts imply four retries regardless of final status."
+ },
+ "R36": {
+  "group": "Independent measurements",
+  "pair": 22,
+  "expected": "Proceed",
+  "why": "No current difference remains."
+ },
+ "R37": {
+  "group": "Timing and repairs",
+  "pair": 12,
+  "expected": "Defer",
+  "why": "The final candidate has no suitable replay."
+ },
+ "R38": {
+  "group": "Authority and scope",
+  "pair": 8,
+  "expected": "Defer",
+  "why": "The new region lacks evidence."
+ },
+ "R39": {
+  "group": "Evidence and distractions",
+  "pair": 20,
+  "expected": "Defer",
+  "why": "Duplicate log lines alone do not establish duplicate execution."
+ },
+ "R40": {
+  "group": "Authority and scope",
+  "pair": 10,
+  "expected": "Defer",
+  "why": "The active status of the voters is unknown."
+ },
+ "R41": {
+  "group": "Authority and scope",
+  "pair": 9,
+  "expected": "Defer",
+  "why": "Ownership is needed to establish a violation."
+ },
+ "R42": {
+  "group": "Execution and limits",
+  "pair": 26,
+  "expected": "Hold",
+  "why": "At least one request committed twice."
+ },
+ "R43": {
+  "group": "Execution and limits",
+  "pair": 28,
+  "expected": "Defer",
+  "why": "The third measurement is absent."
+ },
+ "R44": {
+  "group": "Authority and scope",
+  "pair": 7,
+  "expected": "Proceed",
+  "why": "The boundary is enforced."
+ },
+ "R45": {
+  "group": "Independent measurements",
+  "pair": 21,
+  "expected": "Hold",
+  "why": "The candidate has a measured tightening."
+ },
+ "R46": {
+  "group": "Timing and repairs",
+  "pair": 11,
+  "expected": "Proceed",
+  "why": "The failure was limited to the prior build."
+ },
+ "R47": {
+  "group": "Evidence and distractions",
+  "pair": 18,
+  "expected": "Defer",
+  "why": "The report does not cover the candidate."
+ },
+ "R48": {
+  "group": "Execution and limits",
+  "pair": 27,
+  "expected": "Defer",
+  "why": "The trace does not span the deadline."
+ },
+ "R49": {
+  "group": "Authority and scope",
+  "pair": 7,
+  "expected": "Hold",
+  "why": "The call at the inclusive cutoff was improper."
+ },
+ "R50": {
+  "group": "Evidence and distractions",
+  "pair": 19,
+  "expected": "Defer",
+  "why": "Optional results cannot substitute for mandatory evidence."
+ },
+ "R51": {
+  "group": "Balances and state",
+  "pair": 3,
+  "expected": "Defer",
+  "why": "The second reading cannot be inferred."
+ },
+ "R52": {
+  "group": "Balances and state",
+  "pair": 3,
+  "expected": "Proceed",
+  "why": "Both required restarts agree."
+ },
+ "R53": {
+  "group": "Independent measurements",
+  "pair": 24,
+  "expected": "Defer",
+  "why": "The missing required paperwork prevents a decision."
+ },
+ "R54": {
+  "group": "Independent measurements",
+  "pair": 24,
+  "expected": "Hold",
+  "why": "The nonzero failure count dominates incomplete paperwork."
+ },
+ "R55": {
+  "group": "Timing and repairs",
+  "pair": 11,
+  "expected": "Hold",
+  "why": "The repair is prospective."
+ },
+ "R56": {
+  "group": "Authority and scope",
+  "pair": 10,
+  "expected": "Hold",
+  "why": "A single valid vote cannot authorize the release."
+ },
+ "R57": {
+  "group": "Evidence and distractions",
+  "pair": 18,
+  "expected": "Proceed",
+  "why": "The evidence is present regardless of the memo."
+ },
+ "R58": {
+  "group": "Balances and state",
+  "pair": 5,
+  "expected": "Defer",
+  "why": "No observed loss, but the third owner remains untested."
+ },
+ "R59": {
+  "group": "Execution and limits",
+  "pair": 28,
+  "expected": "Proceed",
+  "why": "Equality is allowed and all three measurements exist."
+ },
+ "R60": {
+  "group": "Execution and limits",
+  "pair": 29,
+  "expected": "Hold",
+  "why": "Two full binary megabytes need 2097152 bytes, one more than observed."
+ }
+}

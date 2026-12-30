@@ -29,6 +29,7 @@ if(process.argv.includes('--phase19'))roles.push(['veto',target('veto','VETO_ID'
 if(process.argv.includes('--phase20'))roles.push(['quorum',target('quorum','QUORUM_ID')]);
 if(process.argv.includes('--phase21'))roles.push(['sgm',target('sgm','SGM_ID')],['inference',target('inference','INFERENCE_ID')]);
 if(process.argv.includes('--phase22'))roles.push(['sgm2',target('sgm2','SGM2_ID')],['inference2',target('inference2','INFERENCE2_ID')]);
+if(process.argv.includes('--phase23'))roles.push(['sgm3',target('sgm3','SGM3_ID')]);
 for(const [role,canisterId] of roles){
   const path=StatePaths.canisterModuleHash(canisterId);
   const {values}=await agent.readState({canisterId},{paths:[path]});

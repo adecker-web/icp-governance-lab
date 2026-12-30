@@ -593,3 +593,23 @@ refit22: | build
 	node sgm2/replay.mjs
 	node tests/sgm2-worker.mjs
 	$(MAKE) test22
+
+.PHONY: test23 refit23
+test23:
+	python3 sgm3/lessons.py
+	python3 sgm3/build.py --tags
+	python3 sgm3/pack.py
+	node tests/sgm3.mjs
+	node tests/sgm3-ui.mjs
+	node sgm3/archive.mjs --offline
+
+refit23: | build
+	python3 specialist/pack.py
+	python3 sgm2/train.py --fit --replay
+	python3 sgm3/lessons.py --fit
+	python3 sgm3/build.py --fit --native
+	set -e; for k in known history dev blind; do node sgm3/native.mjs $$k; done
+	node sgm3/baseline.mjs
+	python3 sgm3/bundle.py
+	node tests/sgm3-worker.mjs
+	$(MAKE) test23

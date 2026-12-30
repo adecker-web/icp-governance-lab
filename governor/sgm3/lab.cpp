@@ -13,6 +13,9 @@ extern "C" {
  SYS(time) u64 clock_ns();
  SYS(global_timer_set) u64 schedule(u64);
  SYS(certified_data_set) void certify(const void*,u32);
+ SYS(data_certificate_present) u32 present();
+ SYS(data_certificate_size) u32 cert_size();
+ SYS(data_certificate_copy) void cert_copy(void*,u32,u32);
  void* memset(void* p,int c,unsigned long n){auto d=(volatile u8*)p;while(n--)*d++=c;return p;}
  void* memcpy(void* p,const void* q,unsigned long n){auto d=(volatile u8*)p;auto s=(const volatile u8*)q;while(n--)*d++=*s++;return p;}
 }
@@ -47,11 +50,22 @@ API("canister_global_timer") void tick(){
        if(completed>=count)break;
      }
    }
- }while(counter(0)<4000000000ULL);
+ }while(counter(0)<27000000000ULL);
  spent+=counter(0);
  if(completed<count&&ticks<count*40&&clock_ns()-opened<lifetime)schedule(clock_ns()+1000000);
 }
 API("canister_query progress") void progress(){
- const u8 h[]={68,73,68,76,1,109,123,1,0,56};
- append(h,sizeof h);append(record,32);append(&completed,4);append(&ticks,4);append(&opened,8);append(&spent,8);reply();
+ // The IC makes the certificate available only during a certified query.
+ // Its certified_data leaf authenticates the first 32 bytes, not telemetry.
+ u8 proof[12288];
+ u32 n=present()?cert_size():0;
+ if(n>sizeof proof)n=0;
+ if(n)cert_copy(proof,0,n);
+ const u8 h[]={68,73,68,76,1,109,123,1,0};
+ const u32 total=56+n;
+ const u8 length[]={u8((total&127)|(total>=128?128:0)),u8(total>>7)};
+ append(h,sizeof h);append(length,total>=128?2:1);
+ append(record,32);append(&completed,4);append(&ticks,4);append(&opened,8);append(&spent,8);
+ if(n)append(proof,n);
+ reply();
 }

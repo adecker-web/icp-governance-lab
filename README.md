@@ -2,6 +2,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 23 — Five reviewers on 60 unseen cases
+
+[**Compare all five reviewers**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?sgm3) · [Method and results](governor/sgm3/) · [Case explanations](governor/sgm3/truth.json) · [Training Lab proof](governor/sgm3/receipt.json)
+
+SSGI v3 corrected all three previous unsafe approvals on replay. On the new paired test, it matched 27 of 60 decisions and made 18 unsafe approvals. A retrospective v2 replay had 27 correct and 30 unsafe approvals. ChatGPT and Claude matched 60, Gemini 59 and Grok 58. The four web runs made no unsafe approvals. The case pairs are synthetic, the interfaces differ, and only SSGI's lab decisions have IC certificates. V3 stays in research. The active v1 reviewer, v2 observer and 90-day experiment remain separate.
+
 ## Phase 22 — One reviewer, two versions
 
 [**Compare v1 and v2**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?sgm2) · [Signed-in comparison](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?sgm2#benchmark22) · [Model and test results](governor/sgm2/) · [Protocol](governor/sgm2/PROTOCOL.md) · [Receipts](governor/sgm2/reports/)

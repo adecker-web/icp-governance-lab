@@ -49,7 +49,7 @@ export async function startSgm2(doc,win,_id,_open,load=collect){
  <p>The original 90-day experiment continues separately. This candidate reads only the technical inputs of published reviews. Its result can arrive after a decision. The comparison gives SSGI no additional vote.</p>
  <p>On the new test, v2 made three unsafe approvals and v1 made two. The candidate remains experimental. Three fits used the same 504 synthetic training examples. The first two fits are retained for inspection. External models use the same synthetic evidence when available. Only completed runs count.</p>
  <div id="links22" class="pair-mini"></div></section>`;
- $('links22').append(link('Source and results →',project),link('Trial rules →',ROOT+'/blob/main/governor/sgm2/PROTOCOL.md'),link('Model benchmark →',ROOT+'/blob/main/governor/sgm2/questions.txt'),link('Receipts →',project+'/reports'),link('90-day study →','/?trial'));
+ $('links22').append(link('Phase 23 comparison →','/?sgm3'),link('Source and results →',project),link('Trial rules →',ROOT+'/blob/main/governor/sgm2/PROTOCOL.md'),link('Model benchmark →',ROOT+'/blob/main/governor/sgm2/questions.txt'),link('Receipts →',project+'/reports'),link('90-day study →','/?trial'));
  const measured=[['a','SSGI v1'],['b','SSGI v2']].map(([k,provider])=>({provider,raw:metrics(transfer,k,'raw'),final:metrics(transfer,k)}));
  for(const {provider,raw,final} of [...measured,...signed]){
    const tr=el('tr'),h=el('th',provider);h.scope='row';
