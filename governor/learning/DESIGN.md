@@ -1,0 +1,11 @@
+# Phase 17 · Learning from verified outcomes
+
+Does updating the rollback probability after confirmed outcomes improve forecasts for **later releases**? Keep the existing ten methods and 90-day trial frozen. Add a parallel eleventh method, K. The new service observes only. It cannot cast a vote or change another governor.
+
+## Policy fixed before replay
+
+1. Start with the Phase 16 risk J. Use three groups, in priority order. A repeatable difference raised J above F, an existing warning has J at least 4%, or the stage is routine. The model starts empty. Keep the Phase 16 estimate exactly until there is prior evidence in the same group.
+2. Count one outcome per candidate version. Use the first verified stage that completes seven days of follow-up after successful execution. A reversal requires a successful decrease in rollout percentage for the same ordered pair during that window. Failed actions, incomplete coverage, ambiguous execution, historical demonstrations and synthetic cases cannot train the live model. Check the NNS decision against both outcome observers. Only certified updates may contribute to later forecasts.
+3. At the first forecast for a release, freeze the pool of updates available strictly before its filing. Later stages of that release cannot use newer labels or the release's own result. Each stage consults its own risk group within that pool. Keep the forecast and its training IDs in the public journal.
+4. In basis points compute the nearest integer to (20 × J + 10000 × reversals) / (20 + releases). Bound movement to one percentage point above or below J and clip probabilities to 1 through 9999 basis points. Keep repeatable test differences at or above the 4% alert threshold. The strength of 20 follows the Phase 16 exploratory estimate. Use the current stage's risk as the prior.
+5. Compare all eleven methods on identical stages that meet the previous rules and have a timely K receipt. Report Brier scores, catches, misses, false alarms, distinct incidents and changes against J. Replay the 58 historical stages in filing order using execution times and a full seven-day delay. Show the replay separately. It cannot establish a prospective advantage. Do not retune the policy after seeing its results.
