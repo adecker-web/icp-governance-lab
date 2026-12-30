@@ -1,0 +1,14 @@
+{
+  "protocol": 1,
+  "type": "observer launch check",
+  "observer": "r2wfj-uqaaa-aaack-qaaia-cai",
+  "schema": "0.3.0",
+  "verifiedAt": "2026-12-30T06:43:24Z",
+  "lastSuccessfulScan": "2026-12-30T06:42:56Z",
+  "trialScans": 1,
+  "observationsAtCheck": 0,
+  "enrollmentOpens": "2026-12-30T06:40:00Z",
+  "firstClose": "2027-01-06T06:40:00Z",
+  "enrollmentEnds": "2027-03-30T06:40:00Z",
+  "settlement": "2027-04-06T06:40:00Z"
+}
