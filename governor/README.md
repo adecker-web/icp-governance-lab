@@ -4,6 +4,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. Its public interfaces accept only queries. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 4 — Prospective trial
+
+[Live comparison](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?trial) · [Weekly publications](trial/reports/) · [Protocol](trial/PROTOCOL.md) · [Publication and verification](trial/)
+
+[Trial.mo](src/Trial.mo) keeps a separate bounded journal for the 90 days beginning December 30, 2026 at 06:40 UTC. The dashboard and the weekly publisher use [the same scorer](trial/core.mjs). Voting power and decisions are recorded separately from the original policy inputs. The first seven-day group closes January 6, 2027.
+
 ## How to read the results
 
 The dashboard opens the latest 80 reviews. The counters describe loaded reviews and the archive size appears below them. Load older pages to expand the search. **Governance motions** retrieves up to 32 recent motions from the archive. **Before decision** selects reviews first recorded with open status, before the recorded deadline and before any known decision time. A review can satisfy this filter after voting closes. Each detail page has the proposal link, evidence, timing and a JSON download.

@@ -2,6 +2,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 4 — 90 days of public comparisons
+
+[**Open the live trial**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?trial) · [Weekly results and CSVs](governor/trial/reports/) · [Registered protocol](governor/trial/PROTOCOL.md) · [Reproduce a report](governor/trial/)
+
+From December 30, 2026 through March 30, 2027, the observer records the governor’s first recommendation and follows the NNS decision. Each report shows agreement, disagreement, abstentions, unresolved votes, late reviews and an always-support baseline. The 208 earlier reviews are excluded. Select any closed week to see the decisions available at its cutoff. Cumulative results include later decisions.
+
 ## Phases 2 and 3 — Independent review and public dashboard
 
 Three canisters on SSGI’s Standard Cloud Engine classify proposal text, check evidence and publish time-stamped recommendations. The observer checks the NNS every three minutes. Its decision rules receive no current tally or proposer identity. SSGI controls the deployment. There is no voting authority.

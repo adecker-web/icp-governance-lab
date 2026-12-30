@@ -6,7 +6,7 @@ const record={id:'1',title:'<img src=x onerror=window.pwned()>',firstStatus:1,st
 const info={count:'2',interval:'180',router:'aa',lastSuccess:String(Math.floor(Date.now()/1000)),lastError:'',schema:'0.2.0',polls:1};
 const item2={...record,id:'2',status:4,firstStatus:4,advice:{...record.advice,call:'Support',refs:[1n]}};
 const dataset={info,items:[item2,record]};
-async function run(data,hash=''){
+async function run(data,hash='',stale=false){
  const dom=new JSDOM(fs.readFileSync('ui/index.html','utf8'),{url:'https://example.org/'+hash});
  const w=dom.window,d=w.document;
  w.matchMedia=()=>({matches:true});
@@ -15,7 +15,9 @@ async function run(data,hash=''){
  await start(d,w,'abc',async()=>api);
  assert.equal(d.querySelectorAll('.q').length,data.items.length);
  assert.equal(d.querySelectorAll('.q img').length,0);
- assert.equal(d.getElementById('error').hidden,true);
+ assert.equal(d.getElementById('error').hidden,!stale);
+ if(stale)assert.match(d.getElementById('error').textContent,/missed recent checks/);
+ assert.equal(d.querySelector('.trial-entry').getAttribute('href'),'/?trial');
  assert.equal(d.querySelectorAll('.stat').length,5);
  if(hash){assert.equal(d.getElementById('detail').dataset.id,hash.split('-')[1]);assert.ok(d.querySelector('.mobile-reading'))}
  d.querySelector('.q').click();
@@ -33,7 +35,10 @@ async function run(data,hash=''){
  w.close();
 }
 await run(dataset,'#proposal-1');
+await run({...dataset,info:{...info,lastSuccess:'1'}},'',true);
 if(fs.existsSync('build/sample.json')){
- const data=JSON.parse(fs.readFileSync('build/sample.json'));await run(data,'#proposal-'+data.items[0].id);
+ const data=JSON.parse(fs.readFileSync('build/sample.json'));
+ // Offline samples test archived content with a fixed healthy scan. Staleness is checked above.
+ data.info.lastSuccess=info.lastSuccess;await run(data,'#proposal-'+data.items[0].id);
 }
 console.log('Queue, timing, search, links, navigation and safe text rendering passed');

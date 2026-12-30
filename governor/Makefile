@@ -38,6 +38,7 @@ policy:
 
 ui:
 	node tests/ui.mjs
+	node tests/trial-ui.mjs
 
 network:
 	node tests/network.mjs

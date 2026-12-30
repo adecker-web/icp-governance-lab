@@ -7,3 +7,72 @@
 #focus[aria-pressed=true]{background:#143f35;color:white}
 #coverage{margin-right:auto}
 @media(max-width:740px){.loadrow{flex-wrap:wrap;gap:8px;justify-content:space-between}#coverage{order:3;width:100%}#more{font-size:12px}#focus{font-size:12px}}
+
+/* Prospective NNS comparisons */
+.trial-entry,.trial-top,.trial-links,.case-filters{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px 20px}
+.trial-entry{color:#fff;background:#143f35;border-radius:12px;margin-bottom:14px;padding:13px 20px;font-weight:580}
+.trial-entry b,.trial-entry span+span{font-size:13px;color:#b6f0d7}
+.trial-entry b{font:600 11px/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.06em;margin-right:10px}
+.trial .monitor #sync{width:32px;height:32px;display:grid;place-content:center;font-size:20px}
+.trial .track{padding:18px 24px 15px;background:#143f35;color:white;border-radius:15px;font-variant-numeric:tabular-nums}
+#trial-day{font-size:19px;letter-spacing:-.025em}
+#next,.ends{color:#d3ebe1;font-size:13px}
+#segments{display:grid;grid-template-columns:repeat(12,7fr) 6fr;gap:5px;margin:13px 0 7px}
+#segments span{background:#42665c;height:7px;border-radius:3px}
+#segments .complete{background:#91e1ba}
+#segments .active{background:#f7cd76}
+.ends{font-size:12px}
+.trial .period{margin:27px 0 13px}
+.trial .period h2{font-size:24px;scroll-margin-top:20px}
+.trial select{max-width:100%;padding:9px 12px}
+.trial #period{font-weight:550;min-width:min(250px,100%)}
+#scope-dates,.trial-note,.case-filters,.trial-empty,.rules p{font-size:14px;color:var(--muted)}
+#scope-dates,.trial-note{margin-top:6px}
+.trial-stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1px;border:1px solid var(--line);background:var(--line);border-radius:15px;overflow:hidden}
+.trial-stats>div{padding:17px clamp(12px,1.5vw,23px);background:white;display:grid;align-content:start;gap:3px;font-variant-numeric:tabular-nums}
+.trial-stats>div:first-child{background:#deefe5;color:#0e5b43}
+.trial-stats span,.trial-panel a,.trial-panel button,.trial-links{font-size:14px;font-weight:600}
+.trial-stats strong{font-size:clamp(28px,2.5vw,36px);line-height:1.25;font-weight:630;letter-spacing:-.04em}
+.trial-stats small,.trial table small{font-size:12px;color:var(--muted)}
+#story{margin:11px 0 22px}
+.trial-panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:clamp(16px,2vw,25px);margin-top:16px}
+.trial-scroll{overflow-x:auto;margin-top:16px}
+.trial table{width:100%;border-collapse:collapse;text-align:right;font-size:14px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.trial th,.trial td{padding:12px;border-bottom:1px solid var(--line)}
+.trial th{font-size:12px;font-weight:600;background:var(--paper);color:var(--muted)}
+.trial th:first-child,.trial td:first-child{text-align:left}
+.trial tr:last-child td{border:0}
+.trial table small{margin-left:12px}
+.trial .selected-week,.trial tbody tr:hover{background:var(--calm)}
+.trial .differ{color:#a03630;font-weight:600}
+.case-filters,.trial-links{justify-content:start;margin-top:16px}
+.trial-empty{background:var(--paper);padding:22px 15px;margin-top:16px;border-radius:10px;text-align:center}
+#moreRows{margin:15px 0 0}
+.rules p{margin:10px 0;max-width:105ch}
+.rules strong{color:var(--ink)}
+.rules #quality{padding-top:12px;border-top:1px solid var(--line)}
+@media(max-width:790px){
+ .trial-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .trial-stats>div{padding:12px 15px}
+ .trial-stats>div:first-child{grid-column:1/-1;display:flex;align-items:center;flex-wrap:wrap;gap:2px 12px}
+ .trial-stats>div:first-child small{margin-left:auto}
+ .trial .track{padding:14px 17px}
+ .trial .track .trial-top,.trial-entry,.trial-top{gap:4px 10px}
+ #segments{gap:3px}
+ .trial-entry{padding:12px 14px}
+ .trial-panel h2{font-size:18px}
+ .trial-panel .trial-top{row-gap:9px}
+ .trial th,.trial td{padding:10px 8px}
+ .trial table small{display:block;margin:2px 0 0}
+}
+@media(max-width:480px){
+ .trial #period{width:100%;margin-top:7px}
+ .trial .period{margin-top:20px}
+ .trial-panel{padding:14px}
+ .trial .monitor{margin-top:13px}
+ #next,#last{font-size:11px}
+ .trial-top a,.trial-top button,.trial-entry span+span{font-size:12px}
+ .trial-stats small{font-size:11px}
+ .trial-stats>div{padding-inline:10px}
+ .trial-stats>div:first-child{gap:2px 8px}
+}
