@@ -4,6 +4,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. Its public interfaces accept only queries. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 18 — Autonomous governance simulation
+
+[**Compare rollout plans**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?simulation#scenario18) · [Twelve-way scores](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?simulation#compare18) · [Source and reproduction](simulation/) · [Protocol](simulation/PROTOCOL.md) · [Opening results](simulation/reports/opening.md)
+
+An advisory observer compares advancing, staging and waiting. In a replay of 58 stages it selected 56 full increases and two staged increases. Changing the cost and detection assumptions changed 22 decisions. The new probability forecast scored worse than Phase 17, with a Brier score of 0.03073568 versus 0.02926359. The same two reversed stages came from one incident. Only the submitted rollout has an observed outcome.
+
 ## Phase 17 — Continuous learning from verified outcomes
 
 [**Open the eleven-way comparison**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?learning) · [Source and reproduction](learning/) · [Protocol](learning/PROTOCOL.md) · [Opening results](learning/reports/opening.md)

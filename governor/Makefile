@@ -461,3 +461,29 @@ verify17: bundles bundles5 bundles7 bundles8 bundles9 bundles10 bundles11 bundle
 	node tests/learner-live.mjs
 	node tests/learning-ui.mjs --live
 	node learning/publish.mjs --check
+
+.PHONY: simulator test18 replay18 bundles18 verify18
+simulator: deps7
+	python3 learning/times.py
+	python3 simulation/build.py
+	sed 's/ *$$//' build/simulator.did | cmp simulation/simulator.did -
+
+test18: simulator
+	moc --package core "$(CORE)" -r tests/Simulator.test.mo
+	node tests/simulation.mjs
+	node tests/simulation-ui.mjs
+	node simulation/publish.mjs --offline
+
+replay18: simulator
+	node tests/simulator-local.mjs
+
+bundles18: simulator dashboard
+	set -e; for app in simulator dashboard; do \
+	  (cd deploy/$$app && icp project bundle --output ../../build/$$app.tar.gz); \
+	done
+
+verify18: bundles bundles5 bundles7 bundles8 bundles9 bundles10 bundles11 bundles12 bundles13 bundles14 bundles15 bundles16 bundles17 bundles18
+	node tests/deployed.mjs --phase5 --phase7 --phase8 --phase9 --phase10 --phase11 --phase12 --phase13 --phase14 --phase15 --phase16 --phase17 --phase18
+	node tests/simulator-live.mjs
+	node tests/simulation-ui.mjs --live
+	node simulation/publish.mjs --check

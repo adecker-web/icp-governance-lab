@@ -27,7 +27,7 @@ export async function startLearning(doc,win,_id,_open,load=collect){
  <div id="error" role="alert" hidden></div>
  <section class="track"><div class="trial-top"><strong>Live trial</strong><span>Dec 30, 2026 – Mar 30, 2027</span></div>
  <div class="ecount" id="counts17"></div><div id="progress17" aria-live="polite">Verifying the learning journal on ICP…</div></section>
- <div class="pair-mini"><a href="#forecast17">Inspect a forecast ↓</a><a href="#journal17">Learning journal ↓</a><a id="week17">Weekly reports →</a><a id="design17">Protocol →</a><a href="/?council">Phase 16 →</a></div>
+ <div class="pair-mini"><a href="#forecast17">Inspect a forecast ↓</a><a href="#journal17">Learning journal ↓</a><a id="week17">Weekly reports →</a><a id="design17">Protocol →</a><a href="/?council">Phase 16 →</a><a href="/?simulation">Phase 18 →</a></div>
  <section class="trial-panel" id="compare17"><div class="etop"><h2>Eleven-way comparison</h2>
  <div class="htabs" role="group" aria-label="Forecast sample"><button id="live17">Live</button><button id="past17">Historical replay</button></div></div>
  <div class="etop emodes"><strong id="basis17"></strong><button id="csv17">Export CSV ↓</button></div>

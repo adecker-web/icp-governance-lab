@@ -2,6 +2,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 18 — Autonomous governance simulation
+
+[**Compare rollout plans**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?simulation#scenario18) · [Twelve-way scores](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?simulation#compare18) · [Source and reproduction](governor/simulation/) · [Protocol](governor/simulation/PROTOCOL.md) · [Opening results](governor/simulation/reports/opening.md)
+
+An advisory observer compares advancing, staging and waiting. In a replay of 58 stages it selected 56 full increases and two staged increases. Changing the cost and detection assumptions changed 22 decisions. The new probability forecast scored worse than Phase 17, with a Brier score of 0.03073568 versus 0.02926359. The same two reversed stages came from one incident. Only the submitted rollout has an observed outcome.
+
 ## Phase 17 — Continuous learning from verified outcomes
 
 [**Open the eleven-way comparison**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?learning) · [Source and reproduction](governor/learning/) · [Protocol](governor/learning/PROTOCOL.md) · [Opening results](governor/learning/reports/opening.md)

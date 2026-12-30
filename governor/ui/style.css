@@ -677,3 +677,69 @@
  .learning #chart17 button small{font-size:11px}
  .learning #record17 h3{font-size:16px}
 }
+.phase-links .twelve-entry{grid-column:1/-1;background:#0f493e;color:white}
+.phase-links .twelve-entry b,.phase-links .twelve-entry span+span{color:#c4fae6}
+.simulation .track{background:linear-gradient(118deg,#133b4a,#18634f)}
+.simulation #scenario18,.simulation #compare18{scroll-margin-top:14px}
+.simulation .quick18{display:flex;gap:7px;flex-wrap:wrap}
+.simulation .quick18 button[aria-pressed=true]{color:white;background:#18483f}
+.simulation #select18{font:inherit;font-size:14px;min-width:0;max-width:100%;border:1px solid #bdd6cc;background:#fff;color:var(--ink);padding:9px 12px;border-radius:8px}
+.simulation #record18{margin:18px 0}
+.simulation #record18 h3{margin:0 0 12px}
+.simulation .verdict18{display:grid;gap:5px;background:#e9f6f0;border-left:4px solid #198567;padding:15px 18px;border-radius:0 12px 12px 0;color:#153f35;font-size:14px;line-height:1.45}
+.simulation .verdict18 .kicker{color:#225d50;line-height:1.45}
+.simulation .verdict18 strong{font-size:19px;line-height:1.3;letter-spacing:-.35px}
+.simulation .plans18,.simulation .opinions18{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:17px 0 10px}
+.simulation .plans18>div{border-radius:12px;border:1px solid #d7e3df;padding:15px}
+.simulation .plans18 .best18{border-color:#22836a;box-shadow:inset 0 0 0 1px #22836a;background:#fbfffd}
+.simulation .plans18 .etop span{font-size:12px;color:#536b65}
+.simulation .plans18 .best18 .etop span{color:#0a694f;font-weight:700}
+.simulation .plans18>div>strong{display:block;margin-top:7px;font-size:24px;letter-spacing:-.7px}
+.simulation .bar18{height:12px;width:100%;display:flex;background:#eaf0ed;border-radius:5px;overflow:hidden;margin:10px 0 13px}
+.simulation .bar18 span:first-child{background:#254e68}
+.simulation .bar18 span:nth-child(2){background:#1b946c}
+.simulation .bar18 span:last-child{background:repeating-linear-gradient(120deg,#a9bcc5,#a9bcc5 2px,#f7fbfa 2px,#f7fbfa 5px)}
+.simulation .metric18{display:flex;justify-content:space-between;align-items:baseline;gap:6px;font-size:14px;line-height:1.7;color:#476259;font-variant-numeric:tabular-nums}
+.simulation .metric18 b{color:#153b32;white-space:nowrap}
+.simulation .opinions18>div{border-radius:9px;background:#f1f6f8;padding:12px 15px;display:grid;gap:6px;color:#2e5365;font-size:14px}
+.simulation .opinions18 strong{font-size:16px;color:#15374a}
+.simulation #adjust18{border-top:1px solid var(--line);margin-top:20px;padding-top:18px}
+.simulation #adjust18 h3{margin:0}
+.simulation #matrix18{display:grid;grid-template-columns:1.25fr repeat(3,minmax(0,2fr));gap:8px;align-items:center;text-align:center;font-size:14px;margin-top:16px}
+.simulation #matrix18 small{line-height:1.25;color:#436359}
+.simulation #matrix18 button{text-align:center;border:1px solid transparent;font-weight:650;padding:12px 2px;color:#1b526b;background:#e7f1fa}
+.simulation #matrix18 [data-plan=Stage]{color:#165844;background:#e1f4ea}
+.simulation #matrix18 [data-plan=Hold]{color:#794513;background:#fcefd8}
+.simulation #matrix18 button[aria-pressed=true]{box-shadow:inset 0 0 0 2px currentColor}
+.simulation #matrix18 button:hover{border-color:currentColor}
+.simulation #sensitivity18{font-size:14px}
+.simulation #delta18 strong{font-size:16px;display:block}
+.simulation .eforecasts{grid-template-columns:repeat(4,minmax(0,1fr))}
+.simulation .eforecasts>div{overflow-wrap:anywhere}
+@media(max-width:860px){
+ .simulation .plans18,.simulation .opinions18{gap:8px}
+ .simulation .plans18>div,.simulation .opinions18>div{padding:12px}
+ .simulation .metric18{font-size:13px}
+ .simulation .eforecasts{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:720px){
+ .simulation #select18{width:100%}
+ .simulation .plans18,.simulation .opinions18{grid-template-columns:1fr}
+ .simulation .plans18>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:center;gap:7px 4px}
+ .simulation .plans18 .etop{grid-column:1/3;justify-content:start;gap:6px}
+ .simulation .plans18>div>strong{font-size:17px;margin:0;text-align:right;letter-spacing:-.4px}
+ .simulation .bar18{grid-column:1/-1;margin:0;height:9px}
+ .simulation .metric18{display:grid;gap:0;line-height:1.45;font-size:12px}
+ .simulation .metric18 b{font-size:14px}
+ .simulation .metric18:last-child{text-align:right}
+ .simulation .opinions18>div{display:flex;align-items:center;justify-content:space-between;gap:5px;font-size:13px;padding:10px}
+ .simulation .opinions18 strong{font-size:13px;text-align:right}
+ .simulation .verdict18{padding:12px}
+ .simulation .verdict18 strong{font-size:17px}
+ .simulation #matrix18{gap:5px;font-size:13px;grid-template-columns:1fr repeat(3,minmax(0,1.3fr))}
+ .simulation #matrix18 button{font-size:12px}
+ .simulation #matrix18 small{overflow-wrap:anywhere;font-size:11px}
+ .simulation .plans18>div>strong{overflow-wrap:anywhere}
+ .simulation .eforecasts>div:last-child{grid-column:auto}
+ .simulation .etable th{overflow-wrap:anywhere}
+}
