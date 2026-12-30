@@ -1,0 +1,5 @@
+service : {
+  audit: (c: vec nat8, trace: vec nat) -> (opt nat) query;
+  propose: (x: text, y: text) -> (vec nat8) query;
+  review: (x: text, y: text, peer: vec nat8) -> (vec nat8) query;
+}

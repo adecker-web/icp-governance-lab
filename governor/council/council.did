@@ -1,0 +1,62 @@
+type Row =
+ record {
+   at: nat64;
+   checked: nat64;
+   context: text;
+   control: nat;
+   example: bool;
+   fallback: bool;
+   flags: nat;
+   id: nat64;
+   next: text;
+   old: text;
+   packet: text;
+   plans: Plans;
+   prompt: text;
+   receipt: blob;
+   recorded: nat64;
+   second: text;
+   seen: nat64;
+ };
+type Plans =
+ record {
+   at: nat64;
+   byGram: vec nat8;
+   byWord: vec nat8;
+   gram: vec nat8;
+   proposed: nat64;
+   word: vec nat8;
+ };
+type Page =
+ record {
+   active: nat64;
+   clock: nat64;
+   count: nat;
+   failedJobs: nat;
+   finish: nat64;
+   fit: text;
+   gaps: nat;
+   issues: vec text;
+   items: vec Row;
+   lastScan: nat64;
+   lexical: text;
+   missed: nat;
+   opened: nat64;
+   scans: nat;
+   source: text;
+   trigram: text;
+   unstamped: nat;
+   waiting: nat;
+ };
+type Forecast =
+ record {
+   chance: nat;
+   election: nat64;
+   id: nat64;
+   prior: nat;
+ };
+service : {
+  forecasts: () -> (vec Forecast) query;
+  snapshot: (before: nat64) -> (Page) query;
+  witness: () -> (blob) query;
+}
