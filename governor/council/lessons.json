@@ -1,0 +1,18 @@
+{
+ "lexical":[
+  ["persist stable memory","write stable storage","save a snapshot","store the durable counter","save a checkpoint","persist bytes"],
+  ["start the timer","complete the scheduled task","track timer ticks","check the clock","fire an alarm","finish the callback"],
+  ["update the record","set an app field","edit the application table","write a record","save a result","replace the object"],
+  ["compute a sum","count instructions","measure execution cost","check metering","calculate arithmetic","run a loop"],
+  ["send a message","call a peer","process a response","forward a request","test induction","route an intercanister call"],
+  ["allocate pages","touch the heap","check page limits","measure cycles","track memory usage","grow the heap"]
+ ],
+ "trigram":[
+  ["storing persistent pages","restoring a checkpoint","snapshots","stable writes","stability of saved data","durable storage"],
+  ["timers","ticking clocks","scheduler","triggering callbacks","alarm handler","delayed task"],
+  ["editing entries","changing records","result object","application updates","modified fields","user data"],
+  ["instruction counters","computations","metering costs","arithmetic loop","execution charges","processor"],
+  ["message delivery","intercanister routing","calls","forwarding requests","network reply","responses"],
+  ["heap growth","allocating memory","page limit","touching pages","cycle consumption","resource usage"]
+ ]
+}
