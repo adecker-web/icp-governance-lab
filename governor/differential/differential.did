@@ -1,0 +1,59 @@
+type Score =
+ record {
+   at: nat64;
+   check: nat8;
+   instructions: nat64;
+   margin: nat8;
+   risk: nat8;
+   stance: nat8;
+   steps: nat8;
+   tokens: nat8;
+ };
+type Row =
+ record {
+   at: nat64;
+   context: text;
+   control: nat;
+   example: bool;
+   flags: nat;
+   id: nat64;
+   next: text;
+   old: text;
+   packet: text;
+   prompt: text;
+   receipt: blob;
+   recorded: nat64;
+   score: Score;
+   seen: nat64;
+ };
+type Page =
+ record {
+   active: nat64;
+   clock: nat64;
+   count: nat;
+   failedJobs: nat;
+   finish: nat64;
+   fit: text;
+   gaps: nat;
+   issues: vec text;
+   items: vec Row;
+   lastScan: nat64;
+   missed: nat;
+   model: text;
+   opened: nat64;
+   scans: nat;
+   source: text;
+   unstamped: nat;
+   waiting: nat;
+ };
+service : {
+  forecasts: () ->
+   (vec record {
+          chance: nat;
+          election: nat64;
+          id: nat64;
+          prior: nat;
+        }) query;
+  snapshot: (before: nat64) -> (Page) query;
+  witness: () -> (blob) query;
+}
