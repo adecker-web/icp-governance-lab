@@ -1,0 +1,93 @@
+{
+  "publication": 0,
+  "cutoff": "2026-12-30T07:30:00Z",
+  "totals": {
+    "observed": 0,
+    "timely": 0,
+    "noModel": 0,
+    "unlinked": 0,
+    "late": 0,
+    "abstain": 0,
+    "support": 0,
+    "reject": 0,
+    "pending": 0,
+    "decided": 0,
+    "unobserved": 0,
+    "disagreements": 0,
+    "agreements": 0,
+    "againstAdoption": 0,
+    "againstRejection": 0,
+    "changed": 0,
+    "rulesDirectional": 0,
+    "motions": 0,
+    "motionCalls": 0,
+    "motionDisagreements": 0,
+    "adoptedActions": 0,
+    "follow": 0,
+    "conflict": 0,
+    "missing": 0,
+    "outside": 0,
+    "failed": 0,
+    "executed": 0,
+    "paired": 0,
+    "matrix": {
+      "phase5": {
+        "failed": {
+          "Support": 0,
+          "Reject": 0,
+          "Abstain": 0
+        },
+        "executed": {
+          "Support": 0,
+          "Reject": 0,
+          "Abstain": 0
+        }
+      },
+      "rules": {
+        "failed": {
+          "Support": 0,
+          "Reject": 0,
+          "Abstain": 0
+        },
+        "executed": {
+          "Support": 0,
+          "Reject": 0,
+          "Abstain": 0
+        }
+      },
+      "phase4": {
+        "failed": {
+          "Support": 0,
+          "Reject": 0,
+          "Abstain": 0
+        },
+        "executed": {
+          "Support": 0,
+          "Reject": 0,
+          "Abstain": 0
+        }
+      },
+      "always": {
+        "failed": {
+          "Support": 0,
+          "Reject": 0,
+          "Abstain": 0
+        },
+        "executed": {
+          "Support": 0,
+          "Reject": 0,
+          "Abstain": 0
+        }
+      }
+    },
+    "transitions": {
+      "observed": 0,
+      "screened": 0,
+      "flagged": 0,
+      "failed": 0,
+      "executed": 0,
+      "missedFailures": 0
+    }
+  },
+  "notes": []
+}
