@@ -20,6 +20,7 @@ on:
       - governor/council/publish.mjs
       - governor/learning/publish.mjs
       - governor/simulation/publish.mjs
+      - governor/veto/publish.mjs
       - .github/workflows/icp-trial.yml
   workflow_dispatch:
 
@@ -618,6 +619,48 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Publish Phase 18 simulation receipts through $(date -u +%F)"
+          gh auth setup-git
+          git pull --rebase origin main
+          git push origin HEAD:main
+  veto:
+    needs: simulation
+    if: ${{ !cancelled() && github.repository == 'adecker-web/icp-governance-lab' && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Verify Phase 19 receipts and publish four governance policies
+        working-directory: governor
+        run: |
+          set -eu
+          npm ci --ignore-scripts --no-fund --no-audit --omit=dev
+          node tests/veto.mjs
+          for attempt in 1 2 3; do
+            if node veto/publish.mjs; then break; fi
+            if [ "$attempt" = 3 ]; then exit 1; fi
+            sleep 25
+          done
+          node veto/publish.mjs --check
+      - name: Publish only Phase 19 governance reports
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          git add -- governor/veto/reports/
+          if git diff --cached --quiet; then
+            echo "Governance reports already current."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Publish Phase 19 veto receipts through $(date -u +%F)"
           gh auth setup-git
           git pull --rebase origin main
           git push origin HEAD:main
