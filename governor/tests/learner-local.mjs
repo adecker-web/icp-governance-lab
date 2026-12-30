@@ -15,7 +15,8 @@ mo('tests/LearningFixture.mo','fixture');
 binary(rev);
 const server=await PocketIcServer.start({binPath:resolve('build/13/runtime',rev,'pocket-ic')});
 try{
- const pic=await PocketIc.create(server.getUrl());
+ // Match the SSGI engine's subnet cost schedule in this local instance.
+ const pic=await PocketIc.create(server.getUrl(),{application:[{state:{type:'new'},costSchedule:'Free'}]});
  try{
    const fixture=await pic.createCanister(),canisterId=await pic.createCanister(),id=fixture.toText();
    for(const name of ['Archive','Model','Receipt','Replay','Rules'])copyFileSync('build/17/'+name+'.mo',d+name+'.mo');
