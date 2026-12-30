@@ -1,0 +1,58 @@
+name: Verify seven-reviewer consensus on an isolated IC
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/icp-quorum-test.yml
+      - governor/quorum/*.mo
+      - governor/quorum/train.mjs
+      - governor/quorum/model.mjs
+      - governor/quorum/build.py
+      - governor/tests/Quorum.test.mo
+      - governor/tests/quorum-local.mjs
+      - governor/tests/QuorumFixture.mo
+      - governor/tests/QuorumFeed.mo
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  simulate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Build with pinned dependencies and test the decision journal
+        working-directory: governor
+        env:
+          SIMULATOR_ID: u5idj-faaaa-aaack-qaava-cai
+          VETO_ID: u2jf5-iyaaa-aaack-qaavq-cai
+          REGRESSION_ID: qqzht-waaaa-aaack-qaapa-cai
+          DIFFERENTIAL_ID: vld3c-qqaaa-aaack-qaaqa-cai
+          ADAPTIVE_ID: vfbwk-laaaa-aaack-qaara-cai
+          STATEFUL_ID: vxhbt-hqaaa-aaack-qaasa-cai
+          COUNCIL_ID: utkob-6qaaa-aaack-qaaua-cai
+        run: |
+          set -eu
+          npm ci --ignore-scripts --no-fund --no-audit
+          base=https://github.com/caffeinelabs/motoko/releases/download/2.3.1
+          mkdir -p build/motoko/core
+          curl -fsSL --retry 3 "$base/motoko-Linux-x86_64-2.3.1.tar.gz" -o build/compiler.tgz
+          curl -fsSL --retry 3 "$base/motoko-core.tar.gz" -o build/core.tgz
+          echo '0682f4e06f01cfec0b2319fee87557164e00cbb9d0377633f5620da2410105df  build/compiler.tgz' | sha256sum -c -
+          echo 'e130d86e7295e2822ca51ea6d143d12fbbdcbccc24010ec04972ee6d62e9fccf  build/core.tgz' | sha256sum -c -
+          tar -C build/motoko -xzf build/compiler.tgz
+          tar -C build/motoko/core -xzf build/core.tgz
+          export PATH="$PWD/build/motoko:$PATH"
+          export CORE="$PWD/build/motoko/core/src"
+          python3 rapid/deps.py
+          python3 learning/times.py
+          python3 quorum/build.py
+          sed 's/ *$//' build/quorum.did | cmp quorum/quorum.did -
+          moc --package core "$CORE" -r tests/Quorum.test.mo
+          node tests/quorum-local.mjs

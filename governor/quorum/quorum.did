@@ -1,0 +1,100 @@
+type Seat =
+ record {
+   family: nat;
+   host: nat;
+   model: nat;
+   operator: nat;
+   owner: nat;
+   yes: bool;
+ };
+type Sample =
+ record {
+   id: nat64;
+   plan: Plan;
+ };
+type Result =
+ record {
+   approvals: nat;
+   call: text;
+   families: nat;
+   independent: bool;
+   reason: text;
+   strict: text;
+   support: nat;
+ };
+type Plan =
+ record {
+   approvals: nat;
+   call: text;
+   families: nat;
+   independent: bool;
+   members: vec nat;
+   reason: text;
+   strict: text;
+   support: nat;
+   votes: vec bool;
+ };
+type Page =
+ record {
+   clock: nat64;
+   count: nat;
+   cursor: nat;
+   failedJobs: nat;
+   finish: nat64;
+   fit: text;
+   gaps: nat;
+   hidden: nat;
+   issues: vec text;
+   items: vec Entry;
+   lastCheck: nat64;
+   lastScan: nat64;
+   late: nat;
+   opened: nat64;
+   pending: nat;
+   scans: nat;
+   settle: nat64;
+   skipped: nat;
+   sources: vec text;
+ };
+type Input =
+ record {
+   control: nat;
+   guard: bool;
+   risks: vec nat;
+   start: nat;
+   target: nat;
+   tests: vec nat;
+ };
+type Entry =
+ record {
+   at: nat64;
+   commit: nat;
+   deadline: nat64;
+   decision: nat64;
+   election: nat64;
+   filed: nat64;
+   id: nat64;
+   input: Input;
+   instructions: nat64;
+   kind: nat;
+   linked: nat64;
+   next: text;
+   old: text;
+   opened: nat64;
+   parent: blob;
+   plan: Plan;
+   receipt: blob;
+   registry: nat64;
+   seals: vec blob;
+   seed: blob;
+   seq: nat;
+   sourceAt: nat64;
+   sourceIndex: nat;
+ };
+service : {
+  assess: (seats: vec Seat, check: nat, attested: bool) -> (opt Result) query;
+  replay: () -> (vec Sample) query;
+  simulate: (input: Input, omit: nat) -> (opt Plan) query;
+  snapshot: (offset: nat) -> (Page) query;
+  witness: () -> (blob) query;
+}
