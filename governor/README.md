@@ -4,6 +4,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. Its public interfaces accept only queries. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 17 — Continuous learning from verified outcomes
+
+[**Open the eleven-way comparison**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?learning) · [Source and reproduction](learning/) · [Protocol](learning/PROTOCOL.md) · [Opening results](learning/reports/opening.md)
+
+A separate observer adjusts Phase 16’s rollback probabilities after a release completes seven days of verified follow-up. It counts each release once and records which earlier outcomes informed each forecast. In 58 historical stages, the Brier score fell from 0.02932956 to 0.02926359. Both methods caught the same two reversed stages from one incident with zero false alarms. The live model starts with no historical outcomes.
+
 ## Phase 16 — Peer-reviewed AI governors
 
 [**Open the ten-way comparison**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?council) · [Source and reproduction](council/) · [Protocol](council/PROTOCOL.md) · [Opening results](council/reports/opening.md)

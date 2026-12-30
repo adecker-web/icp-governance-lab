@@ -435,3 +435,29 @@ verify16: bundles bundles5 bundles7 bundles8 bundles9 bundles10 bundles11 bundle
 	node tests/council-ui.mjs --live
 	node council/queue.mjs
 	node council/publish.mjs --check
+
+.PHONY: learner test17 replay17 bundles17 verify17
+learner: deps7
+	python3 learning/times.py
+	python3 learning/build.py
+	sed 's/ *$$//' build/learner.did | cmp learning/learner.did -
+
+test17: learner
+	moc --package core "$(CORE)" -r tests/Learner.test.mo
+	node tests/learning.mjs
+	node tests/learning-ui.mjs
+	node learning/publish.mjs --offline
+
+replay17: learner
+	node tests/learner-local.mjs
+
+bundles17: learner dashboard
+	set -e; for app in learner dashboard; do \
+	  (cd deploy/$$app && icp project bundle --output ../../build/$$app.tar.gz); \
+	done
+
+verify17: bundles bundles5 bundles7 bundles8 bundles9 bundles10 bundles11 bundles12 bundles13 bundles14 bundles15 bundles16 bundles17
+	node tests/deployed.mjs --phase5 --phase7 --phase8 --phase9 --phase10 --phase11 --phase12 --phase13 --phase14 --phase15 --phase16 --phase17
+	node tests/learner-live.mjs
+	node tests/learning-ui.mjs --live
+	node learning/publish.mjs --check

@@ -31,7 +31,7 @@ export async function startCouncil(doc,win,_id,_open,load=collect){
  <div id="error" role="alert" hidden></div>
  <section class="track"><div class="trial-top"><strong>Live trial</strong><span>Dec 30, 2026 – Mar 30, 2027</span></div>
  <div class="ecount" id="counts16"></div><div id="progress16" aria-live="polite">Verifying release evidence on ICP…</div></section>
- <div class="pair-mini"><a href="#case16">Review the plans ↓</a><a href="#challenge16">Test results ↓</a><a href="#proof16">Evidence &amp; timing ↓</a><a id="week16">Weekly reports →</a><a id="design16">Protocol →</a><a href="/?stateful">Phase 15 →</a></div>
+ <div class="pair-mini"><a href="#case16">Review the plans ↓</a><a href="#challenge16">Test results ↓</a><a href="#proof16">Evidence &amp; timing ↓</a><a id="week16">Weekly reports →</a><a id="design16">Protocol →</a><a href="/?stateful">Phase 15 →</a><a href="/?learning">Phase 17 →</a></div>
  <section class="trial-panel">
  <div class="etop"><h2>Ten-way comparison</h2>
  <div class="htabs" role="group" aria-label="Forecast sample"><button id="live16">Live</button><button id="past16">Historical replay</button></div></div>

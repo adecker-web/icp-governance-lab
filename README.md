@@ -2,6 +2,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 17 — Continuous learning from verified outcomes
+
+[**Open the eleven-way comparison**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?learning) · [Source and reproduction](governor/learning/) · [Protocol](governor/learning/PROTOCOL.md) · [Opening results](governor/learning/reports/opening.md)
+
+A separate observer adjusts Phase 16’s rollback probabilities after a release completes seven days of verified follow-up. It counts each release once and records which earlier outcomes informed each forecast. In 58 historical stages, the Brier score fell from 0.02932956 to 0.02926359. Both methods caught the same two reversed stages from one incident with zero false alarms. The live model starts with no historical outcomes.
+
 ## Phase 16 — Peer-reviewed AI governors
 
 [**Open the ten-way comparison**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?council) · [Source and reproduction](governor/council/) · [Protocol](governor/council/PROTOCOL.md) · [Opening results](governor/council/reports/opening.md)
