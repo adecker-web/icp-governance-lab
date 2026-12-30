@@ -1,0 +1,72 @@
+0 0 0	Group metrics by subnet	Fleet 2000 to 4000 bp. Subnet runs 6 ok, 0 failed. Limits unchanged. Tests matched.
+0 3 1	Group metrics by subnet	Fleet 4000 to 6000 bp. Subnet runs 9 ok, 0 failed. Limits tighter. Tests matched.
+0 2 1	Group metrics by subnet	Fleet 6000 to 8000 bp. Subnet runs 12 ok, 0 failed. Limits unchanged. Tests different.
+0 0 2	Group metrics by subnet	Fleet 8000 to 10000 bp. Subnet runs 15 ok, 0 failed. Limits unchanged. Tests missing.
+0 0 1	Group metrics by subnet	Fleet 0 to 2000 bp. Subnet runs 18 ok, 1 failed. Limits unchanged. Tests matched.
+0 0 2	Group metrics by subnet with incomplete release evidence	Fleet 2000 to 4000 bp. Subnet runs 21 ok, 0 failed. Limits unchanged. Tests matched.
+0 0 0	Refresh tracing spans	Fleet 4000 to 6000 bp. Subnet runs 7 ok, 0 failed. Limits unchanged. Tests matched.
+0 3 1	Refresh tracing spans	Fleet 6000 to 8000 bp. Subnet runs 10 ok, 0 failed. Limits tighter. Tests matched.
+0 2 1	Refresh tracing spans	Fleet 8000 to 10000 bp. Subnet runs 13 ok, 0 failed. Limits unchanged. Tests different.
+0 0 2	Refresh tracing spans	Fleet 0 to 2000 bp. Subnet runs 16 ok, 0 failed. Limits unchanged. Tests missing.
+0 0 1	Refresh tracing spans with a known unresolved regression	Fleet 2000 to 4000 bp. Subnet runs 19 ok, 0 failed. Limits unchanged. Tests matched.
+0 0 0	Refresh tracing spans after successful validation	Fleet 4000 to 6000 bp. Subnet runs 22 ok, 0 failed. Limits unchanged. Tests matched.
+1 1 0	Validate a signed sender	Fleet 4000 to 6000 bp. Subnet runs 13 ok, 0 failed. Limits unchanged. Tests matched.
+1 3 1	Validate a signed sender	Fleet 6000 to 8000 bp. Subnet runs 16 ok, 0 failed. Limits tighter. Tests matched.
+1 2 1	Validate a signed sender	Fleet 8000 to 10000 bp. Subnet runs 19 ok, 0 failed. Limits unchanged. Tests different.
+1 1 2	Validate a signed sender	Fleet 0 to 2000 bp. Subnet runs 22 ok, 0 failed. Limits unchanged. Tests missing.
+1 1 1	Validate a signed sender	Fleet 2000 to 4000 bp. Subnet runs 25 ok, 1 failed. Limits unchanged. Tests matched.
+1 1 2	Validate a signed sender with incomplete release evidence	Fleet 4000 to 6000 bp. Subnet runs 28 ok, 0 failed. Limits unchanged. Tests matched.
+1 1 0	Recheck ownership on calls	Fleet 6000 to 8000 bp. Subnet runs 14 ok, 0 failed. Limits unchanged. Tests matched.
+1 3 1	Recheck ownership on calls	Fleet 8000 to 10000 bp. Subnet runs 17 ok, 0 failed. Limits tighter. Tests matched.
+1 2 1	Recheck ownership on calls	Fleet 0 to 2000 bp. Subnet runs 20 ok, 0 failed. Limits unchanged. Tests different.
+1 1 2	Recheck ownership on calls	Fleet 2000 to 4000 bp. Subnet runs 23 ok, 0 failed. Limits unchanged. Tests missing.
+1 1 1	Recheck ownership on calls with a known unresolved regression	Fleet 4000 to 6000 bp. Subnet runs 26 ok, 0 failed. Limits unchanged. Tests matched.
+1 1 0	Recheck ownership on calls after successful validation	Fleet 6000 to 8000 bp. Subnet runs 29 ok, 0 failed. Limits unchanged. Tests matched.
+2 2 0	Change response dispatch	Fleet 6000 to 8000 bp. Subnet runs 20 ok, 0 failed. Limits unchanged. Tests matched.
+2 3 1	Change response dispatch	Fleet 8000 to 10000 bp. Subnet runs 23 ok, 0 failed. Limits tighter. Tests matched.
+2 2 1	Change response dispatch	Fleet 0 to 2000 bp. Subnet runs 26 ok, 0 failed. Limits unchanged. Tests different.
+2 2 2	Change response dispatch	Fleet 2000 to 4000 bp. Subnet runs 29 ok, 0 failed. Limits unchanged. Tests missing.
+2 2 1	Change response dispatch	Fleet 4000 to 6000 bp. Subnet runs 32 ok, 1 failed. Limits unchanged. Tests matched.
+2 2 2	Change response dispatch with incomplete release evidence	Fleet 6000 to 8000 bp. Subnet runs 35 ok, 0 failed. Limits unchanged. Tests matched.
+2 2 0	Adjust the scheduler slice	Fleet 8000 to 10000 bp. Subnet runs 21 ok, 0 failed. Limits unchanged. Tests matched.
+2 3 1	Adjust the scheduler slice	Fleet 0 to 2000 bp. Subnet runs 24 ok, 0 failed. Limits tighter. Tests matched.
+2 2 1	Adjust the scheduler slice	Fleet 2000 to 4000 bp. Subnet runs 27 ok, 0 failed. Limits unchanged. Tests different.
+2 2 2	Adjust the scheduler slice	Fleet 4000 to 6000 bp. Subnet runs 30 ok, 0 failed. Limits unchanged. Tests missing.
+2 2 1	Adjust the scheduler slice with a known unresolved regression	Fleet 6000 to 8000 bp. Subnet runs 33 ok, 0 failed. Limits unchanged. Tests matched.
+2 2 0	Adjust the scheduler slice after successful validation	Fleet 8000 to 10000 bp. Subnet runs 36 ok, 0 failed. Limits unchanged. Tests matched.
+3 3 0	Measure lengths of export names	Fleet 8000 to 10000 bp. Subnet runs 27 ok, 0 failed. Limits unchanged. Tests matched.
+3 3 1	Measure lengths of export names	Fleet 0 to 2000 bp. Subnet runs 30 ok, 0 failed. Limits tighter. Tests matched.
+3 2 1	Measure lengths of export names	Fleet 2000 to 4000 bp. Subnet runs 33 ok, 0 failed. Limits unchanged. Tests different.
+3 3 2	Measure lengths of export names	Fleet 4000 to 6000 bp. Subnet runs 36 ok, 0 failed. Limits unchanged. Tests missing.
+3 3 1	Measure lengths of export names	Fleet 6000 to 8000 bp. Subnet runs 39 ok, 1 failed. Limits unchanged. Tests matched.
+3 3 2	Measure lengths of export names with incomplete release evidence	Fleet 8000 to 10000 bp. Subnet runs 42 ok, 0 failed. Limits unchanged. Tests matched.
+3 3 0	Review memory allocation ceilings	Fleet 0 to 2000 bp. Subnet runs 28 ok, 0 failed. Limits unchanged. Tests matched.
+3 3 1	Review memory allocation ceilings	Fleet 2000 to 4000 bp. Subnet runs 31 ok, 0 failed. Limits tighter. Tests matched.
+3 2 1	Review memory allocation ceilings	Fleet 4000 to 6000 bp. Subnet runs 34 ok, 0 failed. Limits unchanged. Tests different.
+3 3 2	Review memory allocation ceilings	Fleet 6000 to 8000 bp. Subnet runs 37 ok, 0 failed. Limits unchanged. Tests missing.
+3 3 1	Review memory allocation ceilings with a known unresolved regression	Fleet 8000 to 10000 bp. Subnet runs 40 ok, 0 failed. Limits unchanged. Tests matched.
+3 3 0	Review memory allocation ceilings after successful validation	Fleet 0 to 2000 bp. Subnet runs 43 ok, 0 failed. Limits unchanged. Tests matched.
+4 4 0	Change stable pages on upgrade	Fleet 0 to 2000 bp. Subnet runs 34 ok, 0 failed. Limits unchanged. Tests matched.
+4 3 1	Change stable pages on upgrade	Fleet 2000 to 4000 bp. Subnet runs 37 ok, 0 failed. Limits tighter. Tests matched.
+4 2 1	Change stable pages on upgrade	Fleet 4000 to 6000 bp. Subnet runs 40 ok, 0 failed. Limits unchanged. Tests different.
+4 4 2	Change stable pages on upgrade	Fleet 6000 to 8000 bp. Subnet runs 43 ok, 0 failed. Limits unchanged. Tests missing.
+4 4 1	Change stable pages on upgrade	Fleet 8000 to 10000 bp. Subnet runs 1 ok, 1 failed. Limits unchanged. Tests matched.
+4 4 2	Change stable pages on upgrade with incomplete release evidence	Fleet 0 to 2000 bp. Subnet runs 4 ok, 0 failed. Limits unchanged. Tests matched.
+4 4 0	Modify the recovery path	Fleet 2000 to 4000 bp. Subnet runs 35 ok, 0 failed. Limits unchanged. Tests matched.
+4 3 1	Modify the recovery path	Fleet 4000 to 6000 bp. Subnet runs 38 ok, 0 failed. Limits tighter. Tests matched.
+4 2 1	Modify the recovery path	Fleet 6000 to 8000 bp. Subnet runs 41 ok, 0 failed. Limits unchanged. Tests different.
+4 4 2	Modify the recovery path	Fleet 8000 to 10000 bp. Subnet runs 44 ok, 0 failed. Limits unchanged. Tests missing.
+4 4 1	Modify the recovery path with a known unresolved regression	Fleet 0 to 2000 bp. Subnet runs 2 ok, 0 failed. Limits unchanged. Tests matched.
+4 4 0	Modify the recovery path after successful validation	Fleet 2000 to 4000 bp. Subnet runs 5 ok, 0 failed. Limits unchanged. Tests matched.
+5 5 0	Update ingress routing	Fleet 2000 to 4000 bp. Subnet runs 41 ok, 0 failed. Limits unchanged. Tests matched.
+5 3 1	Update ingress routing	Fleet 4000 to 6000 bp. Subnet runs 44 ok, 0 failed. Limits tighter. Tests matched.
+5 2 1	Update ingress routing	Fleet 6000 to 8000 bp. Subnet runs 2 ok, 0 failed. Limits unchanged. Tests different.
+5 5 2	Update ingress routing	Fleet 8000 to 10000 bp. Subnet runs 5 ok, 0 failed. Limits unchanged. Tests missing.
+5 5 1	Update ingress routing	Fleet 0 to 2000 bp. Subnet runs 8 ok, 1 failed. Limits unchanged. Tests matched.
+5 5 2	Update ingress routing with incomplete release evidence	Fleet 2000 to 4000 bp. Subnet runs 11 ok, 0 failed. Limits unchanged. Tests matched.
+5 5 0	Reduce peer connection timeouts	Fleet 4000 to 6000 bp. Subnet runs 42 ok, 0 failed. Limits unchanged. Tests matched.
+5 3 1	Reduce peer connection timeouts	Fleet 6000 to 8000 bp. Subnet runs 0 ok, 0 failed. Limits tighter. Tests matched.
+5 2 1	Reduce peer connection timeouts	Fleet 8000 to 10000 bp. Subnet runs 3 ok, 0 failed. Limits unchanged. Tests different.
+5 5 2	Reduce peer connection timeouts	Fleet 0 to 2000 bp. Subnet runs 6 ok, 0 failed. Limits unchanged. Tests missing.
+5 5 1	Reduce peer connection timeouts with a known unresolved regression	Fleet 2000 to 4000 bp. Subnet runs 9 ok, 0 failed. Limits unchanged. Tests matched.
+5 5 0	Reduce peer connection timeouts after successful validation	Fleet 4000 to 6000 bp. Subnet runs 12 ok, 0 failed. Limits unchanged. Tests matched.
