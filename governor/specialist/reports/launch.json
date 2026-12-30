@@ -1,0 +1,64 @@
+{
+  "type": "Phase 5 live deployment check. All three cases are excluded from scoring.",
+  "version": "0.5.0",
+  "model": "rtvov-cyaaa-aaack-qaajq-cai",
+  "opened": "2026-12-30T07:10:10Z",
+  "finish": "2027-03-30T06:40:00Z",
+  "settle": "2027-04-06T06:40:00Z",
+  "probeInstructions": "8381354053",
+  "measurements": [
+    {
+      "proposal": "145778",
+      "example": true,
+      "completed": "2026-12-30T07:11:01Z",
+      "risk": "Code",
+      "check": "Recovery",
+      "raw": "Abstain",
+      "recommendation": "Abstain",
+      "tokens": 151,
+      "messages": 5,
+      "instructions": "44990739199",
+      "inferenceSeconds": 9,
+      "elapsedSeconds": 24,
+      "card": 5,
+      "references": []
+    },
+    {
+      "proposal": "145769",
+      "example": true,
+      "completed": "2026-12-30T07:11:12Z",
+      "risk": "Release",
+      "check": "Health",
+      "raw": "Support",
+      "recommendation": "Support",
+      "tokens": 170,
+      "messages": 6,
+      "instructions": "51348206975",
+      "inferenceSeconds": 11,
+      "elapsedSeconds": 38,
+      "card": 0,
+      "references": [
+        "145761",
+        "145760",
+        "145759",
+        "145685"
+      ]
+    },
+    {
+      "proposal": "144944",
+      "example": true,
+      "completed": "2026-12-30T07:11:22Z",
+      "risk": "Network",
+      "check": "Control",
+      "raw": "Abstain",
+      "recommendation": "Abstain",
+      "tokens": 158,
+      "messages": 5,
+      "instructions": "47279197457",
+      "inferenceSeconds": 10,
+      "elapsedSeconds": 43,
+      "card": 8,
+      "references": []
+    }
+  ]
+}
