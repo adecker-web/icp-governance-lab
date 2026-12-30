@@ -22,7 +22,7 @@ try{
    for(const name of ['Receipt','Rules','Decision'])copyFileSync('build/21/'+name+'.mo',d+name+'.mo');
    const observer=read('sgm/GovernanceModel.mo','utf8').replace('rrkah-fqaaa-aaaaa-aaaaq-cai',id);
    const local=observer.slice(0,observer.indexOf('  func state()'))+
-     '  func state():async* R.State{let reg:actor{read:shared query () -> async R.State}=actor("'+id+'");await reg.read() }\n'+
+     '  func state():async* R.State{let reg:actor{read:shared query () -> async R.State}=actor("'+id+'");await reg.read() };\n'+
      observer.slice(observer.indexOf('  func isOpen('));
    write(d+'GovernanceModel.mo',local);
    write(d+'Pins.mo','module { public let fit="test";public let model="'+id+'";public let sources:[Text]='+JSON.stringify(Array(6).fill(id))+';public let profiles:[Text]='+JSON.stringify(Array(6).fill('fixture'))+'}');
