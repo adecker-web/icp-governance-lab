@@ -334,3 +334,41 @@ verify13: bundles bundles5 bundles7 bundles8 bundles9 bundles10 bundles11 bundle
 	node tests/differential-ui.mjs --live
 	node differential/queue.mjs
 	node differential/publish.mjs --check
+
+.PHONY: composer refit14 replay14 adaptive test14 bundles14 verify14
+composer: | build
+	python3 specialist/pack.py
+	OPENBLAS_NUM_THREADS=1 python3 adaptive/train.py
+
+refit14: composer
+	OPENBLAS_NUM_THREADS=1 python3 adaptive/train.py --fit
+
+replay14: composer
+	OPENBLAS_NUM_THREADS=1 python3 adaptive/train.py --native --replay
+	python3 adaptive/outputs.py
+
+adaptive: deps7 composer
+	python3 adaptive/outputs.py
+	python3 adaptive/build.py
+	sed 's/ *$$//' build/adaptive.did | cmp adaptive/adaptive.did -
+
+build/14/workloads.wasm: adaptive/workloads.cpp differential/workloads.cpp adaptive/fixture.py
+	python3 adaptive/fixture.py
+
+test14: adaptive build/14/workloads.wasm
+	moc --package core "$(CORE)" --package sha2 build/7/sha2.tar.gz-dir/src -r tests/Adaptive.test.mo
+	node tests/composer.mjs
+	node tests/adaptive.mjs
+	node tests/adaptive-ui.mjs
+	node adaptive/publish.mjs --offline
+
+bundles14: adaptive dashboard
+	set -e; for app in composer adaptive dashboard; do \
+	  (cd deploy/$$app && icp project bundle --output ../../build/$$app.tar.gz); \
+	done
+
+verify14: bundles bundles5 bundles7 bundles8 bundles9 bundles10 bundles11 bundles12 bundles13 bundles14 build/14/workloads.wasm
+	node tests/deployed.mjs --phase5 --phase7 --phase8 --phase9 --phase10 --phase11 --phase12 --phase13 --phase14
+	node tests/adaptive-ui.mjs --live
+	node adaptive/queue.mjs
+	node adaptive/publish.mjs --check

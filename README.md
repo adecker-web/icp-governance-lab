@@ -2,6 +2,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 14 — Adaptive AI test generation
+
+[**Open the eight-way comparison**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?adaptive) · [Source and reproduction](governor/adaptive/) · [Protocol](governor/adaptive/PROTOCOL.md) · [Opening results](governor/adaptive/reports/opening.md)
+
+An SSGI language model composes nine-step application tests for each release. The observer checks all six standard test families and compares the generated sequence against a fixed order. In 58 historical stages, Phase 14 matched Phases 12 and 13 with two warnings from one reversal incident and zero false alarms. The fixed order caught more planted cases in a separate synthetic test, 24 of 39 versus 19. Live results remain separate.
+
 ## Phase 13 — AI differential testing
 
 [**Open the seven-way comparison**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?differential) · [Source and reproduction](governor/differential/) · [Protocol](governor/differential/PROTOCOL.md) · [Reports](governor/differential/reports/)

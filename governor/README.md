@@ -4,6 +4,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. Its public interfaces accept only queries. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 14 — Adaptive AI test generation
+
+[**Open the eight-way comparison**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?adaptive) · [Source and reproduction](adaptive/) · [Protocol](adaptive/PROTOCOL.md) · [Opening results](adaptive/reports/opening.md)
+
+An SSGI language model composes nine-step application tests for each release. The observer checks all six standard test families and compares the generated sequence against a fixed order. In 58 historical stages, Phase 14 matched Phases 12 and 13 with two warnings from one reversal incident and zero false alarms. The fixed order caught more planted cases in a separate synthetic test, 24 of 39 versus 19. Live results remain separate.
+
 ## Phase 13 — AI differential testing
 
 [**Open the seven-way comparison**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?differential) · [Source and reproduction](differential/) · [Protocol](differential/PROTOCOL.md) · [Reports](differential/reports/)

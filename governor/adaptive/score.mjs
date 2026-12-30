@@ -38,7 +38,7 @@ export function inspect(x){
  const checked=decode(x,planFor(x),x.packet);
  if(checked.flags!==n(x.flags)||checked.control!==n(x.control))bad();
  return {id:n(x.id),at:n(x.at),old:x.old,next:x.next,prompt:x.prompt,context:x.context,
-    second:x.second,fallback:x.fallback,...checked};
+    second:x.second,fallback:x.fallback,packet:x.packet,...checked};
 }
 export async function match(obs,prior,stages,cut,validator){
  const {h}=obs,opening=n(h.opened);

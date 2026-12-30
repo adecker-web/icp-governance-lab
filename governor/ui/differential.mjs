@@ -25,7 +25,7 @@ export async function startDifferential(doc,win,_id,_open,load=collect){
  <div id="error" role="alert" hidden></div>
  <section class="track"><div class="trial-top"><strong>Live trial</strong><span>Dec 30, 2026 – Mar 30, 2027</span></div>
  <div class="ecount" id="counts13"></div><div id="progress13" aria-live="polite">Checking Standard Engine rollouts on ICP…</div></section>
- <div class="pair-mini"><a href="#case13">Compare runtimes ↓</a><a href="#challenge13">Blinded challenge ↓</a><a href="#proof13">Evidence &amp; timing ↓</a><a id="week13">Weekly results ↗</a><a id="design13">Study protocol ↗</a><a href="/?regression">Phase 12 →</a></div>
+ <div class="pair-mini"><a href="#case13">Compare runtimes ↓</a><a href="#challenge13">Blinded challenge ↓</a><a href="#proof13">Evidence &amp; timing ↓</a><a id="week13">Weekly results ↗</a><a id="design13">Study protocol ↗</a><a href="/?regression">Phase 12</a><a href="/?adaptive">Phase 14 →</a></div>
  <section class="trial-panel">
  <div class="etop"><h2>Seven-way comparison</h2>
  <div class="htabs" role="group" aria-label="Forecast sample"><button id="live13">Live</button><button id="past13">Historical replay</button></div></div>
