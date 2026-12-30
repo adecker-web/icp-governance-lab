@@ -16,7 +16,9 @@ export function packet(x){
  const runs=tests.includes(1)?'different':tests.includes(2)?'missing':'matched';
  return {text:line,context:'Fleet '+start+' to '+target+' bp. Subnet runs '+passed+' ok, '+failed+' failed. Limits '+(tight.length?'tighter':'unchanged')+'. Tests '+runs+'.'};
 }
-export function enforce(x,v){
+// Added after the first 72-case evaluation. Count the original result separately.
+export const unresolved=line=>/unresolved regression|outstanding regression|unfixed regression|known regression|regression remains|regression still open/.test(line.toLowerCase());
+export function enforce(x,v,warning=true){
  packet(x);
  if(!Array.isArray(v)||v.length!==7||v.some((n,i)=>!Number.isSafeInteger(n)||n<0||n>[5,5,2,255,255,255,224][i])||!v[6])throw Error('Invalid decoder result');
  const reducedLimits=reduced(x.before,x.after);
@@ -24,6 +26,7 @@ export function enforce(x,v){
  if(x.failed)stops.push('Earlier subnet failure');
  x.tests.forEach((r,j)=>{if(r===1)stops.push(labs[j]+' flagged a difference')});
  const missing=x.tests.flatMap((r,j)=>r===2?[labs[j]]:[]);
+ if(warning&&unresolved(x.line))stops.push('Release note flags a possible unresolved regression');
  const raw=actions[v[2]],call=stops.length?'Hold':missing.length?'Defer':raw;
  const reason=stops.length?stops.join(' · '):missing.length?'Missing evidence from '+missing.join(', '):
    raw==='Proceed'?'All mandatory checks passed and the model recommended proceeding.':

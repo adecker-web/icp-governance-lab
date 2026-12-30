@@ -1,0 +1,17 @@
+import M "../sgm/Decision";
+let a=M.sample(1);
+let Yes=[0,0,0,1,2,3,66];
+assert M.verdict(a,Yes)==?"Proceed";
+assert M.verdict(a,[0,0,1,0,0,0,66])==?"Hold";
+assert M.verdict(a,[0,0,2,0,0,0,66])==?"Defer";
+assert M.verdict(M.sample(2),Yes)==?"Hold";
+assert M.verdict(M.sample(4),Yes)==?"Defer";
+assert M.verdict({a with line="Known UNRESOLVED regression in release"},Yes)==?"Hold";
+assert M.verdict({a with failed=1},Yes)==?"Hold";
+assert M.verdict({a with tests=[2,0,1,0,0]},Yes)==?"Hold";
+assert M.verdict({a with tests=[]},Yes)==null;
+assert M.verdict({a with start=a.target},Yes)==null;
+assert M.verdict({a with after=[0,0,0,0,0,0]},Yes)==null;
+assert M.verdict(a,[1,2,3])==null;
+assert M.verdict(a,[1,1,3,0,0,0,8])==null;
+assert M.context(a)=="Fleet 2000 to 4000 bp. Subnet runs 6 ok, 0 failed. Limits unchanged. Tests matched.";

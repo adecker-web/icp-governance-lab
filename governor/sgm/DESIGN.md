@@ -10,3 +10,9 @@ One SSGI reviewer evaluates proposed increases in the Standard Engine rollout sh
 - Check the requested versions, registry state and open NNS proposal. Record a single IC-certified recommendation per proposal before the decision. Include the exact inference inputs, model and policy identifiers, measurements, timing and instructions. Allow independent local replay. Never re-run a successful decision to change its verdict.
 - Keep synthetic checks, on-chain startup examples, 58 historical stages and forward observations separate. Compare on matched cases with the automated checks and the Phase 20 panel. Report missed reversals, holds without reversal, deferrals and distinct incidents. Use seven-day follow-up and the existing 14 cutoffs. Avoid treating rejections as successful upgrades or prior cases as new discoveries.
 - The public code and verification tools are an invitation to replicate the work. The reviewer has no assigned NNS role. Its independence is decision-level. It shares an owner, infrastructure and evidence with earlier SSGI studies.
+
+## Safety amendment after the first evaluation
+
+The frozen adapter matched 57 of 72 action labels. It recommended proceeding on six synthetic holds. The original rule stopped four. The other two described a known unresolved regression in plain text, with no corresponding structured failure. See held-out cases 47 and 59 in the [test inputs](holdout.tsv) and [frozen predictions](outputs.json).
+
+Before deploying the reviewer we added a conservative phrase check for explicit unresolved regression warnings. The model weights are unchanged. This check can misread negations, quotations or a fix and can miss paraphrases. An untrusted note can cause a hold, never an approval. Report the frozen model, original policy and amended policy separately. Any improvement from this change on the 72 cases is retrospective. New evidence is needed to evaluate it.
