@@ -1,0 +1,59 @@
+{
+  "version": 26,
+  "revision": "26.1",
+  "phase25": "0783c1c40a3d96cba889d9a0ca17e88817a9afa7",
+  "incrementXdr": 1000,
+  "capXdr": 500000000,
+  "minimumContractionIcp": 1,
+  "tiersXdr": [
+    0,
+    10000000,
+    20000000,
+    25000000
+  ],
+  "usdPerXdr": 1.32517,
+  "fxDate": "2026-12-30",
+  "fxSource": "https://www.imf.org/external/np/fin/data/rms_mth.aspx?reportType=CVSDR",
+  "agentUsdPerMonth": 100,
+  "conversionPercent": 100,
+  "fields": [
+    "coverGovernanceXdr",
+    "parityAtHorizonXdr",
+    "parityAllYearsXdr",
+    "deflateAtHorizonXdr",
+    "deflateAllYearsXdr",
+    "jointXdr",
+    "lastValidXdr",
+    "baselineNetIcp",
+    "baselineSupplyIcp",
+    "programAgentXdr",
+    "governanceXdr",
+    "capacityPpm",
+    "foregoneAwardsUnits",
+    "jointNetIcp",
+    "jointSupplyIcp",
+    "jointLiquidPpm",
+    "jointFormerPpm",
+    "sharedLiquidPpm",
+    "sharedFormerPpm",
+    "jointPaidXdr",
+    "jointBurnIcp",
+    "jointMintIcp",
+    "bindingYear"
+  ],
+  "tierFields": [
+    "liquidPpm",
+    "formerPpm",
+    "netIcp",
+    "meetsAll"
+  ],
+  "pickFields": [
+    "id",
+    "scorePpm",
+    "designPass",
+    "stressPass",
+    "allDesignEligible",
+    "eligibleWinner",
+    "eligibleScorePpm"
+  ]
+}
