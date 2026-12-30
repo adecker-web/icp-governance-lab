@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-stateful
+    build:
+      steps:
+        - type: pre-built
+          path: stateful.wasm

@@ -1,0 +1,164 @@
+[
+  {
+    "id": 100,
+    "prompt": "Change: Core Protocol: For migration, save the durable counter and then finish a clock event.",
+    "context": "Workload: small. Same execution flags. Source 000000 to 000000.",
+    "second": "Change: compute a sum then touch memory.",
+    "target": 0,
+    "stress": 1,
+    "shape": 0
+  },
+  {
+    "id": 101,
+    "prompt": "Change: Core Protocol: Only run a timer callback after we commit stable storage.",
+    "context": "Workload: medium. Same execution flags. Source 000000 to 000000.",
+    "second": "Change: route a callback then allocate pages.",
+    "target": 0,
+    "stress": 3,
+    "shape": 1
+  },
+  {
+    "id": 102,
+    "prompt": "Change: Core Protocol: We must write a persistent value before we register a completed tick.",
+    "context": "Workload: large. Same execution flags. Source 000000 to 000000.",
+    "second": "Change: reserve memory then call a peer.",
+    "target": 0,
+    "stress": 5,
+    "shape": 2
+  },
+  {
+    "id": 103,
+    "prompt": "Change: Core Protocol: For migration, save the durable counter and then edit the application row.",
+    "context": "Workload: small. Same execution flags. Source 000000 to 000000.",
+    "second": "Change: send a message before calculating.",
+    "target": 1,
+    "stress": 2,
+    "shape": 0
+  },
+  {
+    "id": 104,
+    "prompt": "Change: Core Protocol: Only write the app record after we commit stable storage.",
+    "context": "Workload: medium. Same execution flags. Source 000000 to 000000.",
+    "second": "Change: touch pages ahead of counting instructions.",
+    "target": 1,
+    "stress": 4,
+    "shape": 1
+  },
+  {
+    "id": 105,
+    "prompt": "Change: Core Protocol: We must write a persistent value before we modify the result object.",
+    "context": "Workload: large. Same execution flags. Source 000000 to 000000.",
+    "second": "Change: meter the CPU and then forward a call.",
+    "target": 1,
+    "stress": 0,
+    "shape": 2
+  },
+  {
+    "id": 106,
+    "prompt": "Change: Core Protocol: For migration, finish a clock event and then save the durable counter.",
+    "context": "Workload: small. Same execution flags. Source 000000 to 000000.",
+    "second": "Change: route a callback then allocate pages.",
+    "target": 2,
+    "stress": 3,
+    "shape": 0
+  },
+  {
+    "id": 107,
+    "prompt": "Change: Core Protocol: Only commit stable storage after we run a timer callback.",
+    "context": "Workload: medium. Same execution flags. Source 000000 to 000000.",
+    "second": "Change: reserve memory then call a peer.",
+    "target": 2,
+    "stress": 5,
+    "shape": 1
+  },
+  {
+    "id": 108,
+    "prompt": "Change: Core Protocol: We must register a completed tick before we write a persistent value.",
+    "context": "Workload: large. Same execution flags. Source 000000 to 000000.",
+    "second": "Change: compute a sum then touch memory.",
+    "target": 2,
+    "stress": 1,
+    "shape": 2
+  },
+  {
+    "id": 109,
+    "prompt": "Change: Core Protocol: For migration, finish a clock event and then edit the application row.",
+    "context": "Workload: small. Same execution flags. Source 000000 to 000000.",
+    "second": "Change: touch pages ahead of counting instructions.",
+    "target": 3,
+    "stress": 4,
+    "shape": 0
+  },
+  {
+    "id": 110,
+    "prompt": "Change: Core Protocol: Only write the app record after we run a timer callback.",
+    "context": "Workload: medium. Same execution flags. Source 000000 to 000000.",
+    "second": "Change: meter the CPU and then forward a call.",
+    "target": 3,
+    "stress": 0,
+    "shape": 1
+  },
+  {
+    "id": 111,
+    "prompt": "Change: Core Protocol: We must register a completed tick before we modify the result object.",
+    "context": "Workload: large. Same execution flags. Source 000000 to 000000.",
+    "second": "Change: send a message before calculating.",
+    "target": 3,
+    "stress": 2,
+    "shape": 2
+  },
+  {
+    "id": 112,
+    "prompt": "Change: Core Protocol: For migration, edit the application row and then save the durable counter.",
+    "context": "Workload: small. Same execution flags. Source 000000 to 000000.",
+    "second": "Change: reserve memory then call a peer.",
+    "target": 4,
+    "stress": 5,
+    "shape": 0
+  },
+  {
+    "id": 113,
+    "prompt": "Change: Core Protocol: Only commit stable storage after we write the app record.",
+    "context": "Workload: medium. Same execution flags. Source 000000 to 000000.",
+    "second": "Change: compute a sum then touch memory.",
+    "target": 4,
+    "stress": 1,
+    "shape": 1
+  },
+  {
+    "id": 114,
+    "prompt": "Change: Core Protocol: We must modify the result object before we write a persistent value.",
+    "context": "Workload: large. Same execution flags. Source 000000 to 000000.",
+    "second": "Change: route a callback then allocate pages.",
+    "target": 4,
+    "stress": 3,
+    "shape": 2
+  },
+  {
+    "id": 115,
+    "prompt": "Change: Core Protocol: For migration, edit the application row and then finish a clock event.",
+    "context": "Workload: small. Same execution flags. Source 000000 to 000000.",
+    "second": "Change: meter the CPU and then forward a call.",
+    "target": 5,
+    "stress": 0,
+    "shape": 0
+  },
+  {
+    "id": 116,
+    "prompt": "Change: Core Protocol: Only run a timer callback after we write the app record.",
+    "context": "Workload: medium. Same execution flags. Source 000000 to 000000.",
+    "second": "Change: send a message before calculating.",
+    "target": 5,
+    "stress": 2,
+    "shape": 1
+  },
+  {
+    "id": 117,
+    "prompt": "Change: Core Protocol: We must modify the result object before we register a completed tick.",
+    "context": "Workload: large. Same execution flags. Source 000000 to 000000.",
+    "second": "Change: touch pages ahead of counting instructions.",
+    "target": 5,
+    "stress": 4,
+    "shape": 2
+  }
+]
