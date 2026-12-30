@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-scout
+    build:
+      steps:
+        - type: pre-built
+          path: scout.wasm

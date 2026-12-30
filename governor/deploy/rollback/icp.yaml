@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-rollback
+    build:
+      steps:
+        - type: pre-built
+          path: rollback.wasm

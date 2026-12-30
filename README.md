@@ -2,6 +2,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 11 — Rollback predictor
+
+[**Open the five-way comparison**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?rollback) · [Source and reproduction](governor/rollback/) · [Protocol](governor/rollback/PROTOCOL.md) · [Reports](governor/rollback/reports/)
+
+Phase 11 reviews release notes, source compatibility limits and earlier subnet deployment actions before forecasting a seven-day rollback. The historical replay covers 58 stages and one reversal incident. Both the new model and the same checks without language inference flagged its two stages. The language model added five false alarms. Live results are scored independently alongside the original trial.
+
 ## Phase 10 — Evidence-based AI governor
 
 [**Open the four-way comparison**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?evidence) · [Reproduce the experiment](governor/evidence/) · [Study protocol](governor/evidence/PROTOCOL.md) · [Reports and certificates](governor/evidence/reports/)

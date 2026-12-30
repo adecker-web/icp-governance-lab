@@ -1,0 +1,91 @@
+type Score =
+ record {
+   at: nat64;
+   check: nat8;
+   instructions: nat64;
+   margin: nat8;
+   risk: nat8;
+   stance: nat8;
+   steps: nat8;
+   tokens: nat8;
+ };
+type Row =
+ record {
+   candidate: Limit;
+   chance: nat;
+   context: text;
+   deadline: nat64;
+   election: nat64;
+   example: bool;
+   failed: nat;
+   filed: nat64;
+   id: nat64;
+   issued: nat64;
+   line: text;
+   passed: nat;
+   previous: Limit;
+   prompt: text;
+   reason: text;
+   receipt: blob;
+   ref: nat64;
+   requested: Pair;
+   reverse: nat;
+   rules: nat;
+   score: Score;
+   seen: nat64;
+ };
+type Pair =
+ record {
+   bp: nat;
+   next: text;
+   old: text;
+ };
+type Page =
+ record {
+   active: nat64;
+   backlog: bool;
+   clock: nat64;
+   count: nat;
+   failedJobs: nat;
+   feedIssue: text;
+   finish: nat64;
+   fit: text;
+   gaps: nat;
+   issues: vec text;
+   items: vec Row;
+   lastFeed: nat64;
+   lastNetwork: nat64;
+   lastScan: nat64;
+   lastSource: nat64;
+   missed: nat;
+   model: text;
+   monitored: nat;
+   notices: vec Notice;
+   opened: nat64;
+   probe: Limit;
+   probeVersion: text;
+   releases: nat;
+   scans: nat;
+   source: text;
+   sourceIssue: text;
+   sources: nat;
+   unstamped: nat;
+   waiting: nat;
+ };
+type Notice =
+ record {
+   at: nat64;
+   id: nat64;
+   kind: text;
+   version: text;
+ };
+type Limit =
+ record {
+   at: nat64;
+   caps: vec nat;
+   digest: blob;
+ };
+service : {
+  snapshot: (before: nat64) -> (Page) query;
+  witness: () -> (blob) query;
+}

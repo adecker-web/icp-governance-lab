@@ -222,3 +222,37 @@ verify10: bundles bundles5 bundles7 bundles8 bundles9 bundles10
 	node tests/deployed.mjs --phase5 --phase7 --phase8 --phase9 --phase10
 	node tests/evidence-ui.mjs --live
 	node evidence/publish.mjs --check
+
+.PHONY: scout refit11 replay11 rollback test11 bundles11 verify11
+scout: | build
+	python3 specialist/pack.py
+	OPENBLAS_NUM_THREADS=1 python3 rollback/train.py
+
+refit11: scout
+	OPENBLAS_NUM_THREADS=1 python3 rollback/train.py --fit
+
+replay11: scout
+	OPENBLAS_NUM_THREADS=1 python3 rollback/train.py --native --replay
+	python3 rollback/outputs.py
+
+rollback: deps7 scout
+	python3 rollback/outputs.py
+	python3 rollback/build.py
+	sed 's/ *$$//' build/rollback.did | cmp rollback/rollback.did -
+
+test11: rollback
+	moc --package core "$(CORE)" --package sha2 build/7/sha2.tar.gz-dir/src -r tests/Rollback.test.mo
+	node tests/scout.mjs
+	node tests/rollback.mjs
+	node tests/rollback-ui.mjs
+	node rollback/publish.mjs --offline
+
+bundles11: rollback dashboard
+	set -e; for app in scout rollback dashboard; do \
+	  (cd deploy/$$app && icp project bundle --output ../../build/$$app.tar.gz); \
+	done
+
+verify11: bundles bundles5 bundles7 bundles8 bundles9 bundles10 bundles11
+	node tests/deployed.mjs --phase5 --phase7 --phase8 --phase9 --phase10 --phase11
+	node tests/rollback-ui.mjs --live
+	node rollback/publish.mjs --check

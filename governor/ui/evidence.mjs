@@ -30,7 +30,7 @@ export async function startEvidence(doc,win,_id,_open,load=collect){
  <section class="track"><div class="trial-top"><strong>Live trial</strong><span>Dec 30, 2026 – Mar 30, 2027</span></div>
  <div id="counts" class="ecount">Checking eligibility…</div>
  <div id="takeaway" aria-live="polite">Read-only observation of Standard Engine and API boundary node upgrades.</div></section>
- <div class="pair-mini"><a href="#case10">Inspect a proposal ↓</a><a href="#quality10">Calibration &amp; cost ↓</a><a id="week10">Weekly reports ↗</a><a id="method10">Study design ↗</a><a href="/?predict">Phase 9 →</a></div>
+ <div class="pair-mini"><a href="#case10">Inspect a proposal ↓</a><a href="#quality10">Calibration &amp; cost ↓</a><a id="week10">Weekly reports ↗</a><a id="method10">Study design ↗</a><a href="/?predict">Phase 9 →</a><a href="/?rollback">Phase 11 →</a></div>
  <section class="trial-panel"><div class="etop"><h2>Four-way comparison</h2>
  <div class="htabs" role="group" aria-label="Comparison cohort"><button id="live10">Live</button><button id="past10">Historical replay</button></div></div>
  <div class="etop emodes"><div class="htabs" role="group" aria-label="Seven-day outcome">

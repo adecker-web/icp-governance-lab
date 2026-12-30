@@ -420,3 +420,20 @@
  .evidence .epill{padding:5px 6px;font-size:12px}
 }
 @media(max-width:365px){.evidence .ecals{grid-template-columns:1fr}.evidence .etable td{font-size:12px}.evidence .etable tbody th{font-size:12px}}
+.phase-links .four-entry{grid-column:auto}
+.phase-links .five-entry{background:#173655;color:#fff}
+.phase-links .five-entry b,.phase-links .five-entry span+span{color:#c6e8ff}
+.rollback .track{background:linear-gradient(105deg,#102f3f,#145544)}
+.rollback .eforecasts{grid-template-columns:repeat(5,minmax(0,1fr))}
+.rollback .etable tr:nth-child(5) .etag{color:#7d4c0c;background:#fbebcc}
+.rollback .etable tr:nth-child(5){background:#fffcf4}
+.rollback #short11{display:flex;gap:6px;flex-wrap:wrap;margin-top:16px}
+.rollback #select11{min-width:0;max-width:100%;padding:8px;border:1px solid var(--line);border-radius:8px;background:white;color:var(--ink);font:inherit;font-size:14px}
+.rollback #case11,.rollback #proof11{scroll-margin-top:18px}
+.rollback #added11{margin:15px 0;line-height:1.55}
+.rollback #progress11{font-size:14px;color:#def4ee}
+.rollback #basis11{font-size:14px}
+.rollback details{margin-top:14px}
+.rollback .elabel{line-height:1.5}
+.rollback #record11{padding-top:12px}
+@media(max-width:900px){.rollback .eforecasts{grid-template-columns:repeat(2,minmax(0,1fr))}.rollback .eforecasts>div:last-child{grid-column:1/-1}}

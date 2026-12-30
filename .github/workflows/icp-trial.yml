@@ -12,6 +12,7 @@ on:
       - governor/hybrid/publish.mjs
       - governor/predict/publish.mjs
       - governor/evidence/publish.mjs
+      - governor/rollback/publish.mjs
       - .github/workflows/icp-trial.yml
   workflow_dispatch:
 
@@ -271,5 +272,48 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Publish Phase 10 evidence receipts through $(date -u +%F)"
+          gh auth setup-git
+          git push origin HEAD:main
+
+  # Score the new cohort separately and re-read main after the earlier jobs.
+  rollback:
+    needs: evidence
+    if: ${{ !cancelled() && github.repository == 'adecker-web/icp-governance-lab' && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Verify Phase 11 receipts and publish matched rollback forecasts
+        working-directory: governor
+        run: |
+          set -eu
+          npm ci --ignore-scripts --no-fund --no-audit --omit=dev
+          node tests/rollback.mjs
+          for attempt in 1 2 3; do
+            if node rollback/publish.mjs; then break; fi
+            if [ "$attempt" = 3 ]; then exit 1; fi
+            sleep 25
+          done
+          node rollback/publish.mjs --check
+      - name: Publish only Phase 11 rollback reports
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          git add -- governor/rollback/reports/
+          if git diff --cached --quiet; then
+            echo "Rollback reports already current."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Publish Phase 11 rollback receipts through $(date -u +%F)"
           gh auth setup-git
           git push origin HEAD:main
