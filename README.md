@@ -2,6 +2,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 22 — One reviewer, two versions
+
+[**Compare v1 and v2**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?sgm2) · [Model and test results](governor/sgm2/) · [Protocol](governor/sgm2/PROTOCOL.md) · [Receipts](governor/sgm2/reports/)
+
+The candidate runs separately in SSGI Training Lab. Training grew from 216 to 504 cases. Both versions held the two reversed stages from one incident. Historical holds without an observed reversal fell from eight to zero. On 36 new synthetic cases, correct decisions rose from 29 to 33 but unsafe approvals rose from two to three. Version 1 remains the active advisory reviewer.
+
 ## Phase 21 — SSGI Governance Model
 
 [**Inspect the reviewer**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?sgm#review21) · [Compare decisions](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?sgm#compare21) · [Model and reproduction](governor/sgm/) · [Protocol](governor/sgm/PROTOCOL.md) · [Opening results](governor/sgm/reports/opening.md)

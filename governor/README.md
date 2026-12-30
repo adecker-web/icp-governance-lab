@@ -4,6 +4,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. Its public interfaces accept only queries. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 22 — One reviewer, two versions
+
+[**Compare v1 and v2**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?sgm2) · [Model and test results](sgm2/) · [Protocol](sgm2/PROTOCOL.md) · [Receipts](sgm2/reports/)
+
+The candidate runs separately in SSGI Training Lab. Training grew from 216 to 504 cases. Both versions held the two reversed stages from one incident. Historical holds without an observed reversal fell from eight to zero. On 36 new synthetic cases, correct decisions rose from 29 to 33 but unsafe approvals rose from two to three. Version 1 remains the active advisory reviewer.
+
 ## Phase 21 — SSGI Governance Model
 
 [**Inspect the reviewer**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?sgm#review21) · [Compare decisions](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?sgm#compare21) · [Model and reproduction](sgm/) · [Protocol](sgm/PROTOCOL.md) · [Opening results](sgm/reports/opening.md)

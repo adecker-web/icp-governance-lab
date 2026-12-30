@@ -30,7 +30,7 @@ export async function startSgm(doc,win,_id,_open,load=collect){
  <div id="error" role="alert" hidden></div>
  <section class="track"><div class="trial-top"><strong>Live reviewer</strong><span>SGM v1 · SmolLM2 135M</span></div>
  <div id="counts21"></div><div id="progress21" aria-live="polite">Verifying the reviewer and model worker…</div></section>
- <div class="pair-mini"><a href="#review21">Inspect a decision ↓</a><a href="#compare21">Compare results ↓</a><a href="#validation21">Model tests ↓</a><a href="#audit21">Receipts ↓</a><a href="/?quorum">Phase 20 →</a></div>
+ <div class="pair-mini"><a href="#review21">Inspect a decision ↓</a><a href="#compare21">Compare results ↓</a><a href="#validation21">Model tests ↓</a><a href="#audit21">Receipts ↓</a><a href="/?quorum">Phase 20 →</a><a href="/?sgm2">Phase 22 →</a></div>
  <section class="trial-panel" id="review21">
  <div class="etop"><h2>Review a rollout</h2><div class="htabs" role="group" aria-label="Select sample"><button id="live21">Live</button><button id="past21">Historical replay</button></div></div>
  <p class="elabel" id="basis21"></p>

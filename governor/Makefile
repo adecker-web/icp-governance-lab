@@ -576,3 +576,20 @@ verify21: bundles bundles5 bundles7 bundles8 bundles9 bundles10 bundles11 bundle
 	node tests/sgm-ui.mjs --live
 	node sgm/replicate.mjs
 	node sgm/publish.mjs --check
+
+.PHONY: test22 refit22
+test22:
+	python3 sgm2/challenge.py
+	python3 sgm2/transfer.py
+	node tests/sgm2.mjs
+	node tests/sgm2-ui.mjs
+	node sgm2/archive.mjs --offline
+
+refit22: | build
+	python3 specialist/pack.py
+	python3 sgm/train.py --native --replay
+	python3 sgm2/train.py --fit --worker --replay
+	node sgm2/replay.mjs --baseline
+	node sgm2/replay.mjs
+	node tests/sgm2-worker.mjs
+	$(MAKE) test22
