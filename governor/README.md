@@ -4,6 +4,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. Its public interfaces accept only queries. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 13 — AI differential testing
+
+[**Open the seven-way comparison**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?differential) · [Source and reproduction](differential/) · [Protocol](differential/PROTOCOL.md) · [Reports](differential/reports/)
+
+The SSGI governor chooses application tests when a release is elected. GitHub Actions runs an isolated C++ canister under both PocketIC revisions. The governor verifies the measured outcomes, records certified evidence and compares the AI choices with a fixed two-test budget. Across 58 historical stages, Phase 13 retained both Phase 12 warnings with zero additional detections. Synthetic faults and live results are reported separately.
+
 ## Phase 12 — AI regression testing
 
 [**Open the six-way comparison**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?regression) · [Source and reproduction](regression/) · [Protocol](regression/PROTOCOL.md) · [Reports](regression/reports/)

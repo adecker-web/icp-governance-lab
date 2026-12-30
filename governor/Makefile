@@ -296,3 +296,41 @@ verify12: bundles bundles5 bundles7 bundles8 bundles9 bundles10 bundles11 bundle
 	node tests/regression-ui.mjs --live
 	node regression/replay.mjs --live
 	node regression/publish.mjs --check
+
+.PHONY: designer refit13 replay13 differential test13 bundles13 verify13
+designer: | build
+	python3 specialist/pack.py
+	OPENBLAS_NUM_THREADS=1 python3 differential/train.py
+
+refit13: designer
+	OPENBLAS_NUM_THREADS=1 python3 differential/train.py --fit
+
+replay13: designer
+	OPENBLAS_NUM_THREADS=1 python3 differential/train.py --native --replay
+	python3 differential/outputs.py
+
+differential: deps7 designer
+	python3 differential/outputs.py
+	python3 differential/build.py
+	sed 's/ *$$//' build/differential.did | cmp differential/differential.did -
+
+build/13/workloads.wasm: differential/workloads.cpp differential/fixture.py
+	python3 differential/fixture.py
+
+test13: differential build/13/workloads.wasm
+	moc --package core "$(CORE)" --package sha2 build/7/sha2.tar.gz-dir/src -r tests/Differential.test.mo
+	node tests/designer.mjs
+	node tests/differential.mjs
+	node tests/differential-ui.mjs
+	node differential/publish.mjs --offline
+
+bundles13: differential dashboard
+	set -e; for app in designer differential dashboard; do \
+	  (cd deploy/$$app && icp project bundle --output ../../build/$$app.tar.gz); \
+	done
+
+verify13: bundles bundles5 bundles7 bundles8 bundles9 bundles10 bundles11 bundles12 bundles13 build/13/workloads.wasm
+	node tests/deployed.mjs --phase5 --phase7 --phase8 --phase9 --phase10 --phase11 --phase12 --phase13
+	node tests/differential-ui.mjs --live
+	node differential/queue.mjs
+	node differential/publish.mjs --check

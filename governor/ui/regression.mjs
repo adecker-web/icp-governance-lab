@@ -24,7 +24,7 @@ export async function startRegression(doc,win,_id,_open,load=collect){
  <div id="error" role="alert" hidden></div>
  <section class="track"><div class="trial-top"><strong>Live trial</strong><span>Dec 30, 2026 – Mar 30, 2027</span></div>
  <div class="ecount" id="counts12"></div><div id="progress12" aria-live="polite">Checking Standard Engine rollouts on ICP…</div></section>
- <div class="pair-mini"><a href="#case12">Inspect a test ↓</a><a href="#proof12">Evidence &amp; timing ↓</a><a id="week12">Weekly results ↗</a><a id="design12">Study protocol ↗</a><a href="/?rollback">Phase 11 →</a></div>
+ <div class="pair-mini"><a href="#case12">Inspect a test ↓</a><a href="#proof12">Evidence &amp; timing ↓</a><a id="week12">Weekly results ↗</a><a id="design12">Study protocol ↗</a><a href="/?rollback">Phase 11 →</a><a href="/?differential">Phase 13 →</a></div>
  <section class="trial-panel">
  <div class="etop"><h2>Six-way comparison</h2>
  <div class="htabs" role="group" aria-label="Forecast sample"><button id="live12">Live</button><button id="past12">Historical replay</button></div></div>

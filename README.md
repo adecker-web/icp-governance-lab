@@ -2,6 +2,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 13 — AI differential testing
+
+[**Open the seven-way comparison**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?differential) · [Source and reproduction](governor/differential/) · [Protocol](governor/differential/PROTOCOL.md) · [Reports](governor/differential/reports/)
+
+The SSGI governor chooses application tests when a release is elected. GitHub Actions runs an isolated C++ canister under both PocketIC revisions. The governor verifies the measured outcomes, records certified evidence and compares the AI choices with a fixed two-test budget. Across 58 historical stages, Phase 13 retained both Phase 12 warnings with zero additional detections. Synthetic faults and live results are reported separately.
+
 ## Phase 12 — AI regression testing
 
 [**Open the six-way comparison**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?regression) · [Source and reproduction](governor/regression/) · [Protocol](governor/regression/PROTOCOL.md) · [Reports](governor/regression/reports/)

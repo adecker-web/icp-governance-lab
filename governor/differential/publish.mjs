@@ -1,0 +1,44 @@
+import {readFileSync,existsSync,writeFileSync,mkdirSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {collect,cutoff} from './score.mjs';
+import {END,SITE,ISO} from '../trial/core.mjs';
+import {audit,capture,closes,label,markdown,json} from './archive.mjs';
+const dir=new URL('./reports/',import.meta.url),url=k=>new URL(k,dir);
+const get=k=>existsSync(url(k))?readFileSync(url(k),'utf8'):null;
+const sha=x=>createHash('sha256').update(x).digest('hex');
+const offline=process.argv.includes('--offline'),check=process.argv.includes('--check');
+const manifest=JSON.parse(get('manifest.json')||'{"publication":-1,"files":{}}');
+for(let i=0;i<=manifest.publication;i++){
+ const key=label(i);
+ for(const k of [key+'.json',key+'.md'])if(!get(k)||sha(get(k))!==manifest.files[k])throw Error('Unexpected change in '+k);
+ const s=JSON.parse(get(key+'.json'));
+ if(s.i!==i||get(key+'.md')!==markdown(s))throw Error('Publication mismatch');
+ if(offline||i===manifest.publication)await audit(s);
+}
+if(offline){
+ if(manifest.publication<0)throw Error('No saved results');
+ console.log('Verified all local differential reports');process.exit(0);
+}
+const data=await collect(),clock=cutoff(data)-1;
+const due=closes.filter(v=>clock>=v).length;
+for(const h of [data.obs.h,data.base.obs.h,data.base.base.obs.h,data.base.base.base.ev.h,data.base.base.base.p9.h]){
+ if(Math.abs(Date.now()/1000-Number(h.clock))>300||h.backlog||h.issues.some(Boolean)||
+    (clock<END&&clock-Number(h.lastScan)>(h===data.obs.h?180:90)))throw Error('Check the reporting clock or scan health');
+}
+if(manifest.publication>due||check&&manifest.publication!==due)throw Error('Wrong reporting interval');
+mkdirSync(dir,{recursive:true});
+function save(k,body){
+ if(get(k)!==null&&get(k)!==body)throw Error('Previous publication exists at '+k);
+ manifest.files[k]=sha(body);writeFileSync(url(k),body);
+}
+for(let i=manifest.publication+1;i<=due;i++){
+ const s=await capture(data,i);
+ await audit(JSON.parse(json(s)));
+ const k=label(i);save(k+'.json',json(s));save(k+'.md',markdown(s));manifest.publication=i;
+}
+if(!check){
+ writeFileSync(url('manifest.json'),json(manifest));
+ writeFileSync(url('README.md'),['# Seven-way differential comparisons','','[Dashboard]('+SITE+'?differential) · [Protocol](../PROTOCOL.md)','',
+   ...Array.from({length:due+1},(_,i)=>'- ['+(i?ISO(closes[i-1]):'Opening checks')+']('+label(i)+'.md) · [Audit data]('+label(i)+'.json)').reverse(),''].join('\n'));
+}
+console.log('Verified',label(due),data.obs.h.scans,'scans and',data.obs.items.filter(x=>!x.example).length,'new records.');

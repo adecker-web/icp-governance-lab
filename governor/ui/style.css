@@ -466,3 +466,46 @@
 .regression .set12 .negative12{color:#a13b15;font-weight:670}
 @media(max-width:1090px){.regression .eforecasts{grid-template-columns:repeat(3,minmax(0,1fr))}.regression .eforecasts>div:last-child{grid-column:auto}}
 @media(max-width:690px){.regression .grid12{grid-template-columns:1fr}.regression .eforecasts{grid-template-columns:repeat(2,minmax(0,1fr))}.regression .eforecasts>div{padding:10px;font-size:12px}.regression .set12{padding:13px}}
+.phase-links .seven-entry{grid-column:1/-1;background:#143e38;color:#fff}
+.phase-links .seven-entry b,.phase-links .seven-entry span+span{color:#c1f9ed}
+.differential .track{background:linear-gradient(115deg,#173744,#125649)}
+.differential .eforecasts{grid-template-columns:repeat(7,minmax(0,1fr))}
+.differential .eforecasts>div{padding:13px 11px;font-size:13px}
+.differential .eforecasts>div:last-child{background:#def3e9;grid-column:auto}
+.differential .etable tbody tr:nth-child(7){background:#eff9f4}
+.differential .etable tr:nth-child(7) .etag{background:#196d58;color:white}
+.differential .etable tr:nth-child(5){background:white}
+.differential #short13{display:flex;gap:6px;flex-wrap:wrap;margin-top:15px}
+.differential #select13{min-width:0;max-width:100%;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:white;color:var(--ink);font:inherit;font-size:14px}
+.differential .einsight{line-height:1.5;margin:15px 0}
+.differential #progress13{font-size:14px;color:#def4ee}
+.differential #record13{padding-top:6px}
+.differential :is(#proof13,#case13,#challenge13){scroll-margin-top:18px}
+.differential #basis13{font-size:14px}
+.differential :is(.grid13,.ch13){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:16px 0}
+.differential .tile13{border:1px solid var(--line);padding:15px 18px;border-radius:12px}
+.differential .tile13 strong{display:block;margin-top:6px;font-size:17px;font-variant-numeric:tabular-nums}
+.differential .ch13 .tile13:last-child{background:#edf7f3}
+.differential .ch13 .tile13 strong{font-size:21px}
+.differential .runtime13{border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.differential :is(.row13,.round13){display:grid;grid-template-columns:minmax(0,1.7fr) 1fr 1fr;align-items:center;font-size:14px;gap:8px;padding:12px 17px;text-align:right;font-variant-numeric:tabular-nums}
+.differential :is(.row13,.round13)>:first-child{text-align:left}
+.differential :is(.row13,.round13)+div{border-top:1px solid var(--line)}
+.differential .row13:first-child{font-size:12px;background:#f5f8f7;color:var(--muted)}
+.differential .row13>div>span{display:block;font-size:12px;color:var(--muted)}
+.differential .row13.picked13{background:#eef8f3}
+.differential .row13 small{display:inline-block;background:#cbe9db;color:#115743;font-size:11px;font-weight:bold;padding:1px 6px;border-radius:4px;margin-left:6px}
+.differential .changed13{font-weight:700;color:#9c3912}
+@media(max-width:1160px){.differential .eforecasts{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:740px){
+ .differential :is(.grid13,.ch13){grid-template-columns:1fr;gap:9px}
+ .differential .eforecasts{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .differential .eforecasts>div:last-child{grid-column:1/-1}
+ .differential .tile13{padding:13px}
+ .differential :is(.row13,.round13){padding:10px 8px;gap:4px;font-size:12px;grid-template-columns:minmax(0,1.43fr) 1fr 1fr}
+ .differential .row13 small{margin-left:3px;padding:1px 3px}
+ .differential .tile13 strong{font-size:15px}
+ .differential .ch13 .tile13 strong{font-size:18px}
+ .differential .etable tbody tr:nth-child(7){padding-inline:8px}
+ .differential #select13{width:100%}
+}
