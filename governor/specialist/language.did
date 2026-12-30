@@ -1,0 +1,5 @@
+service : {
+  begin : (text, text) -> (blob);
+  advance : () -> (blob);
+  progress : () -> (blob) query;
+}

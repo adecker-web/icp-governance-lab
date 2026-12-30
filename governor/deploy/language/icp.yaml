@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-language
+    build:
+      steps:
+        - type: pre-built
+          path: language.wasm

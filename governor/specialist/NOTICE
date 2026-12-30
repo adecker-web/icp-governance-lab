@@ -1,0 +1,6 @@
+This module contains a modified four-bit quantization of HuggingFaceTB/SmolLM2-135M-Instruct.
+Source https://huggingface.co/HuggingFaceTB/SmolLM2-135M-Instruct/tree/12fd25f77366fa6b3b4b768ec3050bf629380bac
+Weights and transformed tokenizer under Apache License 2.0. See Apache-2.0.txt.
+SSGI Governance Lab, December 2026. Converted from bfloat16, packed the BPE vocabulary,
+added an ICP-specific output adapter, constrained decoding and a custom C++ runtime.
+The authors of the original model do not endorse the resulting governance recommendations.
