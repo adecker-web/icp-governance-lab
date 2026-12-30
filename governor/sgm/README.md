@@ -11,6 +11,10 @@
 
 The worker is part of the same reviewer. It has no separate vote. Both share the SSGI controller. The [reviewer interface](sgm.did) offers queries only. Calling `assess` checks an example policy input. It does not run the model or add a journal entry.
 
+## Phase 25 holder analysis
+
+The [economic optimizer](../optimizer/) estimates how staking, compute pricing, agent demand and infrastructure spending affect users of liquid ICP and reward earners. The [research reviewer](holder-value.mjs) reports policy rankings, evidence gaps and reserved tests. It cannot override a technical hold or authorize policy action. [Explore the scenarios](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?optimizer).
+
 ## Phase 24 economic extension
 
 The [economic reviewer](economic-review.mjs) compares explicit changes to staking using the [numerical model and certified Training Lab results](../economics/). It reports effects on supply, annual funding gaps, the replacement budget and holder sensitivity. It accepts an optional technical packet through the existing v1 safeguards. A Hold stands and all other staking changes defer for governance and liquidity evidence. This research entry point is separate from the live rollout journal. [Explore the study](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?economics).

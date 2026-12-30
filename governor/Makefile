@@ -625,3 +625,17 @@ economics: | build
 
 replay24: economics test24
 	node tests/economics-worker.mjs
+
+.PHONY: test25 optimizer replay25
+test25:
+	node tests/optimizer.mjs
+	node tests/optimizer-ui.mjs
+	node optimizer/archive.mjs --offline
+	node optimizer/report.mjs
+	cmp build/25/summary.json optimizer/summary.json
+
+optimizer: | build
+	python3 optimizer/build.py
+
+replay25: optimizer test25
+	node tests/optimizer-worker.mjs

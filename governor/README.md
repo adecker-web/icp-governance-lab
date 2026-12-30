@@ -4,6 +4,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. Its public interfaces accept only queries. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 25 — Economic optimization for ICP holders
+
+[**Compare 108 policies**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?optimizer) · [Results, assumptions and reproduction](optimizer/) · [Study plan](optimizer/PROTOCOL.md) · [IC proof](optimizer/receipt.json)
+
+SSGI Training Lab evaluated 108 policies under 24 scenarios at 1, 5, 10 and 20 years. The default long-term objective favors preserving staking and compute prices while testing an agent adoption program. It improved the paid-use index for both liquid holders and reward earners in six of eight reserved stresses. In the other two cases the program produced no incremental demand and diluted holders. The index does not predict token prices. No policy or spending was authorized.
+
 ## Phase 24 — What if ICP staking ended?
 
 [**Explore the economic scenarios**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?economics) · [Results and assumptions](economics/) · [SSGI economic review](sgm/economic-review.mjs) · [Training Lab proof](economics/receipt.json)

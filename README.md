@@ -2,6 +2,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 25 — Economic optimization for ICP holders
+
+[**Compare 108 policies**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?optimizer) · [Results, assumptions and reproduction](governor/optimizer/) · [Study plan](governor/optimizer/PROTOCOL.md) · [IC proof](governor/optimizer/receipt.json)
+
+SSGI Training Lab evaluated 108 policies under 24 scenarios at 1, 5, 10 and 20 years. The default long-term objective favors preserving staking and compute prices while testing an agent adoption program. It improved the paid-use index for both liquid holders and reward earners in six of eight reserved stresses. In the other two cases the program produced no incremental demand and diluted holders. The index does not predict token prices. No policy or spending was authorized.
+
 ## Phase 24 — What if ICP staking ended?
 
 [**Explore the economic scenarios**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?economics) · [Results and assumptions](governor/economics/) · [SSGI economic review](governor/sgm/economic-review.mjs) · [Training Lab proof](governor/economics/receipt.json)

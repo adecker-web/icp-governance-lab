@@ -1,0 +1,32 @@
+name: Verify the Phase 25 holder optimization
+on:
+  push:
+    branches: [main]
+    paths:
+      - governor/optimizer/**
+      - governor/sgm/holder-value.mjs
+      - governor/ui/optimizer.mjs
+      - governor/tests/optimizer*.mjs
+      - .github/workflows/icp-optimizer-verify.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Recalculate the results and check the dashboard and archived IC proof
+        working-directory: governor
+        run: |
+          set -eu
+          npm ci --ignore-scripts --no-fund --no-audit
+          make test25
+          git diff --exit-code -- optimizer
