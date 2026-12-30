@@ -2,6 +2,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 21 — SSGI Governance Model
+
+[**Inspect the reviewer**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?sgm#review21) · [Compare decisions](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?sgm#compare21) · [Model and reproduction](governor/sgm/) · [Protocol](governor/sgm/PROTOCOL.md) · [Opening results](governor/sgm/reports/opening.md)
+
+One SSGI-operated SmolLM2 reviewer records independent recommendations on Standard Engine increases. No panel vote or NNS tally enters the model. The reviewer has no voting authority. In the replay it held both reversed stages from a single incident, as the checks did, and added eight other holds and five deferrals. The dashboard separates live decisions, training evaluation, historical replay and on-chain startup tests.
+
 ## Phase 20 — Seven-reviewer consensus
 
 [**Explore the seven votes**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?quorum#scenario20) · [Compare outcomes](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?quorum#compare20) · [Roster and source](governor/quorum/) · [Protocol](governor/quorum/PROTOCOL.md) · [Opening results](governor/quorum/reports/opening.md)

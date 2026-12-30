@@ -31,7 +31,7 @@ export async function startQuorum(doc,win,_id,_open,load=collect){
  <div id="error" role="alert" hidden></div>
  <section class="track"><div class="trial-top"><strong>Live trial</strong><span>Dec 30, 2026 – Mar 30, 2027</span></div>
  <div class="ecount" id="counts20"></div><div id="progress20" aria-live="polite">Verifying the router on ICP…</div></section>
- <div class="pair-mini"><a href="#scenario20">Review a panel ↓</a><a href="#compare20">Compare outcomes ↓</a><a id="week20">Reports →</a><a id="design20">Protocol →</a><a href="/?veto">Phase 19 →</a></div>
+ <div class="pair-mini"><a href="#scenario20">Review a panel ↓</a><a href="#compare20">Compare outcomes ↓</a><a id="week20">Reports →</a><a id="design20">Protocol →</a><a href="/?veto">Phase 19 →</a><a href="/?sgm">Phase 21 →</a></div>
  <section class="trial-panel" id="scenario20">
  <div class="etop"><h2>Inside the vote</h2><div class="htabs" role="group" aria-label="Comparison sample"><button id="live20">Live</button><button id="past20">Historical replay</button></div></div>
  <div class="notice20"><b>Research only · One operator</b> SSGI runs all eight candidates. Independent consensus requires seven operators. The router cannot vote or deploy a release.</div>

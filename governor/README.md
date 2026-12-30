@@ -4,6 +4,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. Its public interfaces accept only queries. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 21 — SSGI Governance Model
+
+[**Inspect the reviewer**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?sgm#review21) · [Compare decisions](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?sgm#compare21) · [Model and reproduction](sgm/) · [Protocol](sgm/PROTOCOL.md) · [Opening results](sgm/reports/opening.md)
+
+One SSGI-operated SmolLM2 reviewer records independent recommendations on Standard Engine increases. No panel vote or NNS tally enters the model. The reviewer has no voting authority. In the replay it held both reversed stages from a single incident, as the checks did, and added eight other holds and five deferrals. The dashboard separates live decisions, training evaluation, historical replay and on-chain startup tests.
+
 ## Phase 20 — Seven-reviewer consensus
 
 [**Explore the seven votes**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?quorum#scenario20) · [Compare outcomes](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?quorum#compare20) · [Roster and source](quorum/) · [Protocol](quorum/PROTOCOL.md) · [Opening results](quorum/reports/opening.md)

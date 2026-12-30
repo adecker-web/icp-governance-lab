@@ -539,3 +539,40 @@ verify20: bundles bundles5 bundles7 bundles8 bundles9 bundles10 bundles11 bundle
 	node tests/quorum-live.mjs
 	node tests/quorum-ui.mjs --live
 	node quorum/publish.mjs --check
+
+.PHONY: inference sgm refit21 test21 replay21 bundles21 verify21
+inference: | build
+	python3 specialist/pack.py
+	python3 sgm/train.py
+
+refit21: | build
+	python3 specialist/pack.py
+	OPENBLAS_NUM_THREADS=1 python3 sgm/train.py --fit --replay
+	node tests/sgm-worker.mjs
+
+sgm: deps7 inference
+	python3 sgm/build.py
+	sed 's/ *$$//' build/sgm.did | cmp sgm/sgm.did -
+
+test21: sgm
+	moc --package core "$(CORE)" -r tests/Sgm.test.mo
+	node tests/sgm-worker.mjs --quick
+	node tests/sgm.mjs
+	node tests/sgm-ui.mjs
+	node sgm/replicate.mjs --offline
+	node sgm/publish.mjs --offline
+
+replay21: sgm
+	node tests/sgm-local.mjs
+
+bundles21: sgm dashboard
+	set -e; for app in sgm inference dashboard; do \
+	  (cd deploy/$$app && icp project bundle --output ../../build/$$app.tar.gz); \
+	done
+
+verify21: bundles bundles5 bundles7 bundles8 bundles9 bundles10 bundles11 bundles12 bundles13 bundles14 bundles15 bundles16 bundles17 bundles18 bundles19 bundles20 bundles21
+	node tests/deployed.mjs --phase5 --phase7 --phase8 --phase9 --phase10 --phase11 --phase12 --phase13 --phase14 --phase15 --phase16 --phase17 --phase18 --phase19 --phase20 --phase21
+	node tests/sgm-live.mjs
+	node tests/sgm-ui.mjs --live
+	node sgm/replicate.mjs
+	node sgm/publish.mjs --check

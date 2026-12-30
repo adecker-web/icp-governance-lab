@@ -1,0 +1,61 @@
+# SSGI Governance Model v1
+
+[Inspect a review](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?sgm#review21) · [Compare outcomes](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?sgm#compare21) · [Opening results](reports/opening.md) · [Reports](reports/) · [Protocol](PROTOCOL.md) · [Design and amendment](DESIGN.md)
+
+**One advisory reviewer, operated by SSGI.** This deployment forms a single recommendation on proposed increases in the Standard Engine rollout share. It runs alongside the original 90-day study. The reviewer never receives NNS vote totals or other reviewers’ recommendations as model inputs. It shares SSGI infrastructure and technical evidence with the other studies. It has no appointed protocol seat, voting authority, neuron access or deployment rights.
+
+| Component | Public address | Function |
+|---|---|---|
+| [Reviewer](GovernanceModel.mo) | [uipse-eiaaa-aaack-qaawq-cai](https://dashboard.internetcomputer.org/canister/uipse-eiaaa-aaack-qaawq-cai) | Looks up evidence, requests inference, applies safeguards and records receipts |
+| [Model worker](../specialist/language.cpp) | [ubmzy-saaaa-aaack-qaaxa-cai](https://dashboard.internetcomputer.org/canister/ubmzy-saaaa-aaack-qaaxa-cai) | Runs the decoder on SSGI Cloud Engine. Only the reviewer can start or advance inference |
+
+The worker is part of the same reviewer. It has no separate vote. Both share the SSGI controller. The [reviewer interface](sgm.did) offers queries only. Calling `assess` checks an example policy input. It does not run the model or add a journal entry.
+
+## Model card
+
+The base is [SmolLM2-135M-Instruct](https://huggingface.co/HuggingFaceTB/SmolLM2-135M-Instruct/tree/12fd25f77366fa6b3b4b768ec3050bf629380bac). The original transformer stays frozen. SSGI runs a four-bit conversion with a new [output adapter](adapter.csv) containing 8,655 fitted coefficients including biases. The 30-layer decoder processes a bounded change excerpt and a structured summary of technical measurements. The three constrained outputs are a risk area, suggested check and action. These are classifications. No free-form explanation or calibrated probability is generated.
+
+The [curriculum](lessons.py) contains 216 synthetic training examples and 72 held-out cases. The two sets have different release texts and share templates. The raw model matched 42 risk areas, 44 checks and 57 actions on the 72 cases. It recommended proceeding on six expected holds. The original safeguards caught four. The additional warning rule caught the other two after we inspected cases 47 and 59. The amended score of 66 out of 72 reuses that sample. It does not establish future reliability.
+
+In the 58-stage replay, 43 recommendations were Proceed, ten Hold and five Defer. The automated checks and reviewer both held the two stages from one reversal incident. The reviewer would also have stopped eight other stages and deferred five. We have no evidence yet of better outcomes than the automated checks. The on-chain startup examples are excluded from this replay and all live comparisons.
+
+## Inspect and reproduce
+
+Run from `governor/` under Node 24. These checks use the archive or public queries. They need no wallet or deployment credentials.
+
+```sh
+npm ci --ignore-scripts
+node tests/sgm.mjs
+node tests/sgm-ui.mjs
+node sgm/publish.mjs --offline
+node tests/sgm-live.mjs
+node tests/sgm-ui.mjs --live
+node sgm/publish.mjs --check
+```
+
+For the [full build](../README.md#reproduce-the-release), install the project toolchain, including Zig 0.13.0, Motoko 2.3.1 and its matching core source, Python with NumPy and a C++20 compiler with OpenMP. Export CORE as the path to the Motoko core source directory. Use the public addresses below to reconstruct the production binaries locally.
+
+```sh
+export SGM_ID=uipse-eiaaa-aaack-qaawq-cai
+export INFERENCE_ID=ubmzy-saaaa-aaack-qaaxa-cai
+export ROLLBACK_ID=q63k3-nqaaa-aaack-qaaoa-cai
+export REGRESSION_ID=qqzht-waaaa-aaack-qaapa-cai
+export DIFFERENTIAL_ID=vld3c-qqaaa-aaack-qaaqa-cai
+export ADAPTIVE_ID=vfbwk-laaaa-aaack-qaara-cai
+export STATEFUL_ID=vxhbt-hqaaa-aaack-qaasa-cai
+export COUNCIL_ID=utkob-6qaaa-aaack-qaaua-cai
+make test21
+node sgm/replicate.mjs
+```
+
+The [local replication tool](replicate.mjs) checks the worker binary against the published digest and replays all certified startup and live inputs. Add `--offline` to use the opening archive. The [Wasm harness](wasm.mjs) forces bounded chunks with a simulated instruction counter. Use the live receipts for real cost and timing. This test reproduces the outputs and margins. It does not independently attest who operated the original machine.
+
+`make refit21` rebuilds the training features, refits the adapter and checks every recorded output against the published files, then exercises the worker on all 130 cases. `make replay21` runs an isolated PocketIC network on Linux x86-64 with local sockets. It uses simulated registry state, proposal data, test journals and an always-approving model to test the safeguards. See the [isolated workflow](../../.github/workflows/icp-sgm-test.yml). With the preceding builds and addresses in place, `make verify21` checks 32 installed modules and four public dashboard assets.
+
+## Public sources
+
+- [Base checkpoint conversion](../specialist/pack.py), [training and decoder configuration](train.py), [training data](train.tsv), [test cases](holdout.tsv) and [raw outputs](outputs.json)
+- [Canister build](build.py), [policy](Decision.mo), [JavaScript policy](model.mjs), [certificate checks](api.mjs) and [matched comparison](score.mjs)
+- [Dashboard](../ui/sgm.mjs), [archive](archive.mjs), [metrics](metrics.mjs) and [reporting schedule](../../.github/workflows/icp-sgm-reports.yml)
+
+SSGI code uses the repository license. The upstream weights and tokenizer retain their [Apache 2.0 license](../specialist/Apache-2.0.txt) and [notice](../specialist/NOTICE). The build checks the pinned upstream files before conversion. The repository publishes the source, adapter and reconstruction procedure. It retrieves the large upstream checkpoint when needed.
