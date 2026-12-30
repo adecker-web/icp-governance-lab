@@ -21,10 +21,13 @@ The job uses Node 24, pinned actions, the dependency lockfile and the public que
 ```sh
 npm ci --ignore-scripts --no-audit --no-fund
 node tests/trial.mjs
+node tests/publication.mjs
 node tests/trial-ui.mjs
 node trial/publish.mjs
 node trial/publish.mjs --check
 ```
+
+The publication test runs an isolated synthetic trial with 1,560 observations, skips week four and follows 65 pending votes past day 90. It checks that the publisher recovers the missing week, preserves original snapshots, makes retries safe and refuses an altered report. Synthetic records stay in a temporary directory.
 
 The publisher writes locally. Only the workflow’s final commit step publishes to GitHub. Use the last command alone to check an existing checkout without writing. It fails when a publication is due, the observer is stale, a page is missing, the journal overflowed or a prior weekly snapshot changed. Inspect failures before retrying. Scan gaps appear on the live dashboard and in cumulative reports.
 
