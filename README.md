@@ -2,6 +2,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 16 — Peer-reviewed AI governors
+
+[**Open the ten-way comparison**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?council) · [Source and reproduction](governor/council/) · [Protocol](governor/council/PROTOCOL.md) · [Opening results](governor/council/reports/opening.md)
+
+Two separate classifiers propose competing upgrade tests, review each other's choices and audit the resulting traces. With the same two-test budget, the fixed orders caught 8 of 24 planted failures, the independent drafts caught 23 and the reviewed pair caught 24. The 24 cases reuse six faults. On 58 historical stages, Phase 16 matched Phase 15 with two warnings from one incident and zero false alarms. The live comparison excludes both sets of examples.
+
 ## Phase 15 — State-aware upgrade tests
 
 [**Open the nine-way comparison**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?stateful) · [Source and reproduction](governor/stateful/) · [Protocol](governor/stateful/PROTOCOL.md) · [Opening results](governor/stateful/reports/opening.md)

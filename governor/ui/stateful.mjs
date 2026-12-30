@@ -30,7 +30,7 @@ export async function startStateful(doc,win,_id,_open,load=collect){
  <div id="error" role="alert" hidden></div>
  <section class="track"><div class="trial-top"><strong>Live trial</strong><span>Dec 30, 2026 – Mar 30, 2027</span></div>
  <div class="ecount" id="counts15"></div><div id="progress15" aria-live="polite">Verifying release evidence on ICP…</div></section>
- <div class="pair-mini"><a href="#case15">Explore a sequence ↓</a><a href="#challenge15">Synthetic results ↓</a><a href="#proof15">Evidence &amp; timing ↓</a><a id="week15">Weekly reports →</a><a id="design15">Protocol →</a><a href="/?adaptive">Phase 14 →</a></div>
+ <div class="pair-mini"><a href="#case15">Explore a sequence ↓</a><a href="#challenge15">Synthetic results ↓</a><a href="#proof15">Evidence &amp; timing ↓</a><a id="week15">Weekly reports →</a><a id="design15">Protocol →</a><a href="/?adaptive">Phase 14 →</a><a href="/?council">Phase 16 →</a></div>
  <section class="trial-panel">
  <div class="etop"><h2>Nine-way comparison</h2>
  <div class="htabs" role="group" aria-label="Forecast sample"><button id="live15">Live</button><button id="past15">Historical replay</button></div></div>

@@ -407,3 +407,31 @@ verify15: bundles bundles5 bundles7 bundles8 bundles9 bundles10 bundles11 bundle
 	node tests/stateful-ui.mjs --live
 	node stateful/queue.mjs
 	node stateful/publish.mjs --check
+
+.PHONY: governors council test16 bundles16 verify16
+governors: | build
+	node council/fit.mjs --test
+	sed 's/ *$$//' build/lexical.did | cmp council/governor.did -
+
+council: deps7 governors
+	python3 council/build.py
+	sed 's/ *$$//' build/council.did | cmp council/council.did -
+
+test16: council build/14/workloads.wasm
+	python3 council/briefs.py
+	moc --package core "$(CORE)" --package sha2 build/7/sha2.tar.gz-dir/src -r tests/Council.test.mo
+	node tests/council.mjs
+	node tests/council-ui.mjs
+	node council/publish.mjs --offline
+
+bundles16: council dashboard
+	set -e; for app in lexical trigram council dashboard; do \
+	  (cd deploy/$$app && icp project bundle --output ../../build/$$app.tar.gz); \
+	done
+
+verify16: bundles bundles5 bundles7 bundles8 bundles9 bundles10 bundles11 bundles12 bundles13 bundles14 bundles15 bundles16 build/14/workloads.wasm
+	node tests/deployed.mjs --phase5 --phase7 --phase8 --phase9 --phase10 --phase11 --phase12 --phase13 --phase14 --phase15 --phase16
+	node tests/governors.mjs
+	node tests/council-ui.mjs --live
+	node council/queue.mjs
+	node council/publish.mjs --check
