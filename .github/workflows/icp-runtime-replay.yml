@@ -1,0 +1,49 @@
+name: Test archived ICP execution environments
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/icp-runtime-replay.yml
+      - governor/differential/historical.mjs
+      - governor/differential/runtime.mjs
+      - governor/differential/workloads.cpp
+      - governor/differential/execute.mjs
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  measure:
+    if: github.repository == 'adecker-web/icp-governance-lab' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Build the public C++ fixture and run the pinned versions
+        working-directory: governor
+        run: |
+          set -eu
+          npm ci --ignore-scripts --no-audit --no-fund
+          python3 -m pip install --target build/zig --quiet ziglang==0.13.0
+          PATH="$PWD/build/zig/ziglang:$PATH" python3 differential/fixture.py
+          timeout 23m node differential/historical.mjs
+      - name: Publish the historical measurements only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          git add -- governor/differential/observations.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Archive Phase 13 repeat measurements across 14 ICP runtimes"
+          gh auth setup-git
+          git pull --rebase origin main
+          git push origin HEAD:main

@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-differential
+    build:
+      steps:
+        - type: pre-built
+          path: differential.wasm

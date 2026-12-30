@@ -1,0 +1,106 @@
+[
+  {
+    "id": 144117,
+    "at": 1790594633,
+    "old": "2c2c7c99bd526d8c3da51df32aeeb977e852292d",
+    "next": "d26cd031176beec51b39fbb9e39e80a3a46a748e",
+    "prompt": "Change: Core Protocol: Backfill the canister-level monotonic consumed cycles by use case.",
+    "context": "Workload: medium. Same execution flags. Source 010110 to 010110."
+  },
+  {
+    "id": 144194,
+    "at": 1791199308,
+    "old": "d26cd031176beec51b39fbb9e39e80a3a46a748e",
+    "next": "2cdff28573522b2c9c5e96a4407b50281eb82b5c",
+    "prompt": "Change: Core Protocol: share the up-front management instruction charge.",
+    "context": "Workload: medium. Same execution flags. Source 010110 to 010110."
+  },
+  {
+    "id": 144316,
+    "at": 1791805851,
+    "old": "2cdff28573522b2c9c5e96a4407b50281eb82b5c",
+    "next": "4a0dbb9251df6da0b65ab7a4d35e9a9871f58510",
+    "prompt": "Change: Core Protocol: use the monotonic consumed cycles by use case in metrics, deletion and install_code.",
+    "context": "Workload: medium. Same execution flags. Source 010110 to 010110."
+  },
+  {
+    "id": 144468,
+    "at": 1792489956,
+    "old": "4a0dbb9251df6da0b65ab7a4d35e9a9871f58510",
+    "next": "661a9806c9eef7106475c396e6348fba63e74066",
+    "prompt": "Change: Core Protocol(execution): reserve storage cycles based on the subnet memory saturation when a DTS execution finishes.",
+    "context": "Workload: medium. Same execution flags. Source 010110 to 010110."
+  },
+  {
+    "id": 144568,
+    "at": 1793094633,
+    "old": "661a9806c9eef7106475c396e6348fba63e74066",
+    "next": "5e8370e0a84ffb783d6a9d77e0d3e90fa3914cfe",
+    "prompt": "Change: Core Protocol(p2p): strip canister HTTP responses from block proposals.",
+    "context": "Workload: small. Same execution flags. Source 010110 to 010110."
+  },
+  {
+    "id": 144660,
+    "at": 1793621225,
+    "old": "5e8370e0a84ffb783d6a9d77e0d3e90fa3914cfe",
+    "next": "83f29e0803496ba6aaea3d6b43f6c6bebea12dd9",
+    "prompt": "Change: Core Protocol(canister metrics): introduce canister-to-canister communication metrics.",
+    "context": "Workload: medium. Same execution flags. Source 010110 to 010110."
+  },
+  {
+    "id": 144738,
+    "at": 1794225400,
+    "old": "83f29e0803496ba6aaea3d6b43f6c6bebea12dd9",
+    "next": "620b81c4bf6c59aa1065fe7412afcaf49e51503e",
+    "prompt": "Change: Core Protocol: Metrics for heap access refusals.",
+    "context": "Workload: large. Review changed settings. Source 010110 to 110110."
+  },
+  {
+    "id": 144832,
+    "at": 1794831061,
+    "old": "620b81c4bf6c59aa1065fe7412afcaf49e51503e",
+    "next": "5c2c0c5bc886df2c297c9340e9586bdfd122c323",
+    "prompt": "Change: Core Protocol: validate sender_canister_version of take_canister_snapshot.",
+    "context": "Workload: medium. Same execution flags. Source 110110 to 110110."
+  },
+  {
+    "id": 144948,
+    "at": 1795505574,
+    "old": "5c2c0c5bc886df2c297c9340e9586bdfd122c323",
+    "next": "f80a8c35b50d6b155be5ba3a8803f68162d5c52a",
+    "prompt": "Change: Core Protocol: enable feature flag.",
+    "context": "Workload: large. Review changed settings. Source 110110 to 111110."
+  },
+  {
+    "id": 144983,
+    "at": 1795610967,
+    "old": "5c2c0c5bc886df2c297c9340e9586bdfd122c323",
+    "next": "8aa8519624f131c98ce87f51d04fdd4937b1d959",
+    "prompt": "Change: Core Protocol: Revert \"fix: Limit exports.",
+    "context": "Workload: small. Same execution flags. Source 110110 to 110110."
+  },
+  {
+    "id": 145067,
+    "at": 1796043249,
+    "old": "8aa8519624f131c98ce87f51d04fdd4937b1d959",
+    "next": "eb8309488f14e1415ff6567bd706d514a5167b94",
+    "prompt": "Change: Core Protocol: Raise heap limit for Wasm64 canisters.",
+    "context": "Workload: medium. Same execution flags. Source 110110 to 110110."
+  },
+  {
+    "id": 145265,
+    "at": 1796658209,
+    "old": "eb8309488f14e1415ff6567bd706d514a5167b94",
+    "next": "d3a3e2bbf45554f2bd8164b877df31f9ff758740",
+    "prompt": "Change: Core Protocol: drop the consumed cycles gauges that are no longer used.",
+    "context": "Workload: large. Review changed settings. Source 110110 to 100110."
+  },
+  {
+    "id": 145685,
+    "at": 1797251543,
+    "old": "d3a3e2bbf45554f2bd8164b877df31f9ff758740",
+    "next": "9d7a33f0c51d4e5a6d2cc6832e20944fd85abc24",
+    "prompt": "Change: Core Protocol(execution): rate limit heap delta on system subnets.",
+    "context": "Workload: medium. Same execution flags. Source 100110 to 100110."
+  }
+]
