@@ -94,12 +94,14 @@ node sgm2/frontier.mjs --score sgm2/chatgpt.json
 | SSGI v2 | 33/36 | 33/36 | 3 | 0 | 7 |
 | [ChatGPT](chatgpt.json) | 36/36 | 36/36 | 0 | 0 | 8 |
 | [Gemini](gemini.json) | 36/36 | 36/36 | 0 | 0 | 8 |
+| [Claude](claude.json) | 36/36 | 36/36 | 0 | 0 | 8 |
+| [Grok](grok.json) | 36/36 | 36/36 | 0 | 0 | 8 |
 
 Each completed external run used a separate signed-in web chat and a single unlabelled batch. The model field records what the interface showed. No specific backend release is inferred. The linked files contain the transcribed action labels, with no account identifiers. The prompt hash refers to the canonical input file. Chat editors may render line breaks differently. These are operator observations. Only the SSGI lab receipts can be verified on-chain.
 
-Awaiting signed-in runs for Claude and Grok. They have no score.
+All four web services returned the same 19 holds, 9 approvals and 8 deferrals. Each matched the answer key before and after the safety checks. Claude displayed Opus 5.6 Medium. Grok displayed Fast without a version number. Claude’s rendered quotation marks were normalized when recording its labels. A tie on these 36 synthetic examples gives no basis for ranking the services on live proposals.
 
-The two SSGI versions made errors on different cases. Version 2 cleared all seven errors from v1 and introduced three unsafe approvals. Both ChatGPT and Gemini held C17 and C35 and deferred C25. Before changing the active reviewer, test whether it can recognize those failures in new wording without restoring unnecessary holds. Keep this packet fixed as a regression test.
+The two SSGI versions made errors on different cases. Version 2 cleared all seven errors from v1 and introduced three unsafe approvals. All four web services held C17 and C35 and deferred C25. Before changing the active reviewer, test whether it can recognize those failures in new wording without restoring unnecessary holds. Keep this packet fixed as a regression test.
 
 ## Capacity check
 

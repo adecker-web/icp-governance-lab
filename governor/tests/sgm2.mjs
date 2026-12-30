@@ -46,7 +46,13 @@ for(const [i,r] of records.entries()){
  assert.match(r.date,/^\d{4}-\d{2}-\d{2}$/);
  assert.ok(!JSON.stringify(r).includes('@'));
 }
-assert.deepEqual(signed.slice(0,2).map(s=>[s.provider,s.raw.right,s.final.right,s.final.unsafe]),[['ChatGPT',36,36,0],['Gemini',36,36,0]]);
+assert.deepEqual(pending,[]);
+assert.deepEqual(signed.map(s=>s.provider),['ChatGPT','Gemini','Claude','Grok']);
+for(const result of signed){
+ for(const m of [result.raw,result.final]){
+  assert.deepEqual([m.right,m.held,m.proceed,m.deferred,m.unsafe],[36,19,9,8,0]);
+ }
+}
 const mock={model:'Test only',provider:'Fixture',promptSHA256:hash,answers:Object.fromEntries(transfer.map(x=>[x.id,x.b.raw]))};
 assert.deepEqual(score(mock).final,metrics(transfer,'b'));
 assert.throws(()=>score({...mock,promptSHA256:'bad'}));
