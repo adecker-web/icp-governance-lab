@@ -4,6 +4,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. Its public interfaces accept only queries. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 24 — What if ICP staking ended?
+
+[**Explore the economic scenarios**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?economics) · [Results and assumptions](economics/) · [SSGI economic review](sgm/economic-review.mjs) · [Training Lab proof](economics/receipt.json)
+
+SSGI Training Lab fitted a numerical model using 183 days of public data. The study compares four staking policies across eight scenarios at 1, 5, 10 and 20 years. With flat demand and 500,000 XDR in annual replacement costs, ending new rewards immediately produces 0.14M more ICP after one year and 122.40M less after 20 years than continuing staking. Both paths grow the supply. Issuing all accrued maturity immediately adds far more to first-year supply. The model defers policy action. The active reviewer and 90-day trial remain separate.
+
 ## Phase 23 — Five reviewers on 60 unseen cases
 
 [**Compare all five reviewers**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?sgm3) · [Method and results](sgm3/) · [Case explanations](sgm3/truth.json) · [Training Lab proof](sgm3/receipt.json)

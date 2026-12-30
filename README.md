@@ -2,6 +2,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 24 — What if ICP staking ended?
+
+[**Explore the economic scenarios**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?economics) · [Results and assumptions](governor/economics/) · [SSGI economic review](governor/sgm/economic-review.mjs) · [Training Lab proof](governor/economics/receipt.json)
+
+SSGI Training Lab fitted a numerical model using 183 days of public data. The study compares four staking policies across eight scenarios at 1, 5, 10 and 20 years. With flat demand and 500,000 XDR in annual replacement costs, ending new rewards immediately produces 0.14M more ICP after one year and 122.40M less after 20 years than continuing staking. Both paths grow the supply. Issuing all accrued maturity immediately adds far more to first-year supply. The model defers policy action. The active reviewer and 90-day trial remain separate.
+
 ## Phase 23 — Five reviewers on 60 unseen cases
 
 [**Compare all five reviewers**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?sgm3) · [Method and results](governor/sgm3/) · [Case explanations](governor/sgm3/truth.json) · [Training Lab proof](governor/sgm3/receipt.json)

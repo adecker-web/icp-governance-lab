@@ -11,6 +11,10 @@
 
 The worker is part of the same reviewer. It has no separate vote. Both share the SSGI controller. The [reviewer interface](sgm.did) offers queries only. Calling `assess` checks an example policy input. It does not run the model or add a journal entry.
 
+## Phase 24 economic extension
+
+The [economic reviewer](economic-review.mjs) compares explicit changes to staking using the [numerical model and certified Training Lab results](../economics/). It reports effects on supply, annual funding gaps, the replacement budget and holder sensitivity. It accepts an optional technical packet through the existing v1 safeguards. A Hold stands and all other staking changes defer for governance and liquidity evidence. This research entry point is separate from the live rollout journal. [Explore the study](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?economics).
+
 ## Model card
 
 The base is [SmolLM2-135M-Instruct](https://huggingface.co/HuggingFaceTB/SmolLM2-135M-Instruct/tree/12fd25f77366fa6b3b4b768ec3050bf629380bac). The original transformer stays frozen. SSGI runs a four-bit conversion with a new [output adapter](adapter.csv) containing 8,655 fitted coefficients including biases. The 30-layer decoder processes a bounded change excerpt and a structured summary of technical measurements. The three constrained outputs are a risk area, suggested check and action. These are classifications. No free-form explanation or calibrated probability is generated.

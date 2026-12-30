@@ -613,3 +613,15 @@ refit23: | build
 	python3 sgm3/bundle.py
 	node tests/sgm3-worker.mjs
 	$(MAKE) test23
+
+.PHONY: test24 economics replay24
+test24:
+	node tests/economics.mjs
+	node tests/economics-ui.mjs
+	node economics/archive.mjs --offline
+
+economics: | build
+	python3 economics/build.py
+
+replay24: economics test24
+	node tests/economics-worker.mjs

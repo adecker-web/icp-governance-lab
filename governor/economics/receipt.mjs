@@ -1,0 +1,42 @@
+import {Actor,HttpAgent,Certificate,StatePaths,lookupResultToBuffer as lookup} from '@icp-sdk/core/agent';
+import {Principal} from '@icp-sdk/core/principal';
+import {IDL} from '@icp-sdk/core/candid';
+import {hex,bytes,size,digest,pack} from './format.mjs';
+import results from './results.json' with {type:'json'};
+
+export const ID='zirak-liaaa-aaaeo-qaacq-cai';
+const canisterId=Principal.fromText(ID),principal={canisterId};
+const check=(ok,msg)=>{if(!ok)throw Error(msg)};
+const makeAgent=()=>HttpAgent.create({host:'https://icp-api.io'});
+function time(cert){
+ const v=lookup(cert.lookup_path(['time']));
+ check(v?.length>0&&v.length<=10,'Missing certificate time');
+ let n=0n;
+ for(let i=0;i<v.length;i++){
+  n|=BigInt(v[i]&127)<<BigInt(i*7);
+  if(v[i]<128&&i===v.length-1)return Number(n/1000000n);
+ }
+ throw Error('Invalid certificate time');
+}
+export async function collect(){
+ const agent=await makeAgent(),hash=StatePaths.canisterModuleHash(canisterId);
+ const lab=Actor.createActor(()=>IDL.Service({study:IDL.Func([],[IDL.Vec(IDL.Nat8)],['query'])}),{agent,canisterId});
+ const [body,module]=await Promise.all([lab.study(),agent.readState(principal,{paths:[hash,StatePaths.time]})]);
+ check(hex(module.values.get(hash))===results.wasm,'Lab module differs from the pinned build');
+ check(body.length>size&&body.length<=size+16384,'Missing IC proof');
+ check(await digest(body.slice(0,size))===results.result,'Lab results differ from the local run');
+ return {canister:ID,code:hex(module.certificate),study:hex(body.slice(size))};
+}
+export async function verify(r,archived=false){
+ check(r.canister===ID,'Unexpected Training Lab identity');
+ const rootKey=(await makeAgent()).rootKey;
+ const proof=s=>Certificate.create({certificate:bytes(s),rootKey,principal,disableTimeVerification:archived});
+ const [m,d]=await Promise.all([proof(r.code),proof(r.study)]);
+ const leaf=(cert,key)=>lookup(cert.lookup_path(['canister',canisterId.toUint8Array(),key]));
+ check(hex(leaf(m,'module_hash'))===results.wasm,'Incorrect lab module');
+ const a=time(m),stamp=time(d);
+ check(Math.abs(a-stamp)<180000&&stamp>=Date.UTC(2026,11,30,22,16)&&stamp<=Date.now()+60000,'Inconsistent certificate times');
+ const hash=hex(leaf(d,'certified_data'));
+ check(hash===results.result&&hash===await digest(pack(results)),'Certified output mismatch');
+ return {stamp,hash,archived};
+}

@@ -1,0 +1,1 @@
+service : { study : () -> (blob) query }

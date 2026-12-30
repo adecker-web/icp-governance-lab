@@ -1066,3 +1066,105 @@
  #field23 .etable :is(th,td):nth-child(5){display:none}
  .heat23>div{grid-template-columns:repeat(20,minmax(0,1fr))}
 }
+
+/* Phase 24 · Economic review */
+.phase-links .economics-entry{grid-column:1/-1;background:#113c34;color:white}
+.phase-links .economics-entry b,.phase-links .economics-entry span+span{color:#b9f1ce}
+.econ24{padding-bottom:38px;font-variant-numeric:tabular-nums}
+.econ24 .hero p{max-width:76ch}
+.econ24 p{font-size:14px;line-height:1.55;margin-top:8px;color:var(--muted)}
+.econ24 .note24{font-size:13px;margin:12px 0 0}
+.control24,.heroGrid24,.balance24,.stressGrid24{display:grid;gap:16px}
+.control24{grid-template-columns:1.2fr 1fr .9fr;gap:20px;align-items:end}
+.control24 label,.control24>div,.stressGrid24 label{display:grid;gap:6px;font-size:13px;font-weight:650;min-width:0}
+.econ24 select,#time24{border-radius:10px;border:1px solid #cbd9d1;height:44px;background:white;font-size:14px;width:100%}
+.econ24 select{min-width:0;text-overflow:ellipsis}
+#time24{padding:3px;display:flex;gap:2px}
+#time24 button{flex:1;border-radius:7px;text-align:center}
+#time24 button[aria-pressed=true]{background:#164c40;color:white}
+#notes24{margin:11px 0 15px}
+.heroGrid24{grid-template-columns:minmax(0,1.85fr) minmax(325px,1fr)}
+.econ24 .chart24,.focus24{margin:0;display:flex;flex-direction:column;justify-content:space-between;min-width:0}
+.wide24,.legend24,.focus24 dl div,.stressGrid24>div>div{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.wide24{flex-wrap:wrap}
+.wide24>span,.legend24{font-size:13px;color:var(--muted)}
+.legend24{margin:13px 0 6px;justify-content:start;gap:18px;flex-wrap:wrap}
+.legend24 span{display:flex;align-items:center;gap:7px;font-weight:600}
+.legend24 span::before{content:"";width:24px;border-top:3px dashed #687fa1}
+.legend24 span+span::before{border-top:3px solid #087352}
+#plot24 svg{display:block;width:100%;overflow:visible}
+#plot24 line{stroke:#e4ebe6}
+#plot24 .guide24{stroke:#4b7468;stroke-dasharray:4 4}
+#plot24 text{font:12px system-ui,sans-serif;fill:#536b64}
+#plot24 .base{stroke:#687fa1;fill:#687fa1;stroke-dasharray:6 5}
+#plot24 .chosen{stroke:#087352;fill:#087352}
+#plot24 circle{stroke-width:2;stroke:white;stroke-dasharray:none}
+#plot24 .curve24{stroke-width:3;stroke-linejoin:round;fill:none}
+#story24{font-size:14px;margin-top:15px;font-weight:580}
+.focus24{background:#113e35;color:white;border-radius:16px;padding:clamp(22px,2.3vw,32px)}
+.focus24 .kicker{color:#b7e9cf}
+.focus24>strong{font-size:clamp(28px,3vw,42px);font-weight:620;line-height:1.15;letter-spacing:-.04em;margin-top:13px}
+.econ24 .focus24 p{color:#d6ebe2;margin:9px 0 auto}
+.focus24 dl{font-size:14px;margin:20px 0 0}
+.focus24 dl div{border-top:1px solid #376258;padding:10px 0;gap:12px}
+.focus24 dl div:last-child{padding-bottom:0}
+.focus24 dt{color:#cde2db}
+.focus24 dd{font-weight:650;margin:0}
+.econ24 .button24{background:#eff6f1;border:1px solid #c5dbd0;border-radius:9px;padding:7px 12px;font-size:13px}
+.econ24 table{table-layout:fixed;white-space:normal}
+.econ24 table :is(th,td){overflow-wrap:anywhere}
+.econ24 table tbody th{background:none;color:var(--ink);font-weight:520;font-size:14px}
+.econ24 table th:first-child{width:38%}
+#matrix24 th:first-child{width:30%}
+.econ24 .active24{background:#e8f5ee}
+.econ24 .current24{font-weight:750;color:#104936}
+.econ24 #verdict24{background:#fff0d4;color:#77440e;border-radius:6px;padding:6px 11px;font-weight:650}
+.balance24{grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border-radius:11px;overflow:hidden;margin-top:18px}
+.balance24 div,.stressGrid24>div{display:grid;gap:5px;background:#f0f6f2;padding:16px}
+.balance24 span{color:#415f55;font-size:13px}
+.balance24 strong,.stressGrid24 strong{font-size:clamp(20px,2vw,27px);letter-spacing:-.035em;font-weight:620}
+.stressGrid24{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:16px}
+.stressGrid24>div{border-radius:12px;align-content:start;padding:20px}
+.stressGrid24 input{width:100%;margin:8px 0;accent-color:#0e6952}
+.stressGrid24 output{min-width:45px;text-align:right;font-weight:650}
+.stressGrid24 p{margin-top:0}
+@media(max-width:950px){
+ .heroGrid24{grid-template-columns:minmax(0,1.5fr) minmax(285px,1fr)}
+ .control24{gap:12px;grid-template-columns:1.2fr 1fr .8fr}
+ .focus24 dl{font-size:13px}
+ .econ24 .hero{display:block}
+ .econ24 .monitor{display:flex;gap:12px;align-items:center;text-align:left;flex-wrap:wrap}
+ .econ24 #plot24 text{font-size:15px}
+}
+@media(max-width:760px){
+ .control24{grid-template-columns:1fr 1fr}
+ .control24>div{grid-column:1/-1}
+ .heroGrid24,.stressGrid24{grid-template-columns:minmax(0,1fr)}
+ .heroGrid24,.stressGrid24{gap:12px}
+ .focus24>strong{font-size:32px}
+ .econ24 #plot24 text{font-size:12px}
+ .econ24 table :is(th,td),.econ24 table button,.econ24 table tbody th{padding:9px 3px;font-size:12px}
+ .econ24 table button{padding:0}
+ .econ24 .balance24{grid-template-columns:minmax(0,1fr)}
+ .balance24 div{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px}
+ .balance24 strong{white-space:nowrap;font-size:17px}
+}
+@media(max-width:530px){
+ .control24{grid-template-columns:1fr}
+ .econ24 .monitor{gap:3px 10px}
+ .econ24 #last{font-size:10px}
+ .econ24 .trial-panel{padding:14px}
+ .econ24 #matrix24 :is(th,td),.econ24 #matrix24 button{font-size:11px;padding-inline:1px}
+ .econ24 #matrix24 th:first-child{width:29%}
+ .econ24 #flows24 th:first-child{width:32%}
+ .econ24 #flows24 :is(th,td){font-size:11px;padding-inline:2px}
+ .legend24{font-size:12px;gap:6px 11px}
+ .legend24 span::before{width:16px}
+ .econ24 #plot24 text{font-size:11px}
+ .econ24 .stressGrid24>div{padding:14px}
+ .econ24 .wide24{gap:6px}
+}
+.econ24 .agents24{display:grid;grid-template-columns:minmax(0,1fr) minmax(210px,28%);align-items:center;gap:20px;margin-top:18px;padding-top:18px;border-top:1px solid var(--line)}
+.econ24 .agents24 label{font-size:13px;font-weight:600}
+#agent24{margin-top:5px}
+@media(max-width:680px){.econ24 .agents24{grid-template-columns:minmax(0,1fr);gap:12px}}

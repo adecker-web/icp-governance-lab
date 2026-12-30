@@ -1,0 +1,22 @@
+{
+  "version": 24,
+  "horizons": [1, 5, 10, 20],
+  "policies": [
+    {"id":"keep","name":"Keep staking","months":-1,"settle":false},
+    {"id":"end","name":"End now","months":0,"settle":false},
+    {"id":"taper","name":"Phase out over 2 years","months":24,"settle":false},
+    {"id":"cash","name":"End and pay all maturity","months":0,"settle":true}
+  ],
+  "cases": [
+    {"id":"flat","name":"Flat demand","growth":0,"relativeDemand":1,"xdrFactor":1,"budget":500000,"attribution":1},
+    {"id":"adoption","name":"Demand grows 10% a year","growth":0.1,"relativeDemand":1,"xdrFactor":1,"budget":500000,"attribution":1},
+    {"id":"scale","name":"Demand grows 20% a year","growth":0.2,"relativeDemand":1,"xdrFactor":1,"budget":500000,"attribution":1},
+    {"id":"flight","name":"Demand falls 30% on exit","growth":0,"relativeDemand":0.7,"xdrFactor":1,"budget":500000,"attribution":1},
+    {"id":"price","name":"ICP buys twice as many XDR","growth":0,"relativeDemand":1,"xdrFactor":2,"budget":500000,"attribution":1},
+    {"id":"free","name":"No new governance cost","growth":0,"relativeDemand":1,"xdrFactor":1,"budget":0,"attribution":1},
+    {"id":"costly","name":"Higher governance cost","growth":0,"relativeDemand":1,"xdrFactor":1,"budget":2000000,"attribution":1},
+    {"id":"partial","name":"Half of residual minting is unrelated","growth":0,"relativeDemand":1,"xdrFactor":1,"budget":500000,"attribution":0.5}
+  ],
+  "fit": ["supply","locked","legacy","pending","nodesXdrYear","demandXdrYear","feesYear","residualYear","awardsYear","retrospectiveMae","persistenceMae"],
+  "fields": ["supply","legacyPaid","newPaid","newEarned","maturityLeft","nodes","replacement","other","burn","fees","released","netYear","demandXdrYear","neutralXdrYear"]
+}

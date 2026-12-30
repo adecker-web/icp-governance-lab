@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-economics
+    build:
+      steps:
+        - type: pre-built
+          path: economics.wasm
