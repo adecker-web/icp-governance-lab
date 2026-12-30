@@ -87,3 +87,8 @@ verify5: bundles bundles5
 	node tests/deployed.mjs --phase5
 	node tests/compare-ui.mjs --live
 	node specialist/publish.mjs --check
+
+.PHONY: test6
+test6:
+	node tests/impact.mjs
+	node tests/impact-ui.mjs

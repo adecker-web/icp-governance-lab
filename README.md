@@ -2,6 +2,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 6 — Decision quality
+
+[**Inspect the evidence**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?impact) · [Protocol](governor/impact/PROTOCOL.md) · [Independent review kit](governor/impact/) · [Weekly evidence](governor/impact/reports/)
+
+The study separates disagreement from evidence of a better decision. It follows adopted actions for seven days, compares the same safeguards without the LLM and keeps rejected alternatives unresolved. A historical replay found 62 abstentions on 62 Standard Engine changes, including two failed actions. A separate version check designed after seeing those failures is now being evaluated prospectively. No independent reviewers have graded the live cases.
+
 ## Phase 5 — Language model comparison
 
 [**Compare both governors**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?compare) · [Specialist model and source](governor/specialist/) · [Weekly comparison archive](governor/specialist/reports/) · [Paired study rules](governor/specialist/PROTOCOL.md)

@@ -85,3 +85,30 @@ jobs:
           git commit -m "Publish Phase 5 governor comparison through $(date -u +%F)"
           gh auth setup-git
           git push origin HEAD:main
+      # A Phase 6 failure cannot prevent the Phase 4 and 5 publications above.
+      - name: Check Phase 6 outcomes and evidence
+        working-directory: governor
+        run: |
+          set -eu
+          node tests/impact.mjs
+          for attempt in 1 2 3; do
+            if node impact/publish.mjs; then break; fi
+            if [ "$attempt" = 3 ]; then exit 1; fi
+            sleep 25
+          done
+          node impact/publish.mjs --check
+      - name: Publish only the Phase 6 evidence reports
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          git add -- governor/impact/reports/
+          if git diff --cached --quiet; then
+            echo "Phase 6 reports already current."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Publish Phase 6 decision evidence through $(date -u +%F)"
+          gh auth setup-git
+          git push origin HEAD:main

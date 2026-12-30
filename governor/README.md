@@ -4,6 +4,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. Its public interfaces accept only queries. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 6 — Decision quality
+
+[**Inspect the evidence**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?impact) · [Protocol](impact/PROTOCOL.md) · [Independent review kit](impact/) · [Weekly evidence](impact/reports/)
+
+The study separates disagreement from evidence of a better decision. It follows adopted actions for seven days, compares the same safeguards without the LLM and keeps rejected alternatives unresolved. A historical replay found 62 abstentions on 62 Standard Engine changes, including two failed actions. A separate version check designed after seeing those failures is now being evaluated prospectively. No independent reviewers have graded the live cases.
+
 ## Phase 5 — Language model comparison
 
 [**Compare both governors**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?compare) · [Specialist model and source](specialist/) · [Weekly comparison archive](specialist/reports/) · [Paired study rules](specialist/PROTOCOL.md)

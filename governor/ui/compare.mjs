@@ -30,7 +30,7 @@ export async function startCompare(doc,win,id,open,open5=specialist){
     <article><div class="eyebrow">Phase 5 &nbsp; / &nbsp; Specialist</div><h2>Governance language model</h2>
       <p>134.5M parameters · SmolLM2 with ICP adapter</p><div id="right" class="duo-figures"></div></article>
   </section>
-  <div class="pair-mini"><a href="/?trial">Phase 4 trial →</a><a id="reports">Comparison reports ↗</a><a id="protocol">Study rules ↗</a></div>
+  <div class="pair-mini"><a href="/?impact">Phase 6 · Decision quality →</a><a href="/?trial">Phase 4 trial →</a><a id="reports">Comparison reports ↗</a><a id="protocol">Study rules ↗</a></div>
   <div class="trial-top period"><div><h2 id="scope">Live comparison</h2><p id="scope-dates">Fetching the two journals…</p></div>
     <select id="period" aria-label="Comparison period" disabled><option>Trial to date</option></select></div>
   <div class="trial-stats" id="stats"></div>

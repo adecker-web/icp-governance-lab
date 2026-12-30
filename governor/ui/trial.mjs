@@ -42,7 +42,7 @@ export async function startTrial(doc,win,id,open){
     <p><strong>Agreement</strong> counts timely Support or Reject calls with a known decision. <strong>Coverage</strong> shows how often the governor took a position among all timely reviews. Pending includes open abstentions. An em dash marks an unavailable rate. The always-support baseline uses the same decided cases.</p>
     <p>Yes and no are voting power recorded after a decision. Adoption and execution are separate. Agreement alone cannot establish network benefit. The governor has no voting authority. SSGI operates the observer, classifier and dashboard.</p>
     <p>The first 12 weeks run for seven days each. Week 13 lasts six days. The settlement check on April 6 adds no new proposals. Times are UTC.</p>
-    <p id="quality"></p><div class="trial-links"><a id="protocol">Trial protocol ↗</a><a id="code">Scoring code ↗</a><a href="/">Review queue →</a></div></section>
+    <p id="quality"></p><div class="trial-links"><a href="/?impact">Phase 6 · Decision quality →</a><a id="protocol">Trial protocol ↗</a><a id="code">Scoring code ↗</a><a href="/">Review queue →</a></div></section>
     <footer><div>SSGI Governance Lab · Network Nervous System</div><span>Read-only · ICP</span></footer>`;
   $('ghReports').href=REPORTS;
   $('protocol').href=ROOT+'/blob/main/governor/trial/PROTOCOL.md';
