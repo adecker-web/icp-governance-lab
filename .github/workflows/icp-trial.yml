@@ -1,0 +1,60 @@
+name: Publish NNS comparisons
+
+# The finite scheduler advances the request number once per cutoff, then stops.
+# No perpetual cron job, wallet, IC credential or deployment access is needed.
+on:
+  push:
+    branches: [main]
+    paths:
+      - governor/trial/request.json
+      - .github/workflows/icp-trial.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: icp-trial
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.repository == 'adecker-web/icp-governance-lab' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Verify and read the public observer
+        working-directory: governor
+        run: |
+          set -eu
+          npm ci --ignore-scripts --no-fund --no-audit --omit=dev
+          node tests/trial.mjs
+          for attempt in 1 2 3; do
+            if node trial/publish.mjs; then break; fi
+            if [ "$attempt" = 3 ]; then exit 1; fi
+            sleep 25
+          done
+          node trial/publish.mjs --check
+      - name: Publish only generated reports to the public repository
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          git add -- governor/trial/reports/
+          if git diff --cached --quiet; then
+            echo "Nothing due, or the report is already current."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Publish prospective NNS comparison through $(date -u +%F)"
+          gh auth setup-git
+          git push origin HEAD:main
