@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 27 — Acquiring and retaining 42,605 paying agents
+
+[**Explore the growth model**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?growth) · [Study and results](governor/growth/) · [Paid pilot](governor/growth/PILOT.md) · [Training Lab certificate](governor/growth/receipt.json)
+
+The reference plan reaches 42,605 agents paying $100 monthly in month 32. It targets 46,866 for the transition and needs around 680 replacements a month at scale. In an exploratory test of whole-organization losses, a target of 48,996 clears all five conditions in 989 of 1,000 simulations. These counts depend on unverified sales assumptions. Every candidate ends staking at the verified AI handover. At equal sales under continued staking, none protects both groups in every year.
+
 ## Phase 26 — Paying agents and ICP supply
 
 [**Calculate the required agent demand**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?demand) · [Study and limitations](governor/demand/) · [Results](governor/demand/summary.json) · [Training Lab certificate](governor/demand/receipt.json)

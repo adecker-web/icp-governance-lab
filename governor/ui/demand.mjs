@@ -56,7 +56,7 @@ export async function startDemand(doc,win,_id,_open,load=collect,saved=receipt){
   </div>
  </section>
  <p id="note26"></p><p id="assumptions26" class="note24"></p>
- <div class="jumps26 trial-links"><a href="#goals26">Demand targets ↓</a><a href="#overlap26">Lost rewards ↓</a><a href="#custom26">Holder value ↓</a><a href="#scenarios26">All scenarios ↓</a><a href="#method26">Method ↓</a></div>
+ <div class="jumps26 trial-links"><a href="/?growth">Phase 27 · Reaching 42,605 agents →</a><a href="#goals26">Demand targets ↓</a><a href="#overlap26">Lost rewards ↓</a><a href="#custom26">Holder value ↓</a><a href="#scenarios26">All scenarios ↓</a><a href="#method26">Method ↓</a></div>
  <section id="goals26" class="trial-panel">
   <div class="wide24"><h2>What sets the target?</h2><span class="kicker">Additional annual purchases</span></div>
   <div id="thresholds26"></div>

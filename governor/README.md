@@ -6,6 +6,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. Its public interfaces accept only queries. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 27 — Acquiring and retaining 42,605 paying agents
+
+[**Explore the growth model**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?growth) · [Study and results](growth/) · [Paid pilot](growth/PILOT.md) · [Training Lab certificate](growth/receipt.json)
+
+The reference plan reaches 42,605 agents paying $100 monthly in month 32. It targets 46,866 for the transition and needs around 680 replacements a month at scale. In an exploratory test of whole-organization losses, a target of 48,996 clears all five conditions in 989 of 1,000 simulations. These counts depend on unverified sales assumptions. Every candidate ends staking at the verified AI handover. At equal sales under continued staking, none protects both groups in every year.
+
 ## Phase 26 — Paying agents and ICP supply
 
 [**Calculate the required agent demand**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?demand) · [Study and limitations](demand/) · [Results](demand/summary.json) · [Training Lab certificate](demand/receipt.json)

@@ -11,6 +11,10 @@
 
 The worker is part of the same reviewer. It has no separate vote. Both share the SSGI controller. The [reviewer interface](sgm.did) offers queries only. Calling `assess` checks an example policy input. It does not run the model or add a journal entry.
 
+## Phase 27 agent acquisition and retention
+
+The [growth reviewer](agent-growth.mjs) compares 540 full exits across eight cases. It preserves technical holds and defers any action. [Review the customer funnel, maturity and deflation tests](../growth/), [inspect the pilot assumptions](../growth/PILOT.md) or [rerank plans](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?growth). Simulation alone cannot establish a paying customer base or governance readiness.
+
 ## Phase 26 paying agent demand
 
 The [demand reviewer](agent-demand.mjs) compares all 27 exits under the [research protocol](../demand/PROTOCOL.md). It reads the Training Lab results, preserves any technical hold and otherwise defers. [Explore the annual thresholds](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?demand) or [inspect how shared customers and lost rewards affect the result](../demand/). These calculations confer no NNS authority.

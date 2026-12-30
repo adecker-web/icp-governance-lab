@@ -654,3 +654,20 @@ test26:
 replay26: demand
 	node tests/demand-worker.mjs
 	$(MAKE) test26
+
+.PHONY: growth test27 replay27
+growth: | build
+	python3 growth/build.py
+
+test27:
+	node tests/growth.mjs
+	node tests/growth-ui.mjs
+	node tests/growth-cohorts.mjs
+	cmp build/27/cohorts.json growth/cohorts.json
+	node growth/archive.mjs --offline
+	node growth/report.mjs
+	cmp build/27/summary.json growth/summary.json
+
+replay27: growth
+	node tests/growth-worker.mjs
+	$(MAKE) test27

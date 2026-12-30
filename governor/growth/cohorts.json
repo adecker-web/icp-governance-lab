@@ -1,0 +1,127 @@
+{
+  "plan": 288,
+  "seed": 27042605,
+  "runs": 1000,
+  "months": 288,
+  "percentiles": [
+    5,
+    50,
+    95
+  ],
+  "variants": [
+    {
+      "goal": 42605,
+      "throughProof": 35,
+      "throughYearOne": 0,
+      "throughYear20": 0,
+      "allTests": 0,
+      "yearOneNet": [
+        494132,
+        1190362,
+        1934430
+      ],
+      "year20Supply": [
+        429676510,
+        433440303,
+        437357445
+      ],
+      "formerPpm": [
+        1096600,
+        1099962,
+        1102939
+      ],
+      "monthOneIsLow": 743,
+      "atCut": [
+        41778,
+        42766,
+        43632
+      ],
+      "lowAfter": [
+        38004,
+        39366,
+        40670
+      ],
+      "costUsd": [
+        15869410,
+        16555856,
+        17325091
+      ]
+    },
+    {
+      "goal": 46866,
+      "throughProof": 953,
+      "throughYearOne": 688,
+      "throughYear20": 688,
+      "allTests": 684,
+      "yearOneNet": [
+        -1654822,
+        -945839,
+        -66912
+      ],
+      "year20Supply": [
+        381037656,
+        385289533,
+        389626506
+      ],
+      "formerPpm": [
+        1124173,
+        1127934,
+        1131620
+      ],
+      "monthOneIsLow": 680,
+      "atCut": [
+        45982,
+        47022,
+        47918
+      ],
+      "lowAfter": [
+        41682,
+        43148,
+        44566
+      ],
+      "costUsd": [
+        16824730,
+        17589318,
+        18317837
+      ]
+    },
+    {
+      "goal": 48996,
+      "throughProof": 991,
+      "throughYearOne": 990,
+      "throughYear20": 990,
+      "allTests": 989,
+      "yearOneNet": [
+        -2799692,
+        -2069698,
+        -1210829
+      ],
+      "year20Supply": [
+        357113226,
+        361252536,
+        365734387
+      ],
+      "formerPpm": [
+        1139074,
+        1143150,
+        1147169
+      ],
+      "monthOneIsLow": 693,
+      "atCut": [
+        48154,
+        49138,
+        50062
+      ],
+      "lowAfter": [
+        43652,
+        45156,
+        46614
+      ],
+      "costUsd": [
+        17367272,
+        18083325,
+        18774278
+      ]
+    }
+  ]
+}

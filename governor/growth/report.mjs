@@ -1,0 +1,11 @@
+import {writeFileSync as write,mkdirSync} from 'node:fs';
+import {replay,check,simulate} from './replay.mjs';
+import {summary,exportPlans,exportMonths} from '../sgm/agent-growth.mjs';
+const s=replay();
+await check(s);
+mkdirSync('build/27',{recursive:true});
+const report=summary(s);
+write('build/27/summary.json',JSON.stringify(report,null,2)+'\n');
+write('build/27/agent-growth.csv',exportPlans(s));
+write('build/27/months.csv',exportMonths(simulate(report.reference.id)));
+console.log('Wrote 4,320 comparisons, the 288-month reference path and scenario selections.');
