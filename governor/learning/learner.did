@@ -1,0 +1,74 @@
+type Sample =
+ record {
+   band: nat;
+   chance: nat;
+   freeze: nat64;
+   hits: nat;
+   id: nat64;
+   used: vec nat64;
+ };
+type Result =
+ record {
+   band: nat;
+   chance: nat;
+   freeze: nat64;
+   hits: nat;
+   used: vec nat64;
+ };
+type Pair =
+ record {
+   bp: nat;
+   next: text;
+   old: text;
+ };
+type Page =
+ record {
+   clock: nat64;
+   count: nat;
+   failedJobs: nat;
+   finish: nat64;
+   fit: text;
+   gaps: nat;
+   issues: vec text;
+   items: vec Entry;
+   lastCheck: nat64;
+   lastScan: nat64;
+   opened: nat64;
+   pending: nat;
+   releases: nat;
+   scans: nat;
+   settle: nat64;
+   sources: vec text;
+ };
+type Entry =
+ record {
+   at: nat64;
+   band: nat;
+   base: nat;
+   chance: nat;
+   deadline: nat64;
+   decision: nat64;
+   election: nat64;
+   executed: nat64;
+   filed: nat64;
+   freeze: nat64;
+   hits: nat;
+   id: nat64;
+   incident: nat64;
+   kind: nat;
+   linked: nat64;
+   opened: nat64;
+   pair: Pair;
+   parent: blob;
+   prior: nat;
+   receipt: blob;
+   seq: nat;
+   through: nat64;
+   used: vec nat64;
+ };
+service : {
+  estimate: (prior: nat, base: nat, version: text) -> (opt Result) query;
+  replay: () -> (vec Sample) query;
+  snapshot: (offset: nat) -> (Page) query;
+  witness: () -> (blob) query;
+}

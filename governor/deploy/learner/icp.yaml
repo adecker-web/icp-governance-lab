@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-learner
+    build:
+      steps:
+        - type: pre-built
+          path: learner.wasm
