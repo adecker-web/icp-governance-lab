@@ -1,0 +1,194 @@
+[
+  {
+    "id": 201,
+    "prompt": "Change: First save the stable page then complete the timer tick.",
+    "second": "Change: Compute before forwarding a message.",
+    "context": "Workload: small.",
+    "target": 0,
+    "partial": false
+  },
+  {
+    "id": 202,
+    "prompt": "Change: Only schedule a callback after we store a checkpoint.",
+    "second": "Change: Touch the heap then count instructions.",
+    "context": "Workload: medium.",
+    "target": 0,
+    "partial": false
+  },
+  {
+    "id": 203,
+    "prompt": "Change: For migration, flush the persistent bytes before we advance the clock.",
+    "second": "Change: Check message delivery after a page allocation.",
+    "context": "Workload: large.",
+    "target": 0,
+    "partial": false
+  },
+  {
+    "id": 204,
+    "prompt": "Change: Last action was a scheduled tick.",
+    "second": "Change: Route a call then exercise arithmetic.",
+    "context": "Workload: small.",
+    "target": 0,
+    "partial": true
+  },
+  {
+    "id": 205,
+    "prompt": "Change: First save the stable page then modify the app record.",
+    "second": "Change: Compute before forwarding a message.",
+    "context": "Workload: medium.",
+    "target": 1,
+    "partial": false
+  },
+  {
+    "id": 206,
+    "prompt": "Change: Only update the result after we store a checkpoint.",
+    "second": "Change: Touch the heap then count instructions.",
+    "context": "Workload: large.",
+    "target": 1,
+    "partial": false
+  },
+  {
+    "id": 207,
+    "prompt": "Change: For migration, flush the persistent bytes before we replace the user entry.",
+    "second": "Change: Check message delivery after a page allocation.",
+    "context": "Workload: small.",
+    "target": 1,
+    "partial": false
+  },
+  {
+    "id": 208,
+    "prompt": "Change: Last action was an application update.",
+    "second": "Change: Route a call then exercise arithmetic.",
+    "context": "Workload: medium.",
+    "target": 1,
+    "partial": true
+  },
+  {
+    "id": 209,
+    "prompt": "Change: First complete the timer tick then save the stable page.",
+    "second": "Change: Compute before forwarding a message.",
+    "context": "Workload: large.",
+    "target": 2,
+    "partial": false
+  },
+  {
+    "id": 210,
+    "prompt": "Change: Only store a checkpoint after we schedule a callback.",
+    "second": "Change: Touch the heap then count instructions.",
+    "context": "Workload: small.",
+    "target": 2,
+    "partial": false
+  },
+  {
+    "id": 211,
+    "prompt": "Change: For migration, advance the clock before we flush the persistent bytes.",
+    "second": "Change: Check message delivery after a page allocation.",
+    "context": "Workload: medium.",
+    "target": 2,
+    "partial": false
+  },
+  {
+    "id": 212,
+    "prompt": "Change: Last action was a snapshot write.",
+    "second": "Change: Route a call then exercise arithmetic.",
+    "context": "Workload: large.",
+    "target": 2,
+    "partial": true
+  },
+  {
+    "id": 213,
+    "prompt": "Change: First complete the timer tick then modify the app record.",
+    "second": "Change: Compute before forwarding a message.",
+    "context": "Workload: small.",
+    "target": 3,
+    "partial": false
+  },
+  {
+    "id": 214,
+    "prompt": "Change: Only update the result after we schedule a callback.",
+    "second": "Change: Touch the heap then count instructions.",
+    "context": "Workload: medium.",
+    "target": 3,
+    "partial": false
+  },
+  {
+    "id": 215,
+    "prompt": "Change: For migration, advance the clock before we replace the user entry.",
+    "second": "Change: Check message delivery after a page allocation.",
+    "context": "Workload: large.",
+    "target": 3,
+    "partial": false
+  },
+  {
+    "id": 216,
+    "prompt": "Change: Last action was an application update.",
+    "second": "Change: Route a call then exercise arithmetic.",
+    "context": "Workload: small.",
+    "target": 3,
+    "partial": true
+  },
+  {
+    "id": 217,
+    "prompt": "Change: First modify the app record then save the stable page.",
+    "second": "Change: Compute before forwarding a message.",
+    "context": "Workload: medium.",
+    "target": 4,
+    "partial": false
+  },
+  {
+    "id": 218,
+    "prompt": "Change: Only store a checkpoint after we update the result.",
+    "second": "Change: Touch the heap then count instructions.",
+    "context": "Workload: large.",
+    "target": 4,
+    "partial": false
+  },
+  {
+    "id": 219,
+    "prompt": "Change: For migration, replace the user entry before we flush the persistent bytes.",
+    "second": "Change: Check message delivery after a page allocation.",
+    "context": "Workload: small.",
+    "target": 4,
+    "partial": false
+  },
+  {
+    "id": 220,
+    "prompt": "Change: Last action was a snapshot write.",
+    "second": "Change: Route a call then exercise arithmetic.",
+    "context": "Workload: medium.",
+    "target": 4,
+    "partial": true
+  },
+  {
+    "id": 221,
+    "prompt": "Change: First modify the app record then complete the timer tick.",
+    "second": "Change: Compute before forwarding a message.",
+    "context": "Workload: large.",
+    "target": 5,
+    "partial": false
+  },
+  {
+    "id": 222,
+    "prompt": "Change: Only schedule a callback after we update the result.",
+    "second": "Change: Touch the heap then count instructions.",
+    "context": "Workload: small.",
+    "target": 5,
+    "partial": false
+  },
+  {
+    "id": 223,
+    "prompt": "Change: For migration, replace the user entry before we advance the clock.",
+    "second": "Change: Check message delivery after a page allocation.",
+    "context": "Workload: medium.",
+    "target": 5,
+    "partial": false
+  },
+  {
+    "id": 224,
+    "prompt": "Change: Last action was a scheduled tick.",
+    "second": "Change: Route a call then exercise arithmetic.",
+    "context": "Workload: large.",
+    "target": 5,
+    "partial": true
+  }
+]
