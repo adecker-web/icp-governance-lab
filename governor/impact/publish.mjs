@@ -1,4 +1,4 @@
-import {existsSync,readFileSync,writeFileSync} from 'node:fs';
+import {existsSync,readFileSync,writeFileSync,mkdirSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {closes,END,publishable} from '../trial/core.mjs';
 import {load} from './read.mjs';
@@ -24,6 +24,7 @@ for(const [name,body] of Object.entries(out)){
    hashes[name]=hash(body);
 }
 if(Object.keys(out).length){
+   mkdirSync(path(''),{recursive:true});
    for(const [name,body] of Object.entries(out))writeFileSync(path(name),body);
    writeFileSync(path(index),JSON.stringify({publication:n,files:hashes},null,2)+'\n');
 }
