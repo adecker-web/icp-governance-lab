@@ -1,0 +1,56 @@
+name: Publish SSGI Governance Model comparisons
+on:
+  push:
+    branches: [main]
+    paths:
+      - governor/trial/request.json
+      - governor/sgm/publish.mjs
+      - .github/workflows/icp-sgm-reports.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: icp-sgm-reports
+  cancel-in-progress: false
+jobs:
+  sgm:
+    if: ${{ !cancelled() && github.repository == 'adecker-web/icp-governance-lab' && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Verify Phase 21 receipts and publish single reviewer comparisons
+        working-directory: governor
+        run: |
+          set -eu
+          npm ci --ignore-scripts --no-fund --no-audit --omit=dev
+          node tests/sgm.mjs
+          for attempt in 1 2 3; do
+            if node sgm/publish.mjs; then break; fi
+            if [ "$attempt" = 3 ]; then exit 1; fi
+            sleep 25
+          done
+          node sgm/publish.mjs --check
+      - name: Publish only Phase 21 SSGI reports
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          git add -- governor/sgm/reports/
+          if git diff --cached --quiet; then
+            echo "SSGI reports already current."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Publish Phase 21 SSGI receipts through $(date -u +%F)"
+          gh auth setup-git
+          git pull --rebase origin main
+          git push origin HEAD:main
