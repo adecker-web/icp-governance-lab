@@ -1,12 +1,16 @@
 # ICP Governance Lab
 
+**Our goal is to end ICP governance staking and replace stake-weighted voting with independent, verifiable AI governance.** SSGI contributes one advisory reviewer. [Project mandate and success criteria](MISSION.md)
+
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
-## Phase 25 — Economic optimization for ICP holders
+## Phase 25 — Ending ICP staking
 
-[**Compare 108 policies**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?optimizer) · [Results, assumptions and reproduction](governor/optimizer/) · [Study plan](governor/optimizer/PROTOCOL.md) · [IC proof](governor/optimizer/receipt.json)
+[**Compare 27 full exits**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?optimizer) · [Results](governor/optimizer/) · [Handover rules](governor/optimizer/PROTOCOL.md) · [Training Lab proof](governor/optimizer/receipt.json) · [Previous study](governor/optimizer/history/)
 
-SSGI Training Lab evaluated 108 policies under 24 scenarios at 1, 5, 10 and 20 years. The default long-term objective favors preserving staking and compute prices while testing an agent adoption program. It improved the paid-use index for both liquid holders and reward earners in six of eight reserved stresses. In the other two cases the program produced no incremental demand and diluted holders. The index does not predict token prices. No policy or spending was authorized.
+The handover ends stake-weighted votes and new rewards, unlocks every neuron and preserves earned maturity. The respective DAOs would manage direct nICP and cICP redemptions. All 27 candidates assume the same cutoff. Continued staking serves only as a benchmark.
+
+The leading 20-year plan keeps compute rates unchanged and models 1M XDR a year for agent adoption for three years plus 1M XDR upfront for efficiency. In eight stress tests, it improved the paid-use index for both holder groups in six cases versus a basic exit and one versus continued staking. No plan met the 95% target throughout the design scenarios. These simulations cannot predict returns or authorize spending. The 90-day trial remains separate.
 
 ## Phase 24 — What if ICP staking ended?
 

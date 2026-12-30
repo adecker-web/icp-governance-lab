@@ -14,11 +14,11 @@ constexpr I64 one=1000000;
 static_assert(sizeof(worlds)/sizeof(World)==W);
 using Row=I64[F];
 struct Record {
-    unsigned char pins[64];
+    unsigned char pins[96];
     Row rows[W][P][H];
-    I64 picks[2][3][H][6]; // floor on/off, both/liquid/earner, horizon
+    I64 picks[3][H][8]; // both/liquid/former earner × horizon × handover selectionFields
 };
-static_assert(sizeof(Record)==64+8*(W*P*H*F+2*3*H*6));
+static_assert(sizeof(Record)==96+8*(W*P*H*F+3*H*8));
 struct Streams { double liquid[H],staker[H],work[H]; };
 inline I64 lower(I64 a,I64 b){return a<b?a:b;}
 inline double positive(double x){return x>0?x:0;}
@@ -87,40 +87,55 @@ inline bool include(int group,int axis){return group==0||group==axis+1;}
 // All indices are positive integers in millionths of the matched control.
 // Use integer rounding here to make the tie-break independent of the host.
 inline I64 ratio(I64 x,I64 best){return (x*one+best/2)/best;}
+// Retain every input row for reproducibility. Only the last block ends
+// all rewards and locks at handover. Neither past winners nor controls
+// participate in this block's frontier, score, tie-break or fallback.
+constexpr int firstExit=3*27;
+static_assert(P-firstExit==27);
 inline bool optimize(Record &r){
     I64 ideal[training][H][2]={};
-    for(int w=0;w<training;w++)for(int p=0;p<P;p++)for(int h=0;h<H;h++)for(int a=0;a<2;a++){
-        const I64 v=r.rows[w][p][h][10+a];
-        if(v<=0||v>10000000000LL)return false;
-        if(v>ideal[w][h][a])ideal[w][h][a]=v;
+    for(int w=0;w<W;w++)for(int p=firstExit;p<P;p++)for(int h=0;h<H;h++){
+        const auto &row=r.rows[w][p][h];
+        if(row[2]!=0 || row[1]<0 || row[5]<=0 || row[6]<whole(worlds[w].replacement))return false;
+        for(int a=0;a<2;a++){
+            const I64 v=row[10+a];
+            if(v<=0||v>1000000000LL)return false;
+            if(w<training&&v>ideal[w][h][a])ideal[w][h][a]=v;
+        }
     }
-    for(int f=0;f<2;f++)for(int g=0;g<3;g++)for(int h=0;h<H;h++){
-        auto &pick=r.picks[f][g][h];
+    for(int g=0;g<3;g++)for(int h=0;h<H;h++){
+        auto &pick=r.picks[g][h];
         I64 best=-1,count=0;
-        for(int p=0;p<P;p++){
+        for(int p=firstExit;p<P;p++){
             I64 score=one,worst=10000000000LL;
             for(int w=0;w<training;w++)for(int a=0;a<2;a++)if(include(g,a)){
                 for(int t=0;t<=h;t++)worst=lower(worst,r.rows[w][p][t][10+a]);
                 score=lower(score,ratio(r.rows[w][p][h][10+a],ideal[w][h][a]));
             }
-            if(f==0&&worst<whole(one*floor))continue;
-            ++count;
+            if(worst>=whole(one*floor))++count; // Show the shortfall even when zero qualify.
             if(score>best){best=score;pick[0]=p;pick[1]=score;pick[2]=worst;}
         }
-        if(count==0)return false;
-        pick[3]=count;pick[4]=10000000000LL;pick[5]=0;
-        // The reserved worlds never change the winning policy.
-        for(int w=training;w<W;w++){
-            I64 v=10000000000LL;
-            for(int a=0;a<2;a++)if(include(g,a))v=lower(v,r.rows[w][pick[0]][h][10+a]);
-            pick[4]=lower(pick[4],v);
-            if(v>one)pick[5]++;
+        if(best<0||pick[0]<firstExit)return false;
+        pick[3]=count;
+        for(int b=0;b<2;b++){
+            auto &minimum=pick[4+2*b], &wins=pick[5+2*b];
+            minimum=10000000000LL; wins=0;
+            for(int w=training;w<W;w++){
+                I64 v=10000000000LL;
+                for(int a=0;a<2;a++)if(include(g,a)){
+                    auto n=r.rows[w][pick[0]][h][10+a];
+                    v=lower(v,b?ratio(n,r.rows[w][firstExit][h][10+a]):n);
+                }
+                minimum=lower(minimum,v);
+                if(v>one)wins++;
+            }
         }
     }
     return true;
 }
 inline bool run(Record &r){
-    for(int i=0;i<64;i++)r.pins[i]=sources[i];
+    static_assert(sizeof sources==sizeof r.pins);
+    for(unsigned i=0;i<sizeof sources;i++)r.pins[i]=sources[i];
     const auto rates=economic::fit(6);
     for(int w=0;w<W;w++){
         Streams anchor;

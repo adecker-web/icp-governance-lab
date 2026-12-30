@@ -29,16 +29,21 @@ export async function collect(full=false){
  check((full?await digest(body.slice(0,size)):hex(body.slice(0,32)))===results.sha,'Optimizer output mismatch');
  return {canister:ID,code:hex(module.certificate),study:hex(body.slice(length))};
 }
-export async function verify(r,study,archived=false){
+export function verify(r,study,archived=false){
+ return verifyRecord(r,pack(study),results,archived);
+}
+// Only the current build above is accepted by the dashboard. The historical
+// test uses the previous pins, module and result with their original receipt.
+export async function verifyRecord(r,record,manifest,archived){
  check(r.canister===ID,'Unexpected Training Lab identity');
  const rootKey=(await makeAgent()).rootKey;
  const proof=s=>Certificate.create({certificate:bytes(s),rootKey,principal,disableTimeVerification:archived});
  const [m,d]=await Promise.all([proof(r.code),proof(r.study)]);
  const leaf=(cert,key)=>lookup(cert.lookup_path(['canister',canisterId.toUint8Array(),key]));
- check(hex(leaf(m,'module_hash'))===results.wasm,'Incorrect lab module');
+ check(hex(leaf(m,'module_hash'))===manifest.wasm,'Incorrect lab module');
  const a=time(m),stamp=time(d);
  check(Math.abs(a-stamp)<180000&&stamp>=Date.UTC(2026,11,30,22,32)&&stamp<=Date.now()+60000,'Inconsistent certificate times');
  const hash=hex(leaf(d,'certified_data'));
- check(hash===results.sha&&hash===await digest(pack(study)),'Certified output mismatch');
+ check(hash===manifest.sha&&hash===await digest(record),'Certified output mismatch');
  return {stamp,hash,archived};
 }

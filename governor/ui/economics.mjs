@@ -50,7 +50,7 @@ export async function startEconomics(doc,win,_id,_open,load=collect,saved=archiv
  main.innerHTML=`
  <div class="hero"><div><div class="kicker">SSGI Governance Model &nbsp; / &nbsp; Phase 24</div>
  <h1>What if ICP staking ended?</h1>
- <p>Compare four policies using a 30 December 2026 snapshot. Simulations only. No votes.</p></div>
+ <p>These historical scenarios use the December 30, 2026 snapshot. Staking serves as a benchmark. <a href="/?optimizer">Compare the 27 full exits in Phase 25 →</a></p></div>
  <div class="monitor"><div class="monitorline"><span id="signal"></span><span id="health" role="status">Checking Training Lab</span><button id="sync" aria-label="Verify lab results again">↻</button></div><span id="last" class="micro">Verifying 32 paths on ICP</span></div></div>
  <div id="error" role="alert" hidden></div>
  <div class="control24">

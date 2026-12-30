@@ -13,7 +13,7 @@ The worker is part of the same reviewer. It has no separate vote. Both share the
 
 ## Phase 25 holder analysis
 
-The [economic optimizer](../optimizer/) estimates how staking, compute pricing, agent demand and infrastructure spending affect users of liquid ICP and reward earners. The [research reviewer](holder-value.mjs) reports policy rankings, evidence gaps and reserved tests. It cannot override a technical hold or authorize policy action. [Explore the scenarios](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?optimizer).
+The [economic optimizer](../optimizer/) ranks 27 plans that end NNS governance staking when independent, verifiable AI takes authority. The [research reviewer](holder-value.mjs) reports holder effects against a basic exit and against continued staking. It cannot choose the latter, override technical holds or authorize policy action. [Explore the results](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?optimizer) · [Project mandate](../../MISSION.md)
 
 ## Phase 24 economic extension
 

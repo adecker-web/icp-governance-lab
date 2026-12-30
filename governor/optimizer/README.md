@@ -1,80 +1,78 @@
-# Phase 25 · Long-term economic value for ICP holders
+# Phase 25 · Ending ICP staking at the AI handover
 
-[Explore the optimizer](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?optimizer) · [Registered study plan](https://github.com/adecker-web/icp-governance-lab/commit/3121be08e083e1a3d21b7344e9b9fc60982268eb) · [Parameters](design.json) · [All 24 selections](summary.json) · [Training Lab proof](receipt.json)
+[Compare exits on the dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?optimizer) · [Project mandate](../../MISSION.md) · [Selection rules](PROTOCOL.md) · [12 decisions](summary.json) · [Signed record](receipt.json) · [Original study](history/)
 
-**The 20-year search favors keeping staking and current compute charges while testing paid AI agent adoption.** In the default comparison the top policy funds up to 1M XDR annually for three years and adds no upfront infrastructure investment. It outperforms the unchanged policy for both groups in six of eight reserved scenarios. The same policy ranks first when the minimum index requirement is removed.
+**All 27 eligible plans end NNS staking when verifiable AI takes responsibility.** The question is which combination of compute prices, agent adoption and infrastructure investment best supports holders after that point. SSGI Training Lab ranks the plans for both holder groups together and for each group separately.
 
-The model values persistent external spending on useful compute per ICP-equivalent claim. It cannot price ICP, predict market returns or establish the optimal size of a real program. One million XDR is the largest annual budget tested. A smaller experiment should measure incremental paying usage, cost per retained customer, provider costs and renewal rates before any spending decision. These are research scenarios. No funds were committed.
+The leading 20-year plan keeps compute rates unchanged. It models 1M XDR annually for three years to acquire paying agent customers and 1M XDR up front to improve efficiency. The total is 4M XDR plus ongoing independent governance costs. XDR is a currency basket. No money was committed. The 1M annual budget is the largest tested, so the study cannot identify an optimal real budget.
 
-## What changed from Phase 24
+## Results for both holder groups
 
-[Phase 24](../economics/) showed lower long-term issuance under some exits. A staker can lose future rewards even when supply falls. This search credits those rewards, counts unpaid maturity as a claim, prices additional capacity, and allows a loss of paying customers after governance changes. It values demand separately from token dilution. The [SSGI reviewer](../sgm/holder-value.mjs) preserves technical holds and defers all economic action pending evidence. The active language model, earlier journals and the 90-day experiment remain separate.
+A win requires strict improvement in the discounted paid-use index for both liquid holders and former stakers. The basic exit ends staking, keeps rates unchanged and pays for replacement governance without adding adoption or efficiency programs. Continued staking serves only as an external benchmark.
 
-### Best policies when both groups count
+| Years after handover | Plan ID | Annual adoption, first 3 years | Upfront investment | Score vs. best exits | Wins vs. basic exit | Wins vs. staking |
+|---|---:|---:|---:|---:|---:|---:|
+| 1 | 81 | 0 | 0 | 89.99% | 0 of 8, all ties | 0 of 8 |
+| 5 | 87 | 1M XDR | 0 | 89.72% | 6 of 8 | 3 of 8 |
+| 10 | 87 | 1M XDR | 0 | 89.69% | 6 of 8 | 2 of 8 |
+| 20 | 88 | 1M XDR | 1M XDR | 89.44% | 6 of 8 | 1 of 8 |
 
-| Horizon | Rewards and tariffs | Annual adoption for years 1–3 | Upfront efficiency investment | Score | Reserved wins | Worst reserved index change |
-|---|---|---:|---:|---:|---:|---:|
-| 1 year | Unchanged | 0 | 0 | 88.22% | 0 of 8, all tied | 0.00% |
-| 5 years | Unchanged | 1M XDR | 0 | 84.52% | 6 of 8 | −0.70% |
-| 10 years | Unchanged | 1M XDR | 0 | 80.60% | 6 of 8 | −0.73% |
-| 20 years | Unchanged | 1M XDR | 0 | 72.13% | 6 of 8 | −0.72% |
+All four winners keep the current compute tariff. Each horizon is a separate optimization. The 20-year winner kept at least 89.44% of the best full exit's index for each selected group in each design scenario. Plan 89 scored 89.25% with 4M XDR upfront. The 0.194 percentage point lead is small relative to uncertainty in the assumed costs and demand.
 
-The 20-year score means the candidate retained at least 72.13% of the best available index for each group in each design scenario. The tightest comparison was the liquid holder under rapid expansion with costly capacity. The runner-up added 1M XDR in upfront efficiency spending and scored 72.05%. A gap of 0.086 percentage points is small compared with uncertainty about real operating costs. The result supports investigating adoption, with weak evidence for choosing between those two efficiency budgets.
+**Zero of 27 full exits met the original 95% target for both groups at all design checkpoints.** For plan 88 the lowest reading was 56.31% of the staking benchmark for former stakers in the expensive transition case at year 20. This is a constraint to investigate. The optimizer has no fallback to staking. The advisory reviewer preserves a technical hold and otherwise defers action.
 
-Of 108 policies, nine meet the default floor in all design scenarios at all four checkpoints. The floor rules out alternative tariffs and reward changes under the chosen assumptions. We repeated the search without this screen. The result for both groups stayed the same. Looking only at liquid holders and removing the floor favors halving rewards, keeping the tariff and including the 1M XDR upfront investment. The best policy for reward earners alone preserves staking and includes the same investment. Every 20-year selection favors the largest tested adoption budget. The grid does not extrapolate beyond it.
+## Where the 20-year plan helps or hurts
 
-### Eight reserved scenarios, default decision at year 20
+These are hypothetical stress cases kept out of the ranking. The same cases were available in the original study. Counts do not estimate real-world probabilities. Each entry is a change in modeled paid use per claim. It is not a price or return forecast.
 
-| Scenario | Liquid index vs. reference | Reward earner index vs. reference |
-|---|---:|---:|
-| Demand contraction | +11.06% | +9.40% |
-| Capacity squeeze | +4.52% | +3.47% |
-| Demand insensitive to price | −0.27% | −0.16% |
-| Very elastic demand | +4.42% | +3.37% |
-| Agent adoption boom | +73.34% | +62.69% |
-| Benefits never arrive | −0.72% | −0.41% |
-| Inexpensive exit | +10.14% | +8.22% |
-| Thin demand, fast redemptions | +62.25% | +49.64% |
+| Stress case | Liquid vs. staking | Former staker vs. staking | Both vs. basic exit¹ |
+|---|---:|---:|---:|
+| Demand contraction | −8.87% | −38.94% | +10.45% |
+| Capacity squeeze | +13.35% | −44.25% | +4.13% |
+| Demand insensitive to price | +20.87% | −29.17% | −0.09% |
+| Very elastic demand | +23.26% | −32.54% | +4.07% |
+| Agent adoption boom | +114.00% | +15.08% | +69.74% |
+| Benefits never arrive | −25.20% | −55.52% | −0.90% |
+| Inexpensive exit | +32.86% | −22.37% | +9.77% |
+| Thin demand, fast redemptions | +44.40% | −11.35% | +58.48% |
 
-Both losing cases assume zero new demand from the adoption budget. Issuing ICP to pay for an ineffective program dilutes holders. The other six cases assume paying customers arrive and some renew. The count reflects how the eight tests were designed. It has no interpretation as a probability or an estimate of real-world efficacy. Even large positive index changes do not imply an equivalent price gain.
+¹ Lower of the two changes versus plan 81. Neither full exit grants new rewards. The changes match across groups to the displayed precision.
 
-## Search and accounting
+The staking benchmark credits stakers with future rewards. Ending those rewards lowers dilution but removes that income. The leading exit improves the index against staking in six cases for liquid holders and one for former stakers. In the worst case, customers leave, adoption spending brings no new work and replacement governance is expensive. The next economic question is how much incremental paying demand would close the gap for former stakers at a fixed issuance limit.
 
-The [public grid](design.json) and objective were committed before computing the results. Four staking options, three prices, three adoption programs and three efficiency programs give 108 policies. Each runs through 240 monthly periods in each of 24 worlds. The optimizer records years 1, 5, 10 and 20. It selects against 16 design worlds and evaluates the chosen policy separately against eight additional hypothetical stresses. These are neither market observations nor an independent validation set.
+## What is fixed at handover
 
-| Lever | Choices | Assumption |
-|---|---|---|
-| Staking | Continue, halve new awards, exit over 24 months, exit immediately | Every policy honors existing maturity. Halving leaves staking in place. Only exits incur a replacement governance budget. |
-| Resource charge | Current, 10% lower, 10% higher | Changes the tariff on equivalent work. The XDR peg stays fixed. |
-| Agent adoption | 0, 250k or 1M XDR per year | New issuance funds years 1–3. Paid use begins the following year. The large program gets 60% of the per-XDR yield of the smaller one. |
-| Infrastructure efficiency | 0, 1M or 4M XDR once | Model year two onward applies 0%, 4% or 10% potential savings times the scenario’s realization factor. Actual capacity and service quality would require validation. |
+- The [forum proposal](https://forum.dfinity.org/t/end-nns-staking-and-wind-down-nicp-and-cicp-here-s-what-icp/1076829) links the last transfer of governing authority, the end of new rewards and the universal unlock. The [handover definition](handover.json) encodes those conditions. The date is conditional on demonstrated governance and recovery capabilities.
+- The model opens with 243.86M locked ICP, 114.81M earned maturity units and 14,514 ICP in pending disbursements. Unlocking principal adds no supply. Existing maturity converts over time. The model funds node providers and independent governance from the first month. Subnet consensus continues.
+- WaterNeuron and Neutrinite would publish separate DAO terms before the vote, close staking deposits at handover and enable direct claims on backing. The WTN treasury is separate from nICP backing. The simulation does not estimate wrapper reserves, redemption rates, payout queues or market sales.
+- An executable NNS decision, tested recovery, independent model verification, enforceable issuance limits and validated DAO redemptions remain outstanding. The lab models costs but imposes no invented issuance cap. The [reviewer](../sgm/holder-value.mjs) cannot authorize any action.
 
-1. Use the [same six monthly observations and opening balances](../economics/observations.json) as Phase 24. The [lab](search.hpp) fits provider spend, non-fee burn, fee burn, award and redemption rates from June through November 2026. The stock snapshot is December 30, 2026. The historical data do not identify agents, causal tariff elasticity, incremental usage or the effect of governance reform.
-2. Use the scenario's responsive share of non-fee burn as an opening paid workload proxy at the current tariff. Grow that quantity annually. The remaining burns stay flat in XDR and do not enter the value index. Add surviving acquired cohorts from earlier budgets. Each budget adds annual workload at the reference tariff equal to spend times the assumed new demand per XDR times the yield scale. Each successive year retains the listed fraction. No subsidy payment counts as customer demand.
-3. Multiply workload by the tariff to the negative elasticity power and by one minus the demand loss fraction times the fraction of new rewards removed. This last assumption can penalize exits or reward cuts. Multiply resulting volume by the tariff to get annual XDR spending. The cost for extra capacity applies only above opening volume, in XDR per unit of work valued at the reference price. Base provider compensation remains funded, adjusted only for realized savings. Prices and growth are hypothetical.
-4. Carry forward the [Phase 24 ledger](../economics/model.hpp). Pay for provider services, acquisition, investment and replacement governance through new ICP. Provider issuance uses the opening trailing conversion rate in month one. All other conversions use the snapshot rate times the scenario multiplier. Convert the opening and new maturity pools at the fitted rate times the payout multiplier. Include pending disbursements once. Release of principal adds no supply. In the taper both replacement costs and lost awards scale with the fraction exited.
-5. Each year divide external paid workload spending by total issued ICP plus outstanding maturity at par. For reward earners multiply by one plus cumulative newly earned maturity divided by the 243.86M initially locked ICP. This illustrative cohort earns pro rata, holds payouts and does not reinvest. Liquid holders get no awards. Discount each year-end value at 5% per year and sum through the selected horizon. Divide each result by that cohort's reference value for the same world. Policy zero maintains the opening reward and tariff rules and adds no programs.
-6. The default floor requires at least 95% of the matched reference for both groups at every checkpoint through the chosen horizon in all 16 design worlds. For each world and group, find the best index across the full grid. Divide each eligible index by that best index. Maximize the smallest such ratio. This is minimax proportional regret. The earliest grid position breaks any ties. No first-place ties occurred. Each horizon, beneficiary selection and screen setting is optimized separately. Counts of wins require strict improvement over the matched reference for every selected group.
-7. The [agent and price assumptions](design.json) are illustrative. The index omits opportunity costs of lockup, investor expectations, market liquidity, liquid staking derivatives, tax, independently validated governance security, provider service degradation and feedback between ICP price and issuance. Governance replacement budgets and size of customer response are especially uncertain. External spending is a use measure and creates no entitlement to cash flow.
+## How the search works
 
-[Network economics](https://docs.internetcomputer.org/concepts/network-economics/) · [Resource charges](https://docs.internetcomputer.org/references/cycle-costs/) · [Input preparation and limits](../economics/README.md)
+1. Use the [Phase 24 snapshot and 183 daily records](../economics/observations.json) to estimate provider spending, non-fee burn, fees, maturity accrual and conversion. Preserve all [108 original policies and 24 scenarios](design.json). Only the 27 same-day exits, IDs 81 through 107, may enter the ranking. The benchmark, permanent cuts and reward tapers are included for audit only.
+2. Run 240 monthly periods per policy and scenario. Vary compute tariffs by −10%, 0% or +10%. Model 0, 250k or 1M XDR annually on agent adoption for the first three years. Model 0, 1M or 4M XDR once for possible operating savings starting in year two. Additional governance costs range from 100k to 4M XDR annually across the scenarios.
+3. Estimate paid workload from the responsive share of non-fee burn. Apply organic growth, customer retention, price elasticity and any loss of demand at the handover. Acquired customers begin spending one year after the budget. Subsidy payments never count as customer demand. Model capacity costs, provider payments, program issuance, burn and maturity settlement with the [same accounting](../economics/model.hpp) as before.
+4. Sum annual external compute spending divided by issued ICP plus unpaid maturity at par, discounted at 5% a year. In the staking reference, credit a representative staker with a proportional share of new awards without reinvestment. Normalize to that group's staking reference in each scenario. This proxy omits the value of liquidity, taxes, price feedback, execution risks and market expectations. The observations cannot identify real spending by agents.
+5. For each group and each of 16 design cases, find the best full exit. Rank by the smallest fraction of those best results retained. Report the 95% benchmark test separately at all checkpoints through the selected year. Use the eight remaining scenarios only to measure outcomes after selection. See the [full methodology](PROTOCOL.md).
 
-## Reproduce the result
+For illustration, under flat demand plan 88 produces 2.03M more ICP than continued staking at year one and 128.59M fewer at year 20. Its year-20 supply still grows by 13.55M ICP that year. Less issuance alone cannot establish a higher market price.
 
-The [dedicated canister](https://dashboard.internetcomputer.org/canister/zbslw-5aaaa-aaaeo-qaada-cai) runs the search on installation. It has no timer, update method, external call, wallet or vote. Its proof query returns a digest and certificate. The results query returns the complete record followed by the certificate. The [verifier](receipt.mjs) checks the signed module hash and certified result on the expected canister with certificate timestamps within three minutes of each other. An archived proof authenticates the recorded run. It does not authenticate the upstream APIs or validate assumptions.
+## Verification and reproduction
 
-The first 64 bytes are the SHA-256 digests of the observations and design. Next come 24 worlds × 108 policies × 4 horizons × 12 fields, then 2 screens × 3 holder selections × 4 horizons × 6 selection fields. All values after the digests are signed little-endian 64-bit integers. The [manifest](manifest.json) pins the complete 996,544-byte record and the compiled Wasm. The [browser implementation](replay.mjs) independently reconstructs these bytes and checks their digest. Annual agent XDR is rounded first to micro-XDR to resolve half-unit reporting ties. This precision adjustment had no effect on any score or selection.
+The [Training Lab canister](https://dashboard.internetcomputer.org/canister/zbslw-5aaaa-aaaeo-qaada-cai) runs [the search](search.hpp) at installation or upgrade and exposes only two queries. The [verifier](receipt.mjs) checks the signed module hash and certified output. The two certificate times must agree within three minutes. A certificate authenticates the recorded run. It does not verify real demand, correct assumptions, independent governance or readiness for handover.
 
-The CSV follows the field order in the design. Supply and unpaid maturity are year-end balances. Awards are cumulative new grants. The XDR fields are annual customer spending, the portion from additional agents, provider costs and program costs. The ICP fields for burn and net issuance are annual flows. Workload, liquid and staker indices are parts per million of the reference. The summary includes the objective, worst screened checkpoint, qualifying count and reserved outcomes for every selection.
+The [manifest](manifest.json) pins a 996,192-byte record. The first 96 bytes are the SHA-256 digests of the observations, original design and handover definition. These precede 24 × 108 × 4 rows with 12 fields each and 3 × 4 decisions with eight fields each. All fields use signed little-endian 64-bit integers. The [JavaScript replay](replay.mjs) rebuilds the exact bytes independently.
 
-From the governor directory, run the offline checks using Node 24, npm and Make.
+With Node 24, npm and Make, run from the governor directory.
 
 ```sh
 npm ci --ignore-scripts --no-audit --no-fund
 make test25
 ```
 
-This regenerates build/25/holder-scenarios.csv and build/25/summary.json, checks the published summary, validates every selection and checks that altered reserved cases cannot change any winner. For a fresh Wasm build also install Python 3.12 and Zig 0.13.0. The live checks use public read-only queries.
+This regenerates `build/25/holder-scenarios.csv` and `build/25/summary.json`, verifies both signed records, confirms all original economic rows are unchanged, and tests every selection against altered controls and reserved outcomes. The CSV labels each policy's role. The first nine numerical fields contain year-end balances, cumulative awards and annual flows. The last three contain workload and the two holder indices in parts per million of the staking reference.
+
+With Python 3.12 and Zig 0.13.0, rebuild the Wasm. The last two commands also check the live service.
 
 ```sh
 make replay25
@@ -82,4 +80,4 @@ node optimizer/archive.mjs
 node tests/optimizer-ui.mjs --live
 ```
 
-[Dashboard](../ui/optimizer.mjs) · [Verification tests](../tests/optimizer.mjs) · [Deployment manifest](../deploy/optimizer/icp.yaml) · [Original study plan](PROTOCOL.md)
+[Original plan](ORIGINAL-PROTOCOL.md) · [Historical evidence](history/) · [Dashboard source](../ui/optimizer.mjs) · [Deployment manifest](../deploy/optimizer/icp.yaml)

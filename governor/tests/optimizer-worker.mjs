@@ -19,9 +19,9 @@ function query(name){
 }
 exports.canister_init();
 const body=query('results'),sha=await digest(body);
-const manifest={wasm:await digest(wasm),pins:await digest(read('economics/observations.json'))+await digest(read('optimizer/design.json')),sha};
-assert.equal(body.length,64+8*(24*108*4*12+24*6));
-assert.equal(body.subarray(0,64).toString('hex'),manifest.pins);
+const manifest={wasm:await digest(wasm),pins:await digest(read('economics/observations.json'))+await digest(read('optimizer/design.json'))+await digest(read('optimizer/handover.json')),sha};
+assert.equal(body.length,96+8*(24*108*4*12+12*8));
+assert.equal(body.subarray(0,96).toString('hex'),manifest.pins);
 assert.equal(hex(state),sha);
 assert.equal(hex(query('proof')),sha);
 exports.canister_post_upgrade();
@@ -34,4 +34,9 @@ certificate=16385;assert.throws(()=>query('proof'),WebAssembly.RuntimeError);
 write('build/25/native.bin',body);
 if(process.argv.includes('--freeze'))write('build/25/manifest.json',JSON.stringify(manifest,null,2)+'\n');
 else assert.deepEqual(manifest,JSON.parse(read('optimizer/manifest.json')));
+for(let k=0;k<12;k++){
+ const offset=96+8*(24*108*4*12+k*8);
+ const id=Number(body.readBigInt64LE(offset));
+ assert.ok(id>=81&&id<108);
+}
 console.log('Wasm repeated the exact study on upgrade.',sha,memory().length,'bytes of memory');

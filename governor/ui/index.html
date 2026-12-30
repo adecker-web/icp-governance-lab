@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SSGI Governance Lab · NNS proposal reviews</title>
-<meta name="description" content="Independent, read-only reviews of public Internet Computer proposals. Inspect the evidence, review times and decisions of a canister-hosted Transformer and policy engine.">
+<meta name="description" content="SSGI tests verifiable AI governance as a path to ending ICP staking. Explore read-only NNS reviews, the 90-day trial and the economics of a full handover.">
 <link rel="icon" href="/mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/style.css">
 </head>
@@ -15,7 +15,7 @@
 </header>
 <main class="wrap">
 <div class="hero"><div><div class="kicker">Internet Computer &nbsp; / &nbsp; Network Nervous System</div>
-<h1>Proposal reviews</h1><p>Independent recommendations from SSGI’s AI governor. This experiment has no voting authority.</p></div>
+<h1>Proposal reviews</h1><p>SSGI is testing whether verifiable AI can replace stake-weighted voting and end ICP governance staking. These reviews have no voting authority.</p></div>
 <div class="monitor"><div class="monitorline"><span id="signal"></span><span id="health" role="status">Connecting to ICP</span>
 <button id="sync" title="Refresh dashboard" aria-label="Refresh dashboard"><svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"><path d="M21 10a9 9 0 1 0-2 8M21 3v7h-7"/></svg></button></div><span id="last" class="micro">Checking the review archive</span></div></div>
 <noscript>Enable JavaScript to query the live canister. No sign-in is required.</noscript>
@@ -23,8 +23,8 @@
 <div class="phase-links"><a class="trial-entry" href="/?trial"><span><b>Phase 4</b> 90-day trial</span><span>NNS results →</span></a>
 <a class="trial-entry compare-entry" href="/?compare"><span><b>Phase 5</b> Language model</span><span>Compare governors →</span></a>
 <a class="trial-entry evidence-entry" href="/?impact"><span><b>Phase 6</b> Decision quality</span><span>Inspect evidence →</span></a>
-<a class="trial-entry optimizer-entry" href="/?optimizer"><span><b>Phase 25</b> ICP holder value</span><span>Explore 108 economic policies →</span></a>
-<a class="trial-entry economics-entry" href="/?economics"><span><b>Phase 24</b> What if ICP staking ended?</span><span>Compare four staking policies →</span></a>
+<a class="trial-entry optimizer-entry" href="/?optimizer"><span><b>Phase 25</b> Ending ICP staking</span><span>Compare 27 full exits →</span></a>
+<a class="trial-entry economics-entry" href="/?economics"><span><b>Phase 24</b> Supply after staking</span><span>Explore four scenarios →</span></a>
 <a class="trial-entry benchmark-entry" href="/?sgm3"><span><b>Phase 23</b> Five reviewers, 60 unseen cases</span><span>Compare results and inspect pairs →</span></a>
 <a class="trial-entry rapid-entry" href="/?rapid"><span><b>Phase 7</b> Upgrade forecasts</span><span>Check alerts →</span></a>
 <a class="trial-entry hybrid-entry" href="/?hybrid"><span><b>Phase 8</b> Hybrid governor</span><span>Review recommendations →</span></a>
@@ -61,6 +61,7 @@
 <dialog id="method" aria-labelledby="whyTitle">
 <div class="flex"><div class="kicker">Research mandate</div><button id="close" aria-label="Close method">Close ×</button></div>
 <h2 id="whyTitle">How a review is made</h2>
+<p>Our goal is to end NNS governance staking when independent AI systems can govern and recover the network under enforceable rules. <a href="https://github.com/adecker-web/icp-governance-lab/blob/main/MISSION.md">Read the project mandate</a>.</p>
 <p>SSGI operates the model, observer and dashboard on one Cloud Engine. The review is independent of the proposal’s vote tally. One operator controls these deployments. A separate operator has yet to reproduce this experiment.</p>
 <h3>1 · Read the NNS action</h3>
 <p>A timer requests the public NNS proposal list every three minutes. Private neuron management is excluded. The decision function receives the title, a bounded summary, the decoded action fields, filing time and proposal number. The reviewer cannot issue votes or proposals.</p>

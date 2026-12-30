@@ -1,14 +1,18 @@
 # SSGI Governance Lab
 
+**Our goal is to end ICP governance staking and replace stake-weighted voting with independent, verifiable AI governance.** SSGI contributes one advisory reviewer. [Project mandate and success criteria](../MISSION.md)
+
 [Open the dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Read the policy](src/Policy.mo) · [Inspect the launch sample](reports/initial-reviews.csv) · [Try the offline exercise](../docs/review-pilot.html)
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. Its public interfaces accept only queries. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
-## Phase 25 — Economic optimization for ICP holders
+## Phase 25 — Ending ICP staking
 
-[**Compare 108 policies**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?optimizer) · [Results, assumptions and reproduction](optimizer/) · [Study plan](optimizer/PROTOCOL.md) · [IC proof](optimizer/receipt.json)
+[**Compare 27 full exits**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?optimizer) · [Results](optimizer/) · [Handover rules](optimizer/PROTOCOL.md) · [Training Lab proof](optimizer/receipt.json) · [Previous study](optimizer/history/)
 
-SSGI Training Lab evaluated 108 policies under 24 scenarios at 1, 5, 10 and 20 years. The default long-term objective favors preserving staking and compute prices while testing an agent adoption program. It improved the paid-use index for both liquid holders and reward earners in six of eight reserved stresses. In the other two cases the program produced no incremental demand and diluted holders. The index does not predict token prices. No policy or spending was authorized.
+The handover ends stake-weighted votes and new rewards, unlocks every neuron and preserves earned maturity. The respective DAOs would manage direct nICP and cICP redemptions. All 27 candidates assume the same cutoff. Continued staking serves only as a benchmark.
+
+The leading 20-year plan keeps compute rates unchanged and models 1M XDR a year for agent adoption for three years plus 1M XDR upfront for efficiency. In eight stress tests, it improved the paid-use index for both holder groups in six cases versus a basic exit and one versus continued staking. No plan met the 95% target throughout the design scenarios. These simulations cannot predict returns or authorize spending. The 90-day trial remains separate.
 
 ## Phase 24 — What if ICP staking ended?
 

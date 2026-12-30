@@ -17,6 +17,13 @@ run('python3','economics/build.py','--inputs')
 d=json.loads(P('optimizer/design.json').read_bytes())
 assert d['version']==25 and d['training']==16 and d['horizons']==[1,5,10,20]
 assert len(d['worlds'])==24 and len(d['fields'])==12 and len(d['pickFields'])==6
+handover=json.loads(P('optimizer/handover.json').read_text())
+assert (handover['revision'],handover['firstPolicy'],handover['basicExit'],handover['policyCount'],handover['benchmark'])==('25.2',81,81,27,0)
+assert len(handover['selectionFields'])==8 and handover['targetIsDiagnostic'] is True
+assert handover['postHandover']==dict(stakeWeightedVotes=False,newGovernanceRewards=False,newGovernanceStakes=False,
+    withdrawablePrincipalFraction=1,preservedMaturityFraction=1,newLiquidStakingDeposits=False,
+    preserveSubnetConsensus=True,fundNodeProviders=True,aiMayRaiseIssuanceLimit=False)
+pins+=sha('optimizer/handover.json')
 def seq(values):return '{'+','.join(map(str,values))+'}'
 code='constexpr unsigned char sources[]='+seq(bytes.fromhex(pins))+';\n'
 for name in ('tariffs','agentBudgets','agentYieldScale','investment','savings','horizons'):

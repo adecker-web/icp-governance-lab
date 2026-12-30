@@ -2,9 +2,13 @@
 // observations are aggregated here without the lab's generated input headers.
 import o from '../economics/observations.json' with {type:'json'};
 import d from './design.json' with {type:'json'};
+import handover from './handover.json' with {type:'json'};
 import manifest from './manifest.json' with {type:'json'};
 import {bytes,digest} from '../economics/format.mjs';
-export const {worlds,training,fields,cohorts,horizons,pickFields}=d;
+export const {worlds,training,fields,horizons}=d;
+export const cohorts=['Both groups','Liquid ICP','Former stakers'];
+export const {basicExit,benchmark,selectionFields:pickFields}=handover;
+export {handover};
 export const design=d;
 const ppm=1000000;
 const whole=n=>Math.sign(n)*Math.floor(Math.abs(n)+.5);
@@ -15,7 +19,12 @@ const sets=range(worlds.length),chosen=sets.slice(0,training),audit=sets.slice(t
 export const policies=d.stake.flatMap((name,k)=>d.tariffs.flatMap(tariff=>d.agentBudgets.flatMap((budget,j)=>
  d.investment.map((cost,i)=>({name,k,tariff,budget,cost,scale:d.agentYieldScale[j],saving:d.savings[i]})))))
  .map((p,id)=>({...p,id}));
-export const size=64+8*(worlds.length*policies.length*horizons.length*fields.length+2*cohorts.length*horizons.length*pickFields.length);
+// Match on the actual reward rule, independently of the lab's index range.
+export const exits=policies.filter(p=>p.k===3&&p.name==='End immediately');
+if(exits.length!==27||exits.length!==handover.policyCount||benchmark!==0||basicExit!==81||
+   exits.some((p,i)=>p.id!==handover.firstPolicy+i)||exits[0].id!==basicExit)
+ throw Error('Unexpected handover grid');
+export const size=96+8*(worlds.length*policies.length*horizons.length*fields.length+cohorts.length*horizons.length*pickFields.length);
 function fit(){
  const read=k=>Number(o.stock[k][1])/1e8;
  const supply=read('supply_e8s'),locked=read('total_locked_e8s');
@@ -35,6 +44,10 @@ function fit(){
   spot:o.stock.spot_xdr_10000[1]/1e4,lag:o.stock.average_xdr_10000[1]/1e4,
   redemption:mint/6/legacy,awardRate:awards/weight,fee:fee/6,nonfee:price/6,provider:budget/6};
 }
+// These balances describe the opening snapshot. The model does not infer
+// withdrawals, wrapper reserves or trading from the amount becoming accessible.
+const {locked,legacy,pending}=fit();
+export const opening={locked,legacy,pending};
 function path(base,policy,world){
  const [,growth,market,elasticity,response,retained,saved,capacity,exitLoss,governance,fx,speed]=world;
  const xdr=base.spot*fx,initial=base.nonfee*market,other=base.nonfee-initial;
@@ -86,45 +99,70 @@ export function index(row,group){
  if(group===1||group===2)return row[group+9];
  throw Error('Unknown holder group');
 }
-export function rank(rows,group,h,screen=true){
- if(!cohorts[group]||!Number.isInteger(group)||!Number.isInteger(h)||!horizons[h]||typeof screen!=='boolean')
-  throw Error('Check objective, horizon and screen');
+const ppmRatio=(v,base)=>Math.round(ppm*v/base);
+export function rank(rows,group,h){
+ if(!Number.isInteger(group)||!cohorts[group]||!Number.isInteger(h)||!horizons[h])
+  throw Error('Check objective and horizon');
  const axes=group===0?[10,11]:[group+9];
- const ideal=chosen.flatMap(w=>axes.map(a=>({w,a,best:largest(rows[w].map(p=>p[h][a]))})));
- return policies.map(({id})=>{
-  let worst=Infinity,score=Infinity,binding;
+ const ideal=chosen.flatMap(w=>axes.map(a=>{
+  const best=largest(exits.map(({id})=>rows[w][id][h][a]));
+  return {w,a,best};
+ }));
+ return exits.map(({id})=>{
+  let worst=Infinity,score=Infinity,binding,low;
   for(const {w,a,best} of ideal){
-   for(let t=0;t<=h;t++)worst=Math.min(worst,rows[w][id][t][a]);
-   const ratio=Math.round(ppm*rows[w][id][h][a]/best);
+   for(let t=0;t<=h;t++){
+    const row=rows[w][id][t];
+    if(row[2]!==0||row[1]<0||!(row[5]>0)||!(row[6]>=worlds[w][9])||
+       !Number.isSafeInteger(row[a])||row[a]<=0||row[a]>1e9)throw Error('Invalid exit record');
+    if(row[a]<worst){worst=row[a];low={w,group:a-9,year:horizons[t]}}
+   }
+   const ratio=ppmRatio(rows[w][id][h][a],best);
    if(ratio<score){score=ratio;binding={w,group:a-9}}
   }
-  return {id,score,worst,binding,eligible:!screen||worst>=ppm*d.floor};
- }).sort((a,b)=>Number(b.eligible)-Number(a.eligible)||b.score-a.score||a.id-b.id);
+  return {id,score,worst,binding,low,meetsTarget:worst>=ppm*d.floor};
+ }).sort((a,b)=>b.score-a.score||a.id-b.id);
 }
-export function evaluate(rows,id,group,h){
- const values=audit.map(w=>index(rows[w][id][h],group));
+// The second baseline isolates the effect of fees and programs from the
+// effect of ending staking. Compute each cohort's ratio before taking a minimum.
+export function changes(table,id,h,base){
+ if(!exits.some(p=>p.id===id)||![benchmark,basicExit].includes(base))throw Error('Invalid exit or reference');
+ const row=table[id][h],ref=table[base][h];
+ return [10,11].map(axis=>base===benchmark?row[axis]:ppmRatio(row[axis],ref[axis]));
+}
+export function evaluate(rows,id,group,h,base){
+ const values=audit.map(w=>{
+  const pair=changes(rows[w],id,h,base);
+  return group===0?smallest(pair):pair[group-1];
+ });
  return {values,minimum:smallest(values),wins:values.filter(v=>v>ppm).length};
 }
 export function solve(rows){
- return [true,false].map(screen=>cohorts.map((_,g)=>horizons.map((_,h)=>{
-  const ranked=rank(rows,g,h,screen).filter(p=>p.eligible);
+ return cohorts.map((_,g)=>horizons.map((_,h)=>{
+  const ranked=rank(rows,g,h);
   const {id,score,worst}=ranked[0];
-  const {minimum,wins}=evaluate(rows,id,g,h);
-  return [id,score,worst,ranked.length,minimum,wins];
- })));
+  const out=[id,score,worst,ranked.filter(p=>p.meetsTarget).length];
+  for(const base of [benchmark,basicExit]){
+   const {minimum,wins}=evaluate(rows,id,g,h,base);
+   out.push(minimum,wins);
+  }
+  return out;
+ }));
 }
 export function pack({rows,picks}){
  const out=new Uint8Array(size);
  out.set(bytes(manifest.pins));
  const v=new DataView(out.buffer);
- let pos=64;
- function put(row){
+ let pos=96;
+ function put(row,length){
+  if(row.length!==length)throw Error('Incorrect field count');
   for(const n of row){
    if(!Number.isSafeInteger(n))throw Error('Non-integer result');
    v.setBigInt64(pos,BigInt(n),true);pos+=8;
   }
  }
- for(const t of [rows,picks])for(const u of t)for(const x of u)for(const row of x)put(row);
+ for(const world of rows)for(const policy of world)for(const row of policy)put(row,fields.length);
+ for(const cohort of picks)for(const row of cohort)put(row,pickFields.length);
  if(pos!==size)throw Error('Incomplete search');
  return out;
 }

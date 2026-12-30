@@ -1,0 +1,29 @@
+{
+  "revision": "25.2",
+  "proposal": "https://forum.dfinity.org/t/end-nns-staking-and-wind-down-nicp-and-cicp-here-s-what-icp/1076829",
+  "trigger": "The last binding stake-weighted decision transfers to independent, verifiable AI under rules approved by the NNS.",
+  "firstPolicy": 81,
+  "policyCount": 27,
+  "postHandover": {
+    "stakeWeightedVotes": false,
+    "newGovernanceRewards": false,
+    "newGovernanceStakes": false,
+    "withdrawablePrincipalFraction": 1,
+    "preservedMaturityFraction": 1,
+    "newLiquidStakingDeposits": false,
+    "preserveSubnetConsensus": true,
+    "fundNodeProviders": true,
+    "aiMayRaiseIssuanceLimit": false
+  },
+  "targetIsDiagnostic": true,
+  "benchmark": 0,
+  "basicExit": 81,
+  "selectionFields": ["policy","worstRelativeToBestExitPpm","minimumVsStakingPpm","meetingTarget","stressMinimumVsStakingPpm","stressWinsVsStaking","stressMinimumVsBasicExitPpm","stressWinsVsBasicExit"],
+  "unverifiedRequirements": [
+    "Demonstrate independent execution, resistance to capture, rollback, recovery and model replacement for each responsibility. Keep NNS authority while testing.",
+    "Have the NNS approve an executable handover with one cutoff and a binding annual issuance budget. Reviewers cannot change their own pay, rules or successors.",
+    "Before the vote, WaterNeuron and Neutrinite must each publish DAO terms for direct redemption of nICP and cICP, including backing, liabilities, maturity, rates, fees and dates. Exclude the WTN treasury from nICP backing.",
+    "Reconcile pending and collateralized claims, prevent double counting and test simultaneous redemptions. Access to principal does not guarantee immediate payment of every claim.",
+    "Measure incremental paid use by agents, renewals, customer losses, provider capacity and the cost of verification and recovery."
+  ]
+}

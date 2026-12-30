@@ -1,5 +1,6 @@
 import {ROOT} from '../trial/core.mjs';
-import {design as d,replay,policies,worlds,training,cohorts,horizons,check} from '../optimizer/replay.mjs';
+import {design as d,replay,policies,worlds,training,cohorts,horizons,check,
+  exits,handover,opening,benchmark,basicExit,changes} from '../optimizer/replay.mjs';
 import {reviewValue,exportRows} from '../sgm/holder-value.mjs';
 import {ID,collect,verify} from '../optimizer/receipt.mjs';
 import archive from '../optimizer/receipt.json' with {type:'json'};
@@ -8,7 +9,8 @@ const root=ROOT+'/tree/main/governor/optimizer',file=ROOT+'/blob/main/governor/o
 const fmt=n=>n.toLocaleString('en-US');
 const compact=n=>n===0?'None':n>=1e6?(n/1e6).toFixed(0)+'M':(n/1e3)+'k';
 const units=n=>compact(n)+(n?' XDR':'');
-const tariff=n=>n===1?'Unchanged':n>1?'+10%':'−10%';
+const million=n=>(n/1e6).toFixed(2)+'M';
+const tariff=n=>n===1?'Current rates':n>1?'+10%':'−10%';
 const percent=n=>(n/10000).toFixed(2)+'%';
 const change=v=>(v===1e6?'':v>1e6?'+':'−')+percent(Math.abs(v-1e6));
 const stat=(label,value)=>'<div><span>'+label+'</span><strong>'+value+'</strong></div>';
@@ -20,18 +22,18 @@ export async function startOptimizer(doc,win,_id,_open,load=collect,saved=archiv
  const $=id=>doc.getElementById(id);
  const main=doc.querySelector('main');
  main.classList.add('trial','econ24','opt25');
- doc.title='ICP holder value · SSGI Governance Lab';
+ doc.title='Ending ICP staking · SSGI Governance Lab';
  const home=doc.createElement('a');home.href='/';home.textContent='Reviews';$('about').replaceWith(home);
  main.innerHTML=`
  <div class="hero"><div><div class="kicker">SSGI Training Lab &nbsp; / &nbsp; Phase 25</div>
- <h1>ICP holder value</h1>
- <p>Which policies sustain paid network use per ICP? Compare 108 combinations of rewards, fees and spending. These simulations do not predict returns.</p></div>
+ <h1>Ending ICP staking</h1>
+ <p>All 27 plans end stake-weighted voting and new voting rewards when verifiable AI takes over. Every holder can withdraw their neuron’s ICP that day. Holders keep all earned maturity.</p></div>
  <div class="monitor"><div class="monitorline"><span id="signal"></span><span id="health" role="status">Checking the lab</span><button id="sync" aria-label="Verify Training Lab results">↻</button></div><span id="last" class="micro">Checking 10,368 results</span></div></div>
  <div id="error" role="alert" hidden></div>
  <div class="control24">
   <label>Optimize for<select id="group25"></select></label>
-  <label>Minimum vs. current policy<select id="screen25"><option value="on">95% at each checkpoint</option><option value="off">No minimum</option></select></label>
-  <div><span>Years ahead</span><div id="time24" role="group" aria-label="Years ahead"></div></div>
+  <label>Compare results with<select id="base25"><option value="81">Basic exit</option><option value="0">Continued staking</option></select></label>
+  <div><span>Years after handover</span><div id="time24" role="group" aria-label="Years after handover"></div></div>
  </div>
  <section class="winner25" aria-live="polite">
   <div class="wide24"><span id="label25" class="kicker"></span><span class="tag25">Simulation only</span></div>
@@ -39,52 +41,63 @@ export async function startOptimizer(doc,win,_id,_open,load=collect,saved=archiv
   <div class="levers25" id="levers25"></div><p id="terms25"></p>
  </section>
  <div class="totals25" id="totals25"></div>
- <div class="wide24 jumps25"><a href="#ranking25">Policy ranking ↓</a><a href="#check25">Stress tests ↓</a><a href="#bench25">Compare any policy ↓</a><a href="#method25">Method ↓</a></div>
+ <p id="risk25" role="status"></p>
+ <div class="wide24 jumps25"><a href="#handover25">Handover rules ↓</a><a href="#ranking25">Rankings ↓</a><a href="#check25">Stress tests ↓</a><a href="#bench25">Compare plans ↓</a><a href="#method25">Method ↓</a></div>
+ <section class="trial-panel" id="handover25">
+  <div class="wide24"><h2>What the handover requires</h2><span class="pending25">Evidence still needed</span></div>
+  <div class="steps25">
+   <div><h3>Before the vote</h3><p>Test independent AI decisions, recovery and model replacement. The NNS retains authority during the trial and sets a binding annual issuance limit. AI cannot raise its own budget.</p></div>
+   <div><h3>On the same day</h3><p>End governance staking and unlock ${million(opening.locked)} ICP in the model. Preserve ${million(opening.legacy)} maturity units. Unlocking principal creates no ICP. Subnet consensus and node payments continue.</p></div>
+   <div><h3>For nICP and cICP</h3><p>WaterNeuron and Neutrinite publish separate redemption terms before the vote. Close new deposits at handover. Holders claim their backing directly without finding a buyer.</p></div>
+  </div>
+  <details><summary>What still needs to be verified?</summary><ol>${handover.unverifiedRequirements.map(s=>'<li>'+s+'</li>').join('')}</ol>
+   <p>The December 30, 2026 snapshot includes ${fmt(Math.round(opening.pending))} ICP in pending payouts, counted once. Claims can settle later. Token redemption rates and selling pressure remain unknown.</p></details>
+  <div class="trial-links"><a href="${handover.proposal}">Original proposal →</a><a href="${ROOT}/blob/main/MISSION.md">Project mandate →</a><a href="/?trial">90-day trial →</a></div>
+ </section>
  <section class="trial-panel" id="ranking25">
-  <div class="wide24"><h2>How the policies rank</h2><button class="button24" id="save25">Export 10,368 rows ↓</button></div>
-  <p>Each score shows how much of the best available index a policy keeps in its weakest comparison. Higher is better. A policy that ranks close to first may be worth testing alongside the leader.</p>
+  <div class="wide24"><h2>How the 27 exits rank</h2><button class="button24" id="save25">Export 10,368 rows ↓</button></div>
+  <p>Each score shows the share of the best full exit’s index retained in the plan’s weakest comparison. Higher is better. Select a row to see its costs and supply effects.</p>
   <div id="rank25"></div>
   <p id="margin25"></p>
-  <details><summary>How do the staking alternatives compare?</summary><div id="stakes25"></div>
-  <p>Each line uses the best combination of fees and spending for that reward policy. A result below the minimum remains visible for comparison.</p></details>
+  <details><summary>Show the remaining 22 exits</summary><div id="more25"></div></details>
  </section>
  <section class="trial-panel" id="check25">
-  <h2>Eight tests kept out of the ranking</h2>
+  <h2>Eight stress tests outside the ranking</h2>
   <p id="testNote25"></p>
-  <div class="trial-scroll"><table id="out25" aria-label="Changes in the paid use index against current policy"><thead><tr><th scope="col">Test</th><th scope="col">Liquid ICP</th><th scope="col">Reward earners</th></tr></thead><tbody id="cases25"></tbody></table></div>
-  <p class="note24">These changes compare discounted paid use per claim with current policy in the same scenario. A negative number means the leading policy did worse for that group. Scenario counts do not measure probability.</p>
+  <div class="trial-scroll"><table id="out25" aria-label="Changes in the paid use index"><thead><tr><th scope="col">Test</th><th scope="col">Liquid ICP</th><th scope="col">Former stakers</th></tr></thead><tbody id="cases25"></tbody></table></div>
+  <p class="note24">The index measures discounted external compute spending per claim. Negative changes indicate lower modeled value for that group. These scenarios carry no probabilities and do not forecast token returns.</p>
  </section>
  <section class="trial-panel" id="bench25">
-  <div class="wide24"><h2>Compare any policy</h2><button class="button24" id="reset25">Load top policy</button></div>
-  <p>Select a policy and an economic scenario. Each comparison keeps the same demand and cost assumptions on both sides.</p>
+  <div class="wide24"><h2>Compare full exits</h2><button class="button24" id="reset25">Load top plan</button></div>
+  <p>Every selection ends staking at handover. Adjust prices and programs to see how each exit compares in the same scenario.</p>
   <div class="edit25">
-   <label>Rewards and locks<select id="stake25"></select></label>
    <label>Compute tariff<select id="price25"></select></label>
-   <label>Agent budget per year<select id="spend25"></select></label>
+   <label>Agent adoption per year<select id="spend25"></select></label>
    <label>Upfront investment<select id="cost25"></select></label>
+   <label>Compare with<select id="reference25"><option value="81">Basic exit</option><option value="0">Continued staking</option></select></label>
   </div>
   <label class="scenario25">Scenario<select id="world25"></select></label>
   <p id="assume25"></p>
   <div class="answer25" id="compare25" aria-live="polite"></div>
   <p id="compareNote25"></p>
-  <div class="trial-scroll"><table id="detail25" aria-label="Selected alternative and current policy"><thead><tr><th scope="col" id="year25">Measure</th><th scope="col">Current policy</th><th scope="col">Selection</th></tr></thead><tbody id="detailRows25"></tbody></table></div>
-  <p class="note24">The index accumulates discounted spending per claim to the selected year. The table shows balances at that year’s end and flows during that year. Unpaid maturity is a future claim. Unlocking principal does not mint ICP.</p>
+  <div class="trial-scroll"><table id="detail25" aria-label="Exit compared with selected reference"><thead><tr><th scope="col" id="year25">Measure</th><th scope="col" id="referenceName25"></th><th scope="col">Selected exit</th></tr></thead><tbody id="detailRows25"></tbody></table></div>
+  <p class="note24">Balances are measured at year end. Awards are cumulative since handover. Other flows are for that year. Program costs include replacement governance.</p>
  </section>
  <section class="trial-panel" id="method25">
-  <h2>What the model can establish</h2>
-  <p>SSGI fitted costs, burns, payouts and awards to 183 days of public data using the Phase 24 model. The search tests 108 policy combinations in 16 design scenarios. Eight additional scenarios test the selected policy. These assumptions are hypothetical.</p>
-  <p>Each year, the model divides external spending on compute by issued ICP plus unpaid maturity. It discounts the annual figures at 5% and adds them up. Spending is measured in XDR, a currency basket. The model also credits the average reward earner with a share of new awards. The reference policy defines zero percent change in every scenario. The spending estimate uses non-fee burn as a proxy. The input data cannot identify actual agent spending. The highest budget tested was 1M XDR per year. A win at this boundary cannot tell us the ideal budget.</p>
-  <p>The default screen requires both groups to retain at least 95% of their current-policy index in every design case at each checkpoint through the chosen year. For policies that qualify, the model minimizes the largest proportional gap to each group’s best available result. The 95% rule is an assumption. It cannot limit real losses.</p>
-  <p>The reference policy keeps staking and tariffs unchanged with no new programs. Agent budgets run for three years. Only incremental spending by customers counts toward adoption. Infrastructure spending occurs once and can lower future operating costs. The model funds these programs and any replacement governance through new issuance.</p>
-  <p><strong>Defer policy action.</strong> Actual retention, operating costs and replacement governance still need independent evidence. The experiment cannot vote, spend funds, change fees or unlock neurons. The 90-day trial continues separately.</p>
-  <div class="trial-links"><a href="${root}">Source and assumptions →</a><a href="${file}PROTOCOL.md">Study plan →</a><a href="${file}summary.json">All decisions →</a><a href="${file}receipt.json">IC proof →</a><a href="https://dashboard.internetcomputer.org/canister/${ID}">Training Lab →</a><a href="/?economics">Phase 24</a><a href="/?trial">90-day trial</a></div>
+  <h2>How to read the result</h2>
+  <p>The basic exit keeps compute prices unchanged and funds replacement governance without new adoption or efficiency programs. The staking benchmark keeps today’s rewards and fees. Only the 27 full exits can enter the ranking. The other 81 plans serve as controls. The CSV keeps all 108 policies for audit.</p>
+  <p>We estimate paid use from 183 days of burn data. Annual compute spending is divided by issued ICP plus outstanding maturity, discounted 5% a year and summed. The staking benchmark credits former stakers with the new rewards they would otherwise receive. This explains why the groups can see different results after the same exit.</p>
+  <p>At each horizon, the model minimizes the biggest percentage gap to each selected group’s best exit across 16 design scenarios. The 95% target compares every checkpoint through that year against continued staking. Missing the target flags a cost. It cannot make staking eligible.</p>
+  <p>Adoption spending lasts three years. Only paying customers add demand. Issuance funds the program, the upfront investment and independent governance. XDR is a currency basket. Actual agent spending, renewal rates and capacity savings are unknown. The largest annual budget tested is 1M XDR.</p>
+  <p><strong>No action authorized.</strong> The model cannot spend, vote, change fees or unlock neurons. The public trial runs separately.</p>
+  <div class="trial-links"><a href="${root}">Source and assumptions →</a><a href="${file}PROTOCOL.md">Study design →</a><a href="${file}summary.json">All 12 rankings →</a><a href="${file}receipt.json">IC proof →</a><a href="https://dashboard.internetcomputer.org/canister/${ID}">Training Lab →</a><a href="${root}/history">Original results →</a><a href="/?economics">Phase 24</a></div>
  </section>`;
  const add=(id,labels)=>labels.forEach((label,i)=>$(id).add(new win.Option(label,String(i))));
- add('group25',cohorts);add('stake25',d.stake);add('price25',d.tariffs.map(tariff));
+ add('group25',cohorts);add('price25',d.tariffs.map(tariff));
  add('spend25',d.agentBudgets.map(units));add('cost25',d.investment.map(units));
  add('world25',worlds.map((w,i)=>(i<training?'Design':'Reserved')+' · '+w[0]));
  $('world25').value='2';
- const edit=['stake25','price25','spend25','cost25'];
+ const edit=['price25','spend25','cost25'];
  let year=20,review;
  const study=replay();
  try{await check(study)}catch{
@@ -94,10 +107,12 @@ export async function startOptimizer(doc,win,_id,_open,load=collect,saved=archiv
   for(const el of main.querySelectorAll('section:not(#method25),.control24,.totals25,.jumps25'))el.remove();
   return;
  }
- const idOf=()=>edit.reduce((n,key)=>n*3+Number($(key).value),0);
+ const idOf=()=>basicExit+edit.reduce((n,key)=>n*3+Number($(key).value),0);
+ const base=()=>Number($('base25').value);
+ const reference=()=>base()===basicExit?'Basic exit':'Continued staking';
  function compare(){
   const id=idOf(),w=Number($('world25').value),p=policies[id],h=review.h;
-  const row=study.rows[w][id][h],ref=study.rows[w][0][h];
+  const row=study.rows[w][id][h],ref=study.rows[w][base()][h];
   const [,growth,share,elasticity,response,retention,efficiency,capacity,loss,budget,fx,speed]=worlds[w];
   const rating=review.ranked.find(q=>q.id===id);
   const pc=v=>Math.round(100*v)+'%';
@@ -105,59 +120,75 @@ export async function startOptimizer(doc,win,_id,_open,load=collect,saved=archiv
     ' · New demand per XDR '+response+' · Retention '+pc(retention)+' · Savings realized '+pc(efficiency)+
     ' · Added capacity cost '+capacity+' · Exit demand loss '+pc(loss)+' · Replacement cost '+fmt(budget)+
     ' XDR per year · ICP conversion '+fx+'× · Payout rate '+speed+'×';
-  $('compare25').innerHTML=stat('Liquid holder index',change(row[10]))+stat('Reward earner index',change(row[11]))+
-   stat('Workload volume',change(row[9]));
-  $('compareNote25').textContent=(rating.eligible?'Eligible':'Below the selected minimum')+' · Score '+percent(rating.score)+
-   ' · Planned program outlay '+fmt(p.budget*d.agentYears+p.cost)+' XDR over three years, excluding replacement governance.';
+  const pair=changes(study.rows[w],id,h,base());
+  $('compare25').innerHTML=stat('Liquid holder index',change(pair[0]))+stat('Former staker index',change(pair[1]))+
+   stat('Workload volume',change(Math.round(1e6*row[9]/ref[9])));
+  $('compareNote25').textContent='Exit '+id+' · Score '+percent(rating.score)+' · '+
+   fmt(p.budget*d.agentYears+p.cost)+' XDR over three years, excluding replacement governance.';
   $('year25').textContent='Year '+year;
-  const metrics=[[0,'Supply · ICP'],[1,'Unpaid maturity · units'],[2,'Awards to date · units'],[3,'Paid use · XDR'],[4,'Of which new agents · XDR'],[5,'Provider costs · XDR'],[6,'Program costs · XDR'],[7,'Burn · ICP'],[8,'Net issuance · ICP']];
+  $('referenceName25').textContent=reference();
+  const metrics=[[0,'Supply · ICP'],[1,'Unpaid maturity · units'],[2,'New awards to date · units'],[3,'Paid use · XDR'],[4,'From new agents · XDR'],[5,'Provider costs · XDR'],[6,'Program costs · XDR'],[7,'Burn · ICP'],[8,'Net issuance · ICP']];
   $('detailRows25').innerHTML=metrics.map(([i,k])=>'<tr><th scope="row">'+k+'</th><td>'+fmt(ref[i])+'</td><td>'+fmt(row[i])+'</td></tr>').join('');
  }
  function setPolicy(id,scroll=false){
+  if(!exits.some(p=>p.id===id))throw Error('Choose a full exit');
   const p=policies[id];
-  [p.k,d.tariffs.indexOf(p.tariff),d.agentBudgets.indexOf(p.budget),d.investment.indexOf(p.cost)].forEach((value,i)=>$(edit[i]).value=String(value));
+  [d.tariffs.indexOf(p.tariff),d.agentBudgets.indexOf(p.budget),d.investment.indexOf(p.cost)].forEach((value,i)=>$(edit[i]).value=String(value));
   compare();
-  if(scroll){$('bench25').scrollIntoView?.({block:'start'});$('stake25').focus({preventScroll:true})}
+  if(scroll){$('bench25').scrollIntoView?.({block:'start'});$('price25').focus({preventScroll:true})}
  }
  function line(r,first){
   const p=policies[r.id];
-  const label=p.name+' · '+(p.tariff===1?'Current fees':tariff(p.tariff)+' fees');
+  const label='Exit '+r.id+' · '+(p.tariff===1?'Current compute rates':tariff(p.tariff)+' compute rates');
   const sub=(p.budget?compact(p.budget)+' XDR a year for adoption':'No adoption budget')+' · '+(p.cost?compact(p.cost)+' XDR upfront':'No upfront investment');
   return '<button class="line25'+(first?' top25':'')+'" data-id="'+p.id+'"><span><b>'+label+'</b><small>'+sub+'</small></span>'+
-    '<span class="track25">'+bar(r.score)+'</span><span class="score25">'+percent(r.score)+
-    (r.eligible?'':'<small>Below minimum</small>')+'</span></button>';
+    '<span class="track25">'+bar(r.score)+'</span><span class="score25">'+percent(r.score)+'</span></button>';
  }
- function render(){
-  const group=Number($('group25').value),screen=$('screen25').value==='on';
-  review=reviewValue(study,{year,group,screen});
-  const {h,policy:p,eligible,ranked,reserved,top}=review;
-  for(const b of $('time24').children)b.setAttribute('aria-pressed',String(Number(b.dataset.year)===year));
-  $('label25').textContent='Top policy · Year '+year+' · '+cohorts[group];
-  const changeTo=p.tariff===1?'maintain current fees':p.tariff>1?'raise fees by 10%':'cut fees by 10%';
-  $('finding25').textContent=p.name+' and '+changeTo;
-  $('levers25').innerHTML=stat('Agent adoption per year',units(p.budget))+stat('Upfront investment',units(p.cost))+
-   stat('Three-year program cost',units(p.budget*d.agentYears+p.cost));
-  $('terms25').textContent=p.budget?'Hypothetical budgets in XDR, a currency basket. The adoption program lasts three years. No spending is authorized.':'No adoption program. The simulation cannot authorize spending.';
-  $('totals25').innerHTML=stat('Policies eligible',eligible.length+' / '+policies.length)+stat('Stress tests won',reserved.wins+' / 8')+
-   stat('Worst stress test vs. baseline',change(reserved.minimum));
-  $('rank25').innerHTML=eligible.slice(0,5).map((x,i)=>line(x,i===0)).join('');
-  const gap=top.score-eligible[1].score;
-  $('margin25').textContent='The lead is '+(gap/10000).toFixed(3)+' percentage points. The tightest comparison is “'+worlds[top.binding.w][0]+'” for '+cohorts[top.binding.group].toLowerCase()+'. Select a row to inspect its assumptions.';
-  $('stakes25').innerHTML=d.stake.map((_,k)=>line(ranked.find(x=>policies[x.id].k===k),false)).join('');
-  $('testNote25').textContent='Changes in the year '+year+' index for the top policy. '+(group===0?'A win requires both groups to improve.':'The win count uses only '+cohorts[group].toLowerCase()+'.')+' Select any test to see its inputs and results.';
+ function stress(){
+  const {group,h,policy:p}=review;
+  $('testNote25').textContent='Year '+year+' · Exit '+p.id+' versus '+reference().toLowerCase()+'. '+
+   (group===0?'A win requires both groups to improve.':'Wins count only '+cohorts[group].toLowerCase()+'.')+' Select a test to inspect it.';
   $('cases25').innerHTML=worlds.slice(training).map(([name],i)=>{
-   const pair=study.rows[i+training][p.id][h].slice(10);
+   const pair=changes(study.rows[i+training],p.id,h,base());
    return '<tr><th scope="row"><button data-world="'+(training+i)+'">'+name+'</button></th>'+
     pair.map(n=>'<td class="'+tone(n)+'">'+change(n)+'</td>').join('')+'</tr>';
   }).join('');
-  setPolicy(p.id);
+ }
+ function render(){
+  const group=Number($('group25').value);
+  review=reviewValue(study,{year,group});
+  const {policy:p,h,ranked,reserved,vsBasic,top,meetingTarget}=review;
+  for(const b of $('time24').children)b.setAttribute('aria-pressed',String(Number(b.dataset.year)===year));
+  $('label25').textContent='Leading plan · ID '+p.id+' · Year '+year+' · '+cohorts[group];
+  const pricing=p.tariff===1?'keep compute rates unchanged':p.tariff>1?'raise compute rates by 10%':'cut compute rates by 10%';
+  $('finding25').textContent='End staking at handover and '+pricing;
+  $('levers25').innerHTML=stat('Agent adoption per year',units(p.budget))+stat('Upfront efficiency investment',units(p.cost))+
+   stat('Three-year program cost',units(p.budget*d.agentYears+p.cost));
+  $('terms25').textContent=(p.budget?'The model funds agent adoption for three years. Costs above exclude replacement governance. ':
+    'The basic exit adds only the cost of replacement governance. ')+'XDR is a currency basket. No funds have been committed.';
+  $('totals25').innerHTML=(p.id===basicExit?stat('Ties vs. basic exit','8 / 8'):stat('Wins vs. basic exit',vsBasic.wins+' / 8'))+stat('Wins vs. staking',reserved.wins+' / 8')+
+   stat('Exits meeting 95% target',meetingTarget+' / 27');
+  const adverse=training+reserved.values.indexOf(reserved.minimum);
+  const pair=changes(study.rows[adverse],p.id,h,benchmark);
+  const worstGroup=group||(pair[0]<=pair[1]?1:2);
+  $('risk25').textContent='In the worst stress test, “'+worlds[adverse][0]+'”, the '+year+'-year index for '+cohorts[worstGroup].toLowerCase()+
+   ' fell '+percent(1e6-reserved.minimum)+' below continued staking. The index measures paid compute use per claim. It does not predict the ICP price.';
+  $('rank25').innerHTML=ranked.slice(0,5).map((x,i)=>line(x,i===0)).join('');
+  $('more25').innerHTML=ranked.slice(5).map(x=>line(x,false)).join('');
+  const gap=top.score-ranked[1].score;
+  $('margin25').textContent='The lead is '+(gap/10000).toFixed(3)+' percentage points. The tightest comparison is “'+worlds[top.binding.w][0]+'” for '+cohorts[top.binding.group].toLowerCase()+
+   '. The lowest checkpoint against staking is '+percent(top.worst)+' in “'+worlds[top.low.w][0]+'” at year '+top.low.year+' for '+cohorts[top.low.group].toLowerCase()+'.';
+  stress();setPolicy(p.id);
  }
  $('time24').innerHTML=horizons.map(v=>'<button data-year="'+v+'">'+v+'</button>').join('');
  $('time24').onclick=e=>{const b=e.target.closest('button');if(b){year=Number(b.dataset.year);render()}};
- $('group25').onchange=$('screen25').onchange=render;
+ $('group25').onchange=render;
+ for(const id of ['base25','reference25'])$(id).onchange=()=>{
+  $('base25').value=$('reference25').value=$(id).value;stress();compare();
+ };
  for(const key of [...edit,'world25'])$(key).onchange=compare;
  $('reset25').onclick=()=>setPolicy(review.top.id);
- $('rank25').onclick=$('stakes25').onclick=e=>{
+ $('rank25').onclick=$('more25').onclick=e=>{
   const b=e.target.closest('button[data-id]');if(b)setPolicy(Number(b.dataset.id),true);
  };
  $('cases25').onclick=e=>{
@@ -166,7 +197,7 @@ export async function startOptimizer(doc,win,_id,_open,load=collect,saved=archiv
  };
  $('save25').onclick=()=>{
   const url=win.URL.createObjectURL(new win.Blob([exportRows(study)],{type:'text/csv;charset=utf-8'}));
-  const a=doc.createElement('a');a.href=url;a.download='ssgi-holder-policies.csv';a.click();
+  const a=doc.createElement('a');a.href=url;a.download='ssgi-staking-exits.csv';a.click();
   win.setTimeout(()=>win.URL.revokeObjectURL(url),1000);
  };
  async function refresh(){
