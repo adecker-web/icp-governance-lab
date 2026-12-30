@@ -52,3 +52,38 @@ bundles: all
 
 deployed: bundles
 	node tests/deployed.mjs
+
+.PHONY: language refit specialist test5 bundles5 verify5
+language: | build
+	python3 specialist/pack.py
+	python3 specialist/cases.py
+	python3 specialist/restore.py
+	python3 specialist/build.py
+	cp build/language.wasm deploy/language/
+
+refit: | build
+	sh specialist/train.sh
+	cp build/p5/adapter.hpp build/p5/refit.hpp
+	python3 specialist/restore.py
+	cmp build/p5/refit.hpp build/p5/adapter.hpp
+
+specialist: | build
+	python3 specialist/collector.py
+	sed 's/ *$$//' build/specialist.did | cmp specialist/collector.did -
+	cp build/specialist.wasm deploy/specialist/
+
+test5: language specialist
+	moc --package core "$(CORE)" -r tests/Checks.test.mo
+	node tests/language.mjs
+	node tests/pairs.mjs
+	node tests/compare-ui.mjs
+
+bundles5: language specialist
+	set -e; for app in language specialist; do \
+	  (cd deploy/$$app && icp project bundle --output ../../build/$$app.tar.gz); \
+	done
+
+verify5: bundles bundles5
+	node tests/deployed.mjs --phase5
+	node tests/compare-ui.mjs --live
+	node specialist/publish.mjs --check

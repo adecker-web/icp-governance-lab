@@ -1,0 +1,50 @@
+type Result =
+ record {
+   action: text;
+   call: text;
+   captured: nat64;
+   card: nat;
+   check: nat8;
+   deadline: nat64;
+   example: bool;
+   filed: nat64;
+   id: nat64;
+   initial: int32;
+   instructions: nat64;
+   margin: nat8;
+   prompt: text;
+   refs: vec nat64;
+   reviewed: nat64;
+   risk: nat8;
+   stance: nat8;
+   started: nat64;
+   steps: nat8;
+   title: text;
+   tokens: nat8;
+ };
+service : {
+  snapshot: (before: nat64) ->
+   (record {
+      active: nat64;
+      backlog: bool;
+      clock: nat64;
+      count: nat;
+      failures: nat;
+      finish: nat64;
+      gaps: nat;
+      items: vec Result;
+      lastScan: nat64;
+      missed: nat;
+      model: text;
+      opened: nat64;
+      overflow: bool;
+      position: nat8;
+      proof: text;
+      proofCost: nat64;
+      scanIssue: text;
+      scans: nat;
+      version: text;
+      waiting: nat;
+      workerIssue: text;
+    }) query;
+}

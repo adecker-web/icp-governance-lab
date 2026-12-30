@@ -18,6 +18,7 @@ export async function startTrial(doc,win,id,open){
     <div class="monitor"><div class="monitorline"><span id="signal"></span><span id="health" role="status">Connecting to ICP</span>
     <button id="sync" aria-label="Refresh trial">↻</button></div><span id="last" class="micro"></span></div></div>
     <div id="error" role="alert" hidden></div>
+    <a class="trial-entry compare-entry" href="/?compare"><span><b>Phase 5</b> Governance language model</span><span>Compare both governors →</span></a>
     <section class="track"><div class="trial-top"><strong id="trial-day">Checking trial status…</strong>
     <span id="next"></span></div><div id="segments" aria-hidden="true"></div>
     <div class="trial-top ends"><span>Dec 30, 2026</span><span>Mar 30, 2027</span></div></section>

@@ -11,7 +11,9 @@ const digest=bytes=>createHash('sha256').update(bytes).digest('hex');
 const target=(role,key)=>Principal.fromText(process.env[key]||
   JSON.parse(readFileSync('deploy/'+role+'/.icp/data/mappings/ic.ids.json'))['governance-'+role]);
 const frontend=target('dashboard','DASHBOARD_ID');
-for(const [role,canisterId] of [['router',target('router','MODEL_ID')],['observer',target('observer','OBSERVER_ID')],['dashboard',frontend]]){
+const roles=[['router',target('router','MODEL_ID')],['observer',target('observer','OBSERVER_ID')],['dashboard',frontend]];
+if(process.argv.includes('--phase5'))roles.push(['specialist',target('specialist','SPECIALIST_ID')],['language',target('language','LANGUAGE_ID')]);
+for(const [role,canisterId] of roles){
   const path=StatePaths.canisterModuleHash(canisterId);
   const {values}=await agent.readState({canisterId},{paths:[path]});
   const live=Buffer.from(values.get(path)).toString('hex');
@@ -19,7 +21,7 @@ for(const [role,canisterId] of [['router',target('router','MODEL_ID')],['observe
   const names=execFileSync('tar',['-tzf',archive],{encoding:'utf8'}).split('\n')
     .filter(item=>/^canisters\/[0-9a-f]{64}\.wasm$/.test(item));
   assert.equal(names.length,1);
-  const local=digest(execFileSync('tar',['-xOzf',archive,names[0]],{maxBuffer:16*1024*1024}));
+  const local=digest(execFileSync('tar',['-xOzf',archive,names[0]],{maxBuffer:101*1024*1024}));
   assert.equal(live,local,role+' installed module differs from bundle');
   console.log(role,canisterId.toText(),live);
 }

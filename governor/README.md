@@ -4,6 +4,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. Its public interfaces accept only queries. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 5 — Language model comparison
+
+[**Compare both governors**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?compare) · [Specialist model and source](specialist/) · [Weekly comparison archive](specialist/reports/) · [Paired study rules](specialist/PROTOCOL.md)
+
+A separate collector and a 134.5M-parameter SmolLM2 language model with an ICP-specific output adapter run on the same SSGI engine. Phase 4 continues unchanged. The two governors see no current vote tally. The comparison counts timely reviews, disagreements and abstentions, then scores both against the same decided cases. Three launch replays are shown separately. Neither governor can vote.
+
 ## Phase 4 — Prospective trial
 
 [Live comparison](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?trial) · [Weekly publications](trial/reports/) · [Protocol](trial/PROTOCOL.md) · [Publication and verification](trial/)

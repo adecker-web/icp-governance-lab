@@ -58,3 +58,30 @@ jobs:
           git commit -m "Publish prospective NNS comparison through $(date -u +%F)"
           gh auth setup-git
           git push origin HEAD:main
+      # Phase 4 has already been published. A Phase 5 outage cannot hold it back.
+      - name: Reconcile the two independent journals
+        working-directory: governor
+        run: |
+          set -eu
+          node tests/pairs.mjs
+          for attempt in 1 2 3; do
+            if node specialist/publish.mjs; then break; fi
+            if [ "$attempt" = 3 ]; then exit 1; fi
+            sleep 25
+          done
+          node specialist/publish.mjs --check
+      - name: Publish only the paired reports
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          git add -- governor/specialist/reports/
+          if git diff --cached --quiet; then
+            echo "Paired reports already current."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Publish Phase 5 governor comparison through $(date -u +%F)"
+          gh auth setup-git
+          git push origin HEAD:main

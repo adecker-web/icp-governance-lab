@@ -2,6 +2,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 5 — Language model comparison
+
+[**Compare both governors**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?compare) · [Specialist model and source](governor/specialist/) · [Weekly comparison archive](governor/specialist/reports/) · [Paired study rules](governor/specialist/PROTOCOL.md)
+
+A separate collector and a 134.5M-parameter SmolLM2 language model with an ICP-specific output adapter run on the same SSGI engine. Phase 4 continues unchanged. The two governors see no current vote tally. The comparison counts timely reviews, disagreements and abstentions, then scores both against the same decided cases. Three launch replays are shown separately. Neither governor can vote.
+
 ## Phase 4 — 90 days of public comparisons
 
 [**Open the live trial**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?trial) · [Weekly results and CSVs](governor/trial/reports/) · [Registered protocol](governor/trial/PROTOCOL.md) · [Reproduce a report](governor/trial/)
