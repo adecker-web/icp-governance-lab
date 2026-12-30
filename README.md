@@ -2,6 +2,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 10 — Evidence-based AI governor
+
+[**Open the four-way comparison**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?evidence) · [Reproduce the experiment](governor/evidence/) · [Study protocol](governor/evidence/PROTOCOL.md) · [Reports and certificates](governor/evidence/reports/)
+
+Four forecasts cover the same eligible Standard Engine and API boundary node upgrades. We compare the historical rate, Phase 9, registry checks and registry checks plus a separate C++ language model. Among 283 exploratory historical upgrades, registry checks flagged all three failures. Adding the LLM raised one false alarm. All four methods missed two reversed stages from one incident. The checks were designed with knowledge of the incidents. The live scores are separate and require verified timestamps before the decision. Neither the trial nor the dashboard can vote.
+
 ## Phase 9 — Predictive AI governor
 
 [**Review the forecasts**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?predict) · [Reproduce the models](governor/predict/) · [Protocol](governor/predict/PROTOCOL.md) · [Reports](governor/predict/reports/)

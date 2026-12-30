@@ -1,0 +1,58 @@
+{
+  "development": {
+    "failure": [
+      {
+        "n": 583,
+        "events": 0,
+        "bp": 1
+      },
+      {
+        "n": 2,
+        "events": 2,
+        "bp": 948
+      }
+    ],
+    "reversal": [
+      {
+        "n": 11,
+        "events": 0,
+        "bp": 154
+      },
+      {
+        "n": 9,
+        "events": 0,
+        "bp": 164
+      }
+    ],
+    "pooled": 43,
+    "pooledRoll": 238
+  },
+  "live": {
+    "failure": [
+      {
+        "n": 888,
+        "events": 0,
+        "bp": 1
+      },
+      {
+        "n": 5,
+        "events": 5,
+        "bp": 2031
+      }
+    ],
+    "reversal": [
+      {
+        "n": 62,
+        "events": 1,
+        "bp": 195
+      },
+      {
+        "n": 21,
+        "events": 1,
+        "bp": 389
+      }
+    ],
+    "pooled": 39,
+    "pooledRoll": 298
+  }
+}

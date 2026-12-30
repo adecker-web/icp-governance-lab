@@ -4,6 +4,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. Its public interfaces accept only queries. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 10 — Evidence-based AI governor
+
+[**Open the four-way comparison**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?evidence) · [Reproduce the experiment](evidence/) · [Study protocol](evidence/PROTOCOL.md) · [Reports and certificates](evidence/reports/)
+
+Four forecasts cover the same eligible Standard Engine and API boundary node upgrades. We compare the historical rate, Phase 9, registry checks and registry checks plus a separate C++ language model. Among 283 exploratory historical upgrades, registry checks flagged all three failures. Adding the LLM raised one false alarm. All four methods missed two reversed stages from one incident. The checks were designed with knowledge of the incidents. The live scores are separate and require verified timestamps before the decision. Neither the trial nor the dashboard can vote.
+
 ## Phase 9 — Predictive AI governor
 
 [**Review the forecasts**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?predict) · [Reproduce the models](predict/) · [Protocol](predict/PROTOCOL.md) · [Reports](predict/reports/)

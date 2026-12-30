@@ -1,0 +1,88 @@
+type State =
+ record {
+   changed: nat64;
+   pair: Pair;
+   read: nat64;
+   version: nat64;
+ };
+type Score =
+ record {
+   at: nat64;
+   check: nat8;
+   instructions: nat64;
+   margin: nat8;
+   risk: nat8;
+   stance: nat8;
+   steps: nat8;
+   tokens: nat8;
+ };
+type Row =
+ record {
+   absent: nat;
+   action: text;
+   call: text;
+   combined: nat;
+   combinedReverse: nat;
+   context: text;
+   cost: nat64;
+   deadline: nat64;
+   decided: nat64;
+   early: blob;
+   engine: bool;
+   example: bool;
+   excerpt: text;
+   executed: nat64;
+   failed: nat64;
+   filed: nat64;
+   id: nat64;
+   initial: int32;
+   issued: nat64;
+   members: vec text;
+   nodes: vec text;
+   prior: State;
+   refs: vec nat64;
+   requested: Pair;
+   reverse: nat;
+   score: Score;
+   seen: nat64;
+   signal: text;
+   slow: blob;
+   stateRisk: nat;
+   status: int32;
+   title: text;
+ };
+type Pair =
+ record {
+   bp: nat;
+   next: text;
+   old: text;
+ };
+type Page =
+ record {
+   active: nat64;
+   backlog: bool;
+   clock: nat64;
+   close: nat64;
+   count: nat;
+   failedJobs: nat;
+   finish: nat64;
+   fit: text;
+   gaps: nat;
+   issues: vec text;
+   items: vec Row;
+   lastRoster: nat64;
+   lastScan: nat64;
+   missed: nat;
+   model: text;
+   opened: nat64;
+   pending: nat;
+   scans: nat;
+   screened: nat;
+   size: nat;
+   unstamped: nat;
+   waiting: nat;
+ };
+service : {
+  snapshot: (before: nat64) -> (Page) query;
+  witness: () -> (blob) query;
+}

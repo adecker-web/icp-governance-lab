@@ -1,3 +1,4 @@
+import {startEvidence} from './evidence.mjs';
 import {connect} from './api.mjs';
 import {start} from './view.mjs';
 import {startTrial} from './trial.mjs';
@@ -7,5 +8,5 @@ import {startRapid} from './rapid.mjs';
 import {startHybrid} from './hybrid.mjs';
 import {startPredict} from './predict.mjs';
 const params=new URLSearchParams(window.location.search);
-const page=params.has('predict')?startPredict:params.has('hybrid')?startHybrid:params.has('rapid')?startRapid:params.has('impact')?startImpact:params.has('compare')?startCompare:params.has('trial')?startTrial:start;
+const page=params.has('evidence')?startEvidence:params.has('predict')?startPredict:params.has('hybrid')?startHybrid:params.has('rapid')?startRapid:params.has('impact')?startImpact:params.has('compare')?startCompare:params.has('trial')?startTrial:start;
 page(document,window,OBSERVER_ID,()=>connect(OBSERVER_ID));

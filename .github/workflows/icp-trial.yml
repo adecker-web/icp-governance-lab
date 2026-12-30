@@ -11,6 +11,7 @@ on:
       - governor/rapid/publish.mjs
       - governor/hybrid/publish.mjs
       - governor/predict/publish.mjs
+      - governor/evidence/publish.mjs
       - .github/workflows/icp-trial.yml
   workflow_dispatch:
 
@@ -227,5 +228,48 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Publish Phase 9 predictive receipts through $(date -u +%F)"
+          gh auth setup-git
+          git push origin HEAD:main
+
+  # Keep the paired four-way study separate from earlier publication jobs.
+  evidence:
+    needs: predict
+    if: ${{ !cancelled() && github.repository == 'adecker-web/icp-governance-lab' && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Verify Phase 10 receipts and publish eligible recommendations
+        working-directory: governor
+        run: |
+          set -eu
+          npm ci --ignore-scripts --no-fund --no-audit --omit=dev
+          node tests/evidence.mjs
+          for attempt in 1 2 3; do
+            if node evidence/publish.mjs; then break; fi
+            if [ "$attempt" = 3 ]; then exit 1; fi
+            sleep 25
+          done
+          node evidence/publish.mjs --check
+      - name: Publish only Phase 10 evidence reports
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          git add -- governor/evidence/reports/
+          if git diff --cached --quiet; then
+            echo "Evidence reports already current."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Publish Phase 10 evidence receipts through $(date -u +%F)"
           gh auth setup-git
           git push origin HEAD:main

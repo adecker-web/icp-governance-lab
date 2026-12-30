@@ -23,7 +23,7 @@ export async function startPredict(doc,win,_id,_open,load=collect,seed=OPEN9){
  '<span id="next">Dec 30, 2026 – Mar 30, 2027</span></div><div class="impact-totals" id="counts">Reading the public journal…</div>',
  '<div id="takeaway" aria-live="polite">Recommendations only. This observer cannot vote.</div></div>',
  '<div class="pair-mini"><a href="#forecast9">Review a forecast ↓</a><a href="#bench9">Accuracy ↓</a><a href="#econ9">Network economics ↓</a>',
- '<a id="reports9">Weekly reports ↗</a><a id="rules9">Study design ↗</a><a href="/?hybrid">Phase 8 →</a></div>',
+ '<a id="reports9">Weekly reports ↗</a><a id="rules9">Study design ↗</a><a href="/?evidence">Phase 10 comparison →</a><a href="/?hybrid">Phase 8 →</a></div>',
  '<section id="forecast9" class="trial-panel"><div class="trial-top"><div class="kicker">Forecast record</div><div class="htabs">',
  '<button id="live9" aria-pressed="false">Live</button><button id="demo9" aria-pressed="true">Replays</button></div></div>',
  '<div class="trial-top hchoose"><div class="explore"><button id="prev9" aria-label="Previous forecast">←</button>',

@@ -188,3 +188,37 @@ verify9: bundles bundles5 bundles7 bundles8 bundles9
 	node tests/deployed.mjs --phase5 --phase7 --phase8 --phase9
 	node tests/predict-ui.mjs --live
 	node predict/publish.mjs --check
+
+.PHONY: reader refit10 replay10 evidence test10 bundles10 verify10
+reader: | build
+	python3 specialist/pack.py
+	OPENBLAS_NUM_THREADS=1 python3 evidence/train.py
+
+refit10: reader
+	OPENBLAS_NUM_THREADS=1 python3 evidence/train.py --fit
+
+replay10: reader
+	OPENBLAS_NUM_THREADS=1 python3 evidence/train.py --native --replay
+	python3 evidence/history.py
+
+evidence: deps7 reader
+	python3 evidence/sample.py
+	python3 evidence/build.py
+	sed 's/ *$$//' build/evidence.did | cmp evidence/evidence.did -
+
+test10: evidence
+	moc --package core "$(CORE)" -r tests/Evidence.test.mo
+	node tests/reader.mjs
+	node tests/evidence.mjs
+	node tests/evidence-ui.mjs
+	node evidence/publish.mjs --offline
+
+bundles10: evidence dashboard
+	set -e; for app in reader evidence dashboard; do \
+	  (cd deploy/$$app && icp project bundle --output ../../build/$$app.tar.gz); \
+	done
+
+verify10: bundles bundles5 bundles7 bundles8 bundles9 bundles10
+	node tests/deployed.mjs --phase5 --phase7 --phase8 --phase9 --phase10
+	node tests/evidence-ui.mjs --live
+	node evidence/publish.mjs --check

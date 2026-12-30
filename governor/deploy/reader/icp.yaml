@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-reader
+    build:
+      steps:
+        - type: pre-built
+          path: reader.wasm
