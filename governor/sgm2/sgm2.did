@@ -1,0 +1,65 @@
+type Page =
+ record {
+   active: nat64;
+   clock: nat64;
+   count: nat;
+   failedJobs: nat;
+   finish: nat64;
+   fit: text;
+   gaps: nat;
+   issues: vec text;
+   items: vec Entry;
+   lastCheck: nat64;
+   lastScan: nat64;
+   late: nat;
+   model: text;
+   opened: nat64;
+   pending: nat;
+   scans: nat;
+   settle: nat64;
+   skipped: nat;
+   sources: vec text;
+ };
+type Facts =
+ record {
+   after: vec nat;
+   before: vec nat;
+   failed: nat;
+   line: text;
+   passed: nat;
+   start: nat;
+   target: nat;
+   tests: vec nat;
+ };
+type Entry =
+ record {
+   at: nat64;
+   call: text;
+   deadline: nat64;
+   election: nat64;
+   filed: nat64;
+   id: nat64;
+   input: Facts;
+   instructions: nat64;
+   kind: nat;
+   linked: nat64;
+   next: text;
+   old: text;
+   opened: nat64;
+   output: vec nat;
+   parent: blob;
+   readAt: nat64;
+   receipt: blob;
+   registry: nat64;
+   seen: nat64;
+   seq: nat;
+   sourceA: blob;
+   sourceB: blob;
+   steps: nat;
+ };
+service : {
+  assess: (input: Facts, output: vec nat) -> (opt text) query;
+  identity: () -> (text) query;
+  snapshot: (offset: nat) -> (Page) query;
+  witness: () -> (blob) query;
+}

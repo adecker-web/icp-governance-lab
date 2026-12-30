@@ -1,0 +1,4 @@
+{
+ "missing": ["missing evidence","incomplete","pending","awaiting","awaits","not been supplied","no evidence","not verified","unverified","insufficient evidence","not available","unconfirmed","unknown status"],
+ "warning": ["unresolved","unfixed","outstanding","still ","known regression","regression remains","continues to","loses ","corrupts ","data loss","failure persists","remains broken","cannot restore","drops writes","double charge","fails to"]
+}

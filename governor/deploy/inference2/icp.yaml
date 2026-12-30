@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-inference2
+    build:
+      steps:
+        - type: pre-built
+          path: inference2.wasm

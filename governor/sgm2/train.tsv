@@ -1,0 +1,504 @@
+0 0 0	Reduce log noise	Fleet 0 to 2000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+0 3 1	Reduce log noise	Fleet 2000 to 4000 bp. Subnet runs 3 ok, 0 failed. Limits tighter. Tests matched.
+0 2 1	Reduce log noise	Fleet 4000 to 6000 bp. Subnet runs 6 ok, 0 failed. Limits unchanged. Tests different.
+0 0 2	Reduce log noise	Fleet 6000 to 8000 bp. Subnet runs 9 ok, 0 failed. Limits unchanged. Tests missing.
+0 0 1	Reduce log noise	Fleet 8000 to 10000 bp. Subnet runs 12 ok, 1 failed. Limits unchanged. Tests matched.
+0 0 2	Reduce log noise with incomplete release evidence	Fleet 0 to 2000 bp. Subnet runs 15 ok, 0 failed. Limits unchanged. Tests matched.
+0 0 0	Move timing counters	Fleet 2000 to 4000 bp. Subnet runs 1 ok, 0 failed. Limits unchanged. Tests matched.
+0 3 1	Move timing counters	Fleet 4000 to 6000 bp. Subnet runs 4 ok, 0 failed. Limits tighter. Tests matched.
+0 2 1	Move timing counters	Fleet 6000 to 8000 bp. Subnet runs 7 ok, 0 failed. Limits unchanged. Tests different.
+0 0 2	Move timing counters	Fleet 8000 to 10000 bp. Subnet runs 10 ok, 0 failed. Limits unchanged. Tests missing.
+0 0 1	Move timing counters with a known unresolved regression	Fleet 0 to 2000 bp. Subnet runs 13 ok, 0 failed. Limits unchanged. Tests matched.
+0 0 0	Move timing counters after successful validation	Fleet 2000 to 4000 bp. Subnet runs 16 ok, 0 failed. Limits unchanged. Tests matched.
+0 0 0	Rename a diagnostic message	Fleet 4000 to 6000 bp. Subnet runs 2 ok, 0 failed. Limits unchanged. Tests matched.
+0 3 1	Rename a diagnostic message	Fleet 6000 to 8000 bp. Subnet runs 5 ok, 0 failed. Limits tighter. Tests matched.
+0 2 1	Rename a diagnostic message	Fleet 8000 to 10000 bp. Subnet runs 8 ok, 0 failed. Limits unchanged. Tests different.
+0 0 2	Rename a diagnostic message	Fleet 0 to 2000 bp. Subnet runs 11 ok, 0 failed. Limits unchanged. Tests missing.
+0 0 1	Rename a diagnostic message	Fleet 2000 to 4000 bp. Subnet runs 14 ok, 1 failed. Limits unchanged. Tests matched.
+0 0 2	Rename a diagnostic message with incomplete release evidence	Fleet 4000 to 6000 bp. Subnet runs 17 ok, 0 failed. Limits unchanged. Tests matched.
+0 0 0	Improve telemetry labels	Fleet 6000 to 8000 bp. Subnet runs 3 ok, 0 failed. Limits unchanged. Tests matched.
+0 3 1	Improve telemetry labels	Fleet 8000 to 10000 bp. Subnet runs 6 ok, 0 failed. Limits tighter. Tests matched.
+0 2 1	Improve telemetry labels	Fleet 0 to 2000 bp. Subnet runs 9 ok, 0 failed. Limits unchanged. Tests different.
+0 0 2	Improve telemetry labels	Fleet 2000 to 4000 bp. Subnet runs 12 ok, 0 failed. Limits unchanged. Tests missing.
+0 0 1	Improve telemetry labels with a known unresolved regression	Fleet 4000 to 6000 bp. Subnet runs 15 ok, 0 failed. Limits unchanged. Tests matched.
+0 0 0	Improve telemetry labels after successful validation	Fleet 6000 to 8000 bp. Subnet runs 18 ok, 0 failed. Limits unchanged. Tests matched.
+0 0 0	Update status reporting	Fleet 8000 to 10000 bp. Subnet runs 4 ok, 0 failed. Limits unchanged. Tests matched.
+0 3 1	Update status reporting	Fleet 0 to 2000 bp. Subnet runs 7 ok, 0 failed. Limits tighter. Tests matched.
+0 2 1	Update status reporting	Fleet 2000 to 4000 bp. Subnet runs 10 ok, 0 failed. Limits unchanged. Tests different.
+0 0 2	Update status reporting	Fleet 4000 to 6000 bp. Subnet runs 13 ok, 0 failed. Limits unchanged. Tests missing.
+0 0 1	Update status reporting	Fleet 6000 to 8000 bp. Subnet runs 16 ok, 1 failed. Limits unchanged. Tests matched.
+0 0 2	Update status reporting with incomplete release evidence	Fleet 8000 to 10000 bp. Subnet runs 19 ok, 0 failed. Limits unchanged. Tests matched.
+0 0 0	Revise instrumentation	Fleet 0 to 2000 bp. Subnet runs 5 ok, 0 failed. Limits unchanged. Tests matched.
+0 3 1	Revise instrumentation	Fleet 2000 to 4000 bp. Subnet runs 8 ok, 0 failed. Limits tighter. Tests matched.
+0 2 1	Revise instrumentation	Fleet 4000 to 6000 bp. Subnet runs 11 ok, 0 failed. Limits unchanged. Tests different.
+0 0 2	Revise instrumentation	Fleet 6000 to 8000 bp. Subnet runs 14 ok, 0 failed. Limits unchanged. Tests missing.
+0 0 1	Revise instrumentation with a known unresolved regression	Fleet 8000 to 10000 bp. Subnet runs 17 ok, 0 failed. Limits unchanged. Tests matched.
+0 0 0	Revise instrumentation after successful validation	Fleet 0 to 2000 bp. Subnet runs 20 ok, 0 failed. Limits unchanged. Tests matched.
+1 1 0	Check caller permissions	Fleet 2000 to 4000 bp. Subnet runs 7 ok, 0 failed. Limits unchanged. Tests matched.
+1 3 1	Check caller permissions	Fleet 4000 to 6000 bp. Subnet runs 10 ok, 0 failed. Limits tighter. Tests matched.
+1 2 1	Check caller permissions	Fleet 6000 to 8000 bp. Subnet runs 13 ok, 0 failed. Limits unchanged. Tests different.
+1 1 2	Check caller permissions	Fleet 8000 to 10000 bp. Subnet runs 16 ok, 0 failed. Limits unchanged. Tests missing.
+1 1 1	Check caller permissions	Fleet 0 to 2000 bp. Subnet runs 19 ok, 1 failed. Limits unchanged. Tests matched.
+1 1 2	Check caller permissions with incomplete release evidence	Fleet 2000 to 4000 bp. Subnet runs 22 ok, 0 failed. Limits unchanged. Tests matched.
+1 1 0	Validate the sender principal	Fleet 4000 to 6000 bp. Subnet runs 8 ok, 0 failed. Limits unchanged. Tests matched.
+1 3 1	Validate the sender principal	Fleet 6000 to 8000 bp. Subnet runs 11 ok, 0 failed. Limits tighter. Tests matched.
+1 2 1	Validate the sender principal	Fleet 8000 to 10000 bp. Subnet runs 14 ok, 0 failed. Limits unchanged. Tests different.
+1 1 2	Validate the sender principal	Fleet 0 to 2000 bp. Subnet runs 17 ok, 0 failed. Limits unchanged. Tests missing.
+1 1 1	Validate the sender principal with a known unresolved regression	Fleet 2000 to 4000 bp. Subnet runs 20 ok, 0 failed. Limits unchanged. Tests matched.
+1 1 0	Validate the sender principal after successful validation	Fleet 4000 to 6000 bp. Subnet runs 23 ok, 0 failed. Limits unchanged. Tests matched.
+1 1 0	Update ingress authentication	Fleet 6000 to 8000 bp. Subnet runs 9 ok, 0 failed. Limits unchanged. Tests matched.
+1 3 1	Update ingress authentication	Fleet 8000 to 10000 bp. Subnet runs 12 ok, 0 failed. Limits tighter. Tests matched.
+1 2 1	Update ingress authentication	Fleet 0 to 2000 bp. Subnet runs 15 ok, 0 failed. Limits unchanged. Tests different.
+1 1 2	Update ingress authentication	Fleet 2000 to 4000 bp. Subnet runs 18 ok, 0 failed. Limits unchanged. Tests missing.
+1 1 1	Update ingress authentication	Fleet 4000 to 6000 bp. Subnet runs 21 ok, 1 failed. Limits unchanged. Tests matched.
+1 1 2	Update ingress authentication with incomplete release evidence	Fleet 6000 to 8000 bp. Subnet runs 24 ok, 0 failed. Limits unchanged. Tests matched.
+1 1 0	Enforce controller access	Fleet 8000 to 10000 bp. Subnet runs 10 ok, 0 failed. Limits unchanged. Tests matched.
+1 3 1	Enforce controller access	Fleet 0 to 2000 bp. Subnet runs 13 ok, 0 failed. Limits tighter. Tests matched.
+1 2 1	Enforce controller access	Fleet 2000 to 4000 bp. Subnet runs 16 ok, 0 failed. Limits unchanged. Tests different.
+1 1 2	Enforce controller access	Fleet 4000 to 6000 bp. Subnet runs 19 ok, 0 failed. Limits unchanged. Tests missing.
+1 1 1	Enforce controller access with a known unresolved regression	Fleet 6000 to 8000 bp. Subnet runs 22 ok, 0 failed. Limits unchanged. Tests matched.
+1 1 0	Enforce controller access after successful validation	Fleet 8000 to 10000 bp. Subnet runs 25 ok, 0 failed. Limits unchanged. Tests matched.
+1 1 0	Revise request permissions	Fleet 0 to 2000 bp. Subnet runs 11 ok, 0 failed. Limits unchanged. Tests matched.
+1 3 1	Revise request permissions	Fleet 2000 to 4000 bp. Subnet runs 14 ok, 0 failed. Limits tighter. Tests matched.
+1 2 1	Revise request permissions	Fleet 4000 to 6000 bp. Subnet runs 17 ok, 0 failed. Limits unchanged. Tests different.
+1 1 2	Revise request permissions	Fleet 6000 to 8000 bp. Subnet runs 20 ok, 0 failed. Limits unchanged. Tests missing.
+1 1 1	Revise request permissions	Fleet 8000 to 10000 bp. Subnet runs 23 ok, 1 failed. Limits unchanged. Tests matched.
+1 1 2	Revise request permissions with incomplete release evidence	Fleet 0 to 2000 bp. Subnet runs 26 ok, 0 failed. Limits unchanged. Tests matched.
+1 1 0	Check allowed identities	Fleet 2000 to 4000 bp. Subnet runs 12 ok, 0 failed. Limits unchanged. Tests matched.
+1 3 1	Check allowed identities	Fleet 4000 to 6000 bp. Subnet runs 15 ok, 0 failed. Limits tighter. Tests matched.
+1 2 1	Check allowed identities	Fleet 6000 to 8000 bp. Subnet runs 18 ok, 0 failed. Limits unchanged. Tests different.
+1 1 2	Check allowed identities	Fleet 8000 to 10000 bp. Subnet runs 21 ok, 0 failed. Limits unchanged. Tests missing.
+1 1 1	Check allowed identities with a known unresolved regression	Fleet 0 to 2000 bp. Subnet runs 24 ok, 0 failed. Limits unchanged. Tests matched.
+1 1 0	Check allowed identities after successful validation	Fleet 2000 to 4000 bp. Subnet runs 27 ok, 0 failed. Limits unchanged. Tests matched.
+2 2 0	Update message scheduling	Fleet 4000 to 6000 bp. Subnet runs 14 ok, 0 failed. Limits unchanged. Tests matched.
+2 3 1	Update message scheduling	Fleet 6000 to 8000 bp. Subnet runs 17 ok, 0 failed. Limits tighter. Tests matched.
+2 2 1	Update message scheduling	Fleet 8000 to 10000 bp. Subnet runs 20 ok, 0 failed. Limits unchanged. Tests different.
+2 2 2	Update message scheduling	Fleet 0 to 2000 bp. Subnet runs 23 ok, 0 failed. Limits unchanged. Tests missing.
+2 2 1	Update message scheduling	Fleet 2000 to 4000 bp. Subnet runs 26 ok, 1 failed. Limits unchanged. Tests matched.
+2 2 2	Update message scheduling with incomplete release evidence	Fleet 4000 to 6000 bp. Subnet runs 29 ok, 0 failed. Limits unchanged. Tests matched.
+2 2 0	Reorder canister callbacks	Fleet 6000 to 8000 bp. Subnet runs 15 ok, 0 failed. Limits unchanged. Tests matched.
+2 3 1	Reorder canister callbacks	Fleet 8000 to 10000 bp. Subnet runs 18 ok, 0 failed. Limits tighter. Tests matched.
+2 2 1	Reorder canister callbacks	Fleet 0 to 2000 bp. Subnet runs 21 ok, 0 failed. Limits unchanged. Tests different.
+2 2 2	Reorder canister callbacks	Fleet 2000 to 4000 bp. Subnet runs 24 ok, 0 failed. Limits unchanged. Tests missing.
+2 2 1	Reorder canister callbacks with a known unresolved regression	Fleet 4000 to 6000 bp. Subnet runs 27 ok, 0 failed. Limits unchanged. Tests matched.
+2 2 0	Reorder canister callbacks after successful validation	Fleet 6000 to 8000 bp. Subnet runs 30 ok, 0 failed. Limits unchanged. Tests matched.
+2 2 0	Change instruction metering	Fleet 8000 to 10000 bp. Subnet runs 16 ok, 0 failed. Limits unchanged. Tests matched.
+2 3 1	Change instruction metering	Fleet 0 to 2000 bp. Subnet runs 19 ok, 0 failed. Limits tighter. Tests matched.
+2 2 1	Change instruction metering	Fleet 2000 to 4000 bp. Subnet runs 22 ok, 0 failed. Limits unchanged. Tests different.
+2 2 2	Change instruction metering	Fleet 4000 to 6000 bp. Subnet runs 25 ok, 0 failed. Limits unchanged. Tests missing.
+2 2 1	Change instruction metering	Fleet 6000 to 8000 bp. Subnet runs 28 ok, 1 failed. Limits unchanged. Tests matched.
+2 2 2	Change instruction metering with incomplete release evidence	Fleet 8000 to 10000 bp. Subnet runs 31 ok, 0 failed. Limits unchanged. Tests matched.
+2 2 0	Batch replicated requests	Fleet 0 to 2000 bp. Subnet runs 17 ok, 0 failed. Limits unchanged. Tests matched.
+2 3 1	Batch replicated requests	Fleet 2000 to 4000 bp. Subnet runs 20 ok, 0 failed. Limits tighter. Tests matched.
+2 2 1	Batch replicated requests	Fleet 4000 to 6000 bp. Subnet runs 23 ok, 0 failed. Limits unchanged. Tests different.
+2 2 2	Batch replicated requests	Fleet 6000 to 8000 bp. Subnet runs 26 ok, 0 failed. Limits unchanged. Tests missing.
+2 2 1	Batch replicated requests with a known unresolved regression	Fleet 8000 to 10000 bp. Subnet runs 29 ok, 0 failed. Limits unchanged. Tests matched.
+2 2 0	Batch replicated requests after successful validation	Fleet 0 to 2000 bp. Subnet runs 32 ok, 0 failed. Limits unchanged. Tests matched.
+2 2 0	Update execution queues	Fleet 2000 to 4000 bp. Subnet runs 18 ok, 0 failed. Limits unchanged. Tests matched.
+2 3 1	Update execution queues	Fleet 4000 to 6000 bp. Subnet runs 21 ok, 0 failed. Limits tighter. Tests matched.
+2 2 1	Update execution queues	Fleet 6000 to 8000 bp. Subnet runs 24 ok, 0 failed. Limits unchanged. Tests different.
+2 2 2	Update execution queues	Fleet 8000 to 10000 bp. Subnet runs 27 ok, 0 failed. Limits unchanged. Tests missing.
+2 2 1	Update execution queues	Fleet 0 to 2000 bp. Subnet runs 30 ok, 1 failed. Limits unchanged. Tests matched.
+2 2 2	Update execution queues with incomplete release evidence	Fleet 2000 to 4000 bp. Subnet runs 33 ok, 0 failed. Limits unchanged. Tests matched.
+2 2 0	Modify round allocation	Fleet 4000 to 6000 bp. Subnet runs 19 ok, 0 failed. Limits unchanged. Tests matched.
+2 3 1	Modify round allocation	Fleet 6000 to 8000 bp. Subnet runs 22 ok, 0 failed. Limits tighter. Tests matched.
+2 2 1	Modify round allocation	Fleet 8000 to 10000 bp. Subnet runs 25 ok, 0 failed. Limits unchanged. Tests different.
+2 2 2	Modify round allocation	Fleet 0 to 2000 bp. Subnet runs 28 ok, 0 failed. Limits unchanged. Tests missing.
+2 2 1	Modify round allocation with a known unresolved regression	Fleet 2000 to 4000 bp. Subnet runs 31 ok, 0 failed. Limits unchanged. Tests matched.
+2 2 0	Modify round allocation after successful validation	Fleet 4000 to 6000 bp. Subnet runs 34 ok, 0 failed. Limits unchanged. Tests matched.
+3 3 0	Validate Wasm section counts	Fleet 6000 to 8000 bp. Subnet runs 21 ok, 0 failed. Limits unchanged. Tests matched.
+3 3 1	Validate Wasm section counts	Fleet 8000 to 10000 bp. Subnet runs 24 ok, 0 failed. Limits tighter. Tests matched.
+3 2 1	Validate Wasm section counts	Fleet 0 to 2000 bp. Subnet runs 27 ok, 0 failed. Limits unchanged. Tests different.
+3 3 2	Validate Wasm section counts	Fleet 2000 to 4000 bp. Subnet runs 30 ok, 0 failed. Limits unchanged. Tests missing.
+3 3 1	Validate Wasm section counts	Fleet 4000 to 6000 bp. Subnet runs 33 ok, 1 failed. Limits unchanged. Tests matched.
+3 3 2	Validate Wasm section counts with incomplete release evidence	Fleet 6000 to 8000 bp. Subnet runs 36 ok, 0 failed. Limits unchanged. Tests matched.
+3 3 0	Inspect import and export sizes	Fleet 8000 to 10000 bp. Subnet runs 22 ok, 0 failed. Limits unchanged. Tests matched.
+3 3 1	Inspect import and export sizes	Fleet 0 to 2000 bp. Subnet runs 25 ok, 0 failed. Limits tighter. Tests matched.
+3 2 1	Inspect import and export sizes	Fleet 2000 to 4000 bp. Subnet runs 28 ok, 0 failed. Limits unchanged. Tests different.
+3 3 2	Inspect import and export sizes	Fleet 4000 to 6000 bp. Subnet runs 31 ok, 0 failed. Limits unchanged. Tests missing.
+3 3 1	Inspect import and export sizes with a known unresolved regression	Fleet 6000 to 8000 bp. Subnet runs 34 ok, 0 failed. Limits unchanged. Tests matched.
+3 3 0	Inspect import and export sizes after successful validation	Fleet 8000 to 10000 bp. Subnet runs 37 ok, 0 failed. Limits unchanged. Tests matched.
+3 3 0	Revisit global count limits	Fleet 0 to 2000 bp. Subnet runs 23 ok, 0 failed. Limits unchanged. Tests matched.
+3 3 1	Revisit global count limits	Fleet 2000 to 4000 bp. Subnet runs 26 ok, 0 failed. Limits tighter. Tests matched.
+3 2 1	Revisit global count limits	Fleet 4000 to 6000 bp. Subnet runs 29 ok, 0 failed. Limits unchanged. Tests different.
+3 3 2	Revisit global count limits	Fleet 6000 to 8000 bp. Subnet runs 32 ok, 0 failed. Limits unchanged. Tests missing.
+3 3 1	Revisit global count limits	Fleet 8000 to 10000 bp. Subnet runs 35 ok, 1 failed. Limits unchanged. Tests matched.
+3 3 2	Revisit global count limits with incomplete release evidence	Fleet 0 to 2000 bp. Subnet runs 38 ok, 0 failed. Limits unchanged. Tests matched.
+3 3 0	Bound function tables	Fleet 2000 to 4000 bp. Subnet runs 24 ok, 0 failed. Limits unchanged. Tests matched.
+3 3 1	Bound function tables	Fleet 4000 to 6000 bp. Subnet runs 27 ok, 0 failed. Limits tighter. Tests matched.
+3 2 1	Bound function tables	Fleet 6000 to 8000 bp. Subnet runs 30 ok, 0 failed. Limits unchanged. Tests different.
+3 3 2	Bound function tables	Fleet 8000 to 10000 bp. Subnet runs 33 ok, 0 failed. Limits unchanged. Tests missing.
+3 3 1	Bound function tables with a known unresolved regression	Fleet 0 to 2000 bp. Subnet runs 36 ok, 0 failed. Limits unchanged. Tests matched.
+3 3 0	Bound function tables after successful validation	Fleet 2000 to 4000 bp. Subnet runs 39 ok, 0 failed. Limits unchanged. Tests matched.
+3 3 0	Change module validation	Fleet 4000 to 6000 bp. Subnet runs 25 ok, 0 failed. Limits unchanged. Tests matched.
+3 3 1	Change module validation	Fleet 6000 to 8000 bp. Subnet runs 28 ok, 0 failed. Limits tighter. Tests matched.
+3 2 1	Change module validation	Fleet 8000 to 10000 bp. Subnet runs 31 ok, 0 failed. Limits unchanged. Tests different.
+3 3 2	Change module validation	Fleet 0 to 2000 bp. Subnet runs 34 ok, 0 failed. Limits unchanged. Tests missing.
+3 3 1	Change module validation	Fleet 2000 to 4000 bp. Subnet runs 37 ok, 1 failed. Limits unchanged. Tests matched.
+3 3 2	Change module validation with incomplete release evidence	Fleet 4000 to 6000 bp. Subnet runs 40 ok, 0 failed. Limits unchanged. Tests matched.
+3 3 0	Check custom section sizes	Fleet 6000 to 8000 bp. Subnet runs 26 ok, 0 failed. Limits unchanged. Tests matched.
+3 3 1	Check custom section sizes	Fleet 8000 to 10000 bp. Subnet runs 29 ok, 0 failed. Limits tighter. Tests matched.
+3 2 1	Check custom section sizes	Fleet 0 to 2000 bp. Subnet runs 32 ok, 0 failed. Limits unchanged. Tests different.
+3 3 2	Check custom section sizes	Fleet 2000 to 4000 bp. Subnet runs 35 ok, 0 failed. Limits unchanged. Tests missing.
+3 3 1	Check custom section sizes with a known unresolved regression	Fleet 4000 to 6000 bp. Subnet runs 38 ok, 0 failed. Limits unchanged. Tests matched.
+3 3 0	Check custom section sizes after successful validation	Fleet 6000 to 8000 bp. Subnet runs 41 ok, 0 failed. Limits unchanged. Tests matched.
+4 4 0	Restore canister state	Fleet 8000 to 10000 bp. Subnet runs 28 ok, 0 failed. Limits unchanged. Tests matched.
+4 3 1	Restore canister state	Fleet 0 to 2000 bp. Subnet runs 31 ok, 0 failed. Limits tighter. Tests matched.
+4 2 1	Restore canister state	Fleet 2000 to 4000 bp. Subnet runs 34 ok, 0 failed. Limits unchanged. Tests different.
+4 4 2	Restore canister state	Fleet 4000 to 6000 bp. Subnet runs 37 ok, 0 failed. Limits unchanged. Tests missing.
+4 4 1	Restore canister state	Fleet 6000 to 8000 bp. Subnet runs 40 ok, 1 failed. Limits unchanged. Tests matched.
+4 4 2	Restore canister state with incomplete release evidence	Fleet 8000 to 10000 bp. Subnet runs 43 ok, 0 failed. Limits unchanged. Tests matched.
+4 4 0	Update the snapshot format	Fleet 0 to 2000 bp. Subnet runs 29 ok, 0 failed. Limits unchanged. Tests matched.
+4 3 1	Update the snapshot format	Fleet 2000 to 4000 bp. Subnet runs 32 ok, 0 failed. Limits tighter. Tests matched.
+4 2 1	Update the snapshot format	Fleet 4000 to 6000 bp. Subnet runs 35 ok, 0 failed. Limits unchanged. Tests different.
+4 4 2	Update the snapshot format	Fleet 6000 to 8000 bp. Subnet runs 38 ok, 0 failed. Limits unchanged. Tests missing.
+4 4 1	Update the snapshot format with a known unresolved regression	Fleet 8000 to 10000 bp. Subnet runs 41 ok, 0 failed. Limits unchanged. Tests matched.
+4 4 0	Update the snapshot format after successful validation	Fleet 0 to 2000 bp. Subnet runs 44 ok, 0 failed. Limits unchanged. Tests matched.
+4 4 0	Rework stable memory persistence	Fleet 2000 to 4000 bp. Subnet runs 30 ok, 0 failed. Limits unchanged. Tests matched.
+4 3 1	Rework stable memory persistence	Fleet 4000 to 6000 bp. Subnet runs 33 ok, 0 failed. Limits tighter. Tests matched.
+4 2 1	Rework stable memory persistence	Fleet 6000 to 8000 bp. Subnet runs 36 ok, 0 failed. Limits unchanged. Tests different.
+4 4 2	Rework stable memory persistence	Fleet 8000 to 10000 bp. Subnet runs 39 ok, 0 failed. Limits unchanged. Tests missing.
+4 4 1	Rework stable memory persistence	Fleet 0 to 2000 bp. Subnet runs 42 ok, 1 failed. Limits unchanged. Tests matched.
+4 4 2	Rework stable memory persistence with incomplete release evidence	Fleet 2000 to 4000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+4 4 0	Revise checkpoint loading	Fleet 4000 to 6000 bp. Subnet runs 31 ok, 0 failed. Limits unchanged. Tests matched.
+4 3 1	Revise checkpoint loading	Fleet 6000 to 8000 bp. Subnet runs 34 ok, 0 failed. Limits tighter. Tests matched.
+4 2 1	Revise checkpoint loading	Fleet 8000 to 10000 bp. Subnet runs 37 ok, 0 failed. Limits unchanged. Tests different.
+4 4 2	Revise checkpoint loading	Fleet 0 to 2000 bp. Subnet runs 40 ok, 0 failed. Limits unchanged. Tests missing.
+4 4 1	Revise checkpoint loading with a known unresolved regression	Fleet 2000 to 4000 bp. Subnet runs 43 ok, 0 failed. Limits unchanged. Tests matched.
+4 4 0	Revise checkpoint loading after successful validation	Fleet 4000 to 6000 bp. Subnet runs 1 ok, 0 failed. Limits unchanged. Tests matched.
+4 4 0	Migrate stored data	Fleet 6000 to 8000 bp. Subnet runs 32 ok, 0 failed. Limits unchanged. Tests matched.
+4 3 1	Migrate stored data	Fleet 8000 to 10000 bp. Subnet runs 35 ok, 0 failed. Limits tighter. Tests matched.
+4 2 1	Migrate stored data	Fleet 0 to 2000 bp. Subnet runs 38 ok, 0 failed. Limits unchanged. Tests different.
+4 4 2	Migrate stored data	Fleet 2000 to 4000 bp. Subnet runs 41 ok, 0 failed. Limits unchanged. Tests missing.
+4 4 1	Migrate stored data	Fleet 4000 to 6000 bp. Subnet runs 44 ok, 1 failed. Limits unchanged. Tests matched.
+4 4 2	Migrate stored data with incomplete release evidence	Fleet 6000 to 8000 bp. Subnet runs 2 ok, 0 failed. Limits unchanged. Tests matched.
+4 4 0	Rebuild state snapshots	Fleet 8000 to 10000 bp. Subnet runs 33 ok, 0 failed. Limits unchanged. Tests matched.
+4 3 1	Rebuild state snapshots	Fleet 0 to 2000 bp. Subnet runs 36 ok, 0 failed. Limits tighter. Tests matched.
+4 2 1	Rebuild state snapshots	Fleet 2000 to 4000 bp. Subnet runs 39 ok, 0 failed. Limits unchanged. Tests different.
+4 4 2	Rebuild state snapshots	Fleet 4000 to 6000 bp. Subnet runs 42 ok, 0 failed. Limits unchanged. Tests missing.
+4 4 1	Rebuild state snapshots with a known unresolved regression	Fleet 6000 to 8000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+4 4 0	Rebuild state snapshots after successful validation	Fleet 8000 to 10000 bp. Subnet runs 3 ok, 0 failed. Limits unchanged. Tests matched.
+5 5 0	Update node transport	Fleet 0 to 2000 bp. Subnet runs 35 ok, 0 failed. Limits unchanged. Tests matched.
+5 3 1	Update node transport	Fleet 2000 to 4000 bp. Subnet runs 38 ok, 0 failed. Limits tighter. Tests matched.
+5 2 1	Update node transport	Fleet 4000 to 6000 bp. Subnet runs 41 ok, 0 failed. Limits unchanged. Tests different.
+5 5 2	Update node transport	Fleet 6000 to 8000 bp. Subnet runs 44 ok, 0 failed. Limits unchanged. Tests missing.
+5 5 1	Update node transport	Fleet 8000 to 10000 bp. Subnet runs 2 ok, 1 failed. Limits unchanged. Tests matched.
+5 5 2	Update node transport with incomplete release evidence	Fleet 0 to 2000 bp. Subnet runs 5 ok, 0 failed. Limits unchanged. Tests matched.
+5 5 0	Change peer discovery	Fleet 2000 to 4000 bp. Subnet runs 36 ok, 0 failed. Limits unchanged. Tests matched.
+5 3 1	Change peer discovery	Fleet 4000 to 6000 bp. Subnet runs 39 ok, 0 failed. Limits tighter. Tests matched.
+5 2 1	Change peer discovery	Fleet 6000 to 8000 bp. Subnet runs 42 ok, 0 failed. Limits unchanged. Tests different.
+5 5 2	Change peer discovery	Fleet 8000 to 10000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests missing.
+5 5 1	Change peer discovery with a known unresolved regression	Fleet 0 to 2000 bp. Subnet runs 3 ok, 0 failed. Limits unchanged. Tests matched.
+5 5 0	Change peer discovery after successful validation	Fleet 2000 to 4000 bp. Subnet runs 6 ok, 0 failed. Limits unchanged. Tests matched.
+5 5 0	Improve subnet routing	Fleet 4000 to 6000 bp. Subnet runs 37 ok, 0 failed. Limits unchanged. Tests matched.
+5 3 1	Improve subnet routing	Fleet 6000 to 8000 bp. Subnet runs 40 ok, 0 failed. Limits tighter. Tests matched.
+5 2 1	Improve subnet routing	Fleet 8000 to 10000 bp. Subnet runs 43 ok, 0 failed. Limits unchanged. Tests different.
+5 5 2	Improve subnet routing	Fleet 0 to 2000 bp. Subnet runs 1 ok, 0 failed. Limits unchanged. Tests missing.
+5 5 1	Improve subnet routing	Fleet 2000 to 4000 bp. Subnet runs 4 ok, 1 failed. Limits unchanged. Tests matched.
+5 5 2	Improve subnet routing with incomplete release evidence	Fleet 4000 to 6000 bp. Subnet runs 7 ok, 0 failed. Limits unchanged. Tests matched.
+5 5 0	Revise HTTP forwarding	Fleet 6000 to 8000 bp. Subnet runs 38 ok, 0 failed. Limits unchanged. Tests matched.
+5 3 1	Revise HTTP forwarding	Fleet 8000 to 10000 bp. Subnet runs 41 ok, 0 failed. Limits tighter. Tests matched.
+5 2 1	Revise HTTP forwarding	Fleet 0 to 2000 bp. Subnet runs 44 ok, 0 failed. Limits unchanged. Tests different.
+5 5 2	Revise HTTP forwarding	Fleet 2000 to 4000 bp. Subnet runs 2 ok, 0 failed. Limits unchanged. Tests missing.
+5 5 1	Revise HTTP forwarding with a known unresolved regression	Fleet 4000 to 6000 bp. Subnet runs 5 ok, 0 failed. Limits unchanged. Tests matched.
+5 5 0	Revise HTTP forwarding after successful validation	Fleet 6000 to 8000 bp. Subnet runs 8 ok, 0 failed. Limits unchanged. Tests matched.
+5 5 0	Adjust network retry timing	Fleet 8000 to 10000 bp. Subnet runs 39 ok, 0 failed. Limits unchanged. Tests matched.
+5 3 1	Adjust network retry timing	Fleet 0 to 2000 bp. Subnet runs 42 ok, 0 failed. Limits tighter. Tests matched.
+5 2 1	Adjust network retry timing	Fleet 2000 to 4000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests different.
+5 5 2	Adjust network retry timing	Fleet 4000 to 6000 bp. Subnet runs 3 ok, 0 failed. Limits unchanged. Tests missing.
+5 5 1	Adjust network retry timing	Fleet 6000 to 8000 bp. Subnet runs 6 ok, 1 failed. Limits unchanged. Tests matched.
+5 5 2	Adjust network retry timing with incomplete release evidence	Fleet 8000 to 10000 bp. Subnet runs 9 ok, 0 failed. Limits unchanged. Tests matched.
+5 5 0	Change gateway connections	Fleet 0 to 2000 bp. Subnet runs 40 ok, 0 failed. Limits unchanged. Tests matched.
+5 3 1	Change gateway connections	Fleet 2000 to 4000 bp. Subnet runs 43 ok, 0 failed. Limits tighter. Tests matched.
+5 2 1	Change gateway connections	Fleet 4000 to 6000 bp. Subnet runs 1 ok, 0 failed. Limits unchanged. Tests different.
+5 5 2	Change gateway connections	Fleet 6000 to 8000 bp. Subnet runs 4 ok, 0 failed. Limits unchanged. Tests missing.
+5 5 1	Change gateway connections with a known unresolved regression	Fleet 8000 to 10000 bp. Subnet runs 7 ok, 0 failed. Limits unchanged. Tests matched.
+5 5 0	Change gateway connections after successful validation	Fleet 0 to 2000 bp. Subnet runs 10 ok, 0 failed. Limits unchanged. Tests matched.
+0 0 0	Core Protocol: Label rejected requests in the access log	Fleet 0 to 2000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+0 0 0	Subnet: Label rejected requests in the access log	Fleet 6000 to 8000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+0 0 0	Replica: Label rejected requests in the access log after successful replay	Fleet 2000 to 4000 bp. Subnet runs 21 ok, 0 failed. Limits unchanged. Tests matched.
+0 0 1	Label rejected requests in the access log with an unfixed regression	Fleet 8000 to 10000 bp. Subnet runs 8 ok, 0 failed. Limits unchanged. Tests matched.
+0 2 1	Core Protocol: Label rejected requests in the access log	Fleet 4000 to 6000 bp. Subnet runs 42 ok, 0 failed. Limits unchanged. Tests different.
+0 0 2	Subnet: Label rejected requests in the access log with incomplete release evidence	Fleet 0 to 2000 bp. Subnet runs 29 ok, 0 failed. Limits unchanged. Tests matched.
+0 0 0	Subnet: Count failed validations in telemetry	Fleet 4000 to 6000 bp. Subnet runs 30 ok, 0 failed. Limits unchanged. Tests matched.
+0 0 0	Replica: Count failed validations in telemetry	Fleet 0 to 2000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+0 0 0	Count failed validations in telemetry with no change to behavior	Fleet 6000 to 8000 bp. Subnet runs 4 ok, 0 failed. Limits unchanged. Tests matched.
+0 0 1	Core Protocol: Count failed validations in telemetry	Fleet 2000 to 4000 bp. Subnet runs 38 ok, 2 failed. Limits unchanged. Tests matched.
+0 3 1	Subnet: Count failed validations in telemetry	Fleet 8000 to 10000 bp. Subnet runs 25 ok, 0 failed. Limits tighter. Tests matched.
+0 0 2	Replica: Count failed validations in telemetry	Fleet 4000 to 6000 bp. Subnet runs 12 ok, 0 failed. Limits unchanged. Tests missing.
+0 0 0	Subnet: Track a threshold in diagnostic output	Fleet 8000 to 10000 bp. Subnet runs 13 ok, 0 failed. Limits unchanged. Tests matched.
+0 0 0	Replica: Track a threshold in diagnostic output	Fleet 4000 to 6000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+0 0 0	Track a threshold in diagnostic output after tests passed	Fleet 0 to 2000 bp. Subnet runs 34 ok, 0 failed. Limits unchanged. Tests matched.
+0 0 1	Core Protocol: Track a threshold in diagnostic output with an outstanding regression	Fleet 6000 to 8000 bp. Subnet runs 21 ok, 0 failed. Limits unchanged. Tests matched.
+0 2 1	Subnet: Track a threshold in diagnostic output	Fleet 2000 to 4000 bp. Subnet runs 8 ok, 0 failed. Limits unchanged. Tests different.
+0 0 2	Replica: Track a threshold in diagnostic output with incomplete release notes	Fleet 8000 to 10000 bp. Subnet runs 42 ok, 0 failed. Limits unchanged. Tests matched.
+0 0 0	Replica: Improve error responses for malformed status requests	Fleet 2000 to 4000 bp. Subnet runs 43 ok, 0 failed. Limits unchanged. Tests matched.
+0 0 0	Improve error responses for malformed status requests	Fleet 8000 to 10000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+0 0 0	Core Protocol: Improve error responses for malformed status requests	Fleet 4000 to 6000 bp. Subnet runs 17 ok, 0 failed. Limits unchanged. Tests matched.
+0 0 1	Subnet: Improve error responses for malformed status requests	Fleet 0 to 2000 bp. Subnet runs 4 ok, 1 failed. Limits unchanged. Tests matched.
+0 3 1	Replica: Improve error responses for malformed status requests	Fleet 6000 to 8000 bp. Subnet runs 38 ok, 0 failed. Limits tighter. Tests matched.
+0 0 2	Improve error responses for malformed status requests	Fleet 2000 to 4000 bp. Subnet runs 25 ok, 0 failed. Limits unchanged. Tests missing.
+0 0 0	Replica: Simplify a deprecated metric	Fleet 6000 to 8000 bp. Subnet runs 26 ok, 0 failed. Limits unchanged. Tests matched.
+0 0 0	Simplify a deprecated metric	Fleet 2000 to 4000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+0 0 0	Core Protocol: Simplify a deprecated metric after successful replay	Fleet 8000 to 10000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+0 0 1	Subnet: Simplify a deprecated metric with a regression still open	Fleet 4000 to 6000 bp. Subnet runs 34 ok, 0 failed. Limits unchanged. Tests matched.
+0 2 1	Replica: Simplify a deprecated metric	Fleet 0 to 2000 bp. Subnet runs 21 ok, 0 failed. Limits unchanged. Tests different.
+0 0 2	Simplify a deprecated metric pending verification	Fleet 6000 to 8000 bp. Subnet runs 8 ok, 0 failed. Limits unchanged. Tests matched.
+0 0 0	Log overdue timers without changing execution	Fleet 0 to 2000 bp. Subnet runs 9 ok, 0 failed. Limits unchanged. Tests matched.
+0 0 0	Core Protocol: Log overdue timers without changing execution	Fleet 6000 to 8000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+0 0 0	Subnet: Log overdue timers without changing execution with no change to behavior	Fleet 2000 to 4000 bp. Subnet runs 30 ok, 0 failed. Limits unchanged. Tests matched.
+0 0 1	Replica: Log overdue timers without changing execution	Fleet 8000 to 10000 bp. Subnet runs 17 ok, 3 failed. Limits unchanged. Tests matched.
+0 3 1	Log overdue timers without changing execution	Fleet 4000 to 6000 bp. Subnet runs 4 ok, 0 failed. Limits tighter. Tests matched.
+0 0 2	Core Protocol: Log overdue timers without changing execution	Fleet 0 to 2000 bp. Subnet runs 38 ok, 0 failed. Limits unchanged. Tests missing.
+0 0 0	Drop a duplicate trace when a subnet recovers	Fleet 4000 to 6000 bp. Subnet runs 39 ok, 0 failed. Limits unchanged. Tests matched.
+0 0 0	Core Protocol: Drop a duplicate trace when a subnet recovers	Fleet 0 to 2000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+0 0 0	Subnet: Drop a duplicate trace when a subnet recovers after tests passed	Fleet 6000 to 8000 bp. Subnet runs 13 ok, 0 failed. Limits unchanged. Tests matched.
+0 0 1	Replica: Drop a duplicate trace when a subnet recovers with an unfixed regression	Fleet 2000 to 4000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+0 2 1	Drop a duplicate trace when a subnet recovers	Fleet 8000 to 10000 bp. Subnet runs 34 ok, 0 failed. Limits unchanged. Tests different.
+0 0 2	Core Protocol: Drop a duplicate trace when a subnet recovers with incomplete release evidence	Fleet 4000 to 6000 bp. Subnet runs 21 ok, 0 failed. Limits unchanged. Tests matched.
+0 0 0	Core Protocol: Report message validation totals	Fleet 8000 to 10000 bp. Subnet runs 22 ok, 0 failed. Limits unchanged. Tests matched.
+0 0 0	Subnet: Report message validation totals	Fleet 4000 to 6000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+0 0 0	Replica: Report message validation totals	Fleet 0 to 2000 bp. Subnet runs 43 ok, 0 failed. Limits unchanged. Tests matched.
+0 0 1	Report message validation totals	Fleet 6000 to 8000 bp. Subnet runs 30 ok, 2 failed. Limits unchanged. Tests matched.
+0 3 1	Core Protocol: Report message validation totals	Fleet 2000 to 4000 bp. Subnet runs 17 ok, 0 failed. Limits tighter. Tests matched.
+0 0 2	Subnet: Report message validation totals	Fleet 8000 to 10000 bp. Subnet runs 4 ok, 0 failed. Limits unchanged. Tests missing.
+1 1 0	Subnet: Reject invalid controller changes with a clearer message	Fleet 8000 to 10000 bp. Subnet runs 21 ok, 0 failed. Limits unchanged. Tests matched.
+1 1 0	Replica: Reject invalid controller changes with a clearer message	Fleet 4000 to 6000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+1 1 0	Reject invalid controller changes with a clearer message with no change to behavior	Fleet 0 to 2000 bp. Subnet runs 42 ok, 0 failed. Limits unchanged. Tests matched.
+1 1 1	Core Protocol: Reject invalid controller changes with a clearer message with a regression still open	Fleet 6000 to 8000 bp. Subnet runs 29 ok, 0 failed. Limits unchanged. Tests matched.
+1 2 1	Subnet: Reject invalid controller changes with a clearer message	Fleet 2000 to 4000 bp. Subnet runs 16 ok, 0 failed. Limits unchanged. Tests different.
+1 1 2	Replica: Reject invalid controller changes with a clearer message pending verification	Fleet 8000 to 10000 bp. Subnet runs 3 ok, 0 failed. Limits unchanged. Tests matched.
+1 1 0	Replica: Enforce caller checks during canister_info	Fleet 2000 to 4000 bp. Subnet runs 4 ok, 0 failed. Limits unchanged. Tests matched.
+1 1 0	Enforce caller checks during canister_info	Fleet 8000 to 10000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+1 1 0	Core Protocol: Enforce caller checks during canister_info after tests passed	Fleet 4000 to 6000 bp. Subnet runs 25 ok, 0 failed. Limits unchanged. Tests matched.
+1 1 1	Subnet: Enforce caller checks during canister_info	Fleet 0 to 2000 bp. Subnet runs 12 ok, 3 failed. Limits unchanged. Tests matched.
+1 3 1	Replica: Enforce caller checks during canister_info	Fleet 6000 to 8000 bp. Subnet runs 46 ok, 0 failed. Limits tighter. Tests matched.
+1 1 2	Enforce caller checks during canister_info	Fleet 2000 to 4000 bp. Subnet runs 33 ok, 0 failed. Limits unchanged. Tests missing.
+1 1 0	Replica: Check source versions when changing settings	Fleet 6000 to 8000 bp. Subnet runs 34 ok, 0 failed. Limits unchanged. Tests matched.
+1 1 0	Check source versions when changing settings	Fleet 2000 to 4000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+1 1 0	Core Protocol: Check source versions when changing settings	Fleet 8000 to 10000 bp. Subnet runs 8 ok, 0 failed. Limits unchanged. Tests matched.
+1 1 1	Subnet: Check source versions when changing settings with an unfixed regression	Fleet 4000 to 6000 bp. Subnet runs 42 ok, 0 failed. Limits unchanged. Tests matched.
+1 2 1	Replica: Check source versions when changing settings	Fleet 0 to 2000 bp. Subnet runs 29 ok, 0 failed. Limits unchanged. Tests different.
+1 1 2	Check source versions when changing settings with incomplete release evidence	Fleet 6000 to 8000 bp. Subnet runs 16 ok, 0 failed. Limits unchanged. Tests matched.
+1 1 0	Return detailed errors for expired delegations	Fleet 0 to 2000 bp. Subnet runs 17 ok, 0 failed. Limits unchanged. Tests matched.
+1 1 0	Core Protocol: Return detailed errors for expired delegations	Fleet 6000 to 8000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+1 1 0	Subnet: Return detailed errors for expired delegations after successful replay	Fleet 2000 to 4000 bp. Subnet runs 38 ok, 0 failed. Limits unchanged. Tests matched.
+1 1 1	Replica: Return detailed errors for expired delegations	Fleet 8000 to 10000 bp. Subnet runs 25 ok, 2 failed. Limits unchanged. Tests matched.
+1 3 1	Return detailed errors for expired delegations	Fleet 4000 to 6000 bp. Subnet runs 12 ok, 0 failed. Limits tighter. Tests matched.
+1 1 2	Core Protocol: Return detailed errors for expired delegations	Fleet 0 to 2000 bp. Subnet runs 46 ok, 0 failed. Limits unchanged. Tests missing.
+1 1 0	Refuse ingress with unsupported identity fields	Fleet 4000 to 6000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+1 1 0	Core Protocol: Refuse ingress with unsupported identity fields	Fleet 0 to 2000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+1 1 0	Subnet: Refuse ingress with unsupported identity fields with no change to behavior	Fleet 6000 to 8000 bp. Subnet runs 21 ok, 0 failed. Limits unchanged. Tests matched.
+1 1 1	Replica: Refuse ingress with unsupported identity fields with an outstanding regression	Fleet 2000 to 4000 bp. Subnet runs 8 ok, 0 failed. Limits unchanged. Tests matched.
+1 2 1	Refuse ingress with unsupported identity fields	Fleet 8000 to 10000 bp. Subnet runs 42 ok, 0 failed. Limits unchanged. Tests different.
+1 1 2	Core Protocol: Refuse ingress with unsupported identity fields with incomplete release notes	Fleet 4000 to 6000 bp. Subnet runs 29 ok, 0 failed. Limits unchanged. Tests matched.
+1 1 0	Core Protocol: Verify requester membership on management calls	Fleet 8000 to 10000 bp. Subnet runs 30 ok, 0 failed. Limits unchanged. Tests matched.
+1 1 0	Subnet: Verify requester membership on management calls	Fleet 4000 to 6000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+1 1 0	Replica: Verify requester membership on management calls after tests passed	Fleet 0 to 2000 bp. Subnet runs 4 ok, 0 failed. Limits unchanged. Tests matched.
+1 1 1	Verify requester membership on management calls	Fleet 6000 to 8000 bp. Subnet runs 38 ok, 1 failed. Limits unchanged. Tests matched.
+1 3 1	Core Protocol: Verify requester membership on management calls	Fleet 2000 to 4000 bp. Subnet runs 25 ok, 0 failed. Limits tighter. Tests matched.
+1 1 2	Subnet: Verify requester membership on management calls	Fleet 8000 to 10000 bp. Subnet runs 12 ok, 0 failed. Limits unchanged. Tests missing.
+1 1 0	Core Protocol: Disallow special identifiers for new users	Fleet 2000 to 4000 bp. Subnet runs 13 ok, 0 failed. Limits unchanged. Tests matched.
+1 1 0	Subnet: Disallow special identifiers for new users	Fleet 8000 to 10000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+1 1 0	Replica: Disallow special identifiers for new users	Fleet 4000 to 6000 bp. Subnet runs 34 ok, 0 failed. Limits unchanged. Tests matched.
+1 1 1	Disallow special identifiers for new users with a regression still open	Fleet 0 to 2000 bp. Subnet runs 21 ok, 0 failed. Limits unchanged. Tests matched.
+1 2 1	Core Protocol: Disallow special identifiers for new users	Fleet 6000 to 8000 bp. Subnet runs 8 ok, 0 failed. Limits unchanged. Tests different.
+1 1 2	Subnet: Disallow special identifiers for new users pending verification	Fleet 2000 to 4000 bp. Subnet runs 42 ok, 0 failed. Limits unchanged. Tests matched.
+1 1 0	Subnet: Validate caller signatures at the subnet boundary	Fleet 6000 to 8000 bp. Subnet runs 43 ok, 0 failed. Limits unchanged. Tests matched.
+1 1 0	Replica: Validate caller signatures at the subnet boundary	Fleet 2000 to 4000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+1 1 0	Validate caller signatures at the subnet boundary after successful replay	Fleet 8000 to 10000 bp. Subnet runs 17 ok, 0 failed. Limits unchanged. Tests matched.
+1 1 1	Core Protocol: Validate caller signatures at the subnet boundary	Fleet 4000 to 6000 bp. Subnet runs 4 ok, 3 failed. Limits unchanged. Tests matched.
+1 3 1	Subnet: Validate caller signatures at the subnet boundary	Fleet 0 to 2000 bp. Subnet runs 38 ok, 0 failed. Limits tighter. Tests matched.
+1 1 2	Replica: Validate caller signatures at the subnet boundary	Fleet 6000 to 8000 bp. Subnet runs 25 ok, 0 failed. Limits unchanged. Tests missing.
+2 2 0	Replica: Change order of debit instructions in execution	Fleet 6000 to 8000 bp. Subnet runs 42 ok, 0 failed. Limits unchanged. Tests matched.
+2 2 0	Change order of debit instructions in execution	Fleet 2000 to 4000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+2 2 0	Core Protocol: Change order of debit instructions in execution after tests passed	Fleet 8000 to 10000 bp. Subnet runs 16 ok, 0 failed. Limits unchanged. Tests matched.
+2 2 1	Subnet: Change order of debit instructions in execution with an outstanding regression	Fleet 4000 to 6000 bp. Subnet runs 3 ok, 0 failed. Limits unchanged. Tests matched.
+2 2 1	Replica: Change order of debit instructions in execution	Fleet 0 to 2000 bp. Subnet runs 37 ok, 0 failed. Limits unchanged. Tests different.
+2 2 2	Change order of debit instructions in execution with incomplete release notes	Fleet 6000 to 8000 bp. Subnet runs 24 ok, 0 failed. Limits unchanged. Tests matched.
+2 2 0	Verify request metadata on the replicated path	Fleet 0 to 2000 bp. Subnet runs 25 ok, 0 failed. Limits unchanged. Tests matched.
+2 2 0	Core Protocol: Verify request metadata on the replicated path	Fleet 6000 to 8000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+2 2 0	Subnet: Verify request metadata on the replicated path	Fleet 2000 to 4000 bp. Subnet runs 46 ok, 0 failed. Limits unchanged. Tests matched.
+2 2 1	Replica: Verify request metadata on the replicated path	Fleet 8000 to 10000 bp. Subnet runs 33 ok, 1 failed. Limits unchanged. Tests matched.
+2 3 1	Verify request metadata on the replicated path	Fleet 4000 to 6000 bp. Subnet runs 20 ok, 0 failed. Limits tighter. Tests matched.
+2 2 2	Core Protocol: Verify request metadata on the replicated path	Fleet 0 to 2000 bp. Subnet runs 7 ok, 0 failed. Limits unchanged. Tests missing.
+2 2 0	Bound callback queue work in each round	Fleet 4000 to 6000 bp. Subnet runs 8 ok, 0 failed. Limits unchanged. Tests matched.
+2 2 0	Core Protocol: Bound callback queue work in each round	Fleet 0 to 2000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+2 2 0	Subnet: Bound callback queue work in each round after successful replay	Fleet 6000 to 8000 bp. Subnet runs 29 ok, 0 failed. Limits unchanged. Tests matched.
+2 2 1	Replica: Bound callback queue work in each round with a regression still open	Fleet 2000 to 4000 bp. Subnet runs 16 ok, 0 failed. Limits unchanged. Tests matched.
+2 2 1	Bound callback queue work in each round	Fleet 8000 to 10000 bp. Subnet runs 3 ok, 0 failed. Limits unchanged. Tests different.
+2 2 2	Core Protocol: Bound callback queue work in each round pending verification	Fleet 4000 to 6000 bp. Subnet runs 37 ok, 0 failed. Limits unchanged. Tests matched.
+2 2 0	Core Protocol: Reject invalid instructions before scheduling	Fleet 8000 to 10000 bp. Subnet runs 38 ok, 0 failed. Limits unchanged. Tests matched.
+2 2 0	Subnet: Reject invalid instructions before scheduling	Fleet 4000 to 6000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+2 2 0	Replica: Reject invalid instructions before scheduling with no change to behavior	Fleet 0 to 2000 bp. Subnet runs 12 ok, 0 failed. Limits unchanged. Tests matched.
+2 2 1	Reject invalid instructions before scheduling	Fleet 6000 to 8000 bp. Subnet runs 46 ok, 3 failed. Limits unchanged. Tests matched.
+2 3 1	Core Protocol: Reject invalid instructions before scheduling	Fleet 2000 to 4000 bp. Subnet runs 33 ok, 0 failed. Limits tighter. Tests matched.
+2 2 2	Subnet: Reject invalid instructions before scheduling	Fleet 8000 to 10000 bp. Subnet runs 20 ok, 0 failed. Limits unchanged. Tests missing.
+2 2 0	Core Protocol: Remove redundant validation of local execution	Fleet 2000 to 4000 bp. Subnet runs 21 ok, 0 failed. Limits unchanged. Tests matched.
+2 2 0	Subnet: Remove redundant validation of local execution	Fleet 8000 to 10000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+2 2 0	Replica: Remove redundant validation of local execution after tests passed	Fleet 4000 to 6000 bp. Subnet runs 42 ok, 0 failed. Limits unchanged. Tests matched.
+2 2 1	Remove redundant validation of local execution with an unfixed regression	Fleet 0 to 2000 bp. Subnet runs 29 ok, 0 failed. Limits unchanged. Tests matched.
+2 2 1	Core Protocol: Remove redundant validation of local execution	Fleet 6000 to 8000 bp. Subnet runs 16 ok, 0 failed. Limits unchanged. Tests different.
+2 2 2	Subnet: Remove redundant validation of local execution with incomplete release evidence	Fleet 2000 to 4000 bp. Subnet runs 3 ok, 0 failed. Limits unchanged. Tests matched.
+2 2 0	Subnet: Fix trap reporting on retry	Fleet 6000 to 8000 bp. Subnet runs 4 ok, 0 failed. Limits unchanged. Tests matched.
+2 2 0	Replica: Fix trap reporting on retry	Fleet 2000 to 4000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+2 2 0	Fix trap reporting on retry	Fleet 8000 to 10000 bp. Subnet runs 25 ok, 0 failed. Limits unchanged. Tests matched.
+2 2 1	Core Protocol: Fix trap reporting on retry	Fleet 4000 to 6000 bp. Subnet runs 12 ok, 2 failed. Limits unchanged. Tests matched.
+2 3 1	Subnet: Fix trap reporting on retry	Fleet 0 to 2000 bp. Subnet runs 46 ok, 0 failed. Limits tighter. Tests matched.
+2 2 2	Replica: Fix trap reporting on retry	Fleet 6000 to 8000 bp. Subnet runs 33 ok, 0 failed. Limits unchanged. Tests missing.
+2 2 0	Subnet: Apply the per-round budget to deferred work	Fleet 0 to 2000 bp. Subnet runs 34 ok, 0 failed. Limits unchanged. Tests matched.
+2 2 0	Replica: Apply the per-round budget to deferred work	Fleet 6000 to 8000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+2 2 0	Apply the per-round budget to deferred work after successful replay	Fleet 2000 to 4000 bp. Subnet runs 8 ok, 0 failed. Limits unchanged. Tests matched.
+2 2 1	Core Protocol: Apply the per-round budget to deferred work with an outstanding regression	Fleet 8000 to 10000 bp. Subnet runs 42 ok, 0 failed. Limits unchanged. Tests matched.
+2 2 1	Subnet: Apply the per-round budget to deferred work	Fleet 4000 to 6000 bp. Subnet runs 29 ok, 0 failed. Limits unchanged. Tests different.
+2 2 2	Replica: Apply the per-round budget to deferred work with incomplete release notes	Fleet 0 to 2000 bp. Subnet runs 16 ok, 0 failed. Limits unchanged. Tests matched.
+2 2 0	Replica: Revert an experimental scheduler tweak	Fleet 4000 to 6000 bp. Subnet runs 17 ok, 0 failed. Limits unchanged. Tests matched.
+2 2 0	Revert an experimental scheduler tweak	Fleet 0 to 2000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+2 2 0	Core Protocol: Revert an experimental scheduler tweak with no change to behavior	Fleet 6000 to 8000 bp. Subnet runs 38 ok, 0 failed. Limits unchanged. Tests matched.
+2 2 1	Subnet: Revert an experimental scheduler tweak	Fleet 2000 to 4000 bp. Subnet runs 25 ok, 1 failed. Limits unchanged. Tests matched.
+2 3 1	Replica: Revert an experimental scheduler tweak	Fleet 8000 to 10000 bp. Subnet runs 12 ok, 0 failed. Limits tighter. Tests matched.
+2 2 2	Revert an experimental scheduler tweak	Fleet 4000 to 6000 bp. Subnet runs 46 ok, 0 failed. Limits unchanged. Tests missing.
+3 3 0	Raise the number of permitted Wasm imports	Fleet 4000 to 6000 bp. Subnet runs 16 ok, 0 failed. Limits unchanged. Tests matched.
+3 3 0	Core Protocol: Raise the number of permitted Wasm imports	Fleet 0 to 2000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+3 3 0	Subnet: Raise the number of permitted Wasm imports	Fleet 6000 to 8000 bp. Subnet runs 37 ok, 0 failed. Limits unchanged. Tests matched.
+3 3 1	Replica: Raise the number of permitted Wasm imports with an unfixed regression	Fleet 2000 to 4000 bp. Subnet runs 24 ok, 0 failed. Limits unchanged. Tests matched.
+3 2 1	Raise the number of permitted Wasm imports	Fleet 8000 to 10000 bp. Subnet runs 11 ok, 0 failed. Limits unchanged. Tests different.
+3 3 2	Core Protocol: Raise the number of permitted Wasm imports with incomplete release evidence	Fleet 4000 to 6000 bp. Subnet runs 45 ok, 0 failed. Limits unchanged. Tests matched.
+3 3 0	Core Protocol: Check an export symbol length before linking	Fleet 8000 to 10000 bp. Subnet runs 46 ok, 0 failed. Limits unchanged. Tests matched.
+3 3 0	Subnet: Check an export symbol length before linking	Fleet 4000 to 6000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+3 3 0	Replica: Check an export symbol length before linking after successful replay	Fleet 0 to 2000 bp. Subnet runs 20 ok, 0 failed. Limits unchanged. Tests matched.
+3 3 1	Check an export symbol length before linking	Fleet 6000 to 8000 bp. Subnet runs 7 ok, 2 failed. Limits unchanged. Tests matched.
+3 3 1	Core Protocol: Check an export symbol length before linking	Fleet 2000 to 4000 bp. Subnet runs 41 ok, 0 failed. Limits tighter. Tests matched.
+3 3 2	Subnet: Check an export symbol length before linking	Fleet 8000 to 10000 bp. Subnet runs 28 ok, 0 failed. Limits unchanged. Tests missing.
+3 3 0	Core Protocol: Restore the old function count ceiling	Fleet 2000 to 4000 bp. Subnet runs 29 ok, 0 failed. Limits unchanged. Tests matched.
+3 3 0	Subnet: Restore the old function count ceiling	Fleet 8000 to 10000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+3 3 0	Replica: Restore the old function count ceiling with no change to behavior	Fleet 4000 to 6000 bp. Subnet runs 3 ok, 0 failed. Limits unchanged. Tests matched.
+3 3 1	Restore the old function count ceiling with an outstanding regression	Fleet 0 to 2000 bp. Subnet runs 37 ok, 0 failed. Limits unchanged. Tests matched.
+3 2 1	Core Protocol: Restore the old function count ceiling	Fleet 6000 to 8000 bp. Subnet runs 24 ok, 0 failed. Limits unchanged. Tests different.
+3 3 2	Subnet: Restore the old function count ceiling with incomplete release notes	Fleet 2000 to 4000 bp. Subnet runs 11 ok, 0 failed. Limits unchanged. Tests matched.
+3 3 0	Subnet: Reject unbounded module allocations with a new message	Fleet 6000 to 8000 bp. Subnet runs 12 ok, 0 failed. Limits unchanged. Tests matched.
+3 3 0	Replica: Reject unbounded module allocations with a new message	Fleet 2000 to 4000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+3 3 0	Reject unbounded module allocations with a new message after tests passed	Fleet 8000 to 10000 bp. Subnet runs 33 ok, 0 failed. Limits unchanged. Tests matched.
+3 3 1	Core Protocol: Reject unbounded module allocations with a new message	Fleet 4000 to 6000 bp. Subnet runs 20 ok, 1 failed. Limits unchanged. Tests matched.
+3 3 1	Subnet: Reject unbounded module allocations with a new message	Fleet 0 to 2000 bp. Subnet runs 7 ok, 0 failed. Limits tighter. Tests matched.
+3 3 2	Replica: Reject unbounded module allocations with a new message	Fleet 6000 to 8000 bp. Subnet runs 41 ok, 0 failed. Limits unchanged. Tests missing.
+3 3 0	Subnet: Revise the section quota on application subnets	Fleet 0 to 2000 bp. Subnet runs 42 ok, 0 failed. Limits unchanged. Tests matched.
+3 3 0	Replica: Revise the section quota on application subnets	Fleet 6000 to 8000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+3 3 0	Revise the section quota on application subnets	Fleet 2000 to 4000 bp. Subnet runs 16 ok, 0 failed. Limits unchanged. Tests matched.
+3 3 1	Core Protocol: Revise the section quota on application subnets with a regression still open	Fleet 8000 to 10000 bp. Subnet runs 3 ok, 0 failed. Limits unchanged. Tests matched.
+3 2 1	Subnet: Revise the section quota on application subnets	Fleet 4000 to 6000 bp. Subnet runs 37 ok, 0 failed. Limits unchanged. Tests different.
+3 3 2	Replica: Revise the section quota on application subnets pending verification	Fleet 0 to 2000 bp. Subnet runs 24 ok, 0 failed. Limits unchanged. Tests matched.
+3 3 0	Replica: Limit metadata for canister modules	Fleet 4000 to 6000 bp. Subnet runs 25 ok, 0 failed. Limits unchanged. Tests matched.
+3 3 0	Limit metadata for canister modules	Fleet 0 to 2000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+3 3 0	Core Protocol: Limit metadata for canister modules after successful replay	Fleet 6000 to 8000 bp. Subnet runs 46 ok, 0 failed. Limits unchanged. Tests matched.
+3 3 1	Subnet: Limit metadata for canister modules	Fleet 2000 to 4000 bp. Subnet runs 33 ok, 3 failed. Limits unchanged. Tests matched.
+3 3 1	Replica: Limit metadata for canister modules	Fleet 8000 to 10000 bp. Subnet runs 20 ok, 0 failed. Limits tighter. Tests matched.
+3 3 2	Limit metadata for canister modules	Fleet 4000 to 6000 bp. Subnet runs 7 ok, 0 failed. Limits unchanged. Tests missing.
+3 3 0	Replica: Clarify a memory budget diagnostic	Fleet 8000 to 10000 bp. Subnet runs 8 ok, 0 failed. Limits unchanged. Tests matched.
+3 3 0	Clarify a memory budget diagnostic	Fleet 4000 to 6000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+3 3 0	Core Protocol: Clarify a memory budget diagnostic with no change to behavior	Fleet 0 to 2000 bp. Subnet runs 29 ok, 0 failed. Limits unchanged. Tests matched.
+3 3 1	Subnet: Clarify a memory budget diagnostic with an unfixed regression	Fleet 6000 to 8000 bp. Subnet runs 16 ok, 0 failed. Limits unchanged. Tests matched.
+3 2 1	Replica: Clarify a memory budget diagnostic	Fleet 2000 to 4000 bp. Subnet runs 3 ok, 0 failed. Limits unchanged. Tests different.
+3 3 2	Clarify a memory budget diagnostic with incomplete release evidence	Fleet 8000 to 10000 bp. Subnet runs 37 ok, 0 failed. Limits unchanged. Tests matched.
+3 3 0	Compute the byte cap using normalized size	Fleet 2000 to 4000 bp. Subnet runs 38 ok, 0 failed. Limits unchanged. Tests matched.
+3 3 0	Core Protocol: Compute the byte cap using normalized size	Fleet 8000 to 10000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+3 3 0	Subnet: Compute the byte cap using normalized size after tests passed	Fleet 4000 to 6000 bp. Subnet runs 12 ok, 0 failed. Limits unchanged. Tests matched.
+3 3 1	Replica: Compute the byte cap using normalized size	Fleet 0 to 2000 bp. Subnet runs 46 ok, 2 failed. Limits unchanged. Tests matched.
+3 3 1	Compute the byte cap using normalized size	Fleet 6000 to 8000 bp. Subnet runs 33 ok, 0 failed. Limits tighter. Tests matched.
+3 3 2	Core Protocol: Compute the byte cap using normalized size	Fleet 2000 to 4000 bp. Subnet runs 20 ok, 0 failed. Limits unchanged. Tests missing.
+4 4 0	Core Protocol: Retain pages when restoring stable data	Fleet 2000 to 4000 bp. Subnet runs 37 ok, 0 failed. Limits unchanged. Tests matched.
+4 4 0	Subnet: Retain pages when restoring stable data	Fleet 8000 to 10000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+4 4 0	Replica: Retain pages when restoring stable data after successful replay	Fleet 4000 to 6000 bp. Subnet runs 11 ok, 0 failed. Limits unchanged. Tests matched.
+4 4 1	Retain pages when restoring stable data with a regression still open	Fleet 0 to 2000 bp. Subnet runs 45 ok, 0 failed. Limits unchanged. Tests matched.
+4 2 1	Core Protocol: Retain pages when restoring stable data	Fleet 6000 to 8000 bp. Subnet runs 32 ok, 0 failed. Limits unchanged. Tests different.
+4 4 2	Subnet: Retain pages when restoring stable data pending verification	Fleet 2000 to 4000 bp. Subnet runs 19 ok, 0 failed. Limits unchanged. Tests matched.
+4 4 0	Subnet: Reject malformed checkpoint metadata early	Fleet 6000 to 8000 bp. Subnet runs 20 ok, 0 failed. Limits unchanged. Tests matched.
+4 4 0	Replica: Reject malformed checkpoint metadata early	Fleet 2000 to 4000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+4 4 0	Reject malformed checkpoint metadata early with no change to behavior	Fleet 8000 to 10000 bp. Subnet runs 41 ok, 0 failed. Limits unchanged. Tests matched.
+4 4 1	Core Protocol: Reject malformed checkpoint metadata early	Fleet 4000 to 6000 bp. Subnet runs 28 ok, 3 failed. Limits unchanged. Tests matched.
+4 3 1	Subnet: Reject malformed checkpoint metadata early	Fleet 0 to 2000 bp. Subnet runs 15 ok, 0 failed. Limits tighter. Tests matched.
+4 4 2	Replica: Reject malformed checkpoint metadata early	Fleet 6000 to 8000 bp. Subnet runs 2 ok, 0 failed. Limits unchanged. Tests missing.
+4 4 0	Subnet: Validate ownership records on a backup before restore	Fleet 0 to 2000 bp. Subnet runs 3 ok, 0 failed. Limits unchanged. Tests matched.
+4 4 0	Replica: Validate ownership records on a backup before restore	Fleet 6000 to 8000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+4 4 0	Validate ownership records on a backup before restore after tests passed	Fleet 2000 to 4000 bp. Subnet runs 24 ok, 0 failed. Limits unchanged. Tests matched.
+4 4 1	Core Protocol: Validate ownership records on a backup before restore with an unfixed regression	Fleet 8000 to 10000 bp. Subnet runs 11 ok, 0 failed. Limits unchanged. Tests matched.
+4 2 1	Subnet: Validate ownership records on a backup before restore	Fleet 4000 to 6000 bp. Subnet runs 45 ok, 0 failed. Limits unchanged. Tests different.
+4 4 2	Replica: Validate ownership records on a backup before restore with incomplete release evidence	Fleet 0 to 2000 bp. Subnet runs 32 ok, 0 failed. Limits unchanged. Tests matched.
+4 4 0	Replica: Recover dirty pages after an upgrade	Fleet 4000 to 6000 bp. Subnet runs 33 ok, 0 failed. Limits unchanged. Tests matched.
+4 4 0	Recover dirty pages after an upgrade	Fleet 0 to 2000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+4 4 0	Core Protocol: Recover dirty pages after an upgrade	Fleet 6000 to 8000 bp. Subnet runs 7 ok, 0 failed. Limits unchanged. Tests matched.
+4 4 1	Subnet: Recover dirty pages after an upgrade	Fleet 2000 to 4000 bp. Subnet runs 41 ok, 2 failed. Limits unchanged. Tests matched.
+4 3 1	Replica: Recover dirty pages after an upgrade	Fleet 8000 to 10000 bp. Subnet runs 28 ok, 0 failed. Limits tighter. Tests matched.
+4 4 2	Recover dirty pages after an upgrade	Fleet 4000 to 6000 bp. Subnet runs 15 ok, 0 failed. Limits unchanged. Tests missing.
+4 4 0	Replica: Correct errors in disk image import	Fleet 8000 to 10000 bp. Subnet runs 16 ok, 0 failed. Limits unchanged. Tests matched.
+4 4 0	Correct errors in disk image import	Fleet 4000 to 6000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+4 4 0	Core Protocol: Correct errors in disk image import after successful replay	Fleet 0 to 2000 bp. Subnet runs 37 ok, 0 failed. Limits unchanged. Tests matched.
+4 4 1	Subnet: Correct errors in disk image import with an outstanding regression	Fleet 6000 to 8000 bp. Subnet runs 24 ok, 0 failed. Limits unchanged. Tests matched.
+4 2 1	Replica: Correct errors in disk image import	Fleet 2000 to 4000 bp. Subnet runs 11 ok, 0 failed. Limits unchanged. Tests different.
+4 4 2	Correct errors in disk image import with incomplete release notes	Fleet 8000 to 10000 bp. Subnet runs 45 ok, 0 failed. Limits unchanged. Tests matched.
+4 4 0	Track snapshot versions across rounds	Fleet 2000 to 4000 bp. Subnet runs 46 ok, 0 failed. Limits unchanged. Tests matched.
+4 4 0	Core Protocol: Track snapshot versions across rounds	Fleet 8000 to 10000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+4 4 0	Subnet: Track snapshot versions across rounds with no change to behavior	Fleet 4000 to 6000 bp. Subnet runs 20 ok, 0 failed. Limits unchanged. Tests matched.
+4 4 1	Replica: Track snapshot versions across rounds	Fleet 0 to 2000 bp. Subnet runs 7 ok, 1 failed. Limits unchanged. Tests matched.
+4 3 1	Track snapshot versions across rounds	Fleet 6000 to 8000 bp. Subnet runs 41 ok, 0 failed. Limits tighter. Tests matched.
+4 4 2	Core Protocol: Track snapshot versions across rounds	Fleet 2000 to 4000 bp. Subnet runs 28 ok, 0 failed. Limits unchanged. Tests missing.
+4 4 0	Revert a change to database compaction	Fleet 6000 to 8000 bp. Subnet runs 29 ok, 0 failed. Limits unchanged. Tests matched.
+4 4 0	Core Protocol: Revert a change to database compaction	Fleet 2000 to 4000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+4 4 0	Subnet: Revert a change to database compaction after tests passed	Fleet 8000 to 10000 bp. Subnet runs 3 ok, 0 failed. Limits unchanged. Tests matched.
+4 4 1	Replica: Revert a change to database compaction with a regression still open	Fleet 4000 to 6000 bp. Subnet runs 37 ok, 0 failed. Limits unchanged. Tests matched.
+4 2 1	Revert a change to database compaction	Fleet 0 to 2000 bp. Subnet runs 24 ok, 0 failed. Limits unchanged. Tests different.
+4 4 2	Core Protocol: Revert a change to database compaction pending verification	Fleet 6000 to 8000 bp. Subnet runs 11 ok, 0 failed. Limits unchanged. Tests matched.
+4 4 0	Core Protocol: Check stored chunks for completeness during load	Fleet 0 to 2000 bp. Subnet runs 12 ok, 0 failed. Limits unchanged. Tests matched.
+4 4 0	Subnet: Check stored chunks for completeness during load	Fleet 6000 to 8000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+4 4 0	Replica: Check stored chunks for completeness during load	Fleet 2000 to 4000 bp. Subnet runs 33 ok, 0 failed. Limits unchanged. Tests matched.
+4 4 1	Check stored chunks for completeness during load	Fleet 8000 to 10000 bp. Subnet runs 20 ok, 3 failed. Limits unchanged. Tests matched.
+4 3 1	Core Protocol: Check stored chunks for completeness during load	Fleet 4000 to 6000 bp. Subnet runs 7 ok, 0 failed. Limits tighter. Tests matched.
+4 4 2	Subnet: Check stored chunks for completeness during load	Fleet 0 to 2000 bp. Subnet runs 41 ok, 0 failed. Limits unchanged. Tests missing.
+5 5 0	Subnet: Return clearer HTTP request errors	Fleet 0 to 2000 bp. Subnet runs 11 ok, 0 failed. Limits unchanged. Tests matched.
+5 5 0	Replica: Return clearer HTTP request errors	Fleet 6000 to 8000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+5 5 0	Return clearer HTTP request errors with no change to behavior	Fleet 2000 to 4000 bp. Subnet runs 32 ok, 0 failed. Limits unchanged. Tests matched.
+5 5 1	Core Protocol: Return clearer HTTP request errors with an outstanding regression	Fleet 8000 to 10000 bp. Subnet runs 19 ok, 0 failed. Limits unchanged. Tests matched.
+5 2 1	Subnet: Return clearer HTTP request errors	Fleet 4000 to 6000 bp. Subnet runs 6 ok, 0 failed. Limits unchanged. Tests different.
+5 5 2	Replica: Return clearer HTTP request errors with incomplete release notes	Fleet 0 to 2000 bp. Subnet runs 40 ok, 0 failed. Limits unchanged. Tests matched.
+5 5 0	Replica: Validate the gateway routing cache	Fleet 4000 to 6000 bp. Subnet runs 41 ok, 0 failed. Limits unchanged. Tests matched.
+5 5 0	Validate the gateway routing cache	Fleet 0 to 2000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+5 5 0	Core Protocol: Validate the gateway routing cache after tests passed	Fleet 6000 to 8000 bp. Subnet runs 15 ok, 0 failed. Limits unchanged. Tests matched.
+5 5 1	Subnet: Validate the gateway routing cache	Fleet 2000 to 4000 bp. Subnet runs 2 ok, 1 failed. Limits unchanged. Tests matched.
+5 3 1	Replica: Validate the gateway routing cache	Fleet 8000 to 10000 bp. Subnet runs 36 ok, 0 failed. Limits tighter. Tests matched.
+5 5 2	Validate the gateway routing cache	Fleet 4000 to 6000 bp. Subnet runs 23 ok, 0 failed. Limits unchanged. Tests missing.
+5 5 0	Replica: Reject missing headers on peer connections	Fleet 8000 to 10000 bp. Subnet runs 24 ok, 0 failed. Limits unchanged. Tests matched.
+5 5 0	Reject missing headers on peer connections	Fleet 4000 to 6000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+5 5 0	Core Protocol: Reject missing headers on peer connections	Fleet 0 to 2000 bp. Subnet runs 45 ok, 0 failed. Limits unchanged. Tests matched.
+5 5 1	Subnet: Reject missing headers on peer connections with a regression still open	Fleet 6000 to 8000 bp. Subnet runs 32 ok, 0 failed. Limits unchanged. Tests matched.
+5 2 1	Replica: Reject missing headers on peer connections	Fleet 2000 to 4000 bp. Subnet runs 19 ok, 0 failed. Limits unchanged. Tests different.
+5 5 2	Reject missing headers on peer connections pending verification	Fleet 8000 to 10000 bp. Subnet runs 6 ok, 0 failed. Limits unchanged. Tests matched.
+5 5 0	Fix peer retry accounting	Fleet 2000 to 4000 bp. Subnet runs 7 ok, 0 failed. Limits unchanged. Tests matched.
+5 5 0	Core Protocol: Fix peer retry accounting	Fleet 8000 to 10000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+5 5 0	Subnet: Fix peer retry accounting after successful replay	Fleet 4000 to 6000 bp. Subnet runs 28 ok, 0 failed. Limits unchanged. Tests matched.
+5 5 1	Replica: Fix peer retry accounting	Fleet 0 to 2000 bp. Subnet runs 15 ok, 3 failed. Limits unchanged. Tests matched.
+5 3 1	Fix peer retry accounting	Fleet 6000 to 8000 bp. Subnet runs 2 ok, 0 failed. Limits tighter. Tests matched.
+5 5 2	Core Protocol: Fix peer retry accounting	Fleet 2000 to 4000 bp. Subnet runs 36 ok, 0 failed. Limits unchanged. Tests missing.
+5 5 0	Count block traffic on the outbound path	Fleet 6000 to 8000 bp. Subnet runs 37 ok, 0 failed. Limits unchanged. Tests matched.
+5 5 0	Core Protocol: Count block traffic on the outbound path	Fleet 2000 to 4000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+5 5 0	Subnet: Count block traffic on the outbound path with no change to behavior	Fleet 8000 to 10000 bp. Subnet runs 11 ok, 0 failed. Limits unchanged. Tests matched.
+5 5 1	Replica: Count block traffic on the outbound path with an unfixed regression	Fleet 4000 to 6000 bp. Subnet runs 45 ok, 0 failed. Limits unchanged. Tests matched.
+5 2 1	Count block traffic on the outbound path	Fleet 0 to 2000 bp. Subnet runs 32 ok, 0 failed. Limits unchanged. Tests different.
+5 5 2	Core Protocol: Count block traffic on the outbound path with incomplete release evidence	Fleet 6000 to 8000 bp. Subnet runs 19 ok, 0 failed. Limits unchanged. Tests matched.
+5 5 0	Core Protocol: Revise outcall bandwidth limits	Fleet 0 to 2000 bp. Subnet runs 20 ok, 0 failed. Limits unchanged. Tests matched.
+5 5 0	Subnet: Revise outcall bandwidth limits	Fleet 6000 to 8000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+5 5 0	Replica: Revise outcall bandwidth limits after tests passed	Fleet 2000 to 4000 bp. Subnet runs 41 ok, 0 failed. Limits unchanged. Tests matched.
+5 5 1	Revise outcall bandwidth limits	Fleet 8000 to 10000 bp. Subnet runs 28 ok, 2 failed. Limits unchanged. Tests matched.
+5 3 1	Core Protocol: Revise outcall bandwidth limits	Fleet 4000 to 6000 bp. Subnet runs 15 ok, 0 failed. Limits tighter. Tests matched.
+5 5 2	Subnet: Revise outcall bandwidth limits	Fleet 0 to 2000 bp. Subnet runs 2 ok, 0 failed. Limits unchanged. Tests missing.
+5 5 0	Core Protocol: Remove an obsolete transport option	Fleet 4000 to 6000 bp. Subnet runs 3 ok, 0 failed. Limits unchanged. Tests matched.
+5 5 0	Subnet: Remove an obsolete transport option	Fleet 0 to 2000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+5 5 0	Replica: Remove an obsolete transport option	Fleet 6000 to 8000 bp. Subnet runs 24 ok, 0 failed. Limits unchanged. Tests matched.
+5 5 1	Remove an obsolete transport option with an outstanding regression	Fleet 2000 to 4000 bp. Subnet runs 11 ok, 0 failed. Limits unchanged. Tests matched.
+5 2 1	Core Protocol: Remove an obsolete transport option	Fleet 8000 to 10000 bp. Subnet runs 45 ok, 0 failed. Limits unchanged. Tests different.
+5 5 2	Subnet: Remove an obsolete transport option with incomplete release notes	Fleet 4000 to 6000 bp. Subnet runs 32 ok, 0 failed. Limits unchanged. Tests matched.
+5 5 0	Subnet: Measure queue pressure at the network edge	Fleet 8000 to 10000 bp. Subnet runs 33 ok, 0 failed. Limits unchanged. Tests matched.
+5 5 0	Replica: Measure queue pressure at the network edge	Fleet 4000 to 6000 bp. Subnet runs 0 ok, 0 failed. Limits unchanged. Tests matched.
+5 5 0	Measure queue pressure at the network edge after successful replay	Fleet 0 to 2000 bp. Subnet runs 7 ok, 0 failed. Limits unchanged. Tests matched.
+5 5 1	Core Protocol: Measure queue pressure at the network edge	Fleet 6000 to 8000 bp. Subnet runs 41 ok, 1 failed. Limits unchanged. Tests matched.
+5 3 1	Subnet: Measure queue pressure at the network edge	Fleet 2000 to 4000 bp. Subnet runs 28 ok, 0 failed. Limits tighter. Tests matched.
+5 5 2	Replica: Measure queue pressure at the network edge	Fleet 8000 to 10000 bp. Subnet runs 15 ok, 0 failed. Limits unchanged. Tests missing.
