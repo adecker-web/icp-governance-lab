@@ -32,7 +32,7 @@ export async function startHybrid(doc,win,_id,_open,load=collect,past=REPLAY8,op
  <div class="impact-totals" id="counts">Reading the public journal…</div>
  <div id="takeaway" aria-live="polite">Recommendations only. The governor cannot vote.</div></div>
  <div class="pair-mini"><a href="#review8">Review a case ↓</a><a href="#replay8">62 upgrades ↓</a><a href="#economy8">Staking scenarios ↓</a><a href="#library8">Research library ↓</a>
- <a id="reports8">Weekly results ↗</a><a id="protocol8">Study rules ↗</a></div>
+ <a href="/?predict">Phase 9 forecasts →</a><a id="reports8">Weekly results ↗</a><a id="protocol8">Study rules ↗</a></div>
  <section class="trial-panel" id="review8">
  <div class="trial-top"><div class="kicker">Decision record</div><div class="htabs">
  <button id="live8" aria-pressed="false">Live</button><button id="demo8" aria-pressed="true">Historical replays</button></div></div>

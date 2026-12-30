@@ -15,6 +15,7 @@ const roles=[['router',target('router','MODEL_ID')],['observer',target('observer
 if(process.argv.includes('--phase5'))roles.push(['specialist',target('specialist','SPECIALIST_ID')],['language',target('language','LANGUAGE_ID')]);
 if(process.argv.includes('--phase7'))roles.push(['rapid',target('rapid','RAPID_ID')],['analyst',target('analyst','ANALYST_ID')]);
 if(process.argv.includes('--phase8'))roles.push(['hybrid',target('hybrid','HYBRID_ID')],['reviewer',target('reviewer','REVIEWER_ID')]);
+if(process.argv.includes('--phase9'))roles.push(['predict',target('predict','PREDICT_ID')],['critic',target('critic','CRITIC_ID')]);
 for(const [role,canisterId] of roles){
   const path=StatePaths.canisterModuleHash(canisterId);
   const {values}=await agent.readState({canisterId},{paths:[path]});

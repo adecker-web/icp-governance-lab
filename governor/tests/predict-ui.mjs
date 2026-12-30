@@ -1,0 +1,31 @@
+import {readFileSync as read} from 'node:fs';
+import {JSDOM} from 'jsdom';
+import assert from 'node:assert/strict';
+import {startPredict} from '../ui/predict.mjs';
+import {collect} from '../predict/score.mjs';
+import {unpack} from '../predict/archive.mjs';
+const seed=JSON.parse(read('predict/reports/opening.json','utf8'));
+const dom=new JSDOM(read('ui/index.html','utf8'),{url:'https://example.org/?predict'});
+const w=dom.window,d=w.document,$=id=>d.getElementById(id);
+let down=false,live=process.argv.includes('--live');
+try{
+ const fn=async()=>{if(down)throw Error('disconnected');return live?collect():unpack(seed)};
+ await startPredict(d,w,null,null,fn,seed);
+ assert.notEqual($('health').textContent,'Verification unavailable');
+ assert.match($('proof9').textContent,/16 of 16/);
+ $('demo9').click();
+ assert.equal($('choose9').options.length,8);
+ assert.match($('case9').textContent,/22.52 hours/);
+ assert.match($('case9').textContent,/1.54%/);
+ $('choose9').value='144977';$('choose9').onchange();assert.match($('case9').textContent,/Reject/);
+ $('next9').click();assert.equal($('choose9').value,'144973');
+ $('prev9').click();assert.equal($('choose9').value,'144977');
+ $('live9').click();if(!live)assert.match($('case9').textContent,/Waiting for a new proposal/);
+ $('now9').click();if(!live)assert.match($('results9').textContent,/Pending/);
+ $('past9').click();assert.match($('results9').textContent,/0.00284729/);
+ assert.equal(d.querySelectorAll('#delta9 tr').length,4);
+ assert.equal(d.querySelectorAll('#econvalues9 div').length,4);
+ assert.equal(d.querySelectorAll('#follow9 tr').length,4);
+ console.log($('health').textContent,$('proof9').textContent,$('last').textContent);
+ down=true;await $('sync').onclick();assert.equal($('error').hidden,false);assert.equal($('save9').disabled,true);
+}finally{w.close()}

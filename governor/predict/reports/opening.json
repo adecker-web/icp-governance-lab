@@ -1,0 +1,1164 @@
+{
+  "publication": 0,
+  "cutoff": 1798641190,
+  "hashes": {
+    "qc7qk-2qaaa-aaack-qaama-cai": "ab893601c5996a6566ab9d3d61451eb598d343b68dbc5c73d7a372cc8ae8ad00",
+    "qf6w6-xiaaa-aaack-qaamq-cai": "4f104cb9a86341f85a89bd5abb60867bf1da753533b8ff65b769d0c8b3f5f0f9"
+  },
+  "h": {
+    "fit": "112e762334c483735f1ea41f2dafc8a34d6e183365b5b11415359975b22660ba",
+    "model": "qf6w6-xiaaa-aaack-qaamq-cai",
+    "active": "0",
+    "opened": "1798641055",
+    "pending": "0",
+    "unstamped": "0",
+    "alerts": [],
+    "gaps": "0",
+    "loss": "0",
+    "clock": "1798641189",
+    "close": "1814856000",
+    "count": "8",
+    "missed": "0",
+    "through": "1798641178",
+    "uncertain": [],
+    "history": "62",
+    "scans": "11",
+    "version": "0.9.0",
+    "issues": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "finish": "1806388800",
+    "failedJobs": "0",
+    "budget": {
+      "at": "1798641068",
+      "staked": "28751035727226894",
+      "maturity": "9706292222010717",
+      "paid": "0",
+      "pool": "5276823776869",
+      "locked": "24383274325674004",
+      "event": "1798560001",
+      "metricsAt": "1798559911",
+      "supply": "56013308884168202",
+      "rounds": "1"
+    },
+    "registry": {
+      "pair": {
+        "bp": "10000",
+        "old": "d3a3e2bbf45554f2bd8164b877df31f9ff758740",
+        "next": "9d7a33f0c51d4e5a6d2cc6832e20944fd85abc24"
+      },
+      "read": "1798641178",
+      "version": "67476",
+      "changed": "1797589464"
+    },
+    "daily": [
+      {
+        "at": "1798641068",
+        "staked": "28751035727226894",
+        "maturity": "9706292222010717",
+        "paid": "0",
+        "pool": "5276823776869",
+        "locked": "24383274325674004",
+        "event": "1798560001",
+        "metricsAt": "1798559911",
+        "supply": "56013308884168202",
+        "rounds": "1"
+      }
+    ],
+    "waiting": "0",
+    "lastScan": "1798641178",
+    "backlog": false
+  },
+  "items": [
+    {
+      "id": "145778",
+      "filed": "1798501925",
+      "focus": "8",
+      "status": 1,
+      "title": "Upgrade Internet Identity Frontend Canister to 676ba19f",
+      "topic": "Code installation",
+      "action": "Install Code",
+      "requested": {
+        "bp": "10001",
+        "old": "",
+        "next": ""
+      },
+      "historyCount": "0",
+      "context": "Compare the declared module digest with the action. Matching values still require an independent build and rollback review.",
+      "control": "Abstain",
+      "recentFailure": "0",
+      "source": "https://docs.internetcomputer.org/references/nns-proposal-types/",
+      "observedDecision": 0,
+      "call": "Abstain",
+      "card": "5",
+      "request": "Rebuild the exact revision, check the upgrade arguments and verify rollback with preserved state.",
+      "long": true,
+      "explanation": "The evidence does not authorize a directional recommendation. The model cannot expand that authority.",
+      "refs": [],
+      "roll": "0",
+      "seen": "1798641091",
+      "slow": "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",
+      "deadline": "1798847525",
+      "early": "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",
+      "score": {
+        "at": "1798641109",
+        "stance": 2,
+        "check": 1,
+        "risk": 1,
+        "instructions": "44665298402",
+        "steps": 5,
+        "tokens": 150,
+        "margin": 136
+      },
+      "issued": "1798641091",
+      "example": true,
+      "evidence": "Code upgrade. Independent build and recovery evidence are missing. Check state migration.",
+      "group": "4",
+      "incident": "0",
+      "advice": "Abstain",
+      "signal": "Review required",
+      "prompt": "Upgrade Internet Identity Frontend Canister to 676ba19f\n# Frontend Canister Upgrade\n\nInternet Identity now pre-selects what you shared with an app before, on every device, and skips the consent screen when nothing changed. In ICP Alerts you can choose which apps notify you, notifications for named apps like nns.ic0.app work again, and each access method ",
+      "chance": "73",
+      "index": "34",
+      "executed": 0,
+      "cohort": "3",
+      "prior": {
+        "pair": {
+          "bp": "10001",
+          "old": "",
+          "next": ""
+        },
+        "read": "0",
+        "version": "0",
+        "changed": "0"
+      },
+      "initial": 1,
+      "budget": {
+        "at": "0",
+        "staked": "0",
+        "maturity": "0",
+        "paid": "0",
+        "pool": "0",
+        "locked": "0",
+        "event": "0",
+        "metricsAt": "0",
+        "supply": "0",
+        "rounds": "0"
+      },
+      "decided": 0,
+      "failed": 0,
+      "resolvedAt": 0,
+      "facts": "Target uqzsh-gqaaa-aaaaq-qaada-cai. Module digest ff546f371fcb4ace8e221d65200285dc8a9eb497e2ac7e8be65915609f3971e5.",
+      "engine": false,
+      "reason": "The stated hash matches. Independent build and recovery evidence is missing."
+    },
+    {
+      "id": "145769",
+      "filed": "1797836421",
+      "focus": "8",
+      "status": 4,
+      "title": "Update subnet tdb26 to replica version 9d7a33f",
+      "topic": "Subnet release",
+      "action": "Deploy GuestOS To All Subnet Nodes",
+      "requested": {
+        "bp": "10001",
+        "old": "",
+        "next": ""
+      },
+      "historyCount": "0",
+      "context": "Check the elected version and distinct earlier executions. An execution record cannot establish sustained health.",
+      "control": "Support",
+      "recentFailure": "0",
+      "source": "https://docs.internetcomputer.org/concepts/evolution-scaling/",
+      "observedDecision": "1798641088",
+      "call": "Abstain",
+      "card": "0",
+      "request": "Inspect release health, operator impact and the rollback plan.",
+      "long": false,
+      "explanation": "The critic did not confirm support. Review service health and the cost of delaying this step.",
+      "refs": [
+        "145761",
+        "145760",
+        "145759",
+        "145685"
+      ],
+      "roll": "0",
+      "seen": "1798641088",
+      "slow": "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",
+      "deadline": "1798182021",
+      "early": "2dn3v2ZzdGF0dXNncmVwbGllZGVyZXBseaFjYXJnWQcjRElETAFtewEAmA7Z2fejZHRyZWWDAYMBgwGCBFggZ/gDtW7x+8zYSyhRFkjGftPJRZTpDG0uwbO1aoV4DKCDAkhjYW5pc3RlcoMBggRYIGVDBEt6FkqttogGZ032GzTfK9YRhUrNANkpSRKdlaDhgwGCBFggfyAD60b2hegvBrBV5UtbIaCWIq4lPJS2RFemZiVOpgSDAYIEWCBmjzQRRijfAj/DQF6HS/w2+hfqE4NC2Tugc60FdJSft4MBgwJKAAAAAAlQABgBAYMBgwGDAYIEWCDfAP9in+vFAVi9dzKKH3sVW1B/SgLe7ugnjc3v3NjMv4MCTmNlcnRpZmllZF9kYXRhggNYIBTBQab4RCXw5RsVmyBxC9DZ6sDnYTcchpXv4FCCPoDAggRYILFYg37YDc/qwZUBITFR+oJk4bYAQn63PY2HhiUQ8GhjggRYICMrEOwo8WnrhGUqYe/5XcZq2Vd3XTNKPuhYBnMKhDOWggRYIA7vpiQO7nnK8ihW0CtufcnKbVlBCxvixAcglB8GnEkKggRYIHh84unYjYSk0o6z7BtXXtozmvoBsOfxZukasRU2rpZdgwGCBFggRwigW8l3nGipAmeeiHb6MmOUW2c2TZ5bNofoUcjYLFSDAYIEWCBzBc6eFGjKGCh2bqW0MNb8DAs/wqCNdTVLlOXuaug1tYMCRHRpbWWCA0nW2+X9ptKD+xhpc2lnbmF0dXJlWDC0+LKue/+vo6wGCjDdZWylBYl3xdP9RqG93MxRhuqpYcE6dDWvW/ojnI09c0BHzWhqZGVsZWdhdGlvbqJpc3VibmV0X2lkWB0cFJBl/4MlAsfzyUdtev4qq4T/NFwrkKKTa+YzAmtjZXJ0aWZpY2F0ZVkEi9nZ96JkdHJlZYMBgwGCBFggPM0ZgvzIaiGFCCJHPn8b4mF4IZYXxmMWzvl4wCBr02qDAYMCT2NhbmlzdGVyX3Jhbmdlc4MBgwGDAYMBggRYIFjG0/ty6cF+/xItFuUj5An1COq+qBto+PCeZWtyIFzOgwGDAYIEWCAYV5tQ6EFyoY3tl0UU9k+lWKGItDCN/pvXYOCggaePjYMBgwGDAlgdHBSQZf+DJQLH88lHbXr+KquE/zRcK5Cik2vmMwKDAkoAAAAACVAAAAEBggNYG9nZ94GCSgAAAAAJUAAAAQFKAAAAAAlf//8BAYIEWCAyRDfgYOI8bmJXqvwklq7TcDz/kX+3Gup6oikbyCCgIIIEWCCgvOGe4Y2el7VIUvmdU/xsKW6jSivuNmgACRd0yBlRN4IEWCAyYSHc8EFO212VSID7toJO+6Z51hHUsmwO+YON0ncETIIEWCCNjnbm4vHbSu5xvWiRPGFWG6+HhUiYLcasr54kz7rhfIIEWCCAvXHCTFop2iXjZFgLIHK5A4/QSplKM3sT74ZqcxCG84IEWCBKHzx+BrgVbrnhEhqWcGi2RuIoUOfa4CTrjsIU2E8lfoIEWCA7p8TNWMFDBVUZn93fjMWPvcFiCUl34zok9c60M+D8EYMBggRYICi+uI4utj6Lfe9KJVVkSwoYJYvyX3Yrbi/NojeVPX/kgwGDAkZzdWJuZXSDAYMBgwGDAYIEWCCutzSBgltKVYRD1Bo1X4xRskGUPFp/eE1ccbfqD0YI4oMBgwGCBFggpgbIXVEnPtbGYSY1Qdam8exb2Ym6n1ZEB7q9SFvvcLqDAYMBgwJYHRwUkGX/gyUCx/PJR216/iqrhP80XCuQopNr5jMCgwGDAYIEWCDV0DILiCeI68MtxTHJGyfGW/48Zzk4CCIMM2i2cR2YCYMCSnB1YmxpY19rZXmCA1iFMIGCMB0GDSsGAQQBgtx8BQMBAgEGDCsGAQQBgtx8BQMCAQNhAI+6Z9lCCZOLDsNdVPrD7WLjbQ0jpcIaB3uObsBeBh3Gostb93/ZuwG1Zfj0O0q6dhiEu5nUhTksKqd2pkBDxsypGt0dtDif5gb8vI5iBNcgL+riNtmUbLfqcXhcnQ45z4MCRHR5cGWCA0xjbG91ZF9lbmdpbmWCBFggmFgc9UbNgtq4dof4lF0SDMoRoBunJD7+/paEeDZqpsKCBFggUpbtpzzu8Q/oj3kaqFuAMUe6NLzpiLG3wgqUt9YuRzqCBFggzYEwVAyjNSd62Pv+ea8zj36NqZMkrxd7AuaXPTBA3OGCBFggq1l14ZZPkKBCcbTXTn3RAsstsTUk5UxYIrM+/eg//ReCBFggKvYU4JrVsyEPTOQ63inO13Lfrr18rcVhjaSHegRiOUGCBFggKW4QL4cVEK1Zf73O4UG746ZfJeZzUjh3JoDysOmxw5eDAkR0aW1lggNJk9+owcHQg/sYaXNpZ25hdHVyZVgwqz+HkODCboE2b1BzpsYTfEHB5NJWms9AONsxQPC3M02LZg7lOwODcNAEgOzSS+lVanNpZ25hdHVyZXOBo2l0aW1lc3RhbXAbGPYOkm+5bdZpc2lnbmF0dXJlWEB/IJZvuPcA1DHDzeLR5TA/t3PuSit05Zd8N4JdtWCODm87fwxxC3JrAKYSsZuriwMjPrKo0TCGREevrRDPBI0FaGlkZW50aXR5WB3XcHtML99EBR7lZdi7CgPwFbzWcgL3GJB/x2vPAv8=",
+      "score": {
+        "at": "1798641099",
+        "stance": 0,
+        "check": 0,
+        "risk": 0,
+        "instructions": "51347960030",
+        "steps": 6,
+        "tokens": 170,
+        "margin": 18
+      },
+      "issued": "1798641088",
+      "example": true,
+      "evidence": "Single subnet. Canonical scope. Elected revision. Three earlier subnets ran it for two hours. Verify health.",
+      "group": "0",
+      "incident": "0",
+      "advice": "Support",
+      "signal": "Staged continuation",
+      "prompt": "Update subnet tdb26 to replica version 9d7a33f\nUpdate subnet tdb26-jop6k-aogll-7ltgs-eruif-6kk7m-qpktf-gdiqx-mxtrf-vb5e6-eqe to replica version [9d7a33f0c51d4e5a6d2cc6832e20944fd85abc24](https://dashboard.internetcomputer.org/release/9d7a33f0c51d4e5a6d2cc6832e20944fd85abc24)",
+      "chance": "8",
+      "index": "0",
+      "executed": 1797836672,
+      "cohort": "3",
+      "prior": {
+        "pair": {
+          "bp": "10001",
+          "old": "",
+          "next": ""
+        },
+        "read": "0",
+        "version": "0",
+        "changed": "0"
+      },
+      "initial": 4,
+      "budget": {
+        "at": "0",
+        "staked": "0",
+        "maturity": "0",
+        "paid": "0",
+        "pool": "0",
+        "locked": "0",
+        "event": "0",
+        "metricsAt": "0",
+        "supply": "0",
+        "rounds": "0"
+      },
+      "decided": 1797836671,
+      "failed": 0,
+      "resolvedAt": "1798641088",
+      "facts": "Subnet tdb26-jop6k-aogll-7ltgs-eruif-6kk7m-qpktf-gdiqx-mxtrf-vb5e6-eqe. Release 9d7a33f0c51d4e5a6d2cc6832e20944fd85abc24.",
+      "engine": false,
+      "reason": "The canonical single-subnet scope matches an election and three distinct peers with at least two hours of history."
+    },
+    {
+      "id": "145764",
+      "filed": "1797589293",
+      "focus": "1",
+      "status": 4,
+      "title": "Update 100% of Cloud Engines to replica version 9d7a33f",
+      "topic": "Standard Engines",
+      "action": "Update Standard Engine Replica Version",
+      "requested": {
+        "bp": "10000",
+        "old": "d3a3e2bbf45554f2bd8164b877df31f9ff758740",
+        "next": "9d7a33f0c51d4e5a6d2cc6832e20944fd85abc24"
+      },
+      "historyCount": "4",
+      "context": "A rollout may change direction while retaining the pair. A new pair requires a settled fleet and a matching starting release.",
+      "control": "Abstain",
+      "recentFailure": "1795614517",
+      "source": "https://github.com/dfinity/ic/blob/268b728a18514a7b532c329559dfe8287ec89664/rs/registry/canister/src/mutations/do_update_standard_engine_replica_version.rs",
+      "observedDecision": "1798641056",
+      "call": "Abstain",
+      "card": "13",
+      "request": "Check release election, fleet health and rollback readiness independently. Compatibility alone cannot establish safety.",
+      "long": false,
+      "explanation": "The evidence does not authorize a directional recommendation. The model cannot expand that authority.",
+      "refs": [
+        "145763"
+      ],
+      "roll": "207",
+      "seen": "1798641056",
+      "slow": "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",
+      "deadline": "1797934893",
+      "early": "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",
+      "score": {
+        "at": "1798641064",
+        "stance": 2,
+        "check": 0,
+        "risk": 0,
+        "instructions": "26896008896",
+        "steps": 3,
+        "tokens": 94,
+        "margin": 117
+      },
+      "issued": "1798641056",
+      "example": true,
+      "evidence": "Short observation period. This next stage leaves little time to check service health.",
+      "group": "3",
+      "incident": "0",
+      "advice": "Abstain",
+      "signal": "Compatible",
+      "prompt": "Engine review. Previous 8000 bp. Requested 10000 bp. Elapsed 27 minutes. Prior actions 4.",
+      "chance": "257",
+      "index": "28",
+      "executed": 1797589464,
+      "cohort": "1",
+      "prior": {
+        "pair": {
+          "bp": "8000",
+          "old": "d3a3e2bbf45554f2bd8164b877df31f9ff758740",
+          "next": "9d7a33f0c51d4e5a6d2cc6832e20944fd85abc24"
+        },
+        "read": "0",
+        "version": "0",
+        "changed": "1797587665"
+      },
+      "initial": 0,
+      "budget": {
+        "at": "0",
+        "staked": "0",
+        "maturity": "0",
+        "paid": "0",
+        "pool": "0",
+        "locked": "0",
+        "event": "0",
+        "metricsAt": "0",
+        "supply": "0",
+        "rounds": "0"
+      },
+      "decided": 1797589463,
+      "failed": 0,
+      "resolvedAt": "1798641056",
+      "facts": "Prior d3a3e2bbf45554f2bd8164b877df31f9ff758740 to 9d7a33f0c51d4e5a6d2cc6832e20944fd85abc24 at 8000 bp. Requested d3a3e2bbf45554f2bd8164b877df31f9ff758740 to 9d7a33f0c51d4e5a6d2cc6832e20944fd85abc24 at 10000 bp.",
+      "engine": true,
+      "reason": "The transition is compatible but exceeds the limited continuation mandate or lacks matching scope and timing evidence."
+    },
+    {
+      "id": "144991",
+      "filed": "1795614207",
+      "focus": "4",
+      "status": 5,
+      "title": "Update 20% of Cloud Engines to replica version 8aa8519",
+      "topic": "Standard Engines",
+      "action": "Update Standard Engine Replica Version",
+      "requested": {
+        "bp": "2000",
+        "old": "f80a8c35b50d6b155be5ba3a8803f68162d5c52a",
+        "next": "8aa8519624f131c98ce87f51d04fdd4937b1d959"
+      },
+      "historyCount": "0",
+      "context": "A rollout may change direction while retaining the pair. A new pair requires a settled fleet and a matching starting release.",
+      "control": "Reject",
+      "recentFailure": "1795545264",
+      "source": "https://github.com/dfinity/ic/blob/268b728a18514a7b532c329559dfe8287ec89664/rs/registry/canister/src/mutations/do_update_standard_engine_replica_version.rs",
+      "observedDecision": "1798641056",
+      "call": "Reject",
+      "card": "13",
+      "request": "Confirm the current registry entry and correct the proposed pair before retrying.",
+      "long": false,
+      "explanation": "An explicit conflict takes priority. The model cannot waive it.",
+      "refs": [
+        "144987"
+      ],
+      "roll": "0",
+      "seen": "1798641056",
+      "slow": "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",
+      "deadline": "1795959807",
+      "early": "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",
+      "score": {
+        "at": "1798641070",
+        "stance": 1,
+        "check": 5,
+        "risk": 0,
+        "instructions": "25390537021",
+        "steps": 3,
+        "tokens": 89,
+        "margin": 122
+      },
+      "issued": "1798641056",
+      "example": true,
+      "evidence": "The requested release pair conflicts with the active registry state. Check deployment scope.",
+      "group": "3",
+      "incident": "0",
+      "advice": "Reject",
+      "signal": "Start mismatch",
+      "prompt": "Engine review. Previous 0 bp. Requested 2000 bp. Elapsed 7 minutes. Prior actions 0.",
+      "chance": "630",
+      "index": "29",
+      "executed": 0,
+      "cohort": "3",
+      "prior": {
+        "pair": {
+          "bp": "0",
+          "old": "5c2c0c5bc886df2c297c9340e9586bdfd122c323",
+          "next": "f80a8c35b50d6b155be5ba3a8803f68162d5c52a"
+        },
+        "read": "0",
+        "version": "0",
+        "changed": "1795613731"
+      },
+      "initial": 0,
+      "budget": {
+        "at": "0",
+        "staked": "0",
+        "maturity": "0",
+        "paid": "0",
+        "pool": "0",
+        "locked": "0",
+        "event": "0",
+        "metricsAt": "0",
+        "supply": "0",
+        "rounds": "0"
+      },
+      "decided": 1795614517,
+      "failed": 1795614517,
+      "resolvedAt": "1798641056",
+      "facts": "Prior 5c2c0c5bc886df2c297c9340e9586bdfd122c323 to f80a8c35b50d6b155be5ba3a8803f68162d5c52a at 0 bp. Requested f80a8c35b50d6b155be5ba3a8803f68162d5c52a to 8aa8519624f131c98ce87f51d04fdd4937b1d959 at 2000 bp.",
+      "engine": true,
+      "reason": "The requested starting release differs from the settled release."
+    },
+    {
+      "id": "144987",
+      "filed": "1795612115",
+      "focus": "2",
+      "status": 4,
+      "title": "Roll back the cloud engines to 5c2c0c5b (standard engine version f80a8c35 at 0%).",
+      "topic": "Standard Engines",
+      "action": "Update Standard Engine Replica Version",
+      "requested": {
+        "bp": "0",
+        "old": "5c2c0c5bc886df2c297c9340e9586bdfd122c323",
+        "next": "f80a8c35b50d6b155be5ba3a8803f68162d5c52a"
+      },
+      "historyCount": "3",
+      "context": "A rollout may change direction while retaining the pair. A new pair requires a settled fleet and a matching starting release.",
+      "control": "Abstain",
+      "recentFailure": "1795545264",
+      "source": "https://github.com/dfinity/ic/blob/268b728a18514a7b532c329559dfe8287ec89664/rs/registry/canister/src/mutations/do_update_standard_engine_replica_version.rs",
+      "observedDecision": "1798641056",
+      "call": "Abstain",
+      "card": "13",
+      "request": "Check release election, fleet health and rollback readiness independently. Compatibility alone cannot establish safety.",
+      "long": false,
+      "explanation": "The evidence does not authorize a directional recommendation. The model cannot expand that authority.",
+      "refs": [
+        "144973"
+      ],
+      "roll": "0",
+      "seen": "1798641056",
+      "slow": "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",
+      "deadline": "1795957715",
+      "early": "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",
+      "score": {
+        "at": "1798641076",
+        "stance": 2,
+        "check": 1,
+        "risk": 0,
+        "instructions": "26594280561",
+        "steps": 3,
+        "tokens": 93,
+        "margin": 120
+      },
+      "issued": "1798641056",
+      "example": true,
+      "evidence": "Release reversal. The requested deployment share decreases. Ask for incident and recovery evidence.",
+      "group": "3",
+      "incident": "144977",
+      "advice": "Abstain",
+      "signal": "Compatible",
+      "prompt": "Engine review. Previous 4000 bp. Requested 0 bp. Elapsed 1324 minutes. Prior actions 3.",
+      "chance": "257",
+      "index": "28",
+      "executed": 1795613731,
+      "cohort": "3",
+      "prior": {
+        "pair": {
+          "bp": "4000",
+          "old": "5c2c0c5bc886df2c297c9340e9586bdfd122c323",
+          "next": "f80a8c35b50d6b155be5ba3a8803f68162d5c52a"
+        },
+        "read": "0",
+        "version": "0",
+        "changed": "1795532661"
+      },
+      "initial": 0,
+      "budget": {
+        "at": "0",
+        "staked": "0",
+        "maturity": "0",
+        "paid": "0",
+        "pool": "0",
+        "locked": "0",
+        "event": "0",
+        "metricsAt": "0",
+        "supply": "0",
+        "rounds": "0"
+      },
+      "decided": 1795613729,
+      "failed": 0,
+      "resolvedAt": "1798641056",
+      "facts": "Prior 5c2c0c5bc886df2c297c9340e9586bdfd122c323 to f80a8c35b50d6b155be5ba3a8803f68162d5c52a at 4000 bp. Requested 5c2c0c5bc886df2c297c9340e9586bdfd122c323 to f80a8c35b50d6b155be5ba3a8803f68162d5c52a at 0 bp.",
+      "engine": true,
+      "reason": "A decrease using the same pair is permitted. A rollback still needs incident and recovery evidence."
+    },
+    {
+      "id": "144977",
+      "filed": "1795545073",
+      "focus": "4",
+      "status": 5,
+      "title": "Update 20% of Cloud Engines to replica version 5c2c0c5",
+      "topic": "Standard Engines",
+      "action": "Update Standard Engine Replica Version",
+      "requested": {
+        "bp": "2000",
+        "old": "f80a8c35b50d6b155be5ba3a8803f68162d5c52a",
+        "next": "5c2c0c5bc886df2c297c9340e9586bdfd122c323"
+      },
+      "historyCount": "7",
+      "context": "A rollout may change direction while retaining the pair. A new pair requires a settled fleet and a matching starting release.",
+      "control": "Reject",
+      "recentFailure": "0",
+      "source": "https://github.com/dfinity/ic/blob/268b728a18514a7b532c329559dfe8287ec89664/rs/registry/canister/src/mutations/do_update_standard_engine_replica_version.rs",
+      "observedDecision": "1798641056",
+      "call": "Reject",
+      "card": "13",
+      "request": "Confirm the current registry entry and correct the proposed pair before retrying.",
+      "long": false,
+      "explanation": "An explicit conflict takes priority. The model cannot waive it.",
+      "refs": [
+        "144973"
+      ],
+      "roll": "0",
+      "seen": "1798641056",
+      "slow": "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",
+      "deadline": "1795890673",
+      "early": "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",
+      "score": {
+        "at": "1798641082",
+        "stance": 1,
+        "check": 5,
+        "risk": 0,
+        "instructions": "26896333846",
+        "steps": 3,
+        "tokens": 94,
+        "margin": 121
+      },
+      "issued": "1798641056",
+      "example": true,
+      "evidence": "The requested release pair conflicts with the active registry state. Check deployment scope.",
+      "group": "3",
+      "incident": "0",
+      "advice": "Reject",
+      "signal": "Split changed",
+      "prompt": "Engine review. Previous 4000 bp. Requested 2000 bp. Elapsed 206 minutes. Prior actions 7.",
+      "chance": "324",
+      "index": "25",
+      "executed": 0,
+      "cohort": "3",
+      "prior": {
+        "pair": {
+          "bp": "4000",
+          "old": "5c2c0c5bc886df2c297c9340e9586bdfd122c323",
+          "next": "f80a8c35b50d6b155be5ba3a8803f68162d5c52a"
+        },
+        "read": "0",
+        "version": "0",
+        "changed": "1795532661"
+      },
+      "initial": 0,
+      "budget": {
+        "at": "0",
+        "staked": "0",
+        "maturity": "0",
+        "paid": "0",
+        "pool": "0",
+        "locked": "0",
+        "event": "0",
+        "metricsAt": "0",
+        "supply": "0",
+        "rounds": "0"
+      },
+      "decided": 1795545264,
+      "failed": 1795545264,
+      "resolvedAt": "1798641056",
+      "facts": "Prior 5c2c0c5bc886df2c297c9340e9586bdfd122c323 to f80a8c35b50d6b155be5ba3a8803f68162d5c52a at 4000 bp. Requested f80a8c35b50d6b155be5ba3a8803f68162d5c52a to 5c2c0c5bc886df2c297c9340e9586bdfd122c323 at 2000 bp.",
+      "engine": true,
+      "reason": "The fleet was split. The proposed pair differs from the pair in progress."
+    },
+    {
+      "id": "144973",
+      "filed": "1795532440",
+      "focus": "0",
+      "status": 4,
+      "title": "Update 40% of Cloud Engines to replica version f80a8c3",
+      "topic": "Standard Engines",
+      "action": "Update Standard Engine Replica Version",
+      "requested": {
+        "bp": "4000",
+        "old": "5c2c0c5bc886df2c297c9340e9586bdfd122c323",
+        "next": "f80a8c35b50d6b155be5ba3a8803f68162d5c52a"
+      },
+      "historyCount": "1",
+      "context": "A rollout may change direction while retaining the pair. A new pair requires a settled fleet and a matching starting release.",
+      "control": "Support",
+      "recentFailure": "0",
+      "source": "https://github.com/dfinity/ic/blob/268b728a18514a7b532c329559dfe8287ec89664/rs/registry/canister/src/mutations/do_update_standard_engine_replica_version.rs",
+      "observedDecision": "1798641056",
+      "call": "Support",
+      "card": "13",
+      "request": "Check release election, fleet health and rollback readiness independently. Compatibility alone cannot establish safety.",
+      "long": false,
+      "explanation": "The rule permits this narrowly scoped continuation and the model agrees. Verify health before acting.",
+      "refs": [
+        "144962"
+      ],
+      "roll": "154",
+      "seen": "1798641056",
+      "slow": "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",
+      "deadline": "1795878040",
+      "early": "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",
+      "score": {
+        "at": "1798641089",
+        "stance": 0,
+        "check": 0,
+        "risk": 0,
+        "instructions": "30959566935",
+        "steps": 4,
+        "tokens": 107,
+        "margin": 118
+      },
+      "issued": "1798641056",
+      "example": true,
+      "evidence": "Staged advance on the same version pair. Small step after a long observation period. No recent problems on this release. Verify service health.",
+      "group": "3",
+      "incident": "0",
+      "advice": "Support",
+      "signal": "Compatible",
+      "prompt": "Engine review. Previous 2000 bp. Requested 4000 bp. Elapsed 356 minutes. Prior actions 1.",
+      "chance": "129",
+      "index": "24",
+      "executed": 1795532661,
+      "cohort": "2",
+      "prior": {
+        "pair": {
+          "bp": "2000",
+          "old": "5c2c0c5bc886df2c297c9340e9586bdfd122c323",
+          "next": "f80a8c35b50d6b155be5ba3a8803f68162d5c52a"
+        },
+        "read": "0",
+        "version": "0",
+        "changed": "1795511053"
+      },
+      "initial": 0,
+      "budget": {
+        "at": "0",
+        "staked": "0",
+        "maturity": "0",
+        "paid": "0",
+        "pool": "0",
+        "locked": "0",
+        "event": "0",
+        "metricsAt": "0",
+        "supply": "0",
+        "rounds": "0"
+      },
+      "decided": 1795532660,
+      "failed": 0,
+      "resolvedAt": "1798641056",
+      "facts": "Prior 5c2c0c5bc886df2c297c9340e9586bdfd122c323 to f80a8c35b50d6b155be5ba3a8803f68162d5c52a at 2000 bp. Requested 5c2c0c5bc886df2c297c9340e9586bdfd122c323 to f80a8c35b50d6b155be5ba3a8803f68162d5c52a at 4000 bp.",
+      "engine": true,
+      "reason": "This continues the same pair by at most 20 percentage points after two hours, with a matching title."
+    },
+    {
+      "id": "144944",
+      "filed": "1795191869",
+      "focus": "8",
+      "status": 4,
+      "title": "Gen1 node provider renewal: providers, node counts and a 24-month term",
+      "topic": "Infrastructure",
+      "action": "Motion",
+      "requested": {
+        "bp": "10001",
+        "old": "",
+        "next": ""
+      },
+      "historyCount": "0",
+      "context": "Check the allocation and the effect of losing one operator or site. Node counts alone do not measure independent control.",
+      "control": "Abstain",
+      "recentFailure": "0",
+      "source": "https://docs.internetcomputer.org/references/nns-proposal-types/",
+      "observedDecision": "1798641086",
+      "call": "Abstain",
+      "card": "8",
+      "request": "Require a dated node placement plan, common-control analysis, cost comparison and an outage test covering the largest provider.",
+      "long": true,
+      "explanation": "The evidence does not authorize a directional recommendation. The model cannot expand that authority.",
+      "refs": [],
+      "roll": "0",
+      "seen": "1798641086",
+      "slow": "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",
+      "deadline": "1795537469",
+      "early": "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",
+      "score": {
+        "at": "1798641119",
+        "stance": 2,
+        "check": 4,
+        "risk": 4,
+        "instructions": "47279197075",
+        "steps": 5,
+        "tokens": 158,
+        "margin": 115
+      },
+      "issued": "1798641086",
+      "example": true,
+      "evidence": "Infrastructure. Check operator independence, correlated outages and recovery.",
+      "group": "7",
+      "incident": "0",
+      "advice": "Abstain",
+      "signal": "Review required",
+      "prompt": "Gen1 node provider renewal: providers, node counts and a 24-month term\n# Gen1 node provider renewal\n\nThis motion renews nine Gen1 node providers: it settles which providers, with how many nodes and for how long. It follows the forum thread [The way forward for Gen1 nodes](https://forum.dfinity.org/t/the-way-forward-for-gen1-nodes-mainnet-needs-and-cloud-engine-opportun",
+      "chance": "0",
+      "index": "58",
+      "executed": 1795513430,
+      "cohort": "3",
+      "prior": {
+        "pair": {
+          "bp": "10001",
+          "old": "",
+          "next": ""
+        },
+        "read": "0",
+        "version": "0",
+        "changed": "0"
+      },
+      "initial": 4,
+      "budget": {
+        "at": "0",
+        "staked": "0",
+        "maturity": "0",
+        "paid": "0",
+        "pool": "0",
+        "locked": "0",
+        "event": "0",
+        "metricsAt": "0",
+        "supply": "0",
+        "rounds": "0"
+      },
+      "decided": 1795513430,
+      "failed": 0,
+      "resolvedAt": "1798641086",
+      "facts": "9 providers, 24 racks, 288 mainnet nodes and 48 optional engine nodes. Arithmetic reconciles.",
+      "engine": false,
+      "reason": "The rack allocation reconciles. Independent placement and outage evidence is missing."
+    }
+  ],
+  "report": {
+    "rows": [
+      {
+        "id": "145778",
+        "example": true,
+        "engine": false,
+        "issued": 1798641091,
+        "filed": 1798501925,
+        "deadline": 1798847525,
+        "seen": 1798641091,
+        "decided": 0,
+        "executed": 0,
+        "failed": 0,
+        "early": 1798641137,
+        "slow": 1798641151,
+        "timing": "Replay",
+        "criticTiming": "Replay",
+        "reviewed": 1798641109,
+        "control": "Abstain",
+        "advice": "Abstain",
+        "call": "Abstain",
+        "critic": "Abstain",
+        "group": 4,
+        "chance": 73,
+        "cohort": 3,
+        "roll": 0,
+        "pair": "",
+        "outcome": "Pending",
+        "failureReady": false,
+        "watch": [
+          {
+            "state": "Outside scope"
+          },
+          {
+            "state": "Outside scope"
+          },
+          {
+            "state": "Outside scope"
+          }
+        ],
+        "economy": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "145769",
+        "example": true,
+        "engine": false,
+        "issued": 1798641088,
+        "filed": 1797836421,
+        "deadline": 1798182021,
+        "seen": 1798641088,
+        "decided": 1797836671,
+        "executed": 1797836672,
+        "failed": 0,
+        "early": 1798641123,
+        "slow": 1798641144,
+        "timing": "Replay",
+        "criticTiming": "Replay",
+        "reviewed": 1798641099,
+        "control": "Support",
+        "advice": "Support",
+        "call": "Abstain",
+        "critic": "Support",
+        "group": 0,
+        "chance": 8,
+        "cohort": 3,
+        "roll": 0,
+        "pair": "",
+        "outcome": "Executed",
+        "failureReady": true,
+        "watch": [
+          {
+            "state": "Outside scope"
+          },
+          {
+            "state": "Outside scope"
+          },
+          {
+            "state": "Outside scope"
+          }
+        ],
+        "economy": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "145764",
+        "example": true,
+        "engine": true,
+        "issued": 1798641056,
+        "filed": 1797589293,
+        "deadline": 1797934893,
+        "seen": 1798641056,
+        "decided": 1797589463,
+        "executed": 1797589464,
+        "failed": 0,
+        "early": 1798641087,
+        "slow": 1798641093,
+        "timing": "Replay",
+        "criticTiming": "Replay",
+        "reviewed": 1798641064,
+        "control": "Abstain",
+        "advice": "Abstain",
+        "call": "Abstain",
+        "critic": "Abstain",
+        "group": 3,
+        "chance": 257,
+        "cohort": 1,
+        "roll": 207,
+        "pair": "d3a3e2bbf45554f2bd8164b877df31f9ff758740/9d7a33f0c51d4e5a6d2cc6832e20944fd85abc24",
+        "outcome": "Executed",
+        "failureReady": true,
+        "watch": [
+          {
+            "state": "Replay"
+          },
+          {
+            "state": "Replay"
+          },
+          {
+            "state": "Replay"
+          }
+        ],
+        "economy": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "144991",
+        "example": true,
+        "engine": true,
+        "issued": 1798641056,
+        "filed": 1795614207,
+        "deadline": 1795959807,
+        "seen": 1798641056,
+        "decided": 1795614517,
+        "executed": 0,
+        "failed": 1795614517,
+        "early": 1798641080,
+        "slow": 1798641100,
+        "timing": "Replay",
+        "criticTiming": "Replay",
+        "reviewed": 1798641070,
+        "control": "Reject",
+        "advice": "Reject",
+        "call": "Reject",
+        "critic": "Reject",
+        "group": 3,
+        "chance": 630,
+        "cohort": 3,
+        "roll": 0,
+        "pair": "f80a8c35b50d6b155be5ba3a8803f68162d5c52a/8aa8519624f131c98ce87f51d04fdd4937b1d959",
+        "outcome": "Failed",
+        "failureReady": true,
+        "watch": [
+          {
+            "state": "Outside scope"
+          },
+          {
+            "state": "Outside scope"
+          },
+          {
+            "state": "Outside scope"
+          }
+        ],
+        "economy": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "144987",
+        "example": true,
+        "engine": true,
+        "issued": 1798641056,
+        "filed": 1795612115,
+        "deadline": 1795957715,
+        "seen": 1798641056,
+        "decided": 1795613729,
+        "executed": 1795613731,
+        "failed": 0,
+        "early": 1798641071,
+        "slow": 1798641106,
+        "timing": "Replay",
+        "criticTiming": "Replay",
+        "reviewed": 1798641076,
+        "control": "Abstain",
+        "advice": "Abstain",
+        "call": "Abstain",
+        "critic": "Abstain",
+        "group": 3,
+        "chance": 257,
+        "cohort": 3,
+        "roll": 0,
+        "pair": "5c2c0c5bc886df2c297c9340e9586bdfd122c323/f80a8c35b50d6b155be5ba3a8803f68162d5c52a",
+        "outcome": "Executed",
+        "failureReady": true,
+        "watch": [
+          {
+            "state": "Outside scope"
+          },
+          {
+            "state": "Outside scope"
+          },
+          {
+            "state": "Outside scope"
+          }
+        ],
+        "economy": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "144977",
+        "example": true,
+        "engine": true,
+        "issued": 1798641056,
+        "filed": 1795545073,
+        "deadline": 1795890673,
+        "seen": 1798641056,
+        "decided": 1795545264,
+        "executed": 0,
+        "failed": 1795545264,
+        "early": 1798641066,
+        "slow": 1798641112,
+        "timing": "Replay",
+        "criticTiming": "Replay",
+        "reviewed": 1798641082,
+        "control": "Reject",
+        "advice": "Reject",
+        "call": "Reject",
+        "critic": "Reject",
+        "group": 3,
+        "chance": 324,
+        "cohort": 3,
+        "roll": 0,
+        "pair": "f80a8c35b50d6b155be5ba3a8803f68162d5c52a/5c2c0c5bc886df2c297c9340e9586bdfd122c323",
+        "outcome": "Failed",
+        "failureReady": true,
+        "watch": [
+          {
+            "state": "Outside scope"
+          },
+          {
+            "state": "Outside scope"
+          },
+          {
+            "state": "Outside scope"
+          }
+        ],
+        "economy": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "144973",
+        "example": true,
+        "engine": true,
+        "issued": 1798641056,
+        "filed": 1795532440,
+        "deadline": 1795878040,
+        "seen": 1798641056,
+        "decided": 1795532660,
+        "executed": 1795532661,
+        "failed": 0,
+        "early": 1798641060,
+        "slow": 1798641130,
+        "timing": "Replay",
+        "criticTiming": "Replay",
+        "reviewed": 1798641089,
+        "control": "Support",
+        "advice": "Support",
+        "call": "Support",
+        "critic": "Support",
+        "group": 3,
+        "chance": 129,
+        "cohort": 2,
+        "roll": 154,
+        "pair": "5c2c0c5bc886df2c297c9340e9586bdfd122c323/f80a8c35b50d6b155be5ba3a8803f68162d5c52a",
+        "outcome": "Executed",
+        "failureReady": true,
+        "watch": [
+          {
+            "state": "Historical reversal",
+            "ref": "144987",
+            "hours": 22.52
+          },
+          {
+            "state": "Historical reversal",
+            "ref": "144987",
+            "hours": 22.52
+          },
+          {
+            "state": "Historical reversal",
+            "ref": "144987",
+            "hours": 22.52
+          }
+        ],
+        "economy": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "144944",
+        "example": true,
+        "engine": false,
+        "issued": 1798641086,
+        "filed": 1795191869,
+        "deadline": 1795537469,
+        "seen": 1798641086,
+        "decided": 1795513430,
+        "executed": 1795513430,
+        "failed": 0,
+        "early": 1798641116,
+        "slow": 1798641158,
+        "timing": "Replay",
+        "criticTiming": "Replay",
+        "reviewed": 1798641119,
+        "control": "Abstain",
+        "advice": "Abstain",
+        "call": "Abstain",
+        "critic": "Abstain",
+        "group": 7,
+        "chance": 0,
+        "cohort": 3,
+        "roll": 0,
+        "pair": "",
+        "outcome": "Executed",
+        "failureReady": true,
+        "watch": [
+          {
+            "state": "Outside scope"
+          },
+          {
+            "state": "Outside scope"
+          },
+          {
+            "state": "Outside scope"
+          }
+        ],
+        "economy": [
+          null,
+          null,
+          null
+        ]
+      }
+    ],
+    "totals": {
+      "seen": 0,
+      "timely": 0,
+      "paired": 0,
+      "pending": 0,
+      "unverified": 0,
+      "supported": 0,
+      "rejected": 0,
+      "abstained": 0,
+      "changed": 0,
+      "agreement": 0,
+      "disagreement": 0,
+      "follow": [
+        {
+          "days": 7,
+          "n": 0,
+          "reversed": 0,
+          "distinctEvents": 0,
+          "distinctPairs": 0
+        },
+        {
+          "days": 30,
+          "n": 0,
+          "reversed": 0,
+          "distinctEvents": 0,
+          "distinctPairs": 0
+        },
+        {
+          "days": 90,
+          "n": 0,
+          "reversed": 0,
+          "distinctEvents": 0,
+          "distinctPairs": 0
+        }
+      ],
+      "failure": {
+        "n": 0,
+        "events": 0,
+        "brier": null,
+        "baseline": null,
+        "delta": null
+      },
+      "reversal": {
+        "n": 0,
+        "events": 0,
+        "brier": null,
+        "baseline": null,
+        "delta": null
+      }
+    },
+    "issues": []
+  }
+}

@@ -158,3 +158,33 @@ verify8: bundles bundles5 bundles7 bundles8
 	node tests/deployed.mjs --phase5 --phase7 --phase8
 	node tests/hybrid-ui.mjs --live
 	node hybrid/publish.mjs --check
+
+.PHONY: critic refit9 predict test9 bundles9 verify9
+critic: | build
+	python3 specialist/pack.py
+	python3 specialist/cases.py
+	OPENBLAS_NUM_THREADS=1 python3 predict/critic.py
+
+refit9: critic
+	OPENBLAS_NUM_THREADS=1 python3 predict/critic.py --fit
+
+predict: deps7 critic
+	OPENBLAS_NUM_THREADS=1 python3 predict/build.py
+	sed 's/ *$$//' build/predict.did | cmp predict/predict.did -
+
+test9: predict
+	moc --package core "$(CORE)" -r tests/Predict.test.mo
+	node tests/critic.mjs
+	node tests/predict.mjs
+	node tests/predict-ui.mjs
+	node predict/publish.mjs --offline
+
+bundles9: predict dashboard
+	set -e; for app in predict critic dashboard; do \
+	  (cd deploy/$$app && icp project bundle --output ../../build/$$app.tar.gz); \
+	done
+
+verify9: bundles bundles5 bundles7 bundles8 bundles9
+	node tests/deployed.mjs --phase5 --phase7 --phase8 --phase9
+	node tests/predict-ui.mjs --live
+	node predict/publish.mjs --check

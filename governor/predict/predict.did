@@ -1,0 +1,131 @@
+type State =
+ record {
+   changed: nat64;
+   pair: Pair;
+   read: nat64;
+   version: nat64;
+ };
+type Signal =
+ record {
+   at: nat64;
+   failure: bool;
+   id: nat64;
+   pair: Pair;
+   seen: nat64;
+ };
+type Score =
+ record {
+   at: nat64;
+   check: nat8;
+   instructions: nat64;
+   margin: nat8;
+   risk: nat8;
+   stance: nat8;
+   steps: nat8;
+   tokens: nat8;
+ };
+type Row =
+ record {
+   action: text;
+   advice: text;
+   budget: Budget;
+   call: text;
+   card: nat;
+   chance: nat;
+   cohort: nat;
+   context: text;
+   control: text;
+   deadline: nat64;
+   decided: nat64;
+   early: blob;
+   engine: bool;
+   evidence: text;
+   example: bool;
+   executed: nat64;
+   explanation: text;
+   facts: text;
+   failed: nat64;
+   filed: nat64;
+   focus: nat;
+   group: nat;
+   historyCount: nat;
+   id: nat64;
+   incident: nat64;
+   index: nat;
+   initial: int32;
+   issued: nat64;
+   long: bool;
+   observedDecision: nat64;
+   prior: State;
+   prompt: text;
+   reason: text;
+   recentFailure: nat64;
+   refs: vec nat64;
+   request: text;
+   requested: Pair;
+   resolvedAt: nat64;
+   roll: nat;
+   score: Score;
+   seen: nat64;
+   signal: text;
+   slow: blob;
+   source: text;
+   status: int32;
+   title: text;
+   topic: text;
+ };
+type Pair =
+ record {
+   bp: nat;
+   next: text;
+   old: text;
+ };
+type Page =
+ record {
+   active: nat64;
+   alerts: vec Signal;
+   backlog: bool;
+   budget: Budget;
+   clock: nat64;
+   close: nat64;
+   count: nat;
+   daily: vec Budget;
+   failedJobs: nat;
+   finish: nat64;
+   fit: text;
+   gaps: nat;
+   history: nat;
+   issues: vec text;
+   items: vec Row;
+   lastScan: nat64;
+   loss: nat64;
+   missed: nat;
+   model: text;
+   opened: nat64;
+   pending: nat;
+   registry: State;
+   scans: nat;
+   through: nat64;
+   uncertain: vec nat64;
+   unstamped: nat;
+   version: text;
+   waiting: nat;
+ };
+type Budget =
+ record {
+   at: nat64;
+   event: nat64;
+   locked: nat64;
+   maturity: nat64;
+   metricsAt: nat64;
+   paid: nat64;
+   pool: nat64;
+   rounds: nat64;
+   staked: nat64;
+   supply: nat;
+ };
+service : {
+  simulate: (prior: Pair, requested: Pair) -> (text) query;
+  snapshot: (before: nat64) -> (Page) query;
+  witness: () -> (blob) query;
+}

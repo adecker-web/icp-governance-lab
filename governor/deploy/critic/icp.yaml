@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-critic
+    build:
+      steps:
+        - type: pre-built
+          path: critic.wasm

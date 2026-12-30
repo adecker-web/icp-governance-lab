@@ -2,6 +2,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 9 — Predictive AI governor
+
+[**Review the forecasts**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?predict) · [Reproduce the models](governor/predict/) · [Protocol](governor/predict/PROTOCOL.md) · [Reports](governor/predict/reports/)
+
+The predictive governor estimates execution failure and rollout reversal risks. A separate C++ language critic reviews the evidence. The dashboard tracks 7-, 30- and 90-day outcomes. In the chronological test, pooled historical rates outperformed both fitted forecasts slightly. Only three test actions failed and one incident reversed two stages. Live results count only timestamped predictions made before decisions. The governor cannot vote.
+
 ## Phase 8 — Hybrid AI governor
 
 [**Open the hybrid dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?hybrid) · [Code and reproduction](governor/hybrid/) · [Study rules](governor/hybrid/PROTOCOL.md) · [Weekly comparisons](governor/hybrid/reports/)

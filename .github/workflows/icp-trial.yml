@@ -10,6 +10,7 @@ on:
       - governor/impact/publish.mjs
       - governor/rapid/publish.mjs
       - governor/hybrid/publish.mjs
+      - governor/predict/publish.mjs
       - .github/workflows/icp-trial.yml
   workflow_dispatch:
 
@@ -183,5 +184,48 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Publish Phase 8 hybrid receipts through $(date -u +%F)"
+          gh auth setup-git
+          git push origin HEAD:main
+
+  # Separate runner. Re-read main after the earlier study reports.
+  predict:
+    needs: hybrid
+    if: ${{ !cancelled() && github.repository == 'adecker-web/icp-governance-lab' && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Verify Phase 9 receipts and publish eligible recommendations
+        working-directory: governor
+        run: |
+          set -eu
+          npm ci --ignore-scripts --no-fund --no-audit --omit=dev
+          node tests/predict.mjs
+          for attempt in 1 2 3; do
+            if node predict/publish.mjs; then break; fi
+            if [ "$attempt" = 3 ]; then exit 1; fi
+            sleep 25
+          done
+          node predict/publish.mjs --check
+      - name: Publish only Phase 9 predictive reports
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          git add -- governor/predict/reports/
+          if git diff --cached --quiet; then
+            echo "Predictive reports already current."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Publish Phase 9 predictive receipts through $(date -u +%F)"
           gh auth setup-git
           git push origin HEAD:main
