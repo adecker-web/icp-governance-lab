@@ -11,6 +11,10 @@
 
 The worker is part of the same reviewer. It has no separate vote. Both share the SSGI controller. The [reviewer interface](sgm.did) offers queries only. Calling `assess` checks an example policy input. It does not run the model or add a journal entry.
 
+## Phase 26 paying agent demand
+
+The [demand reviewer](agent-demand.mjs) compares all 27 exits under the [research protocol](../demand/PROTOCOL.md). It reads the Training Lab results, preserves any technical hold and otherwise defers. [Explore the annual thresholds](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?demand) or [inspect how shared customers and lost rewards affect the result](../demand/). These calculations confer no NNS authority.
+
 ## Phase 25 holder analysis
 
 The [economic optimizer](../optimizer/) ranks 27 plans that end NNS governance staking when independent, verifiable AI takes authority. The [research reviewer](holder-value.mjs) reports holder effects against a basic exit and against continued staking. It cannot choose the latter, override technical holds or authorize policy action. [Explore the results](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?optimizer) · [Project mandate](../../MISSION.md)

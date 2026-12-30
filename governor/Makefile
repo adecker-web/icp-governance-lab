@@ -639,3 +639,18 @@ optimizer: | build
 
 replay25: optimizer test25
 	node tests/optimizer-worker.mjs
+
+.PHONY: demand test26 replay26
+demand: | build
+	python3 demand/build.py
+
+test26:
+	node tests/demand.mjs
+	node tests/demand-ui.mjs
+	node demand/archive.mjs --offline
+	node demand/report.mjs
+	cmp build/26/summary.json demand/summary.json
+
+replay26: demand
+	node tests/demand-worker.mjs
+	$(MAKE) test26

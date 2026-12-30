@@ -25,7 +25,7 @@ if(exits.length!==27||exits.length!==handover.policyCount||benchmark!==0||basicE
    exits.some((p,i)=>p.id!==handover.firstPolicy+i)||exits[0].id!==basicExit)
  throw Error('Unexpected handover grid');
 export const size=96+8*(worlds.length*policies.length*horizons.length*fields.length+cohorts.length*horizons.length*pickFields.length);
-function fit(){
+export function fit(){
  const read=k=>Number(o.stock[k][1])/1e8;
  const supply=read('supply_e8s'),locked=read('total_locked_e8s');
  const legacy=read('total_staked_maturity_e8s_equivalent')+read('total_maturity_e8s_equivalent');

@@ -1269,3 +1269,86 @@
  .bar nav{gap:9px;font-size:11px;white-space:nowrap}
  .bar nav span[aria-hidden]{display:none}
 }
+
+/* Phase 26 · Fresh agent demand */
+.phase-links .demand-entry{grid-column:1/-1;background:#103e36;color:#fff}
+.phase-links .demand-entry b,.phase-links .demand-entry span+span{color:#c7f4dc}
+.phase-links .optimizer-entry{background:white;color:var(--ink)}
+.phase-links .optimizer-entry b,.phase-links .optimizer-entry span+span{color:var(--accent)}
+.demand26 .hero h1{font-size:clamp(31px,3vw,43px);max-width:32ch;line-height:1.11}
+.demand26 .hero p{max-width:82ch}
+.demand26 section{scroll-margin-top:12px}
+.demand26 .result26{display:grid;grid-template-columns:1.15fr 1fr;align-items:center;gap:28px;padding:clamp(18px,2.5vw,34px);background:#103e36;color:white;border-radius:18px;margin:20px 0 12px}
+.result26 .kicker{color:#a7e5ca;font-size:12px}
+#count26{display:flex;align-items:baseline;gap:0 13px;flex-wrap:wrap;margin:11px 0 4px;font-weight:530}
+#count26 strong{font-size:clamp(46px,5.5vw,72px);line-height:1.07;letter-spacing:-.055em;font-weight:650;overflow-wrap:anywhere}
+#count26 .none26{font-size:clamp(32px,4vw,54px)}
+#count26 span{font-size:clamp(18px,1.75vw,24px);letter-spacing:-.02em}
+#amount26{color:#d4f4e7;font-size:15px}
+.inputs26{display:grid;grid-template-columns:1fr 1fr;align-items:end;gap:10px 14px;background:#1d5046;border-radius:13px;padding:20px}
+.inputs26 label,#slider26 label{display:grid;gap:8px;font-size:13px;font-weight:580}
+.inputs26 label{min-width:0;color:#cef4e5}
+.inputs26 #spend26,.inputs26 #share26{background:#fff;color:var(--ink);font-size:16px;width:100%;height:44px;padding:9px 12px;border:1px solid #daeae3;border-radius:9px}
+#effective26{grid-column:1/-1;color:#ceecde;font-size:13px;margin:0}
+#note26{font-size:13px;color:#354f46}
+.jumps26{gap:8px 20px;font-size:13px}
+#thresholds26{display:grid;gap:15px;margin:22px 0}
+.bar26{display:grid;align-items:center;gap:15px;grid-template-columns:minmax(215px,1.2fr) 2fr 110px 140px;font-size:14px}
+.bar26 svg{display:block;width:100%;height:11px}
+.bar26 b,.bar26 span:last-child{text-align:right}
+.bar26 span:last-child{color:var(--muted);overflow-wrap:anywhere}
+#binding26,#lesson26,#rankNote26{padding:12px 15px;font-size:14px;border-radius:9px;background:#eaf5ef;color:#164f40}
+.pair26{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+#slider26{margin-top:18px}
+#slider26 label{display:flex;justify-content:space-between;align-items:center}
+#slider26 output{font-weight:650;font-size:15px;color:#0b644c}
+#shared26{width:100%;padding:0;accent-color:#0e7258;cursor:pointer;margin:0;height:30px;background:transparent}
+.values26{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0}
+.values26 div{border-radius:10px;padding:12px 15px;background:var(--paper);display:flex;flex-direction:column;gap:4px;justify-content:space-between}
+.values26 span{font-size:13px;color:var(--muted)}
+.values26 b{font-size:clamp(18px,2vw,26px);letter-spacing:-.035em;overflow-wrap:anywhere}
+#lesson26{background:#fff3de;color:#754722}
+#chart26 svg{width:100%;display:block;margin:12px 0 6px}
+#balances26 div:first-child{color:#895a29}
+#balances26 div:last-child{color:#0b7157}
+#value26 table th:first-child{width:24%}
+#matrix26 button,#ranks26 button{text-decoration:underline;text-underline-offset:3px}
+#matrix26 tr:nth-child(17) th,#matrix26 tr:nth-child(17) td{border-top:2px solid #9eb8ac}
+#method26 p{max-width:105ch}
+@media(max-width:970px){
+ .demand26 .result26{grid-template-columns:1fr;gap:15px}
+ .inputs26{padding:14px}
+ .bar26{grid-template-columns:minmax(210px,1fr) 1fr 100px 115px}
+ .pair26{grid-template-columns:minmax(0,1fr);gap:0}
+ #chart26 svg{max-height:166px}
+}
+@media(max-width:680px){
+ .bar26{grid-template-columns:1fr auto;gap:5px 12px;font-size:13px}
+ .bar26 svg{grid-column:1;grid-row:2;height:8px}
+ .bar26 span:last-child{grid-column:2;grid-row:2;font-size:12px}
+ .result26 .kicker{font-size:10px}
+ #amount26,.jumps26{font-size:13px}
+ .demand26 #value26 table :is(th,td,button),.demand26 #scenarios26 table :is(th,td,button){font-size:12px;padding-inline:3px}
+ .demand26 #scenarios26 table th:first-child{width:36%}
+ #scenarios26 table th:nth-child(2){width:13%}
+ .values26 div{padding:11px}
+ #binding26,#lesson26,#rankNote26{font-size:13px}
+}
+@media(max-width:450px){
+ .demand26 .hero h1{font-size:30px}
+ .inputs26{padding:12px;gap:10px}
+ .inputs26 label,#effective26{font-size:12px}
+ .inputs26 #spend26,.inputs26 #share26{padding-inline:7px}
+ .demand26 #value26 table :is(th,td,button),.demand26 #scenarios26 table :is(th,td,button){font-size:11px;padding-inline:2px}
+}
+.demand26 #assumptions26{margin-top:3px}
+.axis26{display:flex;justify-content:space-between;color:var(--muted);font-size:12px}
+#stricter26{color:#184b3c;font-weight:650}
+.tools26{display:flex;gap:12px;align-items:flex-end;flex-wrap:wrap;margin:20px 0}
+.tools26 label{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:650;min-width:0}
+#agents26{width:200px;max-width:100%;border:1px solid #92b4a6;border-radius:9px;color:var(--ink);font:inherit;font-size:16px;background:white;padding:10px}
+#agents26[aria-invalid=true]{border-color:#ac381a}
+#custom26 .button24{min-height:44px}
+#custom26 .button24:disabled{opacity:.55;cursor:default}
+#best26{background:#eaf5ef;color:#164f40;padding:12px 15px;border-radius:9px}
+@media(max-width:540px){.tools26>*{width:100%}#agents26{width:100%}}

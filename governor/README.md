@@ -6,6 +6,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. Its public interfaces accept only queries. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 26 — Paying agents and ICP supply
+
+[**Calculate the required agent demand**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?demand) · [Study and limitations](demand/) · [Results](demand/summary.json) · [Training Lab certificate](demand/receipt.json)
+
+In one 20-year scenario, 29,685 agents buying $100 a month of fresh cycles cover replacement governance, keep both groups at their paid-use benchmark and shrink ICP supply each year. The first year's margin is only about 12 ICP at the exact spending threshold. If continued staking attracts all the same extra sales, former stakers fall 20.01% behind on the index. The calculator tests spending, conversion share and customer overlap across 27 full exits. These scenarios cannot predict returns or establish readiness to transfer authority.
+
 ## Phase 25 — Ending ICP staking
 
 [**Compare 27 full exits**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?optimizer) · [Results](optimizer/) · [Handover rules](optimizer/PROTOCOL.md) · [Training Lab proof](optimizer/receipt.json) · [Previous study](optimizer/history/)

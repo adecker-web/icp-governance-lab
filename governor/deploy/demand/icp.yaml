@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-demand
+    build:
+      steps:
+        - type: pre-built
+          path: demand.wasm

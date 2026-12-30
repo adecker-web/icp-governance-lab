@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 26 — Paying agents and ICP supply
+
+[**Calculate the required agent demand**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?demand) · [Study and limitations](governor/demand/) · [Results](governor/demand/summary.json) · [Training Lab certificate](governor/demand/receipt.json)
+
+In one 20-year scenario, 29,685 agents buying $100 a month of fresh cycles cover replacement governance, keep both groups at their paid-use benchmark and shrink ICP supply each year. The first year's margin is only about 12 ICP at the exact spending threshold. If continued staking attracts all the same extra sales, former stakers fall 20.01% behind on the index. The calculator tests spending, conversion share and customer overlap across 27 full exits. These scenarios cannot predict returns or establish readiness to transfer authority.
+
 ## Phase 25 — Ending ICP staking
 
 [**Compare 27 full exits**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?optimizer) · [Results](governor/optimizer/) · [Handover rules](governor/optimizer/PROTOCOL.md) · [Training Lab proof](governor/optimizer/receipt.json) · [Previous study](governor/optimizer/history/)

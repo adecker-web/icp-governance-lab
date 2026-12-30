@@ -1,0 +1,1718 @@
+[
+  {
+    "year": 1,
+    "commonRange": {
+      "count": 27,
+      "lowest": {
+        "id": 99,
+        "lower": 85743000,
+        "upper": 449194000
+      }
+    },
+    "valueAtFixedSpend": [
+      {
+        "annualXdr": 0,
+        "id": 81,
+        "scorePpm": 899944,
+        "designPass": 0,
+        "stressPass": 0,
+        "allDesignEligible": 0,
+        "eligibleWinner": -1,
+        "eligibleScorePpm": -1
+      },
+      {
+        "annualXdr": 10000000,
+        "id": 81,
+        "scorePpm": 990553,
+        "designPass": 0,
+        "stressPass": 0,
+        "allDesignEligible": 0,
+        "eligibleWinner": -1,
+        "eligibleScorePpm": -1
+      },
+      {
+        "annualXdr": 20000000,
+        "id": 81,
+        "scorePpm": 994314,
+        "designPass": 1,
+        "stressPass": 0,
+        "allDesignEligible": 0,
+        "eligibleWinner": -1,
+        "eligibleScorePpm": -1
+      },
+      {
+        "annualXdr": 25000000,
+        "id": 99,
+        "scorePpm": 995024,
+        "designPass": 4,
+        "stressPass": 1,
+        "allDesignEligible": 0,
+        "eligibleWinner": -1,
+        "eligibleScorePpm": -1
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Flat demand",
+        "plan": 81,
+        "annualXdr": 18364000,
+        "agents": 20280,
+        "sharedFormerPpm": 964465,
+        "exploratory": {
+          "uniquePercent": 4,
+          "awardScale": {
+            "annualXdr": 18364000,
+            "agents": 20280,
+            "addedConstraintYear": null,
+            "cumulativeUnits": 14355719
+          }
+        }
+      },
+      {
+        "name": "No execution gains",
+        "plan": 99,
+        "annualXdr": 44450000,
+        "agents": 49087,
+        "sharedFormerPpm": 967773,
+        "exploratory": {
+          "uniquePercent": 4,
+          "awardScale": {
+            "annualXdr": 44450000,
+            "agents": 49087,
+            "addedConstraintYear": null,
+            "cumulativeUnits": 14355719
+          }
+        }
+      },
+      {
+        "name": "Steady adoption",
+        "plan": 99,
+        "annualXdr": 26881000,
+        "agents": 29685,
+        "sharedFormerPpm": 964679,
+        "exploratory": {
+          "uniquePercent": 4,
+          "awardScale": {
+            "annualXdr": 26881000,
+            "agents": 29685,
+            "addedConstraintYear": null,
+            "cumulativeUnits": 14355719
+          }
+        }
+      },
+      {
+        "name": "Price-sensitive agents",
+        "plan": 99,
+        "annualXdr": 27042000,
+        "agents": 29863,
+        "sharedFormerPpm": 960789,
+        "exploratory": {
+          "uniquePercent": 4,
+          "awardScale": {
+            "annualXdr": 27042000,
+            "agents": 29863,
+            "addedConstraintYear": null,
+            "cumulativeUnits": 14355719
+          }
+        }
+      },
+      {
+        "name": "Low price sensitivity",
+        "plan": 99,
+        "annualXdr": 26702000,
+        "agents": 29488,
+        "sharedFormerPpm": 969132,
+        "exploratory": {
+          "uniquePercent": 4,
+          "awardScale": {
+            "annualXdr": 26702000,
+            "agents": 29488,
+            "addedConstraintYear": null,
+            "cumulativeUnits": 14355719
+          }
+        }
+      },
+      {
+        "name": "Weak retention",
+        "plan": 99,
+        "annualXdr": 43578000,
+        "agents": 48124,
+        "sharedFormerPpm": 963001,
+        "exploratory": {
+          "uniquePercent": 4,
+          "awardScale": {
+            "annualXdr": 43578000,
+            "agents": 48124,
+            "addedConstraintYear": null,
+            "cumulativeUnits": 14355719
+          }
+        }
+      },
+      {
+        "name": "Strong retention",
+        "plan": 99,
+        "annualXdr": 23687000,
+        "agents": 26158,
+        "sharedFormerPpm": 966079,
+        "exploratory": {
+          "uniquePercent": 4,
+          "awardScale": {
+            "annualXdr": 23687000,
+            "agents": 26158,
+            "addedConstraintYear": null,
+            "cumulativeUnits": 14355719
+          }
+        }
+      },
+      {
+        "name": "Rapid expansion",
+        "plan": 99,
+        "annualXdr": 33650000,
+        "agents": 37160,
+        "sharedFormerPpm": 963584,
+        "exploratory": {
+          "uniquePercent": 4,
+          "awardScale": {
+            "annualXdr": 33650000,
+            "agents": 37160,
+            "addedConstraintYear": null,
+            "cumulativeUnits": 14355719
+          }
+        }
+      },
+      {
+        "name": "Expansion with costly capacity",
+        "plan": 99,
+        "annualXdr": 85743000,
+        "agents": 94687,
+        "sharedFormerPpm": 970010,
+        "exploratory": {
+          "uniquePercent": 3,
+          "awardScale": {
+            "annualXdr": 85743000,
+            "agents": 94687,
+            "addedConstraintYear": null,
+            "cumulativeUnits": 14355719
+          }
+        }
+      },
+      {
+        "name": "Low conversion rate",
+        "plan": 99,
+        "annualXdr": 34022000,
+        "agents": 37571,
+        "sharedFormerPpm": 968916,
+        "exploratory": {
+          "uniquePercent": 4,
+          "awardScale": {
+            "annualXdr": 34022000,
+            "agents": 37571,
+            "addedConstraintYear": null,
+            "cumulativeUnits": 14462153
+          }
+        }
+      },
+      {
+        "name": "High conversion rate",
+        "plan": 99,
+        "annualXdr": 33753000,
+        "agents": 37274,
+        "sharedFormerPpm": 962085,
+        "exploratory": {
+          "uniquePercent": 4,
+          "awardScale": {
+            "annualXdr": 40637000,
+            "agents": 44876,
+            "addedConstraintYear": 1,
+            "cumulativeUnits": 14302503
+          }
+        }
+      },
+      {
+        "name": "Expensive transition",
+        "plan": 99,
+        "annualXdr": 23621000,
+        "agents": 26085,
+        "sharedFormerPpm": 956885,
+        "exploratory": {
+          "uniquePercent": 5,
+          "awardScale": {
+            "annualXdr": 23621000,
+            "agents": 26085,
+            "addedConstraintYear": null,
+            "cumulativeUnits": 14462153
+          }
+        }
+      },
+      {
+        "name": "Slow maturity payouts",
+        "plan": 99,
+        "annualXdr": 19894000,
+        "agents": 21970,
+        "sharedFormerPpm": 962799,
+        "exploratory": {
+          "uniquePercent": 4,
+          "awardScale": {
+            "annualXdr": 20212000,
+            "agents": 22321,
+            "addedConstraintYear": 1,
+            "cumulativeUnits": 14321200
+          }
+        }
+      },
+      {
+        "name": "Fast maturity payouts",
+        "plan": 99,
+        "annualXdr": 46794000,
+        "agents": 51676,
+        "sharedFormerPpm": 965216,
+        "exploratory": {
+          "uniquePercent": 4,
+          "awardScale": {
+            "annualXdr": 46794000,
+            "agents": 51676,
+            "addedConstraintYear": null,
+            "cumulativeUnits": 14423324
+          }
+        }
+      },
+      {
+        "name": "No new agent demand",
+        "plan": 99,
+        "annualXdr": 26846000,
+        "agents": 29647,
+        "sharedFormerPpm": 965578,
+        "exploratory": {
+          "uniquePercent": 4,
+          "awardScale": {
+            "annualXdr": 26846000,
+            "agents": 29647,
+            "addedConstraintYear": null,
+            "cumulativeUnits": 14355719
+          }
+        }
+      },
+      {
+        "name": "Flat, high elasticity",
+        "plan": 99,
+        "annualXdr": 44654000,
+        "agents": 49312,
+        "sharedFormerPpm": 965867,
+        "exploratory": {
+          "uniquePercent": 4,
+          "awardScale": {
+            "annualXdr": 44654000,
+            "agents": 49312,
+            "addedConstraintYear": null,
+            "cumulativeUnits": 14355719
+          }
+        }
+      },
+      {
+        "name": "Demand contraction",
+        "plan": 99,
+        "annualXdr": 74907000,
+        "agents": 82721,
+        "sharedFormerPpm": 968335,
+        "exploratory": {
+          "uniquePercent": 4,
+          "awardScale": {
+            "annualXdr": 74907000,
+            "agents": 82721,
+            "addedConstraintYear": null,
+            "cumulativeUnits": 14480637
+          }
+        }
+      },
+      {
+        "name": "Capacity squeeze",
+        "plan": -1,
+        "annualXdr": null,
+        "agents": null,
+        "sharedFormerPpm": null,
+        "exploratory": null
+      },
+      {
+        "name": "Demand insensitive to price",
+        "plan": 99,
+        "annualXdr": 26859000,
+        "agents": 29661,
+        "sharedFormerPpm": 967807,
+        "exploratory": {
+          "uniquePercent": 4,
+          "awardScale": {
+            "annualXdr": 26859000,
+            "agents": 29661,
+            "addedConstraintYear": null,
+            "cumulativeUnits": 14331158
+          }
+        }
+      },
+      {
+        "name": "Very elastic demand",
+        "plan": 99,
+        "annualXdr": 39765000,
+        "agents": 43913,
+        "sharedFormerPpm": 962294,
+        "exploratory": {
+          "uniquePercent": 4,
+          "awardScale": {
+            "annualXdr": 39765000,
+            "agents": 43913,
+            "addedConstraintYear": null,
+            "cumulativeUnits": 14337980
+          }
+        }
+      },
+      {
+        "name": "Agent adoption boom",
+        "plan": 99,
+        "annualXdr": 25626000,
+        "agents": 28300,
+        "sharedFormerPpm": 962136,
+        "exploratory": {
+          "uniquePercent": 4,
+          "awardScale": {
+            "annualXdr": 31071000,
+            "agents": 34312,
+            "addedConstraintYear": 1,
+            "cumulativeUnits": 14298608
+          }
+        }
+      },
+      {
+        "name": "Benefits never arrive",
+        "plan": 99,
+        "annualXdr": 93908000,
+        "agents": 103704,
+        "sharedFormerPpm": 975533,
+        "exploratory": {
+          "uniquePercent": 3,
+          "awardScale": {
+            "annualXdr": 93908000,
+            "agents": 103704,
+            "addedConstraintYear": null,
+            "cumulativeUnits": 14616085
+          }
+        }
+      },
+      {
+        "name": "Inexpensive exit",
+        "plan": 99,
+        "annualXdr": 24171000,
+        "agents": 26693,
+        "sharedFormerPpm": 965498,
+        "exploratory": {
+          "uniquePercent": 4,
+          "awardScale": {
+            "annualXdr": 24171000,
+            "agents": 26693,
+            "addedConstraintYear": null,
+            "cumulativeUnits": 14389758
+          }
+        }
+      },
+      {
+        "name": "Thin demand, fast redemptions",
+        "plan": 99,
+        "annualXdr": 104622000,
+        "agents": 115535,
+        "sharedFormerPpm": 975427,
+        "exploratory": {
+          "uniquePercent": 3,
+          "awardScale": {
+            "annualXdr": 104622000,
+            "agents": 115535,
+            "addedConstraintYear": null,
+            "cumulativeUnits": 14534681
+          }
+        }
+      }
+    ]
+  },
+  {
+    "year": 5,
+    "commonRange": {
+      "count": 9,
+      "lowest": {
+        "id": 99,
+        "lower": 85997000,
+        "upper": 110807000
+      }
+    },
+    "valueAtFixedSpend": [
+      {
+        "annualXdr": 0,
+        "id": 87,
+        "scorePpm": 897180,
+        "designPass": 0,
+        "stressPass": 0,
+        "allDesignEligible": 0,
+        "eligibleWinner": -1,
+        "eligibleScorePpm": -1
+      },
+      {
+        "annualXdr": 10000000,
+        "id": 87,
+        "scorePpm": 981916,
+        "designPass": 0,
+        "stressPass": 0,
+        "allDesignEligible": 0,
+        "eligibleWinner": -1,
+        "eligibleScorePpm": -1
+      },
+      {
+        "annualXdr": 20000000,
+        "id": 105,
+        "scorePpm": 990081,
+        "designPass": 1,
+        "stressPass": 0,
+        "allDesignEligible": 0,
+        "eligibleWinner": -1,
+        "eligibleScorePpm": -1
+      },
+      {
+        "annualXdr": 25000000,
+        "id": 105,
+        "scorePpm": 992859,
+        "designPass": 3,
+        "stressPass": 0,
+        "allDesignEligible": 0,
+        "eligibleWinner": -1,
+        "eligibleScorePpm": -1
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Flat demand",
+        "plan": 81,
+        "annualXdr": 18364000,
+        "agents": 20280,
+        "sharedFormerPpm": 908301,
+        "exploratory": {
+          "uniquePercent": 10,
+          "awardScale": {
+            "annualXdr": 18364000,
+            "agents": 20280,
+            "addedConstraintYear": null,
+            "cumulativeUnits": 76304334
+          }
+        }
+      },
+      {
+        "name": "No execution gains",
+        "plan": 99,
+        "annualXdr": 44450000,
+        "agents": 49087,
+        "sharedFormerPpm": 917048,
+        "exploratory": {
+          "uniquePercent": 8,
+          "awardScale": {
+            "annualXdr": 44450000,
+            "agents": 49087,
+            "addedConstraintYear": null,
+            "cumulativeUnits": 76304334
+          }
+        }
+      },
+      {
+        "name": "Steady adoption",
+        "plan": 99,
+        "annualXdr": 26881000,
+        "agents": 29685,
+        "sharedFormerPpm": 910082,
+        "exploratory": {
+          "uniquePercent": 9,
+          "awardScale": {
+            "annualXdr": 26881000,
+            "agents": 29685,
+            "addedConstraintYear": null,
+            "cumulativeUnits": 76292424
+          }
+        }
+      },
+      {
+        "name": "Price-sensitive agents",
+        "plan": 99,
+        "annualXdr": 27042000,
+        "agents": 29863,
+        "sharedFormerPpm": 905428,
+        "exploratory": {
+          "uniquePercent": 10,
+          "awardScale": {
+            "annualXdr": 27042000,
+            "agents": 29863,
+            "addedConstraintYear": null,
+            "cumulativeUnits": 76280514
+          }
+        }
+      },
+      {
+        "name": "Low price sensitivity",
+        "plan": 99,
+        "annualXdr": 26702000,
+        "agents": 29488,
+        "sharedFormerPpm": 915280,
+        "exploratory": {
+          "uniquePercent": 9,
+          "awardScale": {
+            "annualXdr": 26702000,
+            "agents": 29488,
+            "addedConstraintYear": null,
+            "cumulativeUnits": 76280514
+          }
+        }
+      },
+      {
+        "name": "Weak retention",
+        "plan": 99,
+        "annualXdr": 43578000,
+        "agents": 48124,
+        "sharedFormerPpm": 908419,
+        "exploratory": {
+          "uniquePercent": 9,
+          "awardScale": {
+            "annualXdr": 43578000,
+            "agents": 48124,
+            "addedConstraintYear": null,
+            "cumulativeUnits": 76302234
+          }
+        }
+      },
+      {
+        "name": "Strong retention",
+        "plan": 99,
+        "annualXdr": 23687000,
+        "agents": 26158,
+        "sharedFormerPpm": 911069,
+        "exploratory": {
+          "uniquePercent": 9,
+          "awardScale": {
+            "annualXdr": 23687000,
+            "agents": 26158,
+            "addedConstraintYear": null,
+            "cumulativeUnits": 76300397
+          }
+        }
+      },
+      {
+        "name": "Rapid expansion",
+        "plan": 99,
+        "annualXdr": 33650000,
+        "agents": 37160,
+        "sharedFormerPpm": 909268,
+        "exploratory": {
+          "uniquePercent": 9,
+          "awardScale": {
+            "annualXdr": 33650000,
+            "agents": 37160,
+            "addedConstraintYear": null,
+            "cumulativeUnits": 76265195
+          }
+        }
+      },
+      {
+        "name": "Expansion with costly capacity",
+        "plan": 99,
+        "annualXdr": 85997000,
+        "agents": 94968,
+        "sharedFormerPpm": 924214,
+        "exploratory": {
+          "uniquePercent": 8,
+          "awardScale": {
+            "annualXdr": 85997000,
+            "agents": 94968,
+            "addedConstraintYear": null,
+            "cumulativeUnits": 76292592
+          }
+        }
+      },
+      {
+        "name": "Low conversion rate",
+        "plan": 100,
+        "annualXdr": 36317000,
+        "agents": 40106,
+        "sharedFormerPpm": 921220,
+        "exploratory": {
+          "uniquePercent": 8,
+          "awardScale": {
+            "annualXdr": 36317000,
+            "agents": 40106,
+            "addedConstraintYear": null,
+            "cumulativeUnits": 79662880
+          }
+        }
+      },
+      {
+        "name": "High conversion rate",
+        "plan": 99,
+        "annualXdr": 33753000,
+        "agents": 37274,
+        "sharedFormerPpm": 907182,
+        "exploratory": {
+          "uniquePercent": 10,
+          "awardScale": {
+            "annualXdr": 43265000,
+            "agents": 47778,
+            "addedConstraintYear": 5,
+            "cumulativeUnits": 74618633
+          }
+        }
+      },
+      {
+        "name": "Expensive transition",
+        "plan": 99,
+        "annualXdr": 24735000,
+        "agents": 27316,
+        "sharedFormerPpm": 896934,
+        "exploratory": {
+          "uniquePercent": 10,
+          "awardScale": {
+            "annualXdr": 24735000,
+            "agents": 27316,
+            "addedConstraintYear": null,
+            "cumulativeUnits": 79669086
+          }
+        }
+      },
+      {
+        "name": "Slow maturity payouts",
+        "plan": 99,
+        "annualXdr": 19894000,
+        "agents": 21970,
+        "sharedFormerPpm": 906629,
+        "exploratory": {
+          "uniquePercent": 10,
+          "awardScale": {
+            "annualXdr": 22299000,
+            "agents": 24625,
+            "addedConstraintYear": 5,
+            "cumulativeUnits": 75308873
+          }
+        }
+      },
+      {
+        "name": "Fast maturity payouts",
+        "plan": 99,
+        "annualXdr": 46794000,
+        "agents": 51676,
+        "sharedFormerPpm": 911429,
+        "exploratory": {
+          "uniquePercent": 9,
+          "awardScale": {
+            "annualXdr": 46794000,
+            "agents": 51676,
+            "addedConstraintYear": null,
+            "cumulativeUnits": 78042775
+          }
+        }
+      },
+      {
+        "name": "No new agent demand",
+        "plan": 99,
+        "annualXdr": 26846000,
+        "agents": 29647,
+        "sharedFormerPpm": 911180,
+        "exploratory": {
+          "uniquePercent": 9,
+          "awardScale": {
+            "annualXdr": 26846000,
+            "agents": 29647,
+            "addedConstraintYear": null,
+            "cumulativeUnits": 76292809
+          }
+        }
+      },
+      {
+        "name": "Flat, high elasticity",
+        "plan": 99,
+        "annualXdr": 44654000,
+        "agents": 49312,
+        "sharedFormerPpm": 915086,
+        "exploratory": {
+          "uniquePercent": 9,
+          "awardScale": {
+            "annualXdr": 44654000,
+            "agents": 49312,
+            "addedConstraintYear": null,
+            "cumulativeUnits": 76304334
+          }
+        }
+      },
+      {
+        "name": "Demand contraction",
+        "plan": 99,
+        "annualXdr": 80463000,
+        "agents": 88856,
+        "sharedFormerPpm": 924865,
+        "exploratory": {
+          "uniquePercent": 7,
+          "awardScale": {
+            "annualXdr": 80463000,
+            "agents": 88856,
+            "addedConstraintYear": null,
+            "cumulativeUnits": 79883878
+          }
+        }
+      },
+      {
+        "name": "Capacity squeeze",
+        "plan": -1,
+        "annualXdr": null,
+        "agents": null,
+        "sharedFormerPpm": null,
+        "exploratory": null
+      },
+      {
+        "name": "Demand insensitive to price",
+        "plan": 99,
+        "annualXdr": 26859000,
+        "agents": 29661,
+        "sharedFormerPpm": 912800,
+        "exploratory": {
+          "uniquePercent": 9,
+          "awardScale": {
+            "annualXdr": 29260000,
+            "agents": 32313,
+            "addedConstraintYear": 5,
+            "cumulativeUnits": 75516245
+          }
+        }
+      },
+      {
+        "name": "Very elastic demand",
+        "plan": 99,
+        "annualXdr": 39765000,
+        "agents": 43913,
+        "sharedFormerPpm": 909148,
+        "exploratory": {
+          "uniquePercent": 9,
+          "awardScale": {
+            "annualXdr": 41054000,
+            "agents": 45337,
+            "addedConstraintYear": 5,
+            "cumulativeUnits": 75728504
+          }
+        }
+      },
+      {
+        "name": "Agent adoption boom",
+        "plan": 99,
+        "annualXdr": 25626000,
+        "agents": 28300,
+        "sharedFormerPpm": 905291,
+        "exploratory": {
+          "uniquePercent": 10,
+          "awardScale": {
+            "annualXdr": 33356000,
+            "agents": 36836,
+            "addedConstraintYear": 5,
+            "cumulativeUnits": 74540325
+          }
+        }
+      },
+      {
+        "name": "Benefits never arrive",
+        "plan": 99,
+        "annualXdr": 116001000,
+        "agents": 128101,
+        "sharedFormerPpm": 960694,
+        "exploratory": {
+          "uniquePercent": 4,
+          "awardScale": {
+            "annualXdr": 116001000,
+            "agents": 128101,
+            "addedConstraintYear": null,
+            "cumulativeUnits": 83909417
+          }
+        }
+      },
+      {
+        "name": "Inexpensive exit",
+        "plan": 99,
+        "annualXdr": 24171000,
+        "agents": 26693,
+        "sharedFormerPpm": 911340,
+        "exploratory": {
+          "uniquePercent": 9,
+          "awardScale": {
+            "annualXdr": 24171000,
+            "agents": 26693,
+            "addedConstraintYear": null,
+            "cumulativeUnits": 77202476
+          }
+        }
+      },
+      {
+        "name": "Thin demand, fast redemptions",
+        "plan": 100,
+        "annualXdr": 108988000,
+        "agents": 120357,
+        "sharedFormerPpm": 940200,
+        "exploratory": {
+          "uniquePercent": 6,
+          "awardScale": {
+            "annualXdr": 108988000,
+            "agents": 120357,
+            "addedConstraintYear": null,
+            "cumulativeUnits": 81026338
+          }
+        }
+      }
+    ]
+  },
+  {
+    "year": 10,
+    "commonRange": {
+      "count": 0,
+      "lowest": null
+    },
+    "valueAtFixedSpend": [
+      {
+        "annualXdr": 0,
+        "id": 87,
+        "scorePpm": 896922,
+        "designPass": 0,
+        "stressPass": 0,
+        "allDesignEligible": 0,
+        "eligibleWinner": -1,
+        "eligibleScorePpm": -1
+      },
+      {
+        "annualXdr": 10000000,
+        "id": 88,
+        "scorePpm": 977719,
+        "designPass": 0,
+        "stressPass": 0,
+        "allDesignEligible": 0,
+        "eligibleWinner": -1,
+        "eligibleScorePpm": -1
+      },
+      {
+        "annualXdr": 20000000,
+        "id": 106,
+        "scorePpm": 989687,
+        "designPass": 0,
+        "stressPass": 0,
+        "allDesignEligible": 0,
+        "eligibleWinner": -1,
+        "eligibleScorePpm": -1
+      },
+      {
+        "annualXdr": 25000000,
+        "id": 106,
+        "scorePpm": 991301,
+        "designPass": 2,
+        "stressPass": 0,
+        "allDesignEligible": 0,
+        "eligibleWinner": -1,
+        "eligibleScorePpm": -1
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Flat demand",
+        "plan": 81,
+        "annualXdr": 18364000,
+        "agents": 20280,
+        "sharedFormerPpm": 857719,
+        "exploratory": {
+          "uniquePercent": 14,
+          "awardScale": {
+            "annualXdr": 20308000,
+            "agents": 22427,
+            "addedConstraintYear": 10,
+            "cumulativeUnits": 164739298
+          }
+        }
+      },
+      {
+        "name": "No execution gains",
+        "plan": 99,
+        "annualXdr": 44450000,
+        "agents": 49087,
+        "sharedFormerPpm": 871475,
+        "exploratory": {
+          "uniquePercent": 12,
+          "awardScale": {
+            "annualXdr": 49641000,
+            "agents": 54819,
+            "addedConstraintYear": 10,
+            "cumulativeUnits": 164739298
+          }
+        }
+      },
+      {
+        "name": "Steady adoption",
+        "plan": 99,
+        "annualXdr": 26881000,
+        "agents": 29685,
+        "sharedFormerPpm": 860746,
+        "exploratory": {
+          "uniquePercent": 14,
+          "awardScale": {
+            "annualXdr": 29723000,
+            "agents": 32824,
+            "addedConstraintYear": 10,
+            "cumulativeUnits": 164608095
+          }
+        }
+      },
+      {
+        "name": "Price-sensitive agents",
+        "plan": 99,
+        "annualXdr": 27042000,
+        "agents": 29863,
+        "sharedFormerPpm": 854897,
+        "exploratory": {
+          "uniquePercent": 14,
+          "awardScale": {
+            "annualXdr": 29661000,
+            "agents": 32755,
+            "addedConstraintYear": 10,
+            "cumulativeUnits": 164476892
+          }
+        }
+      },
+      {
+        "name": "Low price sensitivity",
+        "plan": 99,
+        "annualXdr": 26702000,
+        "agents": 29488,
+        "sharedFormerPpm": 867038,
+        "exploratory": {
+          "uniquePercent": 13,
+          "awardScale": {
+            "annualXdr": 29661000,
+            "agents": 32755,
+            "addedConstraintYear": 10,
+            "cumulativeUnits": 164476892
+          }
+        }
+      },
+      {
+        "name": "Weak retention",
+        "plan": 99,
+        "annualXdr": 43578000,
+        "agents": 48124,
+        "sharedFormerPpm": 859266,
+        "exploratory": {
+          "uniquePercent": 14,
+          "awardScale": {
+            "annualXdr": 47963000,
+            "agents": 52966,
+            "addedConstraintYear": 10,
+            "cumulativeUnits": 164718196
+          }
+        }
+      },
+      {
+        "name": "Strong retention",
+        "plan": 99,
+        "annualXdr": 23687000,
+        "agents": 26158,
+        "sharedFormerPpm": 861565,
+        "exploratory": {
+          "uniquePercent": 13,
+          "awardScale": {
+            "annualXdr": 26265000,
+            "agents": 29005,
+            "addedConstraintYear": 10,
+            "cumulativeUnits": 164699731
+          }
+        }
+      },
+      {
+        "name": "Rapid expansion",
+        "plan": 99,
+        "annualXdr": 33650000,
+        "agents": 37160,
+        "sharedFormerPpm": 858506,
+        "exploratory": {
+          "uniquePercent": 14,
+          "awardScale": {
+            "annualXdr": 36917000,
+            "agents": 40768,
+            "addedConstraintYear": 10,
+            "cumulativeUnits": 164242319
+          }
+        }
+      },
+      {
+        "name": "Expansion with costly capacity",
+        "plan": 99,
+        "annualXdr": 85997000,
+        "agents": 94968,
+        "sharedFormerPpm": 882565,
+        "exploratory": {
+          "uniquePercent": 12,
+          "awardScale": {
+            "annualXdr": 95727000,
+            "agents": 105713,
+            "addedConstraintYear": 10,
+            "cumulativeUnits": 164590204
+          }
+        }
+      },
+      {
+        "name": "Low conversion rate",
+        "plan": 100,
+        "annualXdr": 36317000,
+        "agents": 40106,
+        "sharedFormerPpm": 880687,
+        "exploratory": {
+          "uniquePercent": 11,
+          "awardScale": {
+            "annualXdr": 36317000,
+            "agents": 40106,
+            "addedConstraintYear": null,
+            "cumulativeUnits": 178599014
+          }
+        }
+      },
+      {
+        "name": "High conversion rate",
+        "plan": 99,
+        "annualXdr": 33753000,
+        "agents": 37274,
+        "sharedFormerPpm": 858023,
+        "exploratory": {
+          "uniquePercent": 14,
+          "awardScale": {
+            "annualXdr": 48192000,
+            "agents": 53219,
+            "addedConstraintYear": 10,
+            "cumulativeUnits": 157743176
+          }
+        }
+      },
+      {
+        "name": "Expensive transition",
+        "plan": 99,
+        "annualXdr": 24735000,
+        "agents": 27316,
+        "sharedFormerPpm": 842251,
+        "exploratory": {
+          "uniquePercent": 14,
+          "awardScale": {
+            "annualXdr": 24735000,
+            "agents": 27316,
+            "addedConstraintYear": null,
+            "cumulativeUnits": 178662993
+          }
+        }
+      },
+      {
+        "name": "Slow maturity payouts",
+        "plan": 99,
+        "annualXdr": 19894000,
+        "agents": 21970,
+        "sharedFormerPpm": 854949,
+        "exploratory": {
+          "uniquePercent": 14,
+          "awardScale": {
+            "annualXdr": 25048000,
+            "agents": 27661,
+            "addedConstraintYear": 10,
+            "cumulativeUnits": 160347308
+          }
+        }
+      },
+      {
+        "name": "Fast maturity payouts",
+        "plan": 99,
+        "annualXdr": 46794000,
+        "agents": 51676,
+        "sharedFormerPpm": 865030,
+        "exploratory": {
+          "uniquePercent": 13,
+          "awardScale": {
+            "annualXdr": 46794000,
+            "agents": 51676,
+            "addedConstraintYear": null,
+            "cumulativeUnits": 171459950
+          }
+        }
+      },
+      {
+        "name": "No new agent demand",
+        "plan": 99,
+        "annualXdr": 26846000,
+        "agents": 29647,
+        "sharedFormerPpm": 862201,
+        "exploratory": {
+          "uniquePercent": 14,
+          "awardScale": {
+            "annualXdr": 29730000,
+            "agents": 32832,
+            "addedConstraintYear": 10,
+            "cumulativeUnits": 164620480
+          }
+        }
+      },
+      {
+        "name": "Flat, high elasticity",
+        "plan": 99,
+        "annualXdr": 44654000,
+        "agents": 49312,
+        "sharedFormerPpm": 869459,
+        "exploratory": {
+          "uniquePercent": 13,
+          "awardScale": {
+            "annualXdr": 49641000,
+            "agents": 54819,
+            "addedConstraintYear": 10,
+            "cumulativeUnits": 164739298
+          }
+        }
+      },
+      {
+        "name": "Demand contraction",
+        "plan": 99,
+        "annualXdr": 80463000,
+        "agents": 88856,
+        "sharedFormerPpm": 887145,
+        "exploratory": {
+          "uniquePercent": 10,
+          "awardScale": {
+            "annualXdr": 80463000,
+            "agents": 88856,
+            "addedConstraintYear": null,
+            "cumulativeUnits": 179284295
+          }
+        }
+      },
+      {
+        "name": "Capacity squeeze",
+        "plan": -1,
+        "annualXdr": null,
+        "agents": null,
+        "sharedFormerPpm": null,
+        "exploratory": null
+      },
+      {
+        "name": "Demand insensitive to price",
+        "plan": 99,
+        "annualXdr": 26859000,
+        "agents": 29661,
+        "sharedFormerPpm": 863511,
+        "exploratory": {
+          "uniquePercent": 14,
+          "awardScale": {
+            "annualXdr": 33121000,
+            "agents": 36576,
+            "addedConstraintYear": 10,
+            "cumulativeUnits": 161403293
+          }
+        }
+      },
+      {
+        "name": "Very elastic demand",
+        "plan": 99,
+        "annualXdr": 39765000,
+        "agents": 43913,
+        "sharedFormerPpm": 860787,
+        "exploratory": {
+          "uniquePercent": 14,
+          "awardScale": {
+            "annualXdr": 46763000,
+            "agents": 51641,
+            "addedConstraintYear": 10,
+            "cumulativeUnits": 162248412
+          }
+        }
+      },
+      {
+        "name": "Agent adoption boom",
+        "plan": 99,
+        "annualXdr": 25626000,
+        "agents": 28300,
+        "sharedFormerPpm": 852822,
+        "exploratory": {
+          "uniquePercent": 15,
+          "awardScale": {
+            "annualXdr": 36866000,
+            "agents": 40712,
+            "addedConstraintYear": 10,
+            "cumulativeUnits": 157231535
+          }
+        }
+      },
+      {
+        "name": "Benefits never arrive",
+        "plan": 99,
+        "annualXdr": 116001000,
+        "agents": 128101,
+        "sharedFormerPpm": 946560,
+        "exploratory": {
+          "uniquePercent": 5,
+          "awardScale": {
+            "annualXdr": 116001000,
+            "agents": 128101,
+            "addedConstraintYear": null,
+            "cumulativeUnits": 195609394
+          }
+        }
+      },
+      {
+        "name": "Inexpensive exit",
+        "plan": 99,
+        "annualXdr": 24171000,
+        "agents": 26693,
+        "sharedFormerPpm": 863504,
+        "exploratory": {
+          "uniquePercent": 13,
+          "awardScale": {
+            "annualXdr": 24171000,
+            "agents": 26693,
+            "addedConstraintYear": null,
+            "cumulativeUnits": 168299626
+          }
+        }
+      },
+      {
+        "name": "Thin demand, fast redemptions",
+        "plan": 100,
+        "annualXdr": 108988000,
+        "agents": 120357,
+        "sharedFormerPpm": 915741,
+        "exploratory": {
+          "uniquePercent": 8,
+          "awardScale": {
+            "annualXdr": 108988000,
+            "agents": 120357,
+            "addedConstraintYear": null,
+            "cumulativeUnits": 183045873
+          }
+        }
+      }
+    ]
+  },
+  {
+    "year": 20,
+    "commonRange": {
+      "count": 0,
+      "lowest": null
+    },
+    "valueAtFixedSpend": [
+      {
+        "annualXdr": 0,
+        "id": 88,
+        "scorePpm": 894447,
+        "designPass": 0,
+        "stressPass": 0,
+        "allDesignEligible": 0,
+        "eligibleWinner": -1,
+        "eligibleScorePpm": -1
+      },
+      {
+        "annualXdr": 10000000,
+        "id": 88,
+        "scorePpm": 967736,
+        "designPass": 0,
+        "stressPass": 0,
+        "allDesignEligible": 0,
+        "eligibleWinner": -1,
+        "eligibleScorePpm": -1
+      },
+      {
+        "annualXdr": 20000000,
+        "id": 107,
+        "scorePpm": 989159,
+        "designPass": 0,
+        "stressPass": 0,
+        "allDesignEligible": 0,
+        "eligibleWinner": -1,
+        "eligibleScorePpm": -1
+      },
+      {
+        "annualXdr": 25000000,
+        "id": 107,
+        "scorePpm": 990850,
+        "designPass": 1,
+        "stressPass": 0,
+        "allDesignEligible": 0,
+        "eligibleWinner": -1,
+        "eligibleScorePpm": -1
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Flat demand",
+        "plan": 81,
+        "annualXdr": 18364000,
+        "agents": 20280,
+        "sharedFormerPpm": 795721,
+        "exploratory": {
+          "uniquePercent": 19,
+          "awardScale": {
+            "annualXdr": 26590000,
+            "agents": 29364,
+            "addedConstraintYear": 20,
+            "cumulativeUnits": 383645629
+          }
+        }
+      },
+      {
+        "name": "No execution gains",
+        "plan": 99,
+        "annualXdr": 44450000,
+        "agents": 49087,
+        "sharedFormerPpm": 816164,
+        "exploratory": {
+          "uniquePercent": 17,
+          "awardScale": {
+            "annualXdr": 64998000,
+            "agents": 71778,
+            "addedConstraintYear": 20,
+            "cumulativeUnits": 383645629
+          }
+        }
+      },
+      {
+        "name": "Steady adoption",
+        "plan": 99,
+        "annualXdr": 26881000,
+        "agents": 29685,
+        "sharedFormerPpm": 799937,
+        "exploratory": {
+          "uniquePercent": 19,
+          "awardScale": {
+            "annualXdr": 38580000,
+            "agents": 42605,
+            "addedConstraintYear": 20,
+            "cumulativeUnits": 382092753
+          }
+        }
+      },
+      {
+        "name": "Price-sensitive agents",
+        "plan": 99,
+        "annualXdr": 27042000,
+        "agents": 29863,
+        "sharedFormerPpm": 790791,
+        "exploratory": {
+          "uniquePercent": 20,
+          "awardScale": {
+            "annualXdr": 38161000,
+            "agents": 42142,
+            "addedConstraintYear": 20,
+            "cumulativeUnits": 380539877
+          }
+        }
+      },
+      {
+        "name": "Low price sensitivity",
+        "plan": 99,
+        "annualXdr": 26702000,
+        "agents": 29488,
+        "sharedFormerPpm": 810024,
+        "exploratory": {
+          "uniquePercent": 18,
+          "awardScale": {
+            "annualXdr": 38161000,
+            "agents": 42142,
+            "addedConstraintYear": 20,
+            "cumulativeUnits": 380539877
+          }
+        }
+      },
+      {
+        "name": "Weak retention",
+        "plan": 99,
+        "annualXdr": 43578000,
+        "agents": 48124,
+        "sharedFormerPpm": 799179,
+        "exploratory": {
+          "uniquePercent": 18,
+          "awardScale": {
+            "annualXdr": 61726000,
+            "agents": 68165,
+            "addedConstraintYear": 20,
+            "cumulativeUnits": 383443525
+          }
+        }
+      },
+      {
+        "name": "Strong retention",
+        "plan": 99,
+        "annualXdr": 23687000,
+        "agents": 26158,
+        "sharedFormerPpm": 801152,
+        "exploratory": {
+          "uniquePercent": 18,
+          "awardScale": {
+            "annualXdr": 34331000,
+            "agents": 37913,
+            "addedConstraintYear": 20,
+            "cumulativeUnits": 383266684
+          }
+        }
+      },
+      {
+        "name": "Rapid expansion",
+        "plan": 99,
+        "annualXdr": 33650000,
+        "agents": 37160,
+        "sharedFormerPpm": 788472,
+        "exploratory": {
+          "uniquePercent": 23,
+          "awardScale": {
+            "annualXdr": 45272000,
+            "agents": 49995,
+            "addedConstraintYear": 20,
+            "cumulativeUnits": 375069810
+          }
+        }
+      },
+      {
+        "name": "Expansion with costly capacity",
+        "plan": 99,
+        "annualXdr": 85997000,
+        "agents": 94968,
+        "sharedFormerPpm": 830272,
+        "exploratory": {
+          "uniquePercent": 17,
+          "awardScale": {
+            "annualXdr": 121093000,
+            "agents": 133725,
+            "addedConstraintYear": 20,
+            "cumulativeUnits": 381072883
+          }
+        }
+      },
+      {
+        "name": "Low conversion rate",
+        "plan": 100,
+        "annualXdr": 36317000,
+        "agents": 40106,
+        "sharedFormerPpm": 832704,
+        "exploratory": {
+          "uniquePercent": 15,
+          "awardScale": {
+            "annualXdr": 40534000,
+            "agents": 44763,
+            "addedConstraintYear": 20,
+            "cumulativeUnits": 440892819
+          }
+        }
+      },
+      {
+        "name": "High conversion rate",
+        "plan": 99,
+        "annualXdr": 33753000,
+        "agents": 37274,
+        "sharedFormerPpm": 798568,
+        "exploratory": {
+          "uniquePercent": 19,
+          "awardScale": {
+            "annualXdr": 60021000,
+            "agents": 66282,
+            "addedConstraintYear": 20,
+            "cumulativeUnits": 354350810
+          }
+        }
+      },
+      {
+        "name": "Expensive transition",
+        "plan": 99,
+        "annualXdr": 24735000,
+        "agents": 27316,
+        "sharedFormerPpm": 774042,
+        "exploratory": {
+          "uniquePercent": 19,
+          "awardScale": {
+            "annualXdr": 26601000,
+            "agents": 29376,
+            "addedConstraintYear": 20,
+            "cumulativeUnits": 441540897
+          }
+        }
+      },
+      {
+        "name": "Slow maturity payouts",
+        "plan": 99,
+        "annualXdr": 19894000,
+        "agents": 21970,
+        "sharedFormerPpm": 787745,
+        "exploratory": {
+          "uniquePercent": 21,
+          "awardScale": {
+            "annualXdr": 31112000,
+            "agents": 34358,
+            "addedConstraintYear": 20,
+            "cumulativeUnits": 362531110
+          }
+        }
+      },
+      {
+        "name": "Fast maturity payouts",
+        "plan": 99,
+        "annualXdr": 46794000,
+        "agents": 51676,
+        "sharedFormerPpm": 818046,
+        "exploratory": {
+          "uniquePercent": 16,
+          "awardScale": {
+            "annualXdr": 56004000,
+            "agents": 61846,
+            "addedConstraintYear": 20,
+            "cumulativeUnits": 408909700
+          }
+        }
+      },
+      {
+        "name": "No new agent demand",
+        "plan": 99,
+        "annualXdr": 26846000,
+        "agents": 29647,
+        "sharedFormerPpm": 802577,
+        "exploratory": {
+          "uniquePercent": 19,
+          "awardScale": {
+            "annualXdr": 38701000,
+            "agents": 42738,
+            "addedConstraintYear": 20,
+            "cumulativeUnits": 382442056
+          }
+        }
+      },
+      {
+        "name": "Flat, high elasticity",
+        "plan": 99,
+        "annualXdr": 44654000,
+        "agents": 49312,
+        "sharedFormerPpm": 814062,
+        "exploratory": {
+          "uniquePercent": 17,
+          "awardScale": {
+            "annualXdr": 64998000,
+            "agents": 71778,
+            "addedConstraintYear": 20,
+            "cumulativeUnits": 383645629
+          }
+        }
+      },
+      {
+        "name": "Demand contraction",
+        "plan": 99,
+        "annualXdr": 80463000,
+        "agents": 88856,
+        "sharedFormerPpm": 850146,
+        "exploratory": {
+          "uniquePercent": 13,
+          "awardScale": {
+            "annualXdr": 88560000,
+            "agents": 97798,
+            "addedConstraintYear": 20,
+            "cumulativeUnits": 443810384
+          }
+        }
+      },
+      {
+        "name": "Capacity squeeze",
+        "plan": -1,
+        "annualXdr": null,
+        "agents": null,
+        "sharedFormerPpm": null,
+        "exploratory": null
+      },
+      {
+        "name": "Demand insensitive to price",
+        "plan": 99,
+        "annualXdr": 26859000,
+        "agents": 29661,
+        "sharedFormerPpm": 804282,
+        "exploratory": {
+          "uniquePercent": 19,
+          "awardScale": {
+            "annualXdr": 42075000,
+            "agents": 46464,
+            "addedConstraintYear": 20,
+            "cumulativeUnits": 368964413
+          }
+        }
+      },
+      {
+        "name": "Very elastic demand",
+        "plan": 99,
+        "annualXdr": 39765000,
+        "agents": 43913,
+        "sharedFormerPpm": 798957,
+        "exploratory": {
+          "uniquePercent": 20,
+          "awardScale": {
+            "annualXdr": 59656000,
+            "agents": 65879,
+            "addedConstraintYear": 20,
+            "cumulativeUnits": 371838265
+          }
+        }
+      },
+      {
+        "name": "Agent adoption boom",
+        "plan": 99,
+        "annualXdr": 25626000,
+        "agents": 28300,
+        "sharedFormerPpm": 782457,
+        "exploratory": {
+          "uniquePercent": 23,
+          "awardScale": {
+            "annualXdr": 44366000,
+            "agents": 48994,
+            "addedConstraintYear": 20,
+            "cumulativeUnits": 349460283
+          }
+        }
+      },
+      {
+        "name": "Benefits never arrive",
+        "plan": 99,
+        "annualXdr": 116001000,
+        "agents": 128101,
+        "sharedFormerPpm": 950769,
+        "exploratory": {
+          "uniquePercent": 5,
+          "awardScale": {
+            "annualXdr": 116001000,
+            "agents": 128101,
+            "addedConstraintYear": null,
+            "cumulativeUnits": 511170253
+          }
+        }
+      },
+      {
+        "name": "Inexpensive exit",
+        "plan": 99,
+        "annualXdr": 24171000,
+        "agents": 26693,
+        "sharedFormerPpm": 809049,
+        "exploratory": {
+          "uniquePercent": 17,
+          "awardScale": {
+            "annualXdr": 31959000,
+            "agents": 35293,
+            "addedConstraintYear": 20,
+            "cumulativeUnits": 397584405
+          }
+        }
+      },
+      {
+        "name": "Thin demand, fast redemptions",
+        "plan": 100,
+        "annualXdr": 108988000,
+        "agents": 120357,
+        "sharedFormerPpm": 911246,
+        "exploratory": {
+          "uniquePercent": 8,
+          "awardScale": {
+            "annualXdr": 114393000,
+            "agents": 126326,
+            "addedConstraintYear": 20,
+            "cumulativeUnits": 455603443
+          }
+        }
+      }
+    ]
+  }
+]

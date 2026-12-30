@@ -42,7 +42,7 @@ export async function startOptimizer(doc,win,_id,_open,load=collect,saved=archiv
  </section>
  <div class="totals25" id="totals25"></div>
  <p id="risk25" role="status"></p>
- <div class="wide24 jumps25"><a href="#handover25">Handover rules ↓</a><a href="#ranking25">Rankings ↓</a><a href="#check25">Stress tests ↓</a><a href="#bench25">Compare plans ↓</a><a href="#method25">Method ↓</a></div>
+ <div class="wide24 jumps25"><a href="/?demand">Phase 26 · Agent demand →</a><a href="#handover25">Handover rules ↓</a><a href="#ranking25">Rankings ↓</a><a href="#check25">Stress tests ↓</a><a href="#bench25">Compare plans ↓</a><a href="#method25">Method ↓</a></div>
  <section class="trial-panel" id="handover25">
   <div class="wide24"><h2>What the handover requires</h2><span class="pending25">Evidence still needed</span></div>
   <div class="steps25">
