@@ -1,0 +1,74 @@
+type Sample =
+ record {
+   id: nat64;
+   plan: Plan;
+ };
+type Plan =
+ record {
+   allowed: vec bool;
+   chance: nat;
+   choice: nat;
+   costs: vec nat;
+   delay: vec nat;
+   exposure: vec nat;
+   initial: vec nat;
+   mass: vec nat;
+   paths: vec nat;
+   trials: vec nat;
+   votes: vec nat;
+   worst: vec nat;
+ };
+type Page =
+ record {
+   clock: nat64;
+   count: nat;
+   cursor: nat;
+   failedJobs: nat;
+   finish: nat64;
+   fit: text;
+   gaps: nat;
+   issues: vec text;
+   items: vec Entry;
+   lastCheck: nat64;
+   lastScan: nat64;
+   late: nat;
+   opened: nat64;
+   pending: nat;
+   scans: nat;
+   skipped: nat;
+   sources: vec text;
+ };
+type Input =
+ record {
+   guard: bool;
+   risks: vec nat;
+   start: nat;
+   target: nat;
+ };
+type Entry =
+ record {
+   at: nat64;
+   deadline: nat64;
+   election: nat64;
+   filed: nat64;
+   id: nat64;
+   input: Input;
+   linked: nat64;
+   next: text;
+   old: text;
+   opened: nat64;
+   parent: blob;
+   plan: Plan;
+   readAt: nat64;
+   receipt: blob;
+   registry: nat64;
+   seq: nat;
+   sourceAt: nat64;
+   sourceIndex: nat;
+ };
+service : {
+  replay: () -> (vec Sample) query;
+  simulate: (input: Input, weight: nat, detect: nat) -> (opt Plan) query;
+  snapshot: (offset: nat) -> (Page) query;
+  witness: () -> (blob) query;
+}

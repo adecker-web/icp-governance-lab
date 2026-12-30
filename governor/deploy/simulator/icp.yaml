@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-simulator
+    build:
+      steps:
+        - type: pre-built
+          path: simulator.wasm
