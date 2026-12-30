@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-sgm3
+    build:
+      steps:
+        - type: pre-built
+          path: sgm3.wasm
