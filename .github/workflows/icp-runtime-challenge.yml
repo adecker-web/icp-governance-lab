@@ -29,7 +29,8 @@ jobs:
           set -eu
           npm ci --ignore-scripts --no-audit --no-fund
           python3 -m pip install --target build/zig --quiet ziglang==0.13.0
-          PATH="$PWD/build/zig/ziglang:$PATH" python3 differential/fixture.py
+          export PATH="$PWD/build/zig/ziglang:$PATH"
+          python3 differential/fixture.py
           timeout 23m node differential/challenge.mjs
       - name: Publish the challenge measurements only
         env:
