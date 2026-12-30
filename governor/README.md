@@ -4,6 +4,14 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. Its public interfaces accept only queries. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 8 — Hybrid AI governor
+
+[**Open the hybrid dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?hybrid) · [Code and reproduction](hybrid/) · [Study rules](hybrid/PROTOCOL.md) · [Weekly comparisons](hybrid/reports/)
+
+The hybrid governor records a rule recommendation and a separate language model review before comparing them with the NNS. In a development replay the model flagged both failed upgrades and zero of 60 successful ones. The 62 cases used only seven distinct model inputs covered during fitting. The hybrid matched the rules alone in every case. The live study measures when the model changes a recommendation and what follows. Neither component can vote.
+
+[Phase 7 upgrade forecasts](rapid/) · [Phase 7 dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?rapid)
+
 ## Phase 6 — Decision quality
 
 [**Inspect the evidence**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?impact) · [Protocol](impact/PROTOCOL.md) · [Independent review kit](impact/) · [Weekly evidence](impact/reports/)

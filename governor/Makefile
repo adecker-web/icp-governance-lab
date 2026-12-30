@@ -127,3 +127,34 @@ verify7: bundles bundles5 bundles7
 	node tests/rapid.mjs --live
 	node tests/rapid-ui.mjs --live
 	node rapid/publish.mjs --check
+
+.PHONY: reviewer refit8 hybrid test8 bundles8 verify8
+reviewer: | build
+	python3 specialist/pack.py
+	python3 specialist/cases.py
+	OPENBLAS_NUM_THREADS=1 python3 hybrid/train.py
+
+refit8: reviewer
+	OPENBLAS_NUM_THREADS=1 python3 hybrid/train.py --fit
+
+hybrid: deps7
+	python3 hybrid/build.py
+	sed 's/ *$$//' build/hybrid.did | cmp hybrid/hybrid.did -
+
+test8: reviewer hybrid
+	moc --package core "$(CORE)" -r tests/Hybrid.test.mo
+	node tests/reviewer.mjs
+	node tests/hybrid.mjs
+	node tests/hybrid-ui.mjs
+	node hybrid/publish.mjs --offline
+	node hybrid/replay.mjs
+
+bundles8: reviewer hybrid dashboard
+	set -e; for app in hybrid reviewer dashboard; do \
+	  (cd deploy/$$app && icp project bundle --output ../../build/$$app.tar.gz); \
+	done
+
+verify8: bundles bundles5 bundles7 bundles8
+	node tests/deployed.mjs --phase5 --phase7 --phase8
+	node tests/hybrid-ui.mjs --live
+	node hybrid/publish.mjs --check

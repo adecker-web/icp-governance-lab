@@ -1,0 +1,33 @@
+# Hybrid governor study · 0.8.0
+
+[Dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?hybrid) · [Reports](reports/) · [Decision code](Decision.mo) · [Scoring code](core.mjs)
+
+### Scope and timing
+
+Enrollment began at **14:07:20 UTC on December 30, 2026**. It ends at **06:40 UTC on March 30, 2027**. Follow-up ends at **06:40 UTC on April 6, 2027**. The earlier 90-day trial keeps its original start and end. Phase 8 joins partway through day one. It never fills in the missing hours. Records remain available after scheduled collection stops.
+
+The observer targets one 16-entry NNS page every 15 seconds with a continuation cursor. It excludes neuron management. It retains up to 6,000 live entries and eight labeled demonstrations. Scans separated by more than 45 seconds, missed records, backlog and failed jobs are reported. A missing proposal cannot count as an abstention. The observer checks for known omissions against Phase 4. Neither list proves complete coverage.
+
+### Decision procedure
+
+1. **Collect evidence.** The first observation fixes the proposal ID, bounded title, action, proposal time, observed deadline and initial status. The observer seeds prior release history with up to 200 recent proposals and keeps up to 600 release records. Only earlier IDs with a relevant execution or failure before filing can establish release history. The system does not use vote tallies, proposer identity, other governors’ answers or the eventual outcome as decision features.
+2. **Evaluate the rule independently.** For Standard Engines, read the Registry directly, check the exact old and new versions and apply the [transition rules](../rapid/Rules.mo). A changed pair during a split, a mismatched start on a settled fleet or identical releases warrants rejection. A concurrent deployment, incomplete scan or unknown state warrants abstention. Support requires the same in-progress pair, a forward step of at most 20 percentage points, a matching whole-percent title and a prior change at least two hours before filing. The Registry read may be at most 30 seconds old at issue. A compatible rollback still needs independent incident evidence.
+3. **Review other proposals.** A canonical single-subnet continuation requires matching text, a prior election and three earlier qualifying executions on distinct peers at least two hours before filing. A known earlier failure blocks support. Explicit identifier, digest or recognized allocation arithmetic conflicts can trigger rejection. A matching digest alone cannot establish a reproducible build. Motions about voting, rewards, lockups or political authority receive review notes and ordinarily an abstention. The observer never acts on those motions.
+4. **Run inference.** Engine questions use normalized release relationships. Other actions use the title and up to 300 summary characters plus one selected [evidence card](../specialist/Checks.mo). The C++ tokenizer bounds the proposal at 100 tokens and evidence at 52. The model emits risk, check and stance. General and transition scores have different meanings. No online training occurs. No forum post or external language model can modify a review.
+5. **Combine.** A timely review preserves a rule rejection. Rule support becomes hybrid support only when the model’s risk, check and stance codes are zero and the stance margin is at least 20. Otherwise the hybrid abstains. A margin is a scaled logit gap, with no probability interpretation. An incomplete model job cannot count as a completed hybrid recommendation.
+
+### What gets counted
+
+The observer makes separate commitments for the rule and the hybrid. Each includes its inputs, evidence, policy note, decision fields and economic reading. The later receipt includes the model fields and final recommendation. The [verifier](api.mjs) checks the deployed module hashes, certificate, canister identity, record digest and IC time. Later NNS outcomes are joined separately. Receipts prove that these statements existed by a time. They cannot certify that the evidence was exhaustive, the policy was wise or the operator never changed other software.
+
+- Count a result only if the proposal was observed open, a decision is visible by the cutoff, and both issue time and verified receipt precede the observed deadline and the decision. A tie is late. Track pending, late and unverified observations separately. Compare the two methods only where both receipts qualify.
+- The primary comparison counts changes to the rule among paired cases. Show the supported, rejected and abstained cases, failed actions supported, and the actual NNS decision. Agreement counts only directional calls. An adopted action may later fail to execute. A rejected proposal leaves the effect of adoption unobserved.
+- For Standard Engine actions, call a raw conflict on a successful execution a false alarm and report how many failed executions received a conflict warning. Show missing evidence separately. Execution alone cannot establish durable health, fairness or benefit. Examine changed cases individually alongside the [Phase 6 evidence](../impact/).
+- All historical examples remain outside the live totals. The 62-action replay reconstructs earlier state from prior executions. It tests seven already represented inputs. It is a regression test with known failure cases.
+- Each report uses a cumulative, exclusive UTC cutoff. The first is January 6, 2027 at 06:40 UTC. Thirteen enrollment cutoffs and one settlement cutoff use the [original calendar](../trial/core.mjs). The publisher records counters and economic readings at publication, distinct from the cutoff. It preserves earlier files and rejects unexpected changes. Prior governor calls are context, subject to each study’s own timing criteria.
+
+### Economics and oversight
+
+Once per hour the observer requests the latest reward event, NNS stake and maturity metrics, and ledger supply. The dashboard scales the last event’s available pool and distribution independently by the reduction fraction and days divided by rounds. Missing rounds produce no estimate. Releasing locked stake is shown as a quantity and percentage of existing supply. A separate voting illustration keeps a bloc’s 10 units fixed and removes a chosen fraction of everyone else’s 90 units.
+
+These are independent sensitivity calculations. They do not predict behavior, prices, minted ICP, decentralization or the effects of ending staking. The calculations never feed a recommendation. SSGI controls both canisters. Independent reproduction, scrutiny of the chosen rules, and evidence on actual network outcomes remain necessary before drawing conclusions about voting authority.

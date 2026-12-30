@@ -2,6 +2,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 8 — Hybrid AI governor
+
+[**Open the hybrid dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?hybrid) · [Code and reproduction](governor/hybrid/) · [Study rules](governor/hybrid/PROTOCOL.md) · [Weekly comparisons](governor/hybrid/reports/)
+
+The hybrid governor records a rule recommendation and a separate language model review before comparing them with the NNS. In a development replay the model flagged both failed upgrades and zero of 60 successful ones. The 62 cases used only seven distinct model inputs covered during fitting. The hybrid matched the rules alone in every case. The live study measures when the model changes a recommendation and what follows. Neither component can vote.
+
 ## Phase 7 — Upgrade forecasts
 
 [**Open the forecast dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?rapid) · [Code and replay](governor/rapid/) · [Study rules](governor/rapid/PROTOCOL.md) · [Certificates and reports](governor/rapid/reports/)

@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-reviewer
+    build:
+      steps:
+        - type: pre-built
+          path: reviewer.wasm

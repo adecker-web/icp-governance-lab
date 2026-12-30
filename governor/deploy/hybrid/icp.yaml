@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-hybrid
+    build:
+      steps:
+        - type: pre-built
+          path: hybrid.wasm

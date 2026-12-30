@@ -232,3 +232,78 @@
  .rapid .explore select{min-width:0}.rapid .pair-mini{font-size:13px}
  .rapid .inspector{padding:13px}
 }
+
+/* Hybrid review and sensitivity analysis */
+.phase-links .hybrid-entry{grid-column:1/-1;background:#e2f1e8;color:#0d4b3d;border:1px solid #b4d8c5}
+.phase-links .hybrid-entry b,.phase-links .hybrid-entry span+span{color:#196148}
+.hybrid #signal.live{background:#138158}
+.hybrid #signal.warn{background:#bf611e}
+.hybrid .trial-panel h2{font-size:clamp(20px,2vw,26px);line-height:1.26;letter-spacing:-.025em;margin:10px 0 15px}
+.hybrid .trial-panel h2 a{font-size:inherit;color:inherit}
+.hybrid .trial-panel h2 a:hover{text-decoration:underline}
+.hybrid .trial-panel p{margin:6px 0 12px}
+.hybrid .hnote,.hybrid .hcounter{font-size:13px;color:var(--muted)}
+.hybrid .htabs{display:flex;border-radius:10px;background:#edf2ef;padding:4px;gap:4px}
+.hybrid .htabs button{border-radius:7px;padding:6px 13px;font-size:13px}
+.hybrid .htabs [aria-pressed=true]{background:#fff;color:#103e34;box-shadow:0 1px 3px #17372d24}
+.hybrid .hchoose{margin:15px 0 17px;border-top:1px solid var(--line);padding-top:16px}
+.hybrid .hchoose select{min-width:0}
+.hybrid .hchoose button:disabled,.hybrid .hcounter button:disabled{opacity:.5;cursor:default}
+.hybrid .hdecision,.hybrid .htimes,.hybrid .hsummary,.hybrid #sources8{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.hybrid .hdecision>div,.hybrid .hsim>div,.hybrid .hsummary>div{background:#f4f7f5;border:1px solid #e0e8e4;border-radius:12px;padding:16px}
+.hybrid .hdecision>div:last-child{background:#ecf6f2;border-color:#c1ddcf}
+.hybrid .hdecision p{font-size:14px;line-height:1.45;margin:8px 0 0;color:#304d44}
+.hybrid small{display:block;font-size:12px;line-height:1.4;color:#4e655f;font-weight:550}
+.hybrid .hbadge{display:inline-block;background:#f9edd1;color:#754710;border-radius:6px;padding:3px 10px;font-weight:620;font-size:17px;margin-top:8px}
+.hybrid .positive{color:#0b6048;background:#d2eddf}
+.hybrid .negative{color:#922d1e;background:#fce3dc}
+.hybrid #case8,.hybrid #sources8{overflow-wrap:anywhere}
+.hybrid .hfacts{display:grid;grid-template-columns:135px 1fr;gap:9px 14px;margin:19px 0 14px;font-size:14px}
+.hybrid .hfacts p{margin:0}
+.hybrid .hstate{display:flex;gap:5px 18px;flex-wrap:wrap;font-size:13px;color:#35574d}
+.hybrid details{margin:14px 0 0;border-top:1px solid var(--line);padding-top:13px;font-size:14px}
+.hybrid summary{color:var(--accent);font-weight:600;cursor:pointer}
+.hybrid details[open] summary{margin-bottom:14px}
+.hybrid details .pair-mini{margin:9px 0 13px}
+.hybrid .htimes{padding:13px;background:var(--paper);font-variant-numeric:tabular-nums}
+.hybrid .hcounter{margin-top:14px}
+.hybrid .hbar{display:grid;grid-template-columns:140px 1fr 75px;align-items:center;gap:13px;font-size:14px;margin:7px 0}
+.hybrid #bars8{margin:20px 0 16px}
+.hybrid .hbar strong{text-align:right;font-variant-numeric:tabular-nums}
+.hybrid meter{display:block;width:100%;height:26px;border:none;background:none}
+.hybrid meter::-webkit-meter-bar{border:0;background:#eaf0ed;border-radius:5px}
+.hybrid meter::-webkit-meter-optimum-value{background:#13735b;border-radius:5px}
+.hybrid .old meter::-webkit-meter-optimum-value{background:#c16642}
+.hybrid meter::-moz-meter-bar{background:#13735b}
+.hybrid .old meter::-moz-meter-bar{background:#c16642}
+.hybrid .hsummary{margin:13px 0}
+.hybrid .hsummary span,.hybrid .hsim b{display:block;font-size:clamp(22px,2vw,28px);font-weight:620;letter-spacing:-.035em;font-variant-numeric:tabular-nums}
+.hybrid .hsim b{font-size:clamp(17px,1.67vw,23px);margin:5px 0;overflow-wrap:anywhere}
+.hybrid .hinputs,.hybrid .hsim{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:18px 0 10px}
+.hybrid .hinputs label{display:grid;gap:6px;color:#455d55;font-weight:570;font-size:13px;align-content:space-between}
+.hybrid .hinputs select{background:#fff;font-size:14px;width:100%}
+.hybrid .hsim>div{padding:13px}
+.hybrid #sources8{gap:25px}
+.hybrid h3{font-size:16px;margin:12px 0 14px}
+.hybrid #sources8 p{margin:3px 0 14px}
+@media(max-width:960px){.hybrid .hinputs,.hybrid .hsim,.hybrid .htimes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:740px){
+ .hybrid .hdecision,.hybrid #sources8{grid-template-columns:minmax(0,1fr);gap:9px}
+ .hybrid .hdecision>div{display:grid;grid-template-columns:1fr auto;align-items:center;padding:12px}
+ .hybrid .hdecision .hbadge{margin-top:0;font-size:15px}
+ .hybrid .hdecision p{grid-column:1/-1}
+ .hybrid .hfacts{grid-template-columns:1fr;gap:4px}
+ .hybrid .hbar{grid-template-columns:101px 1fr 52px;gap:7px;font-size:12px}
+ .hybrid .hsummary{gap:6px}.hybrid .hsummary>div{padding:9px}
+ .hybrid .hsummary small{font-size:11px}
+ .hybrid .htabs{max-width:100%}
+ .hybrid .htabs button{padding:6px 9px}
+ .hybrid .hinputs label{font-size:12px}
+ .hybrid .htimes{grid-template-columns:1fr;font-size:13px}
+ .hybrid .hsim>div{padding:10px}
+}
+@media(max-width:400px){
+ .hybrid .hsim{grid-template-columns:1fr}
+ .hybrid .hchoose .explore{width:100%}.hybrid .hchoose select{flex:1}
+ .hybrid .hsummary>div{padding:7px}
+}

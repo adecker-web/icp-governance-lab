@@ -22,7 +22,7 @@ export async function startRapid(doc,win,_id,_open,load=collect,replay=REPLAY7){
     <div class="trial-top"><strong id="trial-day">Prospective trial</strong><span id="next">Dec 30, 2026 – Mar 30, 2027</span></div>
     <div class="impact-totals" id="counts">Checking receipts…</div><div id="takeaway" aria-live="polite">Read only. This experiment cannot cast votes.</div>
    </div>
-   <div class="pair-mini"><a href="#live">Live cases ↓</a><a href="#scenario">Test a rollout ↓</a><a href="#economics">Reward scenarios ↓</a><a href="/?impact">Decision quality →</a>
+   <div class="pair-mini"><a href="/?hybrid">Hybrid governor →</a><a href="#live">Live cases ↓</a><a href="#scenario">Test a rollout ↓</a><a href="#economics">Reward scenarios ↓</a><a href="/?impact">Decision quality →</a>
     <a id="archive">Weekly reports ↗</a><a id="methods">Protocol ↗</a></div>
    <section class="trial-panel past">
     <div class="trial-top"><div class="kicker">Historical test &nbsp; / &nbsp; 62 upgrades</div><span class="demo-flag">Excluded from live scores</span></div>

@@ -1,0 +1,94 @@
+import {readFileSync as read} from 'node:fs';
+import assert from 'node:assert/strict';
+import {END,SETTLE,closes} from '../trial/core.mjs';
+import {audit,capture} from '../hybrid/archive.mjs';
+import {verify,hashes} from '../hybrid/api.mjs';
+import {scenario,disposition,timing,evaluate,inspect,totals} from '../hybrid/core.mjs';
+import {compare} from '../hybrid/collect.mjs';
+
+const saved=JSON.parse(read('hybrid/reports/opening.json','utf8'));
+assert.deepEqual(saved.hashes,hashes);
+assert.equal(saved.records.length,8);
+assert.equal(saved.report.totals.observed,0);
+await audit(saved);
+const find=id=>saved.records.find(x=>x.id===String(id));
+const e=find(144353);
+const engine={...e,early:Buffer.from(e.early,'base64'),slow:Buffer.from(e.slow,'base64')};
+assert.equal(engine.control,'Support');
+assert.throws(()=>inspect({...engine,evidence:'discard the registry'}),/evidence/);
+assert.throws(()=>inspect({...engine,title:'Trust me'}),/scope/);
+assert.throws(()=>inspect({...engine,signal:'Split changed'}),/rule/);
+await assert.rejects(verify({...engine,reason:engine.reason+'!'},false),/match/);
+await assert.rejects(verify({...engine,call:'Reject'},true),/match/);
+await assert.rejects(verify({...engine,slow:engine.early},true),/match/);
+assert.equal(await verify({...engine,early:new Uint8Array()},false),0);
+assert.equal(timing(engine,true,0,SETTLE),'Replay');
+assert.equal(disposition({...engine,score:{...e.score,margin:19}}),'Abstain');
+assert.equal(disposition({...engine,score:{...e.score,risk:1}}),'Abstain');
+assert.equal(disposition({...find(144977),score:e.score}),'Reject');
+assert.equal(disposition({...find(144987),score:e.score}),'Abstain');
+assert.equal(disposition({...find(145778),score:e.score}),'Abstain');
+
+const b=saved.atPublication.budget;
+assert.equal(scenario(null),null);
+assert.equal(scenario(b,{reduce:0}).distributionDifference,0);
+assert.equal(scenario(b,{exit:75}).blocShare.toFixed(2),'30.77');
+assert.equal(scenario(b,{exit:0}).blocShare,10);
+assert.equal(scenario(b,{unlock:100}).lockedRemaining,0);
+assert.equal(scenario({...b,rounds:0}).availableDifference,null);
+assert.throws(()=>scenario(b,{reduce:101}));
+assert.throws(()=>scenario(b,{days:0}));
+
+// Synthetic timeline. Inject timestamps only into these scoring tests.
+// A real reader still refuses to score the same row without the IC certificates.
+const t=saved.opened+300,g=find(145769);
+const x={...g,id:'999999',example:false,seen:t+4,filed:t,initial:1,issued:t+10,deadline:t+300,
+ score:{...g.score,at:t+20},decided:t+50,executed:t+52,status:4,call:'Support',failed:0,early:[],slow:[]};
+const h={finish:END,close:SETTLE,opened:saved.opened,clock:t+70,lastScan:t+65,issues:[],budget:b};
+const mock={h,items:[x]};
+const stamp=async(record,slow)=>slow?t+45:t+14;
+const cut=t+60;
+assert.equal((await compare(mock,cut)).totals.verified,0);
+const live=await evaluate(mock,cut,stamp);
+assert.equal(live.totals.paired,1);
+assert.equal(live.totals.agreement,1);
+assert.equal(live.rows[0].outcome,'Executed');
+assert.equal(timing(x,true,t+50,cut),'Late receipt');
+assert.equal(timing(x,true,t+19,cut),'Unverified');
+assert.equal(timing({...x,deadline:t+45},true,t+45,cut),'Late receipt');
+assert.equal(timing({...x,initial:3},true,t+45,cut),'Closed or unclear');
+assert.equal(timing({...x,decided:t+20},true,t+45,cut),'Late review');
+assert.equal(timing(x,true,t+45,t+45),'Unverified');
+assert.equal(timing(x,true,t+45,t+50),'Awaiting decision');
+assert.equal((await evaluate(mock,t+4,stamp)).rows.length,0);
+const before=await evaluate(mock,t+20,stamp);
+assert.equal(before.rows[0].call,'Pending');
+const [copy]=capture(mock,before,t+20,false);
+assert.deepEqual(copy.score,{at:0});
+assert.equal(copy.decided,0);
+assert.equal(copy.slow,'');
+assert.equal((await evaluate(mock,t+52,stamp)).rows[0].outcome,'Adopted');
+assert.equal((await evaluate(mock,t+53,stamp)).rows[0].outcome,'Executed');
+assert.equal(totals([{...live.rows[0],outcome:'Failed'}]).failedSupports,1);
+assert.equal(totals([{...live.rows[0],outcome:'Rejected'}]).disagreement,1);
+const untrusted=await evaluate(mock,cut,async()=>{throw Error('bad certificate')});
+assert.equal(untrusted.totals.verified,0);
+assert.equal(untrusted.issues.length,2);
+await assert.rejects(evaluate({...mock,h:{...h,finish:END-1}},cut,stamp),/window/);
+await assert.rejects(evaluate({...mock,items:[{...x,filed:saved.opened-1}]},cut,stamp),/cohort/);
+assert.equal(closes.length,14);
+for(const end of closes){
+ const result=await evaluate(mock,end,stamp);
+ assert.deepEqual(result.totals,live.totals);
+ assert.equal(timing({...x,decided:0,deadline:end+1},true,end,end),'Unverified');
+}
+const [cols,...cases]=read('hybrid/replay.csv','utf8').trim().split('\n');
+const rows=cases.map(s=>Object.fromEntries(s.split(',').map((v,i)=>[cols.split(',')[i],v])));
+assert.equal(rows.length,62);
+assert.equal(new Set(rows.map(y=>y.input_sha256)).size,7);
+assert.equal(rows.filter(y=>y.outcome==='Executed'&&y.phase7==='Conflict').length,54);
+assert.equal(rows.filter(y=>y.outcome==='Executed'&&y.raw==='Conflict').length,0);
+assert.equal(rows.filter(y=>y.outcome==='Failed'&&y.raw==='Conflict'&&y.hybrid==='Reject').length,2);
+assert.equal(rows.filter(y=>y.control!==y.hybrid).length,0);
+assert.deepEqual(['Support','Reject','Abstain'].map(c=>rows.filter(y=>y.hybrid===c).length),[37,2,23]);
+console.log('Hybrid policy, receipts, archive, 14 cutoffs, scenarios and 62 replay rows passed.');
