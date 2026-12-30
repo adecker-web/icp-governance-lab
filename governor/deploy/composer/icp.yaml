@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-composer
+    build:
+      steps:
+        - type: pre-built
+          path: composer.wasm
