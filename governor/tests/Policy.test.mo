@@ -43,3 +43,21 @@ assert P.assess({motion with summary=changed},4,99,[]).call=="Reject";
 assert Motions.audit("Unrelated table")==null;
 assert Text.contains(Motions.question("End staking rewards"),#text "capture resistance");
 Debug.print("Motion tests passed");
+// Formatting outside the supported grammar must be inconclusive. Do not
+// treat a negative sign as punctuation or silently omit an extra row.
+let signed=Text.replace(clean,#text "36 |", "-36 |");
+assert Motions.audit(signed)==null;
+assert Motions.audit(Text.replace(clean,#text "42 (3)", "42.3"))==null;
+assert Motions.audit(Text.replace(clean,#text "28 (2)", "28 (2) invalid"))==null;
+assert Motions.audit(Text.replace(clean,#text "id2", "id1"))==null;
+assert Motions.audit(Text.replace(clean,#text "**Total**", "Total Solutions"))==null;
+assert Motions.audit(Text.replace(clean,#text "| A |", "| malformed | row |\n| A |"))==null;
+assert Motions.audit(Text.replace(clean,#text "36 |", "36,0000000000000 |"))==null;
+assert Motions.audit(Text.replace(clean,#text "| A |", "| Total Systems |"))!=null;
+let ambiguous={code with summary=code.summary # " --ii-hash " # Text.replace(hash,#text "ff","aa")};
+let duplicate=P.assess(ambiguous,2,99,[]);
+assert duplicate.call=="Abstain" and duplicate.checks[2].state=="gap";
+let incomplete=P.assess({code with truncated=true},2,99,[]);
+assert incomplete.call=="Abstain" and incomplete.checks[2].state=="gap";
+assert P.assess({motion with summary=changed;truncated=true},4,99,[]).call=="Abstain";
+Debug.print("Ambiguous and incomplete evidence checks passed");

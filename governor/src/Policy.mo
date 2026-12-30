@@ -58,11 +58,16 @@ module {
   };
   // Only an explicit verification flag binds a digest. Ignore unrelated hexadecimal strings.
   func binding(summary : Text) : Text {
-    var next=false;
+    var next=false;var claim="";
     for (t in Text.tokens(summary,#predicate(func(c:Char):Bool { c==' ' or c=='\n' or c=='\t' or c=='\r' }))) {
-      if(next and isHex(t,64))return t;
-      next := t=="--ii-hash" or t=="--iife-hash";
-    }; ""
+      if(next){
+        if(not isHex(t,64))return "";
+        claim:=t;next:=false
+      } else if(t=="--ii-hash" or t=="--iife-hash"){
+        if(claim!="")return "";
+        next:=true
+      };
+    }; if(next)"" else claim
   };
   public func assess(c : Case, route:Nat8, score:Nat8, prior:[Reference]) : Advice {
     let checks=List.empty<Evidence>();let refs=List.empty<Nat64>();
@@ -109,13 +114,13 @@ module {
       return finish("Abstain","Elevated","The rollout does not clear every continuation check.","Verify the exact scope, election and two earlier subnet executions. Check the operator’s independent health evidence.")
     };
     if(c.action=="Install Code"){
-      let claimed=binding(c.summary);
+      let claimed=if(c.truncated)"" else binding(c.summary);
       let match=claimed!="" and claimed==c.digest;
       let mismatch=claimed!="" and c.digest!="" and claimed!=c.digest;
       let bound=c.target!="" and isHex(c.digest,64) and c.mode!="";
       add("Install payload",if(bound)"pass" else "gap",if(bound) c.mode # " targets " # c.target # " with a 32-byte module fingerprint." else "The target, mode or fingerprint could not be verified.");
       add("Stated module hash",if(mismatch)"conflict" else if(match)"pass" else "gap",
-        if(mismatch)"The explicit verification flag and NNS module hash differ." else if(match)"The explicit verification flag matches the NNS module hash. No independent rebuild has been performed." else "No supported explicit hash flag was found. Review the build instructions.");
+        if(mismatch)"The explicit verification flag and NNS module hash differ." else if(match)"The explicit verification flag matches the NNS module hash. No independent rebuild has been performed." else "A complete, unambiguous hash comparison is unavailable. Review the build instructions.");
       add("Independent rebuild","gap","A source link and matching text do not establish reproducibility, argument safety or recovery.");
       if(mismatch)return finish("Reject","High","The published verification command conflicts with the install payload.","Reconcile the module hashes and independently reproduce the build.");
       return finish("Abstain","High",if(match)"The stated hash matches. Independent build and recovery evidence is missing." else "The software change needs independent verification.","Rebuild the exact revision, check the upgrade arguments and verify rollback with preserved state.")
@@ -129,7 +134,8 @@ module {
     if(c.action=="Motion"){
       let ask=Motions.question(c.title # " " # c.summary);
       add("Decision type","pass","An NNS motion signals a preference. Adoption alone cannot prove delivery or benefit.");
-      switch(Motions.audit(c.summary)){
+      let table=if(c.truncated)null else Motions.audit(c.summary);
+      switch(table){
         case (?audit){
           let summary=Nat.toText(audit.providers) # " providers, " # Nat.toText(audit.racks) # " racks, " # Nat.toText(audit.mainnet) # " mainnet renewals and " # Nat.toText(audit.optional) # " optional Cloud Engine nodes.";
           add("Provider allocation",if(audit.consistent)"pass" else "conflict",summary);

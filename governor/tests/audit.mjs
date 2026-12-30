@@ -49,3 +49,18 @@ if (process.argv.includes('--csv')) {
   fs.mkdirSync('build',{recursive:true});
   fs.writeFileSync('build/reviews.csv',csv.join('\n')+'\n');
 }
+
+// Compare fields fixed on first review. Deadlines and final decisions can change.
+if(process.argv.includes('--compare-launch')){
+  const lines=fs.readFileSync('reports/initial-reviews.csv','utf8').trimEnd().split('\n').slice(1);
+  assert.equal(lines.length,208);
+  const seconds=s=>BigInt(Date.parse(s)/1000);
+  for(const line of lines){
+    const [key,filed,reviewed,firstStatus,,,,policy,route,score,call,refs]=line.split(',');
+    const r=byId.get(BigInt(key));
+    assert.ok(r,'Missing launch review '+key+' (check retention and observer ID)');
+    assert.deepEqual([r.filed,r.reviewed,r.firstStatus,r.policy,r.advice.route,r.advice.score,r.advice.call,Array.from(r.advice.refs).join(' ')],
+      [seconds(filed),seconds(reviewed),Number(firstStatus),policy,Number(route),Number(score),call,refs],'First review changed for '+key);
+  }
+  console.log('All',lines.length,'launch records match the published first-review fields.');
+}

@@ -30,7 +30,7 @@ persistent actor Observer {
     get_proposal_info : shared query Nat64 -> async ?Meta
   }= actor("rrkah-fqaaa-aaaaa-aaaaq-cai");
   transient let router : actor {classify: shared query [Text] -> async Blob}=actor("__MODEL_ID__");
-  transient let release="0.2.1";
+  transient let release="0.2.2";
   transient let interval=180;
   let archive=Map.empty<Nat64,Review>();
   let pending=Map.empty<Nat64,Bool>();
