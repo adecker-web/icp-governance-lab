@@ -1,0 +1,51 @@
+name: Verify simulated stakeholder veto on an isolated IC
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/icp-veto-test.yml
+      - governor/veto/*.mo
+      - governor/veto/build.py
+      - governor/tests/Veto.test.mo
+      - governor/tests/veto-local.mjs
+      - governor/tests/VetoFixture.mo
+      - governor/tests/VetoFeed.mo
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  simulate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Build with pinned dependencies and test the decision journal
+        working-directory: governor
+        env:
+          SIMULATOR_ID: u5idj-faaaa-aaack-qaava-cai
+          ROLLBACK_ID: q63k3-nqaaa-aaack-qaaoa-cai
+        run: |
+          set -eu
+          npm ci --ignore-scripts --no-fund --no-audit
+          base=https://github.com/caffeinelabs/motoko/releases/download/2.3.1
+          mkdir -p build/motoko/core
+          curl -fsSL --retry 3 "$base/motoko-Linux-x86_64-2.3.1.tar.gz" -o build/compiler.tgz
+          curl -fsSL --retry 3 "$base/motoko-core.tar.gz" -o build/core.tgz
+          echo '0682f4e06f01cfec0b2319fee87557164e00cbb9d0377633f5620da2410105df  build/compiler.tgz' | sha256sum -c -
+          echo 'e130d86e7295e2822ca51ea6d143d12fbbdcbccc24010ec04972ee6d62e9fccf  build/core.tgz' | sha256sum -c -
+          tar -C build/motoko -xzf build/compiler.tgz
+          tar -C build/motoko/core -xzf build/core.tgz
+          export PATH="$PWD/build/motoko:$PATH"
+          export CORE="$PWD/build/motoko/core/src"
+          python3 rapid/deps.py
+          python3 learning/times.py
+          python3 veto/build.py
+          sed 's/ *$//' build/veto.did | cmp veto/veto.did -
+          moc --package core "$CORE" -r tests/Veto.test.mo
+          node tests/veto-local.mjs

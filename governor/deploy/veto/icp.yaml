@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-veto
+    build:
+      steps:
+        - type: pre-built
+          path: veto.wasm
