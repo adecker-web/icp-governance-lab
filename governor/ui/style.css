@@ -743,3 +743,65 @@
  .simulation .eforecasts>div:last-child{grid-column:auto}
  .simulation .etable th{overflow-wrap:anywhere}
 }
+.phase-links .veto-entry{grid-column:1/-1;background:#183f54;color:white}
+.phase-links .veto-entry b,.phase-links .veto-entry span+span{color:#c8f0fd}
+.veto .hero h1{max-width:21em}
+.veto .track{background:linear-gradient(115deg,#133b4a,#14604e)}
+.veto #scenario19,.veto #compare19{scroll-margin-top:12px}
+.veto #basis19{font-size:15px;color:#25493e}
+.veto #compare19 .etable{font-variant-numeric:tabular-nums}
+.veto #compare19 .etable tbody tr:nth-child(4){background:#f6f6fc}
+.veto #compare19 .etable tbody th{line-height:1.35}
+.veto #delta19{display:grid;gap:5px;margin:10px 0}
+.veto #delta19 strong{font-size:17px;font-weight:650}
+.veto #select19{font:inherit;font-size:14px;min-width:0;max-width:100%;border:1px solid #b8d4c6;background:white;color:var(--ink);padding:10px 13px;border-radius:9px}
+.veto #short19,.veto #ballot19{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0 16px}
+.veto #short19:empty{display:none}
+.veto #short19 [aria-pressed=true]{background:#17483a;color:#fff}
+.veto #record19 h3{font-size:17px;letter-spacing:-.25px;margin:16px 0 12px}
+.veto #record19 h3 a{font-size:inherit}
+.veto .flow19{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:10px 0 15px}
+.veto .flow19>div{display:grid;align-content:space-between;gap:11px;padding:15px;border:1px solid #ceded7;border-radius:12px;color:#174838;background:#f9fcfb}
+.veto .flow19>div:first-child{background:#f1f6fa;color:#1d4f72;border-color:#d1dfeb}
+.veto .flow19>div:last-child{border-color:#8b87b4;background:#f7f6ff;color:#534685}
+.veto .flow19 span,.veto #preview19 span{font-size:13px;line-height:1.4;font-weight:590}
+.veto .flow19 strong,.veto #preview19 strong{font-size:22px;letter-spacing:-.5px;overflow-wrap:anywhere}
+.veto .flow19 [data-call=Hold] strong,.veto .flow19 [data-call=Veto] strong{color:#964918}
+.veto #adjust19{border-top:1px solid var(--line);padding-top:15px;margin-top:16px}
+.veto #adjust19 h3{margin:0;line-height:1.4}
+.veto .tag19{font-size:12px;font-weight:600;color:#64428c;background:#f2edfa;padding:5px 9px;border-radius:6px}
+.veto #ballot19 button{border-radius:8px;border:1px solid #cbd2dd;padding:9px 13px;font-size:14px;color:#3b4658;background:white}
+.veto #ballot19 button[aria-pressed=true]{background:#494275;color:white;border-color:#494275}
+.veto #preview19{display:grid;gap:4px;padding:13px 16px;border-radius:0 10px 10px 0;border-left:4px solid currentColor;background:#eaf6f0;color:#10513c;font-size:15px;line-height:1.5}
+.veto #preview19[data-call=Veto],.veto #preview19[data-call=Hold]{background:#fff4e4;color:#844213}
+.veto #preview19[data-call=Waiting]{background:#eef5fc;color:#1f4a69}
+.veto button:focus-visible,.veto select:focus-visible{outline:3px solid #427ab1;outline-offset:3px}
+@media(max-width:850px){
+ .veto .flow19{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .veto .flow19>div{padding:12px;gap:4px}
+ .veto .flow19 strong{font-size:19px}
+}
+@media(max-width:650px){
+ .veto #select19{width:100%}
+ .veto #ballot19{display:grid;grid-template-columns:1fr 1fr}
+ .veto #ballot19 button{font-size:13px;padding:9px 4px}
+ .veto .flow19>div{padding:10px}
+ .veto .flow19 span{font-size:12px}
+ .veto #basis19{font-size:14px}
+ .veto #compare19 .etable td,.veto #compare19 .etable th{overflow-wrap:anywhere}
+ .veto #compare19 .etable tbody th{grid-column:span 3;text-align:left}
+ .veto #compare19 .etable tbody td:nth-child(2){grid-column:span 1}
+ .veto #delta19 strong{font-size:16px}
+ .veto #record19 h3{font-size:15px}
+ .veto #preview19{padding:11px 12px;font-size:14px}
+}
+.veto #ballot19 button{text-align:center}
+.veto #compare19 .etop+.etop{margin-top:10px}
+.veto #compare19 .etable tbody th{background:transparent}
+.veto #compare19 .etable tbody tr:nth-child(2){background:transparent}
+.veto #compare19 .etable tbody tr:nth-child(4) .etag{background:#e9e6fb;color:#57498d}
+@media(max-width:650px){
+ .veto #compare19 .etable td:before{line-height:1.25}
+ .veto #compare19 .etable tbody td:nth-child(n+3){align-self:start}
+ .veto #compare19 .etable tbody td:nth-child(n+3):before{min-height:2.5em;display:grid;place-content:center}
+}

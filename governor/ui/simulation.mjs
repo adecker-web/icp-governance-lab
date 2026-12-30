@@ -28,7 +28,7 @@ export async function startSimulation(doc,win,_id,_open,load=collect){
  <section class="track"><div class="trial-top"><strong>Live trial</strong><span>Dec 30, 2026 – Mar 30, 2027</span></div>
  <div class="ecount" id="counts18"></div><div id="progress18" aria-live="polite">Verifying the simulation journal on ICP…</div></section>
 
- <div class="pair-mini"><a href="#scenario18">Compare plans ↓</a><a href="#compare18">Twelve-way scores ↓</a><a id="week18">Weekly reports →</a><a id="design18">Protocol →</a><a href="/?learning">Phase 17 →</a></div>
+ <div class="pair-mini"><a href="#scenario18">Compare plans ↓</a><a href="#compare18">Twelve-way scores ↓</a><a id="week18">Weekly reports →</a><a id="design18">Protocol →</a><a href="/?learning">Phase 17 →</a><a href="/?veto">Phase 19 · Stakeholder veto →</a></div>
  <section id="scenario18" class="trial-panel">
  <div class="etop"><h2>Rollout simulator</h2>
  <div class="htabs" role="group" aria-label="Forecast sample"><button id="live18">Live</button><button id="past18">Historical replay</button></div></div>

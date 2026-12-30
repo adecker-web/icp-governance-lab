@@ -487,3 +487,29 @@ verify18: bundles bundles5 bundles7 bundles8 bundles9 bundles10 bundles11 bundle
 	node tests/simulator-live.mjs
 	node tests/simulation-ui.mjs --live
 	node simulation/publish.mjs --check
+
+.PHONY: veto test19 replay19 bundles19 verify19
+veto: deps7
+	python3 learning/times.py
+	python3 veto/build.py
+	sed 's/ *$$//' build/veto.did | cmp veto/veto.did -
+
+test19: veto
+	moc --package core "$(CORE)" -r tests/Veto.test.mo
+	node tests/veto.mjs
+	node tests/veto-ui.mjs
+	node veto/publish.mjs --offline
+
+replay19: veto
+	node tests/veto-local.mjs
+
+bundles19: veto dashboard
+	set -e; for app in veto dashboard; do \
+	  (cd deploy/$$app && icp project bundle --output ../../build/$$app.tar.gz); \
+	done
+
+verify19: bundles bundles5 bundles7 bundles8 bundles9 bundles10 bundles11 bundles12 bundles13 bundles14 bundles15 bundles16 bundles17 bundles18 bundles19
+	node tests/deployed.mjs --phase5 --phase7 --phase8 --phase9 --phase10 --phase11 --phase12 --phase13 --phase14 --phase15 --phase16 --phase17 --phase18 --phase19
+	node tests/veto-live.mjs
+	node tests/veto-ui.mjs --live
+	node veto/publish.mjs --check

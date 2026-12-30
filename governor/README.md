@@ -4,6 +4,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. Its public interfaces accept only queries. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 19 — Four governance systems
+
+[**Compare the four systems**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?veto) · [Try a simulated veto](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?veto#scenario19) · [Source and reproduction](veto/) · [Protocol](veto/PROTOCOL.md) · [Opening results](veto/reports/opening.md)
+
+A read-only observer compares stake-weighted NNS decisions, automated checks, checks with SSGI-operated AI, and AI with a simulated stakeholder veto. In the 58-stage replay the checks and AI each held the same two stages from one reversal incident. All 58 were adopted, so the replay cannot establish the value of a veto. The live comparison records blocked approvals and waiting time using the NNS result as a proxy for a separate vote.
+
 ## Phase 18 — Autonomous governance simulation
 
 [**Compare rollout plans**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?simulation#scenario18) · [Twelve-way scores](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?simulation#compare18) · [Source and reproduction](simulation/) · [Protocol](simulation/PROTOCOL.md) · [Opening results](simulation/reports/opening.md)

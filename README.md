@@ -2,6 +2,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 19 — Four governance systems
+
+[**Compare the four systems**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?veto) · [Try a simulated veto](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?veto#scenario19) · [Source and reproduction](governor/veto/) · [Protocol](governor/veto/PROTOCOL.md) · [Opening results](governor/veto/reports/opening.md)
+
+A read-only observer compares stake-weighted NNS decisions, automated checks, checks with SSGI-operated AI, and AI with a simulated stakeholder veto. In the 58-stage replay the checks and AI each held the same two stages from one reversal incident. All 58 were adopted, so the replay cannot establish the value of a veto. The live comparison records blocked approvals and waiting time using the NNS result as a proxy for a separate vote.
+
 ## Phase 18 — Autonomous governance simulation
 
 [**Compare rollout plans**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?simulation#scenario18) · [Twelve-way scores](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?simulation#compare18) · [Source and reproduction](governor/simulation/) · [Protocol](governor/simulation/PROTOCOL.md) · [Opening results](governor/simulation/reports/opening.md)
