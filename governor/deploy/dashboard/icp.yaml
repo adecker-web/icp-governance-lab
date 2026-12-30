@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-dashboard
+    recipe:
+      type: "@dfinity/static-site@v1.0.0"
+      configuration:
+        dir: site

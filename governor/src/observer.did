@@ -1,0 +1,62 @@
+type Status =
+ record {
+   backlog: bool;
+   count: nat;
+   interval: nat;
+   lastAttempt: nat64;
+   lastError: text;
+   lastSuccess: nat64;
+   pending: nat;
+   polls: nat;
+   pruned: nat;
+   router: text;
+   schema: text;
+   skipped: nat;
+ };
+type Review =
+ record {
+   action: text;
+   advice: Advice;
+   deadline: nat64;
+   decided: nat64;
+   digest: text;
+   excerpt: text;
+   executed: nat64;
+   failed: nat64;
+   filed: nat64;
+   firstStatus: int32;
+   id: nat64;
+   policy: text;
+   reviewed: nat64;
+   status: int32;
+   target: text;
+   title: text;
+   version: text;
+ };
+type Evidence =
+ record {
+   detail: text;
+   item: text;
+   state: text;
+ };
+type Advice =
+ record {
+   call: text;
+   checks: vec Evidence;
+   exposure: text;
+   reason: text;
+   refs: vec nat64;
+   request: text;
+   route: nat8;
+   score: nat8;
+ };
+service : {
+  motions: () -> (vec Review) query;
+  review: (id: nat64) -> (opt Review) query;
+  snapshot: (before: nat64) ->
+   (record {
+      info: Status;
+      items: vec Review;
+    }) query;
+  status: () -> (Status) query;
+}

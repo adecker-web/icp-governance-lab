@@ -1,5 +1,15 @@
 # ICP Governance Lab
 
+[**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
+
+## Phases 2 and 3 — Independent review and public dashboard
+
+Three canisters on SSGI’s Standard Cloud Engine classify proposal text, check evidence and publish time-stamped recommendations. The observer checks the NNS every three minutes. Its decision rules receive no current tally or proposer identity. SSGI controls the deployment. There is no voting authority.
+
+Try [a review recorded before a decision](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/#proposal-145778), [a historical rollout](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/#proposal-145769) or [the node renewal motion](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/#proposal-144944). Only two of the first 208 reviews were recorded while voting was open. A favorable historical vote cannot establish that a recommendation helped the network.
+
+## Phase 1 — Training and forecasting experiment
+
 **Can a model trained inside an Internet Computer canister help govern ICP?** We tested two questions separately. How big a next-token model can take a gradient step in one update? How well does a much smaller trained model anticipate NNS decisions?
 
 On December 29, 2026 (Eastern time), the same C++ trainer ran on two live four-node Open Cloud engines. **555,263,128 parameters completed two single-example updates on Standard. The next width failed.** The model we actually trained through a complete short schedule had **163,968 parameters**. Its performance on policy motions gives us no reason to delegate votes to it.

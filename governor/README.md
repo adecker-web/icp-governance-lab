@@ -1,0 +1,88 @@
+# SSGI Governance Lab
+
+[Open the dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Read the policy](src/Policy.mo) · [Inspect the launch sample](reports/initial-reviews.csv) · [Try the offline exercise](../docs/review-pilot.html)
+
+The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. Its public interfaces accept only queries. It has no ballot, neuron, wallet, proposal submission or external language model integration.
+
+## How to read the results
+
+The dashboard opens the latest 80 reviews. The counters describe loaded reviews and the archive size appears below them. Load older pages to expand the search. **Governance motions** retrieves up to 32 recent motions from the archive. **Before decision** selects reviews first recorded with open status, before the recorded deadline and before any known decision time. A review can satisfy this filter after voting closes. Each detail page has the proposal link, evidence, timing and a JSON download.
+
+The [launch sample](reports/initial-reviews.csv) was captured on December 30, 2026 UTC. It includes the first 200 public proposals returned and eight older motions from a separate sample of ten Governance records. Of 208 reviews, 50 recommended Support, 158 Abstain and zero Reject. **206 were retrospective.** Only the two Internet Identity upgrades were observed before the decision. Both received Abstain. The initial sample is heavily weighted to system upgrades.
+
+| Example | Recommendation | Reason |
+| --- | --- | --- |
+| [145778](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/#proposal-145778) and [145777](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/#proposal-145777) | Abstain | The published hash matched the payload. Independent builds, upgrade argument checks and a recovery demonstration were missing. |
+| [145769](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/#proposal-145769) | Support, retrospective | The single-subnet rollout matched the elected release and earlier executions on other subnets. |
+| [144944](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/#proposal-144944) | Abstain, retrospective | Nine rows reconcile to 24 racks, 288 mainnet renewals and 48 optional Cloud Engine nodes. Placement and outage evidence remain unresolved. |
+
+In the CSV, first status 1 means open, 2 rejected and 4 executed. Blank decision times were unknown when the sample was taken. Evidence IDs refer to earlier NNS proposals. Scores refer to classification. The sample records the observer’s reports, without independent proof of the time of publication.
+
+## Phase 2 — Independent recommendations
+
+[Observer.mo](src/Observer.mo) reads the public NNS governance canister directly. The [C++ Transformer](model/router.cpp) classifies title and summary. [Policy.mo](src/Policy.mo) checks the decoded action, the text, the model category and eligible earlier execution records. A separate reconciliation step updates the official outcome while preserving the first recommendation in the running archive. The current tally, proposer, ballots, voting power and outcome of the proposal under review are absent from the decision function. Prior execution evidence comes from the NNS itself.
+
+The policy prioritizes network safety, continuity of service, distributed control and verifiable long-term benefit. The thresholds are choices made by the project maintainers. We can automate only a small part of that mandate.
+
+- **Support** applies only to a canonical single-subnet GuestOS rollout with matching identifiers, complete bounded text, a rollout classification scoring at least 90/100, an earlier executed election for the exact revision and executions on two distinct other subnets at least an hour before filing. A known earlier failure of that revision blocks support. References are limited to the latest 600 archived entries. Successful execution alone cannot establish subnet health or recovery readiness.
+- **Reject** requires a recognized conflict. Examples include a conflicting conventional rollout title, a supported Internet Identity verification flag with a different module hash, or inconsistent arithmetic in the specific 14-node rack table format.
+- **Abstain** covers missing evidence, ambiguous scope and changes outside the mandate. [Motions.mo](src/Motions.mo) asks for evidence specific to the subject. For staking or rewards, it asks about issuance, participation, capture, succession, recovery and treatment of earned maturity. No automatic support is possible for a change in voting rights or rewards.
+
+The code reads selected fields of the NNS self-describing action. It does not reconstruct the complete executable payload, rebuild third-party software, follow arbitrary links or execute proposal text. Text is bounded to 200 title and 4,000 summary characters for review. The archive stores a 440-character excerpt. The parsers handle narrow conventions and could miss or misinterpret other formats. Check the original source.
+
+### What the model learns
+
+The [feature table](model/features.csv) contains filtered public NNS IDs, action-derived classes and two fields of hashed text tokens. The [encoder](model/prepare.py) retains the first 24 distinct token IDs in each field using lowercase ASCII words and 32-bit FNV-1a modulo 1,023 plus one. Zero marks empty input. The model sees only those two fields and learns a five-class task. It never trains on the winning vote. This is a compact classifier using the [phase 1 Transformer](../src/model.hpp), with an explicit decision policy.
+
+We selected IDs 144179–145778 plus Governance records at 140000–144178, excluding neuron management. At install or upgrade, the router initializes with seed 1701 and processes 1,076 records through ID 145578 for six passes in a fixed order shuffled with seed 47. Width is 32, with one attention head and 73,792 allocated parameters including the full output matrix. Only the first five output rows participate in classification.
+
+The native build reproduced **96 correct classifications out of 106 later cases**. Actual labels run down the rows and predicted labels across the columns.
+
+| Action class and numeric ID | 0 | 1 | 2 | 3 | 4 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 0 Single-subnet rollout | 43 | 0 | 0 | 0 | 0 |
+| 1 Fleet deployment | 0 | 27 | 0 | 0 | 0 |
+| 2 Code or release | 0 | 0 | 16 | 0 | 1 |
+| 3 Infrastructure | 3 | 0 | 0 | 10 | 6 |
+| 4 Policy or other | 0 | 0 | 0 | 0 | 0 |
+
+Repeated templates make classification easier. The test contained **no policy cases** and the score is uncalibrated. Neither the held-out classification result nor the presence of training records in the historical archive measures the quality of governance. The phase 1 ballot experiment remains separate.
+
+## Phase 3 — Public dashboard and API
+
+| Component | Public canister | Source |
+| --- | --- | --- |
+| Transformer | `thllb-hyaaa-aaack-qaahq-cai` | [C++](model/router.cpp) and [Candid](model/router.did) |
+| Observer | `r2wfj-uqaaa-aaack-qaaia-cai` | [Motoko](src/Observer.mo) and [Candid](src/observer.did) |
+| Dashboard | `r5xd5-ziaaa-aaack-qaaiq-cai` | [UI](ui/) and [query client](ui/api.mjs) |
+
+The timer schedules scans every 180 seconds even when the dashboard is closed. It requests up to eight pages of 25 proposals per scan, excludes neuron management and revisits unresolved records. It retains up to 6,000 reviews. Polling gaps, fast decisions, missing fields and the bounded history limit what it can observe. Health counters expose scan time, errors, backlog and pruning. Version 0.2.0 produced the original 200 records with a 3,600-character summary bound. Version 0.2.1 added the motion sample, arithmetic check and motions query and raised that bound to 4,000. Existing entries retain their original version.
+
+Anonymous queries are available using the [client](ui/api.mjs). `status()` returns scan health. `snapshot(0)` starts the latest page of up to 80 reviews. Pass the last ID as the exclusive cursor for the next page. `review(id)` returns one optional review. `motions()` returns up to 32 motions. The router accepts a canonical Candid vector of up to 60 text values, each containing a title, newline and summary. It returns two bytes per item for class ID and rounded score.
+
+**Trust boundary.** One operator controls all three upgradeable canisters. The first recommendation is retained by this implementation, but an operator could replace it with an upgrade. The dashboard uses the public IC SDK for anonymous queries. Inspecting installed module hashes verifies the current code at the time of the check. It cannot verify historical code, external facts or permanent immutability. Independent operators should reproduce the builds and archive pre-decision records externally before drawing conclusions.
+
+## Reproduce the release
+
+Run in `governor/`. The tested toolchain used GNU Make, g++ 14, Python 3.12, Zig 0.13.0, Node 24, Motoko compiler 2.3.1, [Motoko core 2.7.2](https://github.com/caffeinelabs/motoko/releases/tag/2.3.1), ICP CLI 1.11.0 and GNU tar. Set `CORE` to the core package’s extracted `src` directory. The public canister IDs below allow compilation and verification without any operator credentials.
+
+```sh
+export CORE=/path/to/motoko-core/src
+export MODEL_ID=thllb-hyaaa-aaack-qaahq-cai
+export OBSERVER_ID=r2wfj-uqaaa-aaack-qaaia-cai
+export DASHBOARD_ID=r5xd5-ziaaa-aaack-qaaiq-cai
+npm ci --ignore-scripts
+make test
+make all
+make network
+make deployed
+```
+
+- `make test` runs the native classifier, Wasm interface, policy cases and simulated mobile UI. Once dependencies are installed, it works offline. `make all` builds the three applications.
+- `make network` queries the running deployment. It checks pagination, review consistency and the supporting references still retained in the archive. Run `node tests/audit.mjs --csv` to write a current sample to `build/reviews.csv`.
+- `make deployed` builds all bundles, verifies each Wasm digest against a certified IC state read and compares four served HTTP assets with the local build. A later upgrade or toolchain difference may change the result. No deployment is performed.
+- Optional `python3 model/fetch.py` refetches public Dashboard API windows, derives features into `build/refetched.csv` and compares them to the checked-in data. Public pages may shift during retrieval. The checked-in table fixes the training inputs.
+
+For an independent deployment, run `make router` and bundle from `deploy/router` with `icp project bundle --output ../../build/router.tar.gz`. Deploy that bundle to your own engine and set `MODEL_ID` to the new canister. Repeat with `make observer` and `deploy/observer`, then set `OBSERVER_ID`. Repeat with `make dashboard` and `deploy/dashboard`. Set `DASHBOARD_ID` for verification. Keep private credentials and local deployment mappings outside Git. The observer targets the public NNS and starts scanning on install.
+
+[MIT license](../LICENSE). The next research step is independent replication and measurement of proposal effects, including adverse outcomes and the cost of abstaining. These observations alone cannot justify replacing voters or eliminating rewards.

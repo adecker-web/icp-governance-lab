@@ -1,0 +1,5 @@
+build/
+.icp/
+node_modules/
+*.wasm
+deploy/dashboard/site/

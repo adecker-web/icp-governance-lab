@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-observer
+    build:
+      steps:
+        - type: pre-built
+          path: observer.wasm

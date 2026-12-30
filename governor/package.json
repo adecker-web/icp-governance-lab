@@ -1,0 +1,9 @@
+{
+  "name":"ssgi-nns-observatory",
+  "version":"0.2.1",
+  "private":true,
+  "license":"MIT",
+  "type":"module",
+  "dependencies":{"@icp-sdk/core":"6.1.5"},
+  "devDependencies":{"esbuild":"0.25.12","jsdom":"31.3.0"}
+}

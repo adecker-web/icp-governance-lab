@@ -89,6 +89,11 @@ inline Sample example(u32 i,bool held) {
     return {job,4+style,8+job};
 }
 
+// Override the masked output count for the separate proposal routing model.
+#ifndef CIRCUIT_CLASSES
+#define CIRCUIT_CLASSES 2
+#endif
+static_assert(CIRCUIT_CLASSES >= 2 && CIRCUIT_CLASSES <= V);
 struct Model {
     u32 d;
     float *base,*token,*pos;
@@ -146,8 +151,8 @@ struct Model {
         for(u32 i=0;i<2*d;i++) if(h[i]<0) h[i]*=0.1f;
         down.forward(h,out);
         for(u32 j=0;j<d;j++) out[j]+=res[j];
-        // Ballots mask all but the two reserved vote tokens.
-        u32 classes=s.fields?2:V;
+        // Masked tasks use the first output rows. The original ballot still uses two.
+        u32 classes=s.fields?CIRCUIT_CLASSES:V;
         Linear readout{d,classes,head.w};
         readout.forward(out,prob); softmax(prob,classes);
         u32 best=0;
@@ -157,7 +162,7 @@ struct Model {
     void backward(Sample s,float lr) {
         clear(dout,d); clear(dh,2*d); clear(dm,d); clear(dx,2*d);
         prob[s.target]-=1;
-        Linear readout{d,s.fields?2u:V,head.w};
+        Linear readout{d,s.fields?CIRCUIT_CLASSES:V,head.w};
         readout.back(out,prob,dout,lr);
         down.back(h,dout,dh,lr);
         for(u32 i=0;i<2*d;i++) if(h[i]<0) dh[i]*=0.1f;

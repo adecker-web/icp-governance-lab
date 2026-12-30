@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SSGI Governance Lab · NNS proposal reviews</title>
+<meta name="description" content="Independent, read-only reviews of public Internet Computer proposals. Inspect the evidence, review times and decisions of a canister-hosted Transformer and policy engine.">
+<link rel="icon" href="/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+<div class="wrap bar"><a class="brand" href="/"><img width="39" height="39" alt="" src="/mark.svg"><span>SSGI <b>Governance Lab</b></span></a>
+<nav><button id="about">Method</button>
+<a href="https://github.com/adecker-web/icp-governance-lab" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></nav></div>
+</header>
+<main class="wrap">
+<div class="hero"><div><div class="kicker">Internet Computer &nbsp; / &nbsp; Network Nervous System</div>
+<h1>Proposal reviews</h1><p>Independent recommendations from SSGI’s AI governor. This experiment has no voting authority.</p></div>
+<div class="monitor"><div class="monitorline"><span id="signal"></span><span id="health" role="status">Connecting to ICP</span>
+<button id="sync" title="Refresh dashboard" aria-label="Refresh dashboard"><svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"><path d="M21 10a9 9 0 1 0-2 8M21 3v7h-7"/></svg></button></div><span id="last" class="micro">Checking the review archive</span></div></div>
+<noscript>Enable JavaScript to query the live canister. No sign-in is required.</noscript>
+<div id="error" role="alert" hidden></div>
+<div id="metrics" class="metrics" aria-label="Filter loaded reviews by recommendation or status"></div>
+<div class="loadrow"><button id="focus" aria-pressed="false">Governance motions</button><span id="coverage">Loading reviews from the SSGI Cloud Engine…</span><button id="more" hidden>Load older reviews ↓</button></div>
+<div class="workspace">
+<section class="queue panel" id="queue" aria-labelledby="indexHeading">
+<div class="queuehead"><div class="flex"><h2 id="indexHeading">Review queue</h2><span class="count" id="count">—</span></div>
+<div class="search"><svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input id="find" type="search" autocomplete="off" placeholder="Search by ID, title or action" aria-label="Search by ID, title or action"></div>
+<div class="filters"><select id="stage" aria-label="Review timing"><option value="all">All timings</option><option value="live">Before decision</option><option value="replay">Retrospective</option></select>
+<select id="kind" aria-label="Model category"><option value="all">All model categories</option></select></div></div>
+<div id="list" aria-label="Proposals"></div>
+</section>
+<section class="panel reading" id="detail" aria-label="Selected proposal" tabindex="-1">
+<div class="waiting">Requesting the latest review…</div></section></div>
+<footer><div><b>SSGI Governance Lab</b> · Research preview <span id="version"></span><br>
+<span id="footnote">Reviews refresh automatically while this page is visible.</span></div>
+<div class="footlinks"><button id="export" disabled>Export loaded reviews ↓</button><button id="about2">How it works</button></div></footer>
+</main>
+<dialog id="method" aria-labelledby="whyTitle">
+<div class="flex"><div class="kicker">Research mandate</div><button id="close" aria-label="Close method">Close ×</button></div>
+<h2 id="whyTitle">How a review is made</h2>
+<p>SSGI operates the model, observer and dashboard on one Cloud Engine. The review is independent of the proposal’s vote tally. One operator controls these deployments. A separate operator has yet to reproduce this experiment.</p>
+<h3>1 · Read the NNS action</h3>
+<p>A timer requests the public NNS proposal list every three minutes. Private neuron management is excluded. The decision function receives the title, a bounded summary, the decoded action fields, filing time and proposal number. The reviewer cannot issue votes or proposals.</p>
+<h3>2 · Classify the text</h3>
+<p>A C++ Transformer trained on this engine uses title and summary tokens to classify the kind of change. Its labels come from public actions and topics. The model matched 96 of 106 later action categories in a local test. Repeated templates are common and the test had no policy examples. The model score describes the text category only. It cannot establish safety.</p>
+<h3>3 · Apply the published rules</h3>
+<p><strong>Support</strong> is limited to a single-subnet GuestOS rollout with canonical matching text, model agreement of at least 90%, an earlier executed election and executions on at least two distinct other subnets at least an hour before filing. A known prior failure blocks support. These checks establish a rollout history. They cannot establish current health, independence of node operators or recovery readiness.</p>
+<p><strong>Reject</strong> flags a specific conflict between a conventional rollout title and its payload, an explicit supported verification flag and the submitted module hash, or an inconsistent renewal table in the supported 14-node rack format. <strong>Abstain</strong> covers missing evidence, ambiguous scope and other changes outside the mandate. No proposal text is run as code.</p>
+<h3>4 · Compare after the decision</h3>
+<p>Reviews first recorded while a proposal is open are separated from historical replays. The starting archive includes a 200-record scan and a separate sample of recent governance motions. The motions button retrieves up to 32 of the latest archived motions. Final status can change without rewriting the first recommendation. Timing is reported by the observer. Older records, polling gaps and proposals decided before detection limit coverage. A winning vote cannot prove a beneficial result.</p>
+<p id="meta"></p>
+<div class="footlinks"><a id="observerLink" target="_blank" rel="noopener noreferrer">Observer ↗</a><a id="modelLink" target="_blank" rel="noopener noreferrer" hidden>Model ↗</a><a href="https://github.com/adecker-web/icp-governance-lab/tree/main/governor" target="_blank" rel="noopener noreferrer">Source and tests ↗</a></div></dialog>
+<script src="/app.js" defer></script>
+</body></html>
