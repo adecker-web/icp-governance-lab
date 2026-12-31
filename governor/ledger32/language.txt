@@ -1,0 +1,89 @@
+The principal destroyed by a burn was
+These blocks burned this much ICP before fees
+The explicit burn amount is
+A burn permanently removed the following principal
+The amount of ICP retired excluding transaction charges equals
+Tokens destroyed by ledger burns totaled
+The principal sent to burn was
+Explicit destruction of tokens amounted to
+ICPs burned in the cited records excluding fees
+Principal removed by explicit burns came to
+The block shows a burn for the amount of
+Tokens retired through burn operations totaled
+
+Tokens created by a mint totaled
+Newly minted ICP amounts to
+Gross new issuance in these entries is
+The ledger minted this many tokens
+A mint expanded supply by
+This was the amount of newly issued ICP
+The principal credited by mint operations is
+Before deductions the network created
+Token issuance before burns was
+The ledger created fresh tokens worth
+The records show gross minted principal of
+Total new ICP from minting equals
+
+Principal moved in ordinary transfers was
+The amount transferred excluding all fees is
+These accounts sent this much principal to other accounts
+The send operations transferred a total of
+Tokens changing hands in transfers came to
+The payment principal sent was
+Recipients of ordinary transfers received this much
+The ledger recorded transfers of
+This principal was sent between accounts
+Account to account transfers moved
+The amount of principal passed to other owners is
+Transfers excluding charges add up to
+
+The fees collected on these operations were
+Fees paid totaled
+The ledger charged a transaction fee of
+The processing charge amounts to
+Total fees for this group are
+These operations cost the sender this much in fees
+Approval and transfer charges added up to
+The fee amount destroyed is
+Network fees debited from accounts came to
+Charges for processing these transactions equal
+The combined transaction fees were
+The ledger withheld fees of
+
+The signed change to ICP supply is
+The net change in total tokens was
+The balance of minting less burns and fees comes to
+After all fees the outstanding supply changed by
+Net issuance across this sample equals
+Total supply ended above its starting value by this signed amount
+The net supply delta on the ledger was
+After minting and destruction the net change equals
+The signed variation of outstanding ICP is
+The change in supply including all fees was
+All operations together changed the supply by
+The final amount outstanding minus the opening amount is
+
+These transfers prove paying agents spent
+The sender was a speculator buying for appreciation
+This mint proves a staking reward was paid
+The transfers show how much new demand was created
+The credits were definitely node provider compensation
+This amount will make all ICP holders richer
+It proves future prices will rise by
+These transactions guarantee next year will be deflationary
+The burn proves an AI agent paid for inference
+This transfer establishes a neuron was unlocked
+The issuer is certainly a new governance model
+This amount proves all current staking rewards have ended
+A specific service earned this much from customers
+These entries show new buyers acquired
+The block certifies how much yield was promised
+The transfer proves the protocol earned revenue of
+These accounts are independent repeat clients
+The purpose of this burn was to pay for AI
+The ledger guarantees this many tokens will never be sold
+The transfer proves a holder is exiting ICP
+This sum is entirely from maturity disbursement
+This proves how much the network will earn next month
+The ledger proves the holder sold because rewards ended
+These fees prove a bot generated this much business
