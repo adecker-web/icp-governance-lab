@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 37 · Demand after staking
+
+[**Test demand at fixed marketing spend**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?demand37) · [Report, assumptions and code](governor/demand37/) · [Signed Training Lab record](governor/demand37/receipt.json)
+
+With identical service demand and AI costs, eliminating staking leaves 41.03M fewer ICP in year 20. Modeled liquid holders gain 41.45% against their benchmark while former stakers trail by 26.42%. Three of 20 scenarios match both groups in year 20. Only one does so at every anniversary, and 85% of its additional network value comes from an assumed fall in the required return. The SSGI Training Lab ran 1,280 paths and 52 decisions. The trained model got 45 of 50 new decisions right and answered two requests that should have been withheld. Demand remains unverified.
+
 ## Phase 36 · What could generate the 49% premium?
 
 [**Test the assumptions**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?premium36) · [Economic comparison and model errors](governor/premium36/) · [Signed Training Lab result](governor/premium36/receipt.json)

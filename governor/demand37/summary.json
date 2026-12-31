@@ -1,0 +1,1789 @@
+{
+  "hash": "5d6c11a8f0c7cbef6a3abd948cda4a00b4ce6c20399388f85aeb41d6e7c33610",
+  "record": "097a68d81f86e2690b3a098606a3045db8c191cde4d411d17b47a713de956611",
+  "scores": {
+    "audience": 46,
+    "raw": 47,
+    "exact": 45,
+    "joint": 45,
+    "required": 36,
+    "supplied": 33,
+    "withheld": 12,
+    "missed": 3,
+    "unwarranted": 2,
+    "misrouted": 0,
+    "alwaysWithhold": 14,
+    "regressions": 2
+  },
+  "errors": [
+    "D01",
+    "D13",
+    "D20",
+    "D26",
+    "D34"
+  ],
+  "retention": [
+    {
+      "entry": 0,
+      "first": null,
+      "all": null,
+      "qualified": 0
+    },
+    {
+      "entry": 20,
+      "first": null,
+      "all": null,
+      "qualified": 0
+    },
+    {
+      "entry": 50,
+      "first": {
+        "entry": 50,
+        "keep": 112,
+        "accounts": 88406.4001948,
+        "price": 3.25324980647,
+        "low": 52203521.3332,
+        "relative": 1.00266276516,
+        "yr1": 0.938650566421
+      },
+      "all": null,
+      "qualified": 9
+    },
+    {
+      "entry": 75,
+      "first": {
+        "entry": 75,
+        "keep": 92,
+        "accounts": 86837.5980979,
+        "price": 3.24762081358,
+        "low": 49944376.1306,
+        "relative": 1.00092789022,
+        "yr1": 0.941429859662
+      },
+      "all": null,
+      "qualified": 29
+    },
+    {
+      "entry": 100,
+      "first": {
+        "entry": 100,
+        "keep": 74,
+        "accounts": 85830.7631649,
+        "price": 3.25155489415,
+        "low": 47643013.7912,
+        "relative": 1.00214038737,
+        "yr1": 0.944173912789
+      },
+      "all": null,
+      "qualified": 47
+    },
+    {
+      "entry": 120,
+      "first": {
+        "entry": 120,
+        "keep": 60,
+        "accounts": 85088.0305978,
+        "price": 3.25274038143,
+        "low": 46140220.8708,
+        "relative": 1.00250575862,
+        "yr1": 0.946336001038
+      },
+      "all": null,
+      "qualified": 61
+    }
+  ],
+  "stress": {
+    "table": [
+      {
+        "label": "Strong response",
+        "mask": 63,
+        "valid": true,
+        "first": 1.01950197886,
+        "last": 1.04072719257,
+        "weakest": 1.0132745104,
+        "liquid": 2.00064205677,
+        "premium": 0.464073023138
+      },
+      {
+        "label": "No change in required return",
+        "mask": 31,
+        "valid": true,
+        "first": 0.989773105592,
+        "last": 0.853750156486,
+        "weakest": 0.848323687317,
+        "liquid": 1.64120672664,
+        "premium": 0.0696927790457
+      },
+      {
+        "label": "No extra signups or renewals",
+        "mask": 47,
+        "valid": true,
+        "first": 1.01307704956,
+        "last": 0.926524413367,
+        "weakest": 0.926524413367,
+        "liquid": 1.78110432902,
+        "premium": 0.394380244093
+      },
+      {
+        "label": "No extra investor bids",
+        "mask": 51,
+        "valid": true,
+        "first": 0.966217544274,
+        "last": 1.04377114469,
+        "weakest": 0.966217544274,
+        "liquid": 2.00649359853,
+        "premium": 0.464073023138
+      },
+      {
+        "label": "15% of principal offered",
+        "mask": null,
+        "valid": true,
+        "first": 0.979532107812,
+        "last": 1.04294640416,
+        "weakest": 0.979532107812,
+        "liquid": 2.00490815848,
+        "premium": 0.464073023138
+      },
+      {
+        "label": "Extra 50 bp of AI risk",
+        "mask": null,
+        "valid": true,
+        "first": 1.01442010517,
+        "last": 0.99804043411,
+        "weakest": 0.99804043411,
+        "liquid": 1.91858316099,
+        "premium": 0.376432968895
+      }
+    ],
+    "bidsBp": 469,
+    "bidsUSD": 16033854.4186,
+    "repricingShare": 0.849823679527
+  },
+  "both": 3,
+  "annual": 1,
+  "allAudiences": [
+    "Strong confidence and retention"
+  ],
+  "results": [
+    {
+      "world": "No behavioral change",
+      "individual": 0,
+      "institution": 0,
+      "netDollars": 17093661.4271,
+      "initialImpact": -0.133609198507,
+      "joins": 166.666666667,
+      "marketing": 3500000,
+      "accounts": 59815.682325,
+      "baseAccounts": 59815.682325,
+      "agentDelta": 0,
+      "extraSales": 0,
+      "additionalFees": 0,
+      "controlValue": 1028250189.27,
+      "exitValue": 1028250189.27,
+      "confidence": 0,
+      "usage": 0,
+      "premium": 0,
+      "liquid": 1.41445971591,
+      "former": 0.735797132804,
+      "exit": 2.38737486128,
+      "ordinary": 1.6878351744,
+      "staker": 3.24461017153,
+      "weakest": 0.735797132804,
+      "firstFormer": 0.931949351819,
+      "firstChange": -6437682.76814,
+      "avoidedAwards": 224928607.861,
+      "avoidedMint": 87448946.979,
+      "lowerBurn": 46419447.76,
+      "lessSupply": 41029499.2189,
+      "netBp": 0,
+      "low": 67688595.474,
+      "valid": true,
+      "parity": false,
+      "attribution": {
+        "values": [
+          {
+            "name": "Ending awards",
+            "liquid": 0.6952815,
+            "former": -0.8613985
+          },
+          {
+            "name": "Unlock imbalance",
+            "liquid": 0.0042585,
+            "former": 0.0041635
+          },
+          {
+            "name": "Individual bids",
+            "liquid": 0,
+            "former": 0
+          },
+          {
+            "name": "Institutional bids",
+            "liquid": 0,
+            "former": 0
+          },
+          {
+            "name": "Agent response",
+            "liquid": 0,
+            "former": 0
+          },
+          {
+            "name": "Required return",
+            "liquid": 0,
+            "former": 0
+          }
+        ],
+        "invalid": 0
+      },
+      "directions": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "terminal": 368,
+      "annual": null,
+      "premiumBp": 348,
+      "unmatchedICP": 12193233.3437,
+      "unmatchedUSD": 17093661.4271
+    },
+    {
+      "world": "Buyers match unlocked sales",
+      "individual": 0,
+      "institution": 0,
+      "netDollars": 0,
+      "initialImpact": 0,
+      "joins": 166.666666667,
+      "marketing": 3500000,
+      "accounts": 59815.682325,
+      "baseAccounts": 59815.682325,
+      "agentDelta": 0,
+      "extraSales": 0,
+      "additionalFees": 0,
+      "controlValue": 1028250189.27,
+      "exitValue": 1028250189.27,
+      "confidence": 0,
+      "usage": 0,
+      "premium": 0,
+      "liquid": 1.41155753621,
+      "former": 0.734287428795,
+      "exit": 2.3824764603,
+      "ordinary": 1.6878351744,
+      "staker": 3.24461017153,
+      "weakest": 0.734287428795,
+      "firstFormer": 0.967082067873,
+      "firstChange": -5468889.82133,
+      "avoidedAwards": 224928607.861,
+      "avoidedMint": 87448946.979,
+      "lowerBurn": 47304979.0209,
+      "lessSupply": 40143967.958,
+      "netBp": 0,
+      "low": 67688595.474,
+      "valid": true,
+      "parity": false,
+      "attribution": {
+        "values": [
+          {
+            "name": "Ending awards",
+            "liquid": 0.694641,
+            "former": -0.862134
+          },
+          {
+            "name": "Unlock imbalance",
+            "liquid": 0,
+            "former": 0
+          },
+          {
+            "name": "Individual bids",
+            "liquid": 0,
+            "former": 0
+          },
+          {
+            "name": "Institutional bids",
+            "liquid": 0,
+            "former": 0
+          },
+          {
+            "name": "Agent response",
+            "liquid": 0,
+            "former": 0
+          },
+          {
+            "name": "Required return",
+            "liquid": 0,
+            "former": 0
+          }
+        ],
+        "invalid": 0
+      },
+      "directions": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "terminal": 370,
+      "annual": 370,
+      "premiumBp": 348,
+      "unmatchedICP": 0,
+      "unmatchedUSD": 0
+    },
+    {
+      "world": "Individual demand rises",
+      "individual": 17093661.4271,
+      "institution": 0,
+      "netDollars": 2.61123728566e-9,
+      "initialImpact": 0,
+      "joins": 166.666666667,
+      "marketing": 3500000,
+      "accounts": 59815.682325,
+      "baseAccounts": 59815.682325,
+      "agentDelta": 0,
+      "extraSales": 0,
+      "additionalFees": 0,
+      "controlValue": 1028250189.27,
+      "exitValue": 1028250189.27,
+      "confidence": 0,
+      "usage": 0,
+      "premium": 0,
+      "liquid": 1.41155753621,
+      "former": 0.734287428795,
+      "exit": 2.3824764603,
+      "ordinary": 1.6878351744,
+      "staker": 3.24461017153,
+      "weakest": 0.734287428795,
+      "firstFormer": 0.967082067873,
+      "firstChange": -5468889.82133,
+      "avoidedAwards": 224928607.861,
+      "avoidedMint": 87448946.979,
+      "lowerBurn": 47304979.0209,
+      "lessSupply": 40143967.958,
+      "netBp": 0,
+      "low": 67688595.474,
+      "valid": true,
+      "parity": false,
+      "attribution": {
+        "values": [
+          {
+            "name": "Ending awards",
+            "liquid": 0.694642166667,
+            "former": -0.862131
+          },
+          {
+            "name": "Unlock imbalance",
+            "liquid": 0.00424716666667,
+            "former": 0.004154
+          },
+          {
+            "name": "Individual bids",
+            "liquid": -0.00424833333333,
+            "former": -0.004157
+          },
+          {
+            "name": "Institutional bids",
+            "liquid": 0,
+            "former": 0
+          },
+          {
+            "name": "Agent response",
+            "liquid": 0,
+            "former": 0
+          },
+          {
+            "name": "Required return",
+            "liquid": 0,
+            "former": 0
+          }
+        ],
+        "invalid": 0
+      },
+      "directions": [
+        0,
+        1,
+        1,
+        3
+      ],
+      "terminal": 370,
+      "annual": 370,
+      "premiumBp": 348,
+      "unmatchedICP": 1.86264514923e-9,
+      "unmatchedUSD": 2.61123728566e-9
+    },
+    {
+      "world": "Retail income buyers leave",
+      "individual": -13674929.1417,
+      "institution": 0,
+      "netDollars": 30768590.5688,
+      "initialImpact": -0.217272837565,
+      "joins": 166.666666667,
+      "marketing": 3500000,
+      "accounts": 59815.682325,
+      "baseAccounts": 59815.682325,
+      "agentDelta": 0,
+      "extraSales": 0,
+      "additionalFees": 0,
+      "controlValue": 1028250189.27,
+      "exitValue": 1028250189.27,
+      "confidence": 0,
+      "usage": 0,
+      "premium": 0,
+      "liquid": 1.41652552052,
+      "former": 0.736871757332,
+      "exit": 2.39086159896,
+      "ordinary": 1.6878351744,
+      "staker": 3.24461017153,
+      "weakest": 0.736871757332,
+      "firstFormer": 0.91004303261,
+      "firstChange": -7150180.80978,
+      "avoidedAwards": 224928607.861,
+      "avoidedMint": 87448946.979,
+      "lowerBurn": 45791327.1851,
+      "lessSupply": 41657619.7939,
+      "netBp": 0,
+      "low": 67688595.474,
+      "valid": true,
+      "parity": false,
+      "attribution": {
+        "values": [
+          {
+            "name": "Ending awards",
+            "liquid": 0.695758166667,
+            "former": -0.8608485
+          },
+          {
+            "name": "Unlock imbalance",
+            "liquid": 0.00403716666667,
+            "former": 0.003944
+          },
+          {
+            "name": "Individual bids",
+            "liquid": 0.00323166666667,
+            "former": 0.0031565
+          },
+          {
+            "name": "Institutional bids",
+            "liquid": 0,
+            "former": 0
+          },
+          {
+            "name": "Agent response",
+            "liquid": 0,
+            "former": 0
+          },
+          {
+            "name": "Required return",
+            "liquid": 0,
+            "former": 0
+          }
+        ],
+        "invalid": 0
+      },
+      "directions": [
+        2,
+        1,
+        1,
+        3
+      ],
+      "terminal": 367,
+      "annual": null,
+      "premiumBp": 348,
+      "unmatchedICP": 21947820.0187,
+      "unmatchedUSD": 30768590.5688
+    },
+    {
+      "world": "New liquid mandates",
+      "individual": 0,
+      "institution": 13674929.1417,
+      "netDollars": 3418732.28543,
+      "initialImpact": -0.0299198986431,
+      "joins": 166.666666667,
+      "marketing": 3500000,
+      "accounts": 59815.682325,
+      "baseAccounts": 59815.682325,
+      "agentDelta": 0,
+      "extraSales": 0,
+      "additionalFees": 0,
+      "controlValue": 1028250189.27,
+      "exitValue": 1028250189.27,
+      "confidence": 0,
+      "usage": 0,
+      "premium": 0,
+      "liquid": 1.4121709032,
+      "former": 0.734606500217,
+      "exit": 2.38351172268,
+      "ordinary": 1.6878351744,
+      "staker": 3.24461017153,
+      "weakest": 0.734606500217,
+      "firstFormer": 0.959201163516,
+      "firstChange": -5670382.58906,
+      "avoidedAwards": 224928607.861,
+      "avoidedMint": 87448946.979,
+      "lowerBurn": 47117521.3051,
+      "lessSupply": 40331425.6739,
+      "netBp": 0,
+      "low": 67688595.474,
+      "valid": true,
+      "parity": false,
+      "attribution": {
+        "values": [
+          {
+            "name": "Ending awards",
+            "liquid": 0.6947725,
+            "former": -0.861981833333
+          },
+          {
+            "name": "Unlock imbalance",
+            "liquid": 0.0043005,
+            "former": 0.00420616666667
+          },
+          {
+            "name": "Individual bids",
+            "liquid": 0,
+            "former": 0
+          },
+          {
+            "name": "Institutional bids",
+            "liquid": -0.003396,
+            "former": -0.00332233333333
+          },
+          {
+            "name": "Agent response",
+            "liquid": 0,
+            "former": 0
+          },
+          {
+            "name": "Required return",
+            "liquid": 0,
+            "former": 0
+          }
+        ],
+        "invalid": 0
+      },
+      "directions": [
+        1,
+        0,
+        1,
+        3
+      ],
+      "terminal": 370,
+      "annual": 418,
+      "premiumBp": 348,
+      "unmatchedICP": 2438646.66874,
+      "unmatchedUSD": 3418732.28543
+    },
+    {
+      "world": "Staking products lose demand",
+      "individual": 0,
+      "institution": -13674929.1417,
+      "netDollars": 30768590.5688,
+      "initialImpact": -0.217272837565,
+      "joins": 166.666666667,
+      "marketing": 3500000,
+      "accounts": 59815.682325,
+      "baseAccounts": 59815.682325,
+      "agentDelta": 0,
+      "extraSales": 0,
+      "additionalFees": 0,
+      "controlValue": 1028250189.27,
+      "exitValue": 1028250189.27,
+      "confidence": 0,
+      "usage": 0,
+      "premium": 0,
+      "liquid": 1.41652552052,
+      "former": 0.736871757332,
+      "exit": 2.39086159896,
+      "ordinary": 1.6878351744,
+      "staker": 3.24461017153,
+      "weakest": 0.736871757332,
+      "firstFormer": 0.91004303261,
+      "firstChange": -7150180.80978,
+      "avoidedAwards": 224928607.861,
+      "avoidedMint": 87448946.979,
+      "lowerBurn": 45791327.1851,
+      "lessSupply": 41657619.7939,
+      "netBp": 0,
+      "low": 67688595.474,
+      "valid": true,
+      "parity": false,
+      "attribution": {
+        "values": [
+          {
+            "name": "Ending awards",
+            "liquid": 0.695758166667,
+            "former": -0.8608485
+          },
+          {
+            "name": "Unlock imbalance",
+            "liquid": 0.00403716666667,
+            "former": 0.003944
+          },
+          {
+            "name": "Individual bids",
+            "liquid": 0,
+            "former": 0
+          },
+          {
+            "name": "Institutional bids",
+            "liquid": 0.00323166666667,
+            "former": 0.0031565
+          },
+          {
+            "name": "Agent response",
+            "liquid": 0,
+            "former": 0
+          },
+          {
+            "name": "Required return",
+            "liquid": 0,
+            "former": 0
+          }
+        ],
+        "invalid": 0
+      },
+      "directions": [
+        1,
+        2,
+        1,
+        3
+      ],
+      "terminal": 367,
+      "annual": null,
+      "premiumBp": 348,
+      "unmatchedICP": 21947820.0187,
+      "unmatchedUSD": 30768590.5688
+    },
+    {
+      "world": "Individuals replace fund exits",
+      "individual": 17093661.4271,
+      "institution": -17093661.4271,
+      "netDollars": 17093661.4271,
+      "initialImpact": -0.133609198507,
+      "joins": 166.666666667,
+      "marketing": 3500000,
+      "accounts": 59815.682325,
+      "baseAccounts": 59815.682325,
+      "agentDelta": 0,
+      "extraSales": 0,
+      "additionalFees": 0,
+      "controlValue": 1028250189.27,
+      "exitValue": 1028250189.27,
+      "confidence": 0,
+      "usage": 0,
+      "premium": 0,
+      "liquid": 1.41445971591,
+      "former": 0.735797132804,
+      "exit": 2.38737486128,
+      "ordinary": 1.6878351744,
+      "staker": 3.24461017153,
+      "weakest": 0.735797132804,
+      "firstFormer": 0.931949351819,
+      "firstChange": -6437682.76814,
+      "avoidedAwards": 224928607.861,
+      "avoidedMint": 87448946.979,
+      "lowerBurn": 46419447.76,
+      "lessSupply": 41029499.2189,
+      "netBp": 0,
+      "low": 67688595.474,
+      "valid": true,
+      "parity": false,
+      "attribution": {
+        "values": [
+          {
+            "name": "Ending awards",
+            "liquid": 0.695269083333,
+            "former": -0.861411
+          },
+          {
+            "name": "Unlock imbalance",
+            "liquid": 0.00416941666667,
+            "former": 0.00407633333333
+          },
+          {
+            "name": "Individual bids",
+            "liquid": -0.00406791666667,
+            "former": -0.00397666666667
+          },
+          {
+            "name": "Institutional bids",
+            "liquid": 0.00416941666667,
+            "former": 0.00407633333333
+          },
+          {
+            "name": "Agent response",
+            "liquid": 0,
+            "former": 0
+          },
+          {
+            "name": "Required return",
+            "liquid": 0,
+            "former": 0
+          }
+        ],
+        "invalid": 0
+      },
+      "directions": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "terminal": 368,
+      "annual": null,
+      "premiumBp": 348,
+      "unmatchedICP": 12193233.3437,
+      "unmatchedUSD": 17093661.4271
+    },
+    {
+      "world": "AI tools available on both paths",
+      "individual": 0,
+      "institution": 0,
+      "netDollars": 17093661.4271,
+      "initialImpact": -0.133609198507,
+      "joins": 216.666666667,
+      "marketing": 3500000,
+      "accounts": 63060.3870225,
+      "baseAccounts": 63060.3870225,
+      "agentDelta": 0,
+      "extraSales": 0,
+      "additionalFees": 0,
+      "controlValue": 1047718417.46,
+      "exitValue": 1047718417.46,
+      "confidence": 0,
+      "usage": 0,
+      "premium": 0,
+      "liquid": 1.41323365945,
+      "former": 0.740079246921,
+      "exit": 2.50364555011,
+      "ordinary": 1.77157226151,
+      "staker": 3.38294251666,
+      "weakest": 0.740079246921,
+      "firstFormer": 0.931963396385,
+      "firstChange": -6562582.49038,
+      "avoidedAwards": 221812160.317,
+      "avoidedMint": 86687119.9679,
+      "lowerBurn": 48883322.328,
+      "lessSupply": 37803797.64,
+      "netBp": 0,
+      "low": 52998573.6588,
+      "valid": true,
+      "parity": false,
+      "attribution": {
+        "values": [
+          {
+            "name": "Ending awards",
+            "liquid": 0.7275395,
+            "former": -0.8837305
+          },
+          {
+            "name": "Unlock imbalance",
+            "liquid": 0.0045345,
+            "former": 0.0044335
+          },
+          {
+            "name": "Individual bids",
+            "liquid": 0,
+            "former": 0
+          },
+          {
+            "name": "Institutional bids",
+            "liquid": 0,
+            "former": 0
+          },
+          {
+            "name": "Agent response",
+            "liquid": 0,
+            "former": 0
+          },
+          {
+            "name": "Required return",
+            "liquid": 0,
+            "former": 0
+          }
+        ],
+        "invalid": 0
+      },
+      "directions": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "terminal": 375,
+      "annual": null,
+      "premiumBp": 352,
+      "unmatchedICP": 12193233.3437,
+      "unmatchedUSD": 17093661.4271
+    },
+    {
+      "world": "More agents sign up",
+      "individual": 0,
+      "institution": 0,
+      "netDollars": 17093661.4271,
+      "initialImpact": -0.133609198507,
+      "joins": 200,
+      "marketing": 3500000,
+      "accounts": 61978.81879,
+      "baseAccounts": 59815.682325,
+      "agentDelta": 2163.136465,
+      "extraSales": 2595763.758,
+      "additionalFees": 24125702.6113,
+      "controlValue": 1028250189.27,
+      "exitValue": 1041229008.06,
+      "confidence": 0,
+      "usage": 12978818.79,
+      "premium": 0.0126222381726,
+      "liquid": 1.46022393123,
+      "former": 0.759603521941,
+      "exit": 2.46461731362,
+      "ordinary": 1.6878351744,
+      "staker": 3.24461017153,
+      "weakest": 0.759603521941,
+      "firstFormer": 0.934212258249,
+      "firstChange": -6521013.49407,
+      "avoidedAwards": 224928607.861,
+      "avoidedMint": 87448946.979,
+      "lowerBurn": 38187030.1475,
+      "lessSupply": 49261916.8315,
+      "netBp": 0,
+      "low": 67688595.474,
+      "valid": true,
+      "parity": false,
+      "attribution": {
+        "values": [
+          {
+            "name": "Ending awards",
+            "liquid": 0.706005833333,
+            "former": -0.868837
+          },
+          {
+            "name": "Unlock imbalance",
+            "liquid": 0.00435383333333,
+            "former": 0.0042575
+          },
+          {
+            "name": "Individual bids",
+            "liquid": 0,
+            "former": 0
+          },
+          {
+            "name": "Institutional bids",
+            "liquid": 0,
+            "former": 0
+          },
+          {
+            "name": "Agent response",
+            "liquid": 0.0664223333333,
+            "former": 0.0845865
+          },
+          {
+            "name": "Required return",
+            "liquid": 0,
+            "former": 0
+          }
+        ],
+        "invalid": 0
+      },
+      "directions": [
+        1,
+        1,
+        0,
+        3
+      ],
+      "terminal": 348,
+      "annual": null,
+      "premiumBp": 342,
+      "unmatchedICP": 12193233.3437,
+      "unmatchedUSD": 17093661.4271
+    },
+    {
+      "world": "More agents renew",
+      "individual": 0,
+      "institution": 0,
+      "netDollars": 17093661.4271,
+      "initialImpact": -0.133609198507,
+      "joins": 166.666666667,
+      "marketing": 3500000,
+      "accounts": 64172.856355,
+      "baseAccounts": 59815.682325,
+      "agentDelta": 4357.17402995,
+      "extraSales": 5228608.83594,
+      "additionalFees": 33299777.5426,
+      "controlValue": 1028250189.27,
+      "exitValue": 1054393233.45,
+      "confidence": 0,
+      "usage": 26143044.1797,
+      "premium": 0.0254247890761,
+      "liquid": 1.48887053287,
+      "former": 0.774505386671,
+      "exit": 2.5129680555,
+      "ordinary": 1.6878351744,
+      "staker": 3.24461017153,
+      "weakest": 0.774505386671,
+      "firstFormer": 0.93225352585,
+      "firstChange": -6444514.25364,
+      "avoidedAwards": 224928607.861,
+      "avoidedMint": 87448946.979,
+      "lowerBurn": 35296999.6383,
+      "lessSupply": 52151947.3407,
+      "netBp": 0,
+      "low": 67688595.474,
+      "valid": true,
+      "parity": false,
+      "attribution": {
+        "values": [
+          {
+            "name": "Ending awards",
+            "liquid": 0.712950666667,
+            "former": -0.8771305
+          },
+          {
+            "name": "Unlock imbalance",
+            "liquid": 0.00438116666667,
+            "former": 0.0042845
+          },
+          {
+            "name": "Individual bids",
+            "liquid": 0,
+            "former": 0
+          },
+          {
+            "name": "Institutional bids",
+            "liquid": 0,
+            "former": 0
+          },
+          {
+            "name": "Agent response",
+            "liquid": 0.107801166667,
+            "former": 0.141204
+          },
+          {
+            "name": "Required return",
+            "liquid": 0,
+            "former": 0
+          }
+        ],
+        "invalid": 0
+      },
+      "directions": [
+        1,
+        1,
+        0,
+        3
+      ],
+      "terminal": 335,
+      "annual": null,
+      "premiumBp": 336,
+      "unmatchedICP": 12193233.3437,
+      "unmatchedUSD": 17093661.4271
+    },
+    {
+      "world": "Agents lose confidence",
+      "individual": 0,
+      "institution": 0,
+      "netDollars": 17093661.4271,
+      "initialImpact": -0.133609198507,
+      "joins": 133.333333333,
+      "marketing": 3500000,
+      "accounts": 56312.691418,
+      "baseAccounts": 59815.682325,
+      "agentDelta": -3502.99090703,
+      "extraSales": -4203589.08843,
+      "additionalFees": -35594450.163,
+      "controlValue": 1028250189.27,
+      "exitValue": 1007232243.83,
+      "confidence": 0,
+      "usage": -21017945.4422,
+      "premium": -0.0204404975185,
+      "liquid": 1.34571350344,
+      "former": 0.700035586924,
+      "exit": 2.27134258577,
+      "ordinary": 1.6878351744,
+      "staker": 3.24461017153,
+      "weakest": 0.700035586924,
+      "firstFormer": 0.929544463473,
+      "firstChange": -6350860.57489,
+      "avoidedAwards": 224928607.861,
+      "avoidedMint": 87448946.979,
+      "lowerBurn": 59168531.3533,
+      "lessSupply": 28280415.6257,
+      "netBp": 0,
+      "low": 67688595.474,
+      "valid": true,
+      "parity": false,
+      "attribution": {
+        "values": [
+          {
+            "name": "Ending awards",
+            "liquid": 0.679077,
+            "former": -0.849124166667
+          },
+          {
+            "name": "Unlock imbalance",
+            "liquid": 0.004126,
+            "former": 0.00403233333333
+          },
+          {
+            "name": "Individual bids",
+            "liquid": 0,
+            "former": 0
+          },
+          {
+            "name": "Institutional bids",
+            "liquid": 0,
+            "former": 0
+          },
+          {
+            "name": "Agent response",
+            "liquid": -0.099695,
+            "former": -0.128175166667
+          },
+          {
+            "name": "Required return",
+            "liquid": 0,
+            "former": 0
+          }
+        ],
+        "invalid": 0
+      },
+      "directions": [
+        1,
+        1,
+        2,
+        3
+      ],
+      "terminal": 397,
+      "annual": null,
+      "premiumBp": 357,
+      "unmatchedICP": 12193233.3437,
+      "unmatchedUSD": 17093661.4271
+    },
+    {
+      "world": "Moderate improvements",
+      "individual": 10256196.8563,
+      "institution": 6837464.57085,
+      "netDollars": 1.30561864283e-9,
+      "initialImpact": 0,
+      "joins": 200,
+      "marketing": 3500000,
+      "accounts": 64218.3271743,
+      "baseAccounts": 59815.682325,
+      "agentDelta": 4402.64484926,
+      "extraSales": 5283173.81912,
+      "additionalFees": 41968584.159,
+      "controlValue": 1028250189.27,
+      "exitValue": 1189839911.91,
+      "confidence": 135173853.544,
+      "usage": 26415869.0956,
+      "premium": 0.157150199753,
+      "liquid": 1.61655208118,
+      "former": 0.840924893783,
+      "exit": 2.72847346386,
+      "ordinary": 1.6878351744,
+      "staker": 3.24461017153,
+      "weakest": 0.840924893783,
+      "firstFormer": 0.981573034503,
+      "firstChange": -5486102.9425,
+      "avoidedAwards": 224928607.861,
+      "avoidedMint": 87448946.979,
+      "lowerBurn": 51798805.5045,
+      "lessSupply": 35650141.4745,
+      "netBp": 125,
+      "low": 67688595.474,
+      "valid": true,
+      "parity": false,
+      "attribution": {
+        "values": [
+          {
+            "name": "Ending awards",
+            "liquid": 0.745499133333,
+            "former": -0.928212633333
+          },
+          {
+            "name": "Unlock imbalance",
+            "liquid": 0.00462713333333,
+            "former": 0.00452818333333
+          },
+          {
+            "name": "Individual bids",
+            "liquid": -0.0027712,
+            "former": -0.00271283333333
+          },
+          {
+            "name": "Institutional bids",
+            "liquid": -0.00185738333333,
+            "former": -0.00181826666667
+          },
+          {
+            "name": "Agent response",
+            "liquid": 0.122103516667,
+            "former": 0.157549916667
+          },
+          {
+            "name": "Required return",
+            "liquid": 0.1730368,
+            "former": 0.254528633333
+          }
+        ],
+        "invalid": 0
+      },
+      "directions": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "terminal": 332,
+      "annual": 332,
+      "premiumBp": 336,
+      "unmatchedICP": 9.31322574615e-10,
+      "unmatchedUSD": 1.30561864283e-9
+    },
+    {
+      "world": "AI concentration risk",
+      "individual": 0,
+      "institution": -10256196.8563,
+      "netDollars": 27349858.2834,
+      "initialImpact": -0.197909222087,
+      "joins": 141.666666667,
+      "marketing": 3500000,
+      "accounts": 58193.3299763,
+      "baseAccounts": 59815.682325,
+      "agentDelta": -1622.35234875,
+      "extraSales": -1946822.8185,
+      "additionalFees": -18094276.9585,
+      "controlValue": 1028250189.27,
+      "exitValue": 895096469.769,
+      "confidence": -123419605.41,
+      "usage": -9734114.09251,
+      "premium": -0.129495448571,
+      "liquid": 1.2728588614,
+      "former": 0.662136849956,
+      "exit": 2.14837595831,
+      "ordinary": 1.6878351744,
+      "staker": 3.24461017153,
+      "weakest": 0.662136849956,
+      "firstFormer": 0.900231935362,
+      "firstChange": -6996288.2628,
+      "avoidedAwards": 224928607.861,
+      "avoidedMint": 87448946.979,
+      "lowerBurn": 32354820.3057,
+      "lessSupply": 55094126.6732,
+      "netBp": -150,
+      "low": 67688595.474,
+      "valid": true,
+      "parity": false,
+      "attribution": {
+        "values": [
+          {
+            "name": "Ending awards",
+            "liquid": 0.659781633333,
+            "former": -0.8093119
+          },
+          {
+            "name": "Unlock imbalance",
+            "liquid": 0.00388138333333,
+            "former": 0.00379085
+          },
+          {
+            "name": "Individual bids",
+            "liquid": 0,
+            "former": 0
+          },
+          {
+            "name": "Institutional bids",
+            "liquid": 0.00233146666667,
+            "former": 0.00227676666667
+          },
+          {
+            "name": "Agent response",
+            "liquid": -0.0497875333333,
+            "former": -0.0633957333333
+          },
+          {
+            "name": "Required return",
+            "liquid": -0.15566595,
+            "former": -0.229593983333
+          }
+        ],
+        "invalid": 0
+      },
+      "directions": [
+        1,
+        2,
+        2,
+        3
+      ],
+      "terminal": 382,
+      "annual": null,
+      "premiumBp": 352,
+      "unmatchedICP": 19509173.3499,
+      "unmatchedUSD": 27349858.2834
+    },
+    {
+      "world": "Strong confidence alone",
+      "individual": 0,
+      "institution": 0,
+      "netDollars": 17093661.4271,
+      "initialImpact": -0.133609198507,
+      "joins": 166.666666667,
+      "marketing": 3500000,
+      "accounts": 59815.682325,
+      "baseAccounts": 59815.682325,
+      "agentDelta": 0,
+      "extraSales": 0,
+      "additionalFees": 0,
+      "controlValue": 1028250189.27,
+      "exitValue": 1537751637.25,
+      "confidence": 509501447.975,
+      "usage": 5.96046447754e-8,
+      "premium": 0.495503383603,
+      "liquid": 1.88360187046,
+      "former": 0.979843285769,
+      "exit": 3.17920949151,
+      "ordinary": 1.6878351744,
+      "staker": 3.24461017153,
+      "weakest": 0.964962801921,
+      "firstFormer": 0.964962801921,
+      "firstChange": -6245979.45683,
+      "avoidedAwards": 224928607.861,
+      "avoidedMint": 87448946.979,
+      "lowerBurn": 99406101.832,
+      "lessSupply": -11957154.8531,
+      "netBp": 350,
+      "low": 67688595.474,
+      "valid": true,
+      "parity": false,
+      "attribution": {
+        "values": [
+          {
+            "name": "Ending awards",
+            "liquid": 0.814375166667,
+            "former": -1.05244
+          },
+          {
+            "name": "Unlock imbalance",
+            "liquid": 0.00491766666667,
+            "former": 0.004812
+          },
+          {
+            "name": "Individual bids",
+            "liquid": 0,
+            "former": 0
+          },
+          {
+            "name": "Institutional bids",
+            "liquid": 0,
+            "former": 0
+          },
+          {
+            "name": "Agent response",
+            "liquid": 0,
+            "former": 0
+          },
+          {
+            "name": "Required return",
+            "liquid": 0.672081166667,
+            "former": 0.982227
+          }
+        ],
+        "invalid": 0
+      },
+      "directions": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "terminal": 368,
+      "annual": null,
+      "premiumBp": 348,
+      "unmatchedICP": 12193233.3437,
+      "unmatchedUSD": 17093661.4271
+    },
+    {
+      "world": "Very strong confidence alone",
+      "individual": 0,
+      "institution": 0,
+      "netDollars": 17093661.4271,
+      "initialImpact": -0.133609198507,
+      "joins": 166.666666667,
+      "marketing": 3500000,
+      "accounts": 59815.682325,
+      "baseAccounts": 59815.682325,
+      "agentDelta": 0,
+      "extraSales": 0,
+      "additionalFees": 0,
+      "controlValue": 1028250189.27,
+      "exitValue": 1659061505.81,
+      "confidence": 630811316.541,
+      "usage": 1.19209289551e-7,
+      "premium": 0.6134803797,
+      "liquid": 1.99790848477,
+      "former": 1.03930519771,
+      "exit": 3.37214021582,
+      "ordinary": 1.6878351744,
+      "staker": 3.24461017153,
+      "weakest": 0.969875537917,
+      "firstFormer": 0.969875537917,
+      "firstChange": -6218581.52686,
+      "avoidedAwards": 224928607.861,
+      "avoidedMint": 87448946.979,
+      "lowerBurn": 107706829.85,
+      "lessSupply": -20257882.8707,
+      "netBp": 400,
+      "low": 67688595.474,
+      "valid": true,
+      "parity": true,
+      "attribution": {
+        "values": [
+          {
+            "name": "Ending awards",
+            "liquid": 0.843264833333,
+            "former": -1.09803166667
+          },
+          {
+            "name": "Unlock imbalance",
+            "liquid": 0.00508133333333,
+            "former": 0.00497283333333
+          },
+          {
+            "name": "Individual bids",
+            "liquid": 0,
+            "former": 0
+          },
+          {
+            "name": "Institutional bids",
+            "liquid": 0,
+            "former": 0
+          },
+          {
+            "name": "Agent response",
+            "liquid": 0,
+            "former": 0
+          },
+          {
+            "name": "Required return",
+            "liquid": 0.835958833333,
+            "former": 1.22058883333
+          }
+        ],
+        "invalid": 0
+      },
+      "directions": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "terminal": 368,
+      "annual": null,
+      "premiumBp": 348,
+      "unmatchedICP": 12193233.3437,
+      "unmatchedUSD": 17093661.4271
+    },
+    {
+      "world": "Strong confidence and retention",
+      "individual": 13674929.1417,
+      "institution": 10256196.8563,
+      "netDollars": -6837464.57085,
+      "initialImpact": 0.0616854187634,
+      "joins": 250,
+      "marketing": 3500000,
+      "accounts": 71759.2845324,
+      "baseAccounts": 59815.682325,
+      "agentDelta": 11943.6022074,
+      "extraSales": 14332322.6489,
+      "additionalFees": 110263922.842,
+      "controlValue": 1028250189.27,
+      "exitValue": 1505433363.15,
+      "confidence": 405521560.633,
+      "usage": 71661613.2446,
+      "premium": 0.464073023138,
+      "liquid": 2.00064205677,
+      "former": 1.04072719257,
+      "exit": 3.37675403479,
+      "ordinary": 1.6878351744,
+      "staker": 3.24461017153,
+      "weakest": 1.0132745104,
+      "firstFormer": 1.01950197886,
+      "firstChange": -5123515.00022,
+      "avoidedAwards": 224928607.861,
+      "avoidedMint": 87448946.979,
+      "lowerBurn": 61538794.832,
+      "lessSupply": 25910152.1469,
+      "netBp": 300,
+      "low": 67688595.474,
+      "valid": true,
+      "parity": true,
+      "attribution": {
+        "values": [
+          {
+            "name": "Ending awards",
+            "liquid": 0.84155165,
+            "former": -1.0561447
+          },
+          {
+            "name": "Unlock imbalance",
+            "liquid": 0.00513105,
+            "former": 0.00502556666667
+          },
+          {
+            "name": "Individual bids",
+            "liquid": -0.0041834,
+            "former": -0.00410035
+          },
+          {
+            "name": "Institutional bids",
+            "liquid": -0.0031423,
+            "former": -0.0030796
+          },
+          {
+            "name": "Agent response",
+            "liquid": 0.326668716667,
+            "former": 0.422287833333
+          },
+          {
+            "name": "Required return",
+            "liquid": 0.522893283333,
+            "former": 0.76815525
+          }
+        ],
+        "invalid": 0
+      },
+      "directions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "terminal": 253,
+      "annual": 253,
+      "premiumBp": 314,
+      "unmatchedICP": 0,
+      "unmatchedUSD": 0
+    },
+    {
+      "world": "Combined adverse response",
+      "individual": -10256196.8563,
+      "institution": -13674929.1417,
+      "netDollars": 102561968.563,
+      "initialImpact": -0.60662993292,
+      "joins": 108.333333333,
+      "marketing": 3500000,
+      "accounts": 54374.2056609,
+      "baseAccounts": 59815.682325,
+      "agentDelta": -5441.47666409,
+      "extraSales": -6529771.99691,
+      "additionalFees": -56688550.6055,
+      "controlValue": 1028250189.27,
+      "exitValue": 872181723.877,
+      "confidence": -123419605.41,
+      "usage": -32648859.9845,
+      "premium": -0.151780633763,
+      "liquid": 1.20983132485,
+      "former": 0.629350139834,
+      "exit": 2.04199586516,
+      "ordinary": 1.6878351744,
+      "staker": 3.24461017153,
+      "weakest": 0.629350139834,
+      "firstFormer": 0.794696162614,
+      "firstChange": -12448809.6545,
+      "avoidedAwards": 224928607.861,
+      "avoidedMint": 87448946.979,
+      "lowerBurn": 42838344.4903,
+      "lessSupply": 44610602.4886,
+      "netBp": -150,
+      "low": 67688595.474,
+      "valid": true,
+      "parity": false,
+      "attribution": {
+        "values": [
+          {
+            "name": "Ending awards",
+            "liquid": 0.645260533333,
+            "former": -0.7921318
+          },
+          {
+            "name": "Unlock imbalance",
+            "liquid": 0.0195138666667,
+            "former": 0.0189752833333
+          },
+          {
+            "name": "Individual bids",
+            "liquid": 0.00275903333333,
+            "former": 0.00268131666667
+          },
+          {
+            "name": "Institutional bids",
+            "liquid": 0.00366181666667,
+            "former": 0.00355848333333
+          },
+          {
+            "name": "Agent response",
+            "liquid": -0.159261383333,
+            "former": -0.203851683333
+          },
+          {
+            "name": "Required return",
+            "liquid": -0.157772866667,
+            "former": -0.2318456
+          }
+        ],
+        "invalid": 0
+      },
+      "directions": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "terminal": 403,
+      "annual": null,
+      "premiumBp": 362,
+      "unmatchedICP": 73159400.0623,
+      "unmatchedUSD": 102561968.563
+    },
+    {
+      "world": "Heavy sales despite better controls",
+      "individual": 10256196.8563,
+      "institution": 6837464.57085,
+      "netDollars": 78630842.5648,
+      "initialImpact": -0.414993362942,
+      "joins": 200,
+      "marketing": 3500000,
+      "accounts": 64218.3271743,
+      "baseAccounts": 59815.682325,
+      "agentDelta": 4402.64484926,
+      "extraSales": 5283173.81912,
+      "additionalFees": 41968584.159,
+      "controlValue": 1028250189.27,
+      "exitValue": 1189839911.91,
+      "confidence": 135173853.544,
+      "usage": 26415869.0956,
+      "premium": 0.157150199753,
+      "liquid": 1.62911773565,
+      "former": 0.847461504491,
+      "exit": 2.74968221746,
+      "ordinary": 1.6878351744,
+      "staker": 3.24461017153,
+      "weakest": 0.847461504491,
+      "firstFormer": 0.871579047946,
+      "firstChange": -9333682.27268,
+      "avoidedAwards": 224928607.861,
+      "avoidedMint": 87448946.979,
+      "lowerBurn": 48435227.9943,
+      "lessSupply": 39013718.9846,
+      "netBp": 125,
+      "low": 67688595.474,
+      "valid": true,
+      "parity": false,
+      "attribution": {
+        "values": [
+          {
+            "name": "Ending awards",
+            "liquid": 0.748064033333,
+            "former": -0.92523055
+          },
+          {
+            "name": "Unlock imbalance",
+            "liquid": 0.0211231333333,
+            "former": 0.0206344833333
+          },
+          {
+            "name": "Individual bids",
+            "liquid": -0.0022012,
+            "former": -0.00214826666667
+          },
+          {
+            "name": "Institutional bids",
+            "liquid": -0.00147361666667,
+            "former": -0.0014381
+          },
+          {
+            "name": "Agent response",
+            "liquid": 0.122677216667,
+            "former": 0.158115866667
+          },
+          {
+            "name": "Required return",
+            "liquid": 0.173657433333,
+            "former": 0.255138566667
+          }
+        ],
+        "invalid": 0
+      },
+      "directions": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "terminal": 324,
+      "annual": null,
+      "premiumBp": 336,
+      "unmatchedICP": 56088873.3811,
+      "unmatchedUSD": 78630842.5648
+    },
+    {
+      "world": "No acquisition spend on either path",
+      "individual": 0,
+      "institution": 0,
+      "netDollars": 17093661.4271,
+      "initialImpact": -0.133609198507,
+      "joins": 0,
+      "marketing": 0,
+      "accounts": 49000,
+      "baseAccounts": 49000,
+      "agentDelta": 0,
+      "extraSales": 0,
+      "additionalFees": 0,
+      "controlValue": 946216974.811,
+      "exitValue": 946216974.811,
+      "confidence": 0,
+      "usage": 0,
+      "premium": 0,
+      "liquid": 1.41685899696,
+      "former": 0.730683234336,
+      "exit": 2.08572899351,
+      "ordinary": 1.47207943627,
+      "staker": 2.85449137944,
+      "weakest": 0.730683234336,
+      "firstFormer": 0.932291699401,
+      "firstChange": -8583529.90391,
+      "avoidedAwards": 229010350.731,
+      "avoidedMint": 88095080.7832,
+      "lowerBurn": 39897066.9578,
+      "lessSupply": 48198013.8253,
+      "netBp": 0,
+      "low": 97170167.563,
+      "valid": true,
+      "parity": false,
+      "attribution": {
+        "values": [
+          {
+            "name": "Ending awards",
+            "liquid": 0.6093585,
+            "former": -0.7729525
+          },
+          {
+            "name": "Unlock imbalance",
+            "liquid": 0.0042915,
+            "former": 0.0041905
+          },
+          {
+            "name": "Individual bids",
+            "liquid": 0,
+            "former": 0
+          },
+          {
+            "name": "Institutional bids",
+            "liquid": 0,
+            "former": 0
+          },
+          {
+            "name": "Agent response",
+            "liquid": 0,
+            "former": 0
+          },
+          {
+            "name": "Required return",
+            "liquid": 0,
+            "former": 0
+          }
+        ],
+        "invalid": 0
+      },
+      "directions": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "terminal": 340,
+      "annual": null,
+      "premiumBp": 329,
+      "unmatchedICP": 12193233.3437,
+      "unmatchedUSD": 17093661.4271
+    },
+    {
+      "world": "Exceptional agent retention",
+      "individual": 0,
+      "institution": 0,
+      "netDollars": 17093661.4271,
+      "initialImpact": -0.133609198507,
+      "joins": 333.333333333,
+      "marketing": 3500000,
+      "accounts": 86147.4975372,
+      "baseAccounts": 59815.682325,
+      "agentDelta": 26331.8152122,
+      "extraSales": 31598178.2547,
+      "additionalFees": 233618840.636,
+      "controlValue": 1028250189.27,
+      "exitValue": 1186241080.55,
+      "confidence": 0,
+      "usage": 157990891.273,
+      "premium": 0.153650242832,
+      "liquid": 1.93210362263,
+      "former": 1.00507373226,
+      "exit": 3.26107245485,
+      "ordinary": 1.6878351744,
+      "staker": 3.24461017153,
+      "weakest": 0.929833228973,
+      "firstFormer": 0.944186488668,
+      "firstChange": -6872026.48,
+      "avoidedAwards": 224928607.861,
+      "avoidedMint": 87448946.979,
+      "lowerBurn": -20525869.5233,
+      "lessSupply": 107974816.502,
+      "netBp": 0,
+      "low": 47162725.9507,
+      "valid": true,
+      "parity": true,
+      "attribution": {
+        "values": [
+          {
+            "name": "Ending awards",
+            "liquid": 0.816587166667,
+            "former": -0.955224833333
+          },
+          {
+            "name": "Unlock imbalance",
+            "liquid": 0.00524916666667,
+            "former": 0.00514216666667
+          },
+          {
+            "name": "Individual bids",
+            "liquid": 0,
+            "former": 0
+          },
+          {
+            "name": "Institutional bids",
+            "liquid": 0,
+            "former": 0
+          },
+          {
+            "name": "Agent response",
+            "liquid": 0.751400666667,
+            "former": 0.966544666667
+          },
+          {
+            "name": "Required return",
+            "liquid": 0,
+            "former": 0
+          }
+        ],
+        "invalid": 16
+      },
+      "directions": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "terminal": 0,
+      "annual": null,
+      "premiumBp": 268,
+      "unmatchedICP": 12193233.3437,
+      "unmatchedUSD": 17093661.4271
+    }
+  ]
+}

@@ -876,3 +876,22 @@ refit36: | build
 	python3 premium36/bundle.py
 	node tests/premium36-worker.mjs
 	$(MAKE) test36
+
+.PHONY: test37 verify37 refit37
+test37:
+	node tests/demand37.mjs
+	node tests/demand37-ui.mjs
+	node demand37/report.mjs
+	cmp build/37/summary.json demand37/summary.json
+	node demand37/prepare.mjs
+	cmp build/37/train-worlds.json demand37/train-worlds.json
+
+verify37:
+	node tests/demand37-ui.mjs --live
+
+refit37: | build
+	python3 demand37/restore.py
+	python3 demand37/fit.py --embed --fit --test
+	python3 demand37/bundle.py
+	node tests/demand37-worker.mjs
+	$(MAKE) test37
