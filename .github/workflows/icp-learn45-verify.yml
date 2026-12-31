@@ -1,0 +1,63 @@
+name: Verify Phase 45 recursive proof learning
+on:
+  push:
+    branches: [main]
+    paths:
+      - governor/learn45/**
+      - governor/proof44/**
+      - governor/formal43/Exit.lean
+      - governor/expert42/**
+      - governor/swarm41/**
+      - governor/specialist/**
+      - governor/ui/**
+      - governor/tests/learn45*
+      - governor/tests/proof44*
+      - governor/economics/format.mjs
+      - governor/build-ui.mjs
+      - governor/Makefile
+      - governor/package*.json
+      - .github/workflows/icp-learn45-verify.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OBSERVER_ID: r2wfj-uqaaa-aaack-qaaia-cai
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Verify Lean and restore the Training Lab dependencies
+        run: |
+          set -euo pipefail
+          echo "SOURCE_TREE=$(git rev-parse HEAD^{tree})"
+          cd "$RUNNER_TEMP"
+          curl --retry 3 -fsSL https://github.com/leanprover/lean4/releases/download/v4.19.0/lean-4.19.0-linux.tar.zst -o lean.tar.zst
+          echo "6fe3ce97a58f44e2b3567d455b994eacec5bfe9ae7774f2a573444480ba813fe  lean.tar.zst" | sha256sum -c -
+          tar --zstd -xf lean.tar.zst
+          echo "$RUNNER_TEMP/lean-4.19.0-linux/bin" >> "$GITHUB_PATH"
+          cd "$GITHUB_WORKSPACE/governor"
+          npm ci --ignore-scripts --no-fund --no-audit
+          python3 -m pip install numpy==2.3.5
+      - name: Replay all checkpoint predictions and verify the public index
+        working-directory: governor
+        run: make test45
+      - name: Refit with seven live Lab departments and check the classifier theorem
+        working-directory: governor
+        run: make refit45
+      - name: Check the bundled dashboard, payment proofs and trial interface
+        working-directory: governor
+        run: |
+          make dashboard
+          node tests/learn45-ui.mjs --bundle
+          node tests/proof44-ui.mjs --bundle
+          make ui
+          git diff --exit-code -- learn45 proof44 formal43/Exit.lean
+          sha256sum learn45/{frozen.json,result.json,grid.json,Winner.lean} deploy/dashboard/site/*

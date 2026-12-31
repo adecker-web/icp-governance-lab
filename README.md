@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 45 · Learning from verified proofs and errors
+
+[Replay a decision](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?learn45) · [Results and proof index](governor/learn45/DASHBOARD.md) · [Reproduce the study](governor/learn45/) · [Verification runs](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-learn45-verify.yml)
+
+The recursive classifier went from **40 to 95 to 96 of 96** complete synthetic histories, then held at 96 in round 3. Proof-only training and corrections without language features also reached 96 in round 2. [Lean verified](governor/learn45/Winner.lean#L322) that the final recursive classifier’s integer scores select the correct reason on safe books for the 48 fixed descriptions. The decoder remains frozen and the experiment has no voting or payment authority.
+
 ## Phase 44 · Which payments can follow each other?
 
 [Try a payment rule](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?proof44) · [35 proofs and results](governor/proof44/DASHBOARD.md) · [Run the search](governor/proof44/) · [Verification runs](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-proof44-verify.yml)

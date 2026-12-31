@@ -6,6 +6,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 45 · Learning from verified proofs and errors
+
+[Replay a decision](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?learn45) · [Results and proof index](learn45/DASHBOARD.md) · [Reproduce the study](learn45/) · [Verification runs](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-learn45-verify.yml)
+
+The recursive classifier went from **40 to 95 to 96 of 96** complete synthetic histories, then held at 96 in round 3. Proof-only training and corrections without language features also reached 96 in round 2. [Lean verified](learn45/Winner.lean#L322) that the final recursive classifier’s integer scores select the correct reason on safe books for the 48 fixed descriptions. The decoder remains frozen and the experiment has no voting or payment authority.
+
 ## Phase 44 · Which payments can follow each other?
 
 [Try a payment rule](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?proof44) · [35 proofs and results](proof44/DASHBOARD.md) · [Run the search](proof44/) · [Verification runs](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-proof44-verify.yml)

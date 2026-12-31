@@ -1055,3 +1055,25 @@ verify44: refit44 test44 dashboard
 	node tests/proof44-ui.mjs --bundle
 	node tests/formal43-ui.mjs --bundle
 	node proof44/live.mjs
+
+.PHONY: test45 refit45 verify45
+test45:
+	node tests/learn45.mjs
+	node learn45/report.mjs
+	cmp build/45/DASHBOARD.md learn45/DASHBOARD.md
+	node tests/learn45-ui.mjs
+
+refit45:
+	python3 expert42/restore.py
+	python3 learn45/features.py
+	node learn45/lab.mjs
+	python3 learn45/train.py
+	python3 learn45/score.py
+	python3 learn45/grid.py
+	python3 learn45/certificate.py
+	python3 tests/learn45-checks.py
+
+verify45: refit45 test45 dashboard
+	node tests/learn45-ui.mjs --bundle
+	node tests/proof44-ui.mjs --bundle
+	$(MAKE) ui
