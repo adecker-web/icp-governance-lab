@@ -1,0 +1,50 @@
+{
+  "1": [
+    "is below", "is less than", "is lower than", "is smaller than",
+    "is strictly less than", "is strictly below", "is strictly lower than", "falls below",
+    "falls short of", "comes in below", "is under", "remains below",
+    "is strictly smaller than", "is strictly under", "is inferior in value to", "stays under",
+    "is beneath", "is less in value than", "is strictly beneath", "is short of",
+    "does not reach", "does not meet or exceed", "is not at least", "is not as high as"
+  ],
+  "2": [
+    "equals", "matches", "is exactly", "is equal to",
+    "is exactly equal to", "is the same as", "is identical to", "is at parity with",
+    "is equivalent in value to", "is neither above nor below", "is neither higher nor lower than", "is neither more nor less than",
+    "exactly matches", "precisely equals", "is precisely", "is precisely equal to",
+    "has the same value as", "coincides with", "is equal in amount to", "is the exact same amount as",
+    "does not differ from", "is not different from", "is neither less nor greater than", "is neither smaller nor larger than"
+  ],
+  "3": [
+    "is at most", "is no more than", "is no higher than", "is not above",
+    "is not higher than", "is not greater than", "is no greater than", "does not exceed",
+    "never exceeds", "does not go over", "does not rise above", "stays at or below",
+    "is at or below", "is below or equal to", "is less than or equal to", "is equal to or below",
+    "is equal to or less than", "is no larger than", "is not over", "is not more than",
+    "is not larger than", "is at maximum", "is bounded above by", "is not strictly above"
+  ],
+  "4": [
+    "is above", "is greater than", "is higher than", "is larger than",
+    "is strictly greater than", "is strictly above", "is strictly higher than", "rises above",
+    "exceeds", "comes in above", "is over", "remains above",
+    "is strictly larger than", "is strictly over", "is superior in value to", "stays over",
+    "is more than", "is greater in value than", "is strictly more than", "is in excess of",
+    "surpasses", "does not equal or fall below", "is not at most", "is not as low as"
+  ],
+  "5": [
+    "differs from", "is unequal to", "is not exactly", "is not equal to",
+    "is not exactly equal to", "is not the same as", "is not identical to", "is not at parity with",
+    "differs in value from", "is above or below", "is higher or lower than", "is more or less than",
+    "does not match", "does not equal", "is different from", "is not precisely equal to",
+    "has a different value from", "does not coincide with", "is unequal in amount to", "is not the same amount as",
+    "is less than or greater than", "is distinct from", "is either lower or higher than", "is either smaller or larger than"
+  ],
+  "6": [
+    "is at least", "is no less than", "is no lower than", "is not below",
+    "is not lower than", "is not less than", "is no smaller than", "does not fall below",
+    "never falls below", "does not go under", "does not drop below", "stays at or above",
+    "is at or above", "is above or equal to", "is greater than or equal to", "is equal to or above",
+    "is equal to or greater than", "is not smaller than", "is not under", "is not strictly below",
+    "meets or exceeds", "is at minimum", "is bounded below by", "does not fall short of"
+  ]
+}

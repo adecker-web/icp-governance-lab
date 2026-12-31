@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-semantics54
+    build:
+      steps:
+        - type: pre-built
+          path: train.wasm
