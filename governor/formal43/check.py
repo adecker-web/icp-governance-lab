@@ -63,4 +63,15 @@ def upstream():
         b,log=tlc(name+'-witness','Governance',p,config(sns,'Can_Stake_Sanity'),'Can_Stake_Sanity',False)
         results.append(dict(**a,witnessLength=len(re.findall(r'^State [0-9]+:',log,re.M)),witnessConfig=b['config']))
     return results
-if __name__=='__main__':print(json.dumps(upstream()))
+
+def exit_checks():
+    rows=[]
+    for i,prop in enumerate(['Full_Invariant','ExitTerms','SingleUse','Backing','Issuance','Funding','Incomplete']):
+        cfg='SPECIFICATION Spec\nCONSTANT Fault = '+str(i%6)+'\nINVARIANT '+prop+'\n'
+        r,log=tlc('exit-'+str(i),'Exit',src/'Exit.tla',cfg,prop if i else None)
+        trace=re.findall(r'^State \d+: <([^>\n]+)>',log,re.M)
+        if i:require(len(trace)>=2,'Missing action trace')
+        rows.append(dict(**r,steps=[s.split(' line ')[0] for s in trace]))
+    return rows
+
+if __name__=='__main__':print(json.dumps(dict(upstream=upstream(),exit=exit_checks())))

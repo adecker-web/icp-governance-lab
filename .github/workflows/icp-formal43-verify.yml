@@ -33,6 +33,10 @@ jobs:
           echo "TLA2TOOLS_JAR=$RUNNER_TEMP/tla2tools.jar" >> "$GITHUB_ENV"
           lean-4.19.0-linux/bin/lean --version
           java -version
-      - name: Run both DFINITY modules
+      - name: Model-check the NNS, SNS and exit
         working-directory: governor
         run: python3 formal43/check.py
+      - name: Check Lean safety theorems
+        if: always()
+        working-directory: governor
+        run: lean formal43/Exit.lean
