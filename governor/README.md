@@ -6,6 +6,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 51 · Second-generation governance LLM
+
+[Compare Gen 2](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?gen51) · [Training, evidence and Lean proofs](gen51/) · [Reproduce the certified weights](https://github.com/adecker-web/icp-governance-lab/actions/runs/52977689490)
+
+The SSGI Training Lab fine-tuned **576 decoder parameters** in a separate copy of the model and trained 1,536 advisory weights. On 72 new simulations, the model alone answered 26 correctly. With evidence checks it answered 70 correctly with zero unsafe approvals. The structured rules alone answered 72 correctly. The tuned action lost two correct answers on 60 previous challenges. The result supports keeping Gen 2 in research while the original reviewer and 90-day experiment continue unchanged.
+
 ## Phase 50 · Adaptive memory and early detection
 
 [Explore the results](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?memory50) · [Training, tests and Lean proofs](memory50/) · [Verification runs](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-memory50-verify.yml)

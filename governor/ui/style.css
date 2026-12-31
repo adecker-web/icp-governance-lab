@@ -2715,3 +2715,39 @@
  .p50 .box47 .stages49 b{font-size:17px}
  .p50 .box47 .stages49 span{font-size:10px}
 }
+
+/* Phase 51 */
+.p51 .box47 table.rank49{width:100%;margin:15px 0 22px;border-collapse:collapse;table-layout:fixed}
+.p51 .rank49 :is(td,th){padding:10px 9px;font-size:14px;white-space:normal;min-width:0;color:var(--ink);border-bottom:1px solid var(--line);line-height:1.4;font-variant-numeric:tabular-nums}
+.p51 .rank49 th:first-child{text-align:left;width:38%;font-weight:530}
+.p51 .rank49 thead th{color:var(--muted);font-size:12px;letter-spacing:0;text-transform:none;font-weight:630}
+.p51 .box47 details{padding-top:15px;margin-top:14px;border-top:1px solid var(--line)}
+.p51 .box47 .case51{grid-template-columns:1.2fr 1fr;align-items:center}
+.p51 .case51 .line47{font-size:14px;line-height:1.6;margin:3px 0}
+.p51 .case51 strong{font-size:14px;color:var(--accent)}
+.p51 .case51 #claim51{font-size:16px;margin:14px 0;overflow-wrap:anywhere}
+.p51 .case51 .tag51{font-size:12px;padding:3px 10px;border-radius:7px;background:#e3e9ee;color:#3c4f5a}
+.p51 .case51 .Hold{background:#fcebd6;color:#833c05}
+.p51 .case51 .Proceed{background:#daf1df;color:#155839}
+.p51 #path51{margin-top:14px;padding:12px 18px;border-radius:12px;background:var(--paper)}
+.p51 #path51 p{margin:0}
+.p51 #path51 ol{font-size:14px;margin:10px 0 0;padding-left:22px;line-height:1.65}
+.p51 .checks51{justify-content:start;font-size:14px;margin:16px 0 20px}
+.p51 .box47 code{font-size:13px;overflow-wrap:anywhere;white-space:normal}
+.p51 .controls47 label{min-width:0;max-width:100%}
+.p51 .box47 .stages49 button{gap:5px}
+@media(max-width:800px){.p51 .box47 .case51{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:580px){
+ .p51 .box47 .rank49 tr :is(td,th){padding:8px 3px;font-size:12px}
+ .p51 .box47 .rank49 thead tr th{font-size:11px}
+ .p51 .box47 .rank49 th:first-child{width:35%}
+ .p51 .case51 .line47{font-size:13px}
+ .p51 .box47 #claim51{font-size:14px}
+}
+@media(max-width:370px){
+ .p51 .box47 .rank49 tr :is(td,th){font-size:11px;padding:7px 2px}
+ .p51 .box47 .rank49 thead tr th{font-size:10px}
+ .p51 .box47 .rank49 th:first-child{width:33%}
+ .p51 .case51 .line47{font-size:12px}
+ .p51 .case51 .tag51{font-size:11px;padding:3px 6px}
+}

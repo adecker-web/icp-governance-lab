@@ -1204,3 +1204,39 @@ verify50: refit50 test50 dashboard
 	node tests/memory50-ui.mjs --bundle
 	node tests/rsi49-ui.mjs --bundle
 	$(MAKE) ui
+
+.PHONY: prepare51 refit51 evaluate51 test51 verify51
+prepare51:
+	python3 expert42/restore.py
+	python3 sgm/train.py --native --replay
+	python3 sgm2/train.py --native
+	python3 sgm3/build.py
+	python3 sgm3/lessons.py
+
+refit51: prepare51
+	python3 gen51/data.py
+	python3 gen51/build.py
+	node gen51/receipt.mjs local
+	node gen51/receipt.mjs --full
+
+evaluate51: prepare51
+	node gen51/fixtures.mjs
+	python3 gen51/infer.py
+	python3 gen51/prior.py
+	node gen51/score.mjs
+	python3 rsi49/encode.py train
+	node rsi49/lab.mjs train
+	python3 gen51/payment.py
+	python3 gen51/audit.py
+	node gen51/forward.mjs
+
+test51:
+	mkdir -p build/51
+	node gen51/receipt.mjs
+	node tests/gen51.mjs
+	node tests/gen51-ui.mjs
+
+verify51: evaluate51 test51 dashboard
+	node tests/gen51-ui.mjs --bundle
+	node tests/memory50-ui.mjs --bundle
+	$(MAKE) ui
