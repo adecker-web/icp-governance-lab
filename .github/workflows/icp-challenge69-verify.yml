@@ -51,6 +51,7 @@ jobs:
           bash challenge69/build.sh
           moc --package core "$CORE" -r tests/Challenge69.mo
           node tests/challenge69.mjs
+          node challenge69/invariance.mjs
           node challenge69/receipt.mjs audit
           node tests/challenge69-cross.mjs
           make dashboard
@@ -77,4 +78,6 @@ jobs:
           cmp build/69/regression.json challenge69/regression.json
           node challenge69/study.mjs replay
           cmp build/69/prior.json challenge69/prior.json
+          node challenge69/invariance.mjs run
+          cmp build/69/invariance.json challenge69/invariance.json
           git diff --exit-code -- challenge69 integrated68 gen51 ui trial

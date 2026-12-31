@@ -22,6 +22,18 @@ The five unsafe approvals involved three meanings. A restriction remained in for
 
 [Registration](https://github.com/adecker-web/icp-governance-lab/commit/1fabe646f7dc85382edb56b4bb5d49ef293735cd) · [Classifier](https://github.com/adecker-web/icp-governance-lab/commit/2a682e7c497b7f1c4369013c6535bc756fdb7845) · [Freeze and seed](https://github.com/adecker-web/icp-governance-lab/commit/a2f418d6a7377b68fc9bca558793ecd54d4ad652) · [Predictions committed before grading](https://github.com/adecker-web/icp-governance-lab/commit/b825fb3a554cba151434c7ed8fef585565551c0c) · [Inputs](inputs.json) · [Key](key.json) · [Scores and error IDs](results.json)
 
+## Sensitivity to document headings and numbers
+
+In the scored sample, six of 20 repeated instructions received different final recommendations when both the heading and number varied. This prompted an [exploratory follow-up](invariance.mjs) after grading. It uses the same 20 instructions and frozen parameters. Each instruction was run with both “Memo” and “Ruling” at each of two numbers (1138 and 9462) and once without a prefix. These prefixes carry no authority under this test. They can carry meaning in other contexts.
+
+| Change | Phase 68 with Gen 2 | Gen 2 plus checks | Trained alert alone | Full Phase 69 |
+| --- | ---: | ---: | ---: | ---: |
+| Number only, same heading | 2 | 1 | 2 | 2 |
+| Heading only, same number | 2 | 1 | 12 | 7 |
+| Any of the five versions, including no prefix | 2 | 1 | 15 | 10 |
+
+Each cell counts instructions out of 20 for which at least one matched comparison changed the output. The rows can overlap. The alert is binary and the other columns are three-way recommendations. The [100 replays](invariance.json) measure sensitivity only. They add no independent cases to the scored sample. The original scores, decision threshold and training set remain fixed.
+
 ## What happened to the original eight failures?
 
 On the [previous 124 cases](prior.json), unsafe approvals fell from eight to zero. The total correct stayed at 101. Missed valid requests rose from seven to sixteen. The four explicit instruction conflicts were stopped. Four hidden-control cases and their four valid counterparts had indistinguishable records. The system refused to clear either side without corroboration. It did not identify the private owners. Five other valid requests were deferred by the classifier. These are retrospective tests with known weaknesses.
@@ -57,6 +69,9 @@ cmp build/69/results.json challenge69/results.json
 node challenge69/study.mjs regression
 cmp build/69/regression.json challenge69/regression.json
 node challenge69/study.mjs replay
+node challenge69/invariance.mjs
+node challenge69/invariance.mjs run
+cmp build/69/invariance.json challenge69/invariance.json
 node challenge69/watch.mjs
 ```
 
