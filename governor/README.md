@@ -6,6 +6,14 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. Its public interfaces accept only queries. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 33 · From ledger evidence to staking exit proposals
+
+[**Explore the investigations**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?investigate33) · [Training and reproduction](investigate33/) · [Scores](investigate33/summary.json) · [Certified replay](investigate33/receipt.json) · [Direct attempt](investigate33/first-receipt.json)
+
+Two new classifiers on the frozen governance LLM helped check 36 new claims. The reviewer reached 32 correct findings and completed 27 investigations correctly through the proposed response. It issued no pricing proposal on an unsupported premise, but chose four wrong objectives on valid ones. Direct retrieval failed. A separate SSGI Lab canister verified 897 staged ledger blocks and ran all 40 cases on ICP, including four earlier mistakes.
+
+In the 49,000-agent scenario, only spending controls at $80.28 through $80.54 of each $100 bill preserved both holder benchmarks. The strongest fee passed just three of twelve scenarios. This remains an advisory study.
+
 ## Phase 32 · Checking economic claims against the ICP ledger
 
 [**Inspect the ledger dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?ledger32) · [Training, source verification and local reviewer](ledger32/) · [Scores](ledger32/summary.json) · [Signed run](ledger32/receipt.json)

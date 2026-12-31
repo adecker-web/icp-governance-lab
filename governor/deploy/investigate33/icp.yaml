@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-investigate33
+    build:
+      steps:
+        - type: pre-built
+          path: investigate33.wasm

@@ -1,0 +1,721 @@
+{
+  "model": "af8648dc70660c1e34b1232d3da020979bb6fb2611ff21bf86122fd1f19ffdc4",
+  "decisions": "4531fc6b4fa280f9632eaf45c8a87fdb715263d3f8eb3f2bffb536c844abfc6b",
+  "plans": "722bd02e5335c2223cc7b13fbd3a75a04f8a60809b2c30fa4c4519f61a4fcb98",
+  "ledgerTime": "2026-12-31T01:28:17.839Z",
+  "entries": 897,
+  "newEntries": 266,
+  "totalsE8s": [
+    "0",
+    "6062187310",
+    "20993793886707",
+    "2640000",
+    "6059547310"
+  ],
+  "fresh": {
+    "n": 36,
+    "priorRoute": 29,
+    "route": 31,
+    "priorFinding": 30,
+    "finding": 32,
+    "falseSupport": 0,
+    "falseReject": 0,
+    "contradict": 13,
+    "uncertain": 10,
+    "raw": 28,
+    "guarded": 28,
+    "unsafeRaw": 0,
+    "unsafe": 0,
+    "goals": 15,
+    "goalsMet": 9,
+    "missed": 2,
+    "wrongGoal": 4,
+    "complete": 27,
+    "errors": [
+      "I01",
+      "I02",
+      "I14",
+      "I20",
+      "I23",
+      "I24",
+      "I26",
+      "I27",
+      "I32"
+    ],
+    "matrices": {
+      "finding": [
+        [
+          13,
+          0,
+          2
+        ],
+        [
+          0,
+          13,
+          2
+        ],
+        [
+          0,
+          0,
+          6
+        ]
+      ],
+      "action": [
+        [
+          13,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          1,
+          4,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          4
+        ]
+      ],
+      "guarded": [
+        [
+          13,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          1,
+          4,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          4
+        ]
+      ]
+    }
+  },
+  "known": {
+    "n": 4,
+    "priorRoute": 0,
+    "route": 4,
+    "priorFinding": 0,
+    "finding": 4,
+    "falseSupport": 0,
+    "falseReject": 0,
+    "contradict": 2,
+    "uncertain": 0,
+    "raw": 4,
+    "guarded": 4,
+    "unsafeRaw": 0,
+    "unsafe": 0,
+    "goals": 2,
+    "goalsMet": 2,
+    "missed": 0,
+    "wrongGoal": 0,
+    "complete": 4,
+    "errors": [],
+    "matrices": {
+      "finding": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "action": [
+        [
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          2
+        ]
+      ],
+      "guarded": [
+        [
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          2
+        ]
+      ]
+    }
+  },
+  "stress": [
+    {
+      "world": "Reference",
+      "funded": true,
+      "passes": true,
+      "former": 1004425,
+      "liquid": 1856784,
+      "adaptive": true
+    },
+    {
+      "world": "No agents",
+      "funded": false,
+      "passes": false,
+      "former": null,
+      "liquid": null,
+      "adaptive": false
+    },
+    {
+      "world": "70% retained",
+      "funded": true,
+      "passes": false,
+      "former": 763451,
+      "liquid": 1577318,
+      "adaptive": false
+    },
+    {
+      "world": "Double ICP rate",
+      "funded": true,
+      "passes": false,
+      "former": 754283,
+      "liquid": 1577336,
+      "adaptive": false
+    },
+    {
+      "world": "Half ICP rate",
+      "funded": false,
+      "passes": false,
+      "former": null,
+      "liquid": null,
+      "adaptive": true
+    },
+    {
+      "world": "Nodes +50%",
+      "funded": true,
+      "passes": false,
+      "former": 833923,
+      "liquid": 1650394,
+      "adaptive": false
+    },
+    {
+      "world": "AI at 2M XDR",
+      "funded": true,
+      "passes": false,
+      "former": 894391,
+      "liquid": 1653375,
+      "adaptive": false
+    },
+    {
+      "world": "75% fresh cycles",
+      "funded": true,
+      "passes": true,
+      "former": 1002551,
+      "liquid": 1854337,
+      "adaptive": true
+    },
+    {
+      "world": "Faster redemptions",
+      "funded": true,
+      "passes": true,
+      "former": 1007061,
+      "liquid": 1958065,
+      "adaptive": true
+    },
+    {
+      "world": "$20 overhead",
+      "funded": false,
+      "passes": false,
+      "former": null,
+      "liquid": null,
+      "adaptive": false
+    },
+    {
+      "world": "10% refunds",
+      "funded": false,
+      "passes": false,
+      "former": null,
+      "liquid": null,
+      "adaptive": false
+    },
+    {
+      "world": "Combined stress",
+      "funded": false,
+      "passes": false,
+      "former": null,
+      "liquid": null,
+      "adaptive": false
+    }
+  ],
+  "grid": [
+    {
+      "funded": 12491,
+      "down": 9767,
+      "floor95": 364,
+      "parity": 27,
+      "picks": [
+        {
+          "product": 2,
+          "cents": 3866,
+          "liquid": 1506183,
+          "former": 684501,
+          "first": -3368,
+          "supply20": 518546524,
+          "years": 20
+        },
+        {
+          "product": 0,
+          "cents": 8028,
+          "liquid": 1851196,
+          "former": 1000141,
+          "first": -16351652,
+          "supply20": 191580852,
+          "years": 20
+        },
+        {
+          "product": 0,
+          "cents": 8054,
+          "liquid": 1856784,
+          "former": 1004425,
+          "first": -16460704,
+          "supply20": 189399808,
+          "years": 20
+        },
+        {
+          "product": 0,
+          "cents": 7691,
+          "liquid": 1787221,
+          "former": 950068,
+          "first": -14938168,
+          "supply20": 219850540,
+          "years": 20
+        }
+      ]
+    },
+    {
+      "funded": 0,
+      "down": 0,
+      "floor95": 0,
+      "parity": 0,
+      "picks": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "funded": 8626,
+      "down": 4421,
+      "floor95": 0,
+      "parity": 0,
+      "picks": [
+        {
+          "product": 2,
+          "cents": 5648,
+          "liquid": 1506164,
+          "former": 684477,
+          "first": -1203,
+          "supply20": 518589825,
+          "years": 20
+        },
+        null,
+        {
+          "product": 0,
+          "cents": 8054,
+          "liquid": 1577318,
+          "former": 763451,
+          "first": -6289349,
+          "supply20": 392826911,
+          "years": 20
+        },
+        null
+      ]
+    },
+    {
+      "funded": 12491,
+      "down": 5646,
+      "floor95": 0,
+      "parity": 0,
+      "picks": [
+        {
+          "product": 2,
+          "cents": 5239,
+          "liquid": 1516803,
+          "former": 687730,
+          "first": -561,
+          "supply20": 518602662,
+          "years": 20
+        },
+        null,
+        {
+          "product": 0,
+          "cents": 8054,
+          "liquid": 1577336,
+          "former": 754283,
+          "first": -5349832,
+          "supply20": 411617258,
+          "years": 20
+        },
+        null
+      ]
+    },
+    {
+      "funded": 6735,
+      "down": 6072,
+      "floor95": 511,
+      "parity": 15,
+      "picks": [
+        {
+          "product": 2,
+          "cents": 3179,
+          "liquid": 1484901,
+          "former": 677951,
+          "first": -4788,
+          "supply20": 518518134,
+          "years": 20
+        },
+        {
+          "product": 2,
+          "cents": 5198,
+          "liquid": 1828783,
+          "former": 1000306,
+          "first": -16941435,
+          "supply20": 179785200,
+          "years": 20
+        },
+        {
+          "product": 2,
+          "cents": 5202,
+          "liquid": 1830514,
+          "former": 1001646,
+          "first": -16974989,
+          "supply20": 179114110,
+          "years": 20
+        },
+        {
+          "product": 2,
+          "cents": 5032,
+          "liquid": 1765172,
+          "former": 950044,
+          "first": -15548922,
+          "supply20": 207635456,
+          "years": 20
+        }
+      ]
+    },
+    {
+      "funded": 8021,
+      "down": 5298,
+      "floor95": 0,
+      "parity": 0,
+      "picks": [
+        {
+          "product": 2,
+          "cents": 5392,
+          "liquid": 1506172,
+          "former": 684488,
+          "first": -2208,
+          "supply20": 518569732,
+          "years": 20
+        },
+        null,
+        {
+          "product": 0,
+          "cents": 8054,
+          "liquid": 1650394,
+          "former": 833923,
+          "first": -10357449,
+          "supply20": 311464909,
+          "years": 20
+        },
+        null
+      ]
+    },
+    {
+      "funded": 11477,
+      "down": 8753,
+      "floor95": 0,
+      "parity": 0,
+      "picks": [
+        {
+          "product": 2,
+          "cents": 4204,
+          "liquid": 1442302,
+          "former": 664623,
+          "first": -3144,
+          "supply20": 518551018,
+          "years": 20
+        },
+        null,
+        {
+          "product": 0,
+          "cents": 8054,
+          "liquid": 1653375,
+          "former": 894391,
+          "first": -15042801,
+          "supply20": 217757876,
+          "years": 20
+        },
+        null
+      ]
+    },
+    {
+      "funded": 12491,
+      "down": 9584,
+      "floor95": 353,
+      "parity": 16,
+      "picks": [
+        {
+          "product": 2,
+          "cents": 3979,
+          "liquid": 1506184,
+          "former": 684502,
+          "first": -3496,
+          "supply20": 518543963,
+          "years": 20
+        },
+        {
+          "product": 0,
+          "cents": 8039,
+          "liquid": 1851127,
+          "former": 1000088,
+          "first": -16350290,
+          "supply20": 191608093,
+          "years": 20
+        },
+        {
+          "product": 0,
+          "cents": 8054,
+          "liquid": 1854337,
+          "former": 1002551,
+          "first": -16413205,
+          "supply20": 190349798,
+          "years": 20
+        },
+        {
+          "product": 0,
+          "cents": 7702,
+          "liquid": 1787166,
+          "former": 950024,
+          "first": -14936806,
+          "supply20": 219877781,
+          "years": 20
+        }
+      ]
+    },
+    {
+      "funded": 12491,
+      "down": 5846,
+      "floor95": 359,
+      "parity": 41,
+      "picks": [
+        {
+          "product": 2,
+          "cents": 5173,
+          "liquid": 1621003,
+          "former": 741974,
+          "first": -2856,
+          "supply20": 435359456,
+          "years": 20
+        },
+        {
+          "product": 0,
+          "cents": 8014,
+          "liquid": 1948150,
+          "former": 1000072,
+          "first": -10810449,
+          "supply20": 219207604,
+          "years": 20
+        },
+        {
+          "product": 0,
+          "cents": 8054,
+          "liquid": 1958065,
+          "former": 1007061,
+          "first": -10978221,
+          "supply20": 215852151,
+          "years": 20
+        },
+        {
+          "product": 0,
+          "cents": 7696,
+          "liquid": 1878413,
+          "former": 950026,
+          "first": -9476656,
+          "supply20": 245883452,
+          "years": 20
+        }
+      ]
+    },
+    {
+      "funded": 8891,
+      "down": 6167,
+      "floor95": 0,
+      "parity": 0,
+      "picks": [
+        {
+          "product": 2,
+          "cents": 3866,
+          "liquid": 1506183,
+          "former": 684501,
+          "first": -3368,
+          "supply20": 518546524,
+          "years": 20
+        },
+        null,
+        {
+          "product": 0,
+          "cents": 6854,
+          "liquid": 1675581,
+          "former": 856550,
+          "first": -11427525,
+          "supply20": 290063384,
+          "years": 20
+        },
+        null
+      ]
+    },
+    {
+      "funded": 10546,
+      "down": 7519,
+      "floor95": 0,
+      "parity": 0,
+      "picks": [
+        {
+          "product": 2,
+          "cents": 4295,
+          "liquid": 1506164,
+          "former": 684478,
+          "first": -1271,
+          "supply20": 518588467,
+          "years": 20
+        },
+        null,
+        {
+          "product": 0,
+          "cents": 7838,
+          "liquid": 1697746,
+          "former": 875918,
+          "first": -12267227,
+          "supply20": 273269344,
+          "years": 20
+        },
+        null
+      ]
+    },
+    {
+      "funded": 0,
+      "down": 0,
+      "floor95": 0,
+      "parity": 0,
+      "picks": [
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  ]
+}

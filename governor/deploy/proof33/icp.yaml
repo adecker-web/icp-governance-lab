@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-proof33
+    build:
+      steps:
+        - type: pre-built
+          path: proof33.wasm

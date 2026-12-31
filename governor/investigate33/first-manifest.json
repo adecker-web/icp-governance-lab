@@ -1,0 +1,23 @@
+{
+  "files": {
+    "investigate33/blocks.json": "e8fdb50a4d0ea46070dd9989f43ac3af6437289de27ea935b43c14f0ebe71bda",
+    "investigate33/proof.json": "719e0bb2d1fc427e97c699b2a2cb9fb64827480c14132627d3d09298e4dc298e",
+    "investigate33/train.json": "29f7727d4d440925f5ecf1c709f521be82ce5c66089b5392a0205b694253be71",
+    "investigate33/weights.csv": "e070362462a162d5409decf5c5c558b01b84868de0f553a277968edd5c75dda3",
+    "investigate33/cases.json": "cc24c671740731da5408a92ab64b70b34115258d2945bc2d0c6364c8b047ee55",
+    "investigate33/infer.hpp": "b296a9b633e3d0aaa9f75a55ef18576be83257d014dac2e1a0e5dbbb81d8397e",
+    "investigate33/chain.hpp": "3f4084dac73821931e7d7f6f1f37a6fcb03854e234b30f82c1caadcfd8a5ff08",
+    "investigate33/plans.hpp": "1fed41358f6ec260bee734f3a1f5e14d00bed3485f592fb2679436808fdc3156",
+    "investigate33/response.hex": "8b3803e7b9df4a1c248528b62949dc53f20a263618ec1414dd8f524030401733",
+    "investigate33/parent.hex": "ec643717e9b1023cff6d81cf26249fd01edab086becf76e2f4cd72d5e11e4b7d",
+    "ledger32/weights.csv": "d5b27ca93fe4729b2578ccfbe417973ef05c6662fe70428b35fb0f9e56e892dc",
+    "revenue/search.hpp": "3e458506f6cc4d739a8be3fbd0eb15831e039b4dced7b0ab7290948ba35f48f3",
+    "revenue/design.json": "afaa236c295c6870a23cce7272450cc45fe246dce30f8a33939043e7970478a9",
+    "economics/model.hpp": "b9c547a851d31190e7cc2f5ab2d7ec70d8c076e9ff07498bc9558d1dbc584e01",
+    "economics/observations.json": "42e1058d193d7a0d1f411478cd39bce22194105a727a81d7153682a1618c8cac"
+  },
+  "pins": "d8a782109fa2e55fe7b72eb3660ce17ef879aacb2e5de2ab8feb2c2205f2d61b",
+  "tip": "93d9c4e4820e6fab070199e4bd5df96f19f299f63b2aa1566b1c724847b313bf",
+  "projection": "124d3088a444920249a5cef2b8ccd507491703ff61b2432c0965ba1cd9acb232",
+  "wasm": "53b6e5ffb46406117d9ba459718a99c19ad1e8d745678649e29235b498da3bbc"
+}

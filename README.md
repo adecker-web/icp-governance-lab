@@ -4,6 +4,14 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 33 · From ledger evidence to staking exit proposals
+
+[**Explore the investigations**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?investigate33) · [Training and reproduction](governor/investigate33/) · [Scores](governor/investigate33/summary.json) · [Certified replay](governor/investigate33/receipt.json) · [Direct attempt](governor/investigate33/first-receipt.json)
+
+Two new classifiers on the frozen governance LLM helped check 36 new claims. The reviewer reached 32 correct findings and completed 27 investigations correctly through the proposed response. It issued no pricing proposal on an unsupported premise, but chose four wrong objectives on valid ones. Direct retrieval failed. A separate SSGI Lab canister verified 897 staged ledger blocks and ran all 40 cases on ICP, including four earlier mistakes.
+
+In the 49,000-agent scenario, only spending controls at $80.28 through $80.54 of each $100 bill preserved both holder benchmarks. The strongest fee passed just three of twelve scenarios. This remains an advisory study.
+
 ## Phase 32 · Checking economic claims against the ICP ledger
 
 [**Inspect the ledger dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?ledger32) · [Training, source verification and local reviewer](governor/ledger32/) · [Scores](governor/ledger32/summary.json) · [Signed run](governor/ledger32/receipt.json)

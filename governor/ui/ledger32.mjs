@@ -90,7 +90,7 @@ export async function startLedger32(doc,win,_id,_open,getLab=collect,getLedger=v
  <p id="ledgerProof32" role="status"></p><p id="labProof32" role="status"></p>
  <p>The historical IC certificate authenticates the ledger tip. A fresh replay checks every encoded block and parent link, then compares the decoded entries. The Lab uses a fixed projection. Its separate signed record binds the inputs and all 42 decisions. The browser calculates scores and holder scenarios separately.</p>
  <p>There is no vote, token transfer or change to the 90-day experiment. Independent control, spending and issuance limits, recovery tests and NNS authorization remain prerequisites for a handover.</p>
- <div class="trial-links"><a href="${url}">Public code →</a><a href="${ROOT}/commit/c77970b8b53580d42f4840ca561240a01285d82a">Pre-test commit →</a><a href="${file}summary.json">Scores →</a><a href="${file}receipt.json">Lab proof →</a><a href="${file}ledger-proof.json">Ledger proof →</a><a href="https://dashboard.internetcomputer.org/canister/${ID}">Lab canister →</a><a href="/?policy31">Phase 31 →</a></div>
+ <div class="trial-links"><a href="/?investigate33">Phase 33 · Investigate and propose →</a><a href="${url}">Public code →</a><a href="${ROOT}/commit/c77970b8b53580d42f4840ca561240a01285d82a">Pre-test commit →</a><a href="${file}summary.json">Scores →</a><a href="${file}receipt.json">Lab proof →</a><a href="${file}ledger-proof.json">Ledger proof →</a><a href="https://dashboard.internetcomputer.org/canister/${ID}">Lab canister →</a><a href="/?policy31">Phase 31 →</a></div>
  </section></div>`;
  let rows,study;
  try{await verifyInputs();rows=run();study=await prepare()}

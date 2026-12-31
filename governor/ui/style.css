@@ -1728,3 +1728,36 @@
  .ledger32 table{table-layout:fixed;overflow-wrap:anywhere}
  .ledger32 #match32{overflow-wrap:anywhere}
 }
+
+/* Phase 33 · investigation and fee explorer */
+#headline33{font-size:clamp(32px,3.35vw,49px);letter-spacing:-.055em;line-height:1.08;margin:13px 0 15px}
+#text33{font-size:clamp(17px,1.7vw,21px);font-weight:590;line-height:1.4;letter-spacing:-.02em;margin:12px 0 19px}
+.investigate33 .metrics27 strong{font-size:clamp(16px,1.7vw,24px);font-variant-numeric:tabular-nums}
+.investigate33 .metrics27 div,.investigate33 .pair31>div{min-width:0}
+.investigate33 #proof33 p{overflow-wrap:anywhere}
+.investigate33 #proof33 p[id]{font-size:13px}
+.investigate33 #detail33 th:first-child{width:58%}
+.investigate33 #returns33 th:first-child{width:17%}
+.investigate33 #trace33 th:first-child{width:42%}
+.investigate33 #test33 th:first-child{width:67%}
+.investigate33 #stressTable33 th:first-child{width:32%}
+.investigate33 #stressTable33 a{font-weight:620}
+.investigate33 #pick33{font-weight:650}
+.inspect33{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr) auto;gap:12px 20px;align-items:end;margin-top:18px}
+#price33{display:block;width:100%;border:1px solid #cbd9d1;border-radius:10px;font:inherit;font-weight:450;height:42px;padding:0 12px;margin-top:6px}
+#brief33{font-weight:600}
+#detail33,#trace33,#stressTable33{font-variant-numeric:tabular-nums}
+@media(max-width:960px){
+ .inspect33{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .inspect33 .actions27{grid-column:1/-1;margin-top:0}
+}
+@media(max-width:690px){
+ .inspect33{grid-template-columns:minmax(0,1fr);gap:6px}
+ .investigate33 table{table-layout:fixed;overflow-wrap:anywhere}
+ .investigate33 table :is(td,th){padding:9px 4px;font-size:12px}
+ .investigate33 .d31{font-size:12px;padding:4px 6px}
+ .investigate33 .bar31 div{gap:2px 8px}
+ .investigate33 .actions27 button{padding:10px;font-size:12px}
+ .investigate33 #stressTable33 th:first-child{width:29%}
+ .investigate33 #stressTable33 table :is(td,th){font-size:11px;padding:10px 2px}
+}

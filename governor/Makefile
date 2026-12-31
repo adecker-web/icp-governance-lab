@@ -776,3 +776,32 @@ refit32: | build
 	python3 ledger32/bundle.py
 	node tests/ledger32-worker.mjs
 	$(MAKE) test32
+
+.PHONY: test33 verify33 refit33
+test33:
+	node tests/investigate33.mjs
+	node tests/investigate33-ui.mjs
+	node investigate33/archive.mjs --offline
+	node investigate33/report.mjs
+	cmp build/33/summary.json investigate33/summary.json
+
+verify33:
+	node investigate33/capture.mjs
+	node investigate33/archive.mjs
+	node tests/investigate33-ui.mjs --live
+
+refit33: | build
+	python3 specialist/pack.py
+	python3 sgm2/train.py
+	python3 sgm3/build.py --native
+	python3 revenue/build.py
+	python3 investigate33/fit.py --fit --test
+	node investigate33/wire.mjs
+	python3 investigate33/bundle.py --direct
+	node tests/investigate33-worker.mjs --direct --reject
+	node tests/investigate33-worker.mjs --direct --alter
+	node tests/investigate33-worker.mjs --direct --truncate
+	node tests/investigate33-worker.mjs --direct
+	python3 investigate33/bundle.py
+	node tests/investigate33-worker.mjs
+	$(MAKE) test33
