@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-guard39
+    build:
+      steps:
+        - type: pre-built
+          path: guard39.wasm

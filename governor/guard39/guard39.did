@@ -1,0 +1,1 @@
+service : { progress : () -> (blob) query; challenge : (nat8, nat8) -> (bool) }

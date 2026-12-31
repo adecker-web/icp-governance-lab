@@ -1,0 +1,25 @@
+{
+  "files": {
+    "guard39/PROTOCOL.md": "ab0bd2c4bedfb6024bd29a9417f1f612db636c74d1e85b083311f9c00076ecdb",
+    "guard39/cases.json": "f5a0c716d77b3783a56703a10b8418e4c999b18e2b911d0072494dc22ba126a0",
+    "guard39/training.json": "975310adec1d5c7b0e0112bfefc4cb19fcdeaf18fa8454ee4c0ad3a14d6cf170",
+    "guard39/weights.json": "3a9f90d3189a4d83b64384c74f1c2c44028ba60eaddebb6ab3198cee7f2d76dd",
+    "guard39/fit.py": "0dd4bc7c7e028aa758c70661f590019a824a36f5a6c66d5df6b5806c3c073fb1",
+    "guard39/restore.py": "0a44eed7dd1d07f54ba3d6940023e8dfe26a4d4390a40607f947042d3ec793b1",
+    "guard39/native.cpp": "766e4c4bdb83ee716c4ca3f775852c637a037a6b9c13a0d6eb3f84ec090aaa5d",
+    "guard39/infer.hpp": "c96aa2c8969b636826244d67499d05c24154374c44da37fd0bf762cbb4c970e9",
+    "guard39/lab.cpp": "a21830f2d5a1216940c14626fdaefc5f72df73ea657fff112c79ecfa87b01fc3",
+    "guard39/engine.hpp": "cc460ef0ccfe81406e65a122c7c24d070a4357057b25d54c67cc6991024b32e0",
+    "guard39/bundle.py": "3888eb2a22359899fe17c74267f59b3642832f82e723b4a6088aa321a118835e",
+    "guard39/models.mjs": "48b510b4153b680d855a331c2e3cc80ecc69941db83b0d3112fec1a11614ce2a",
+    "guard39/policy.mjs": "839d4783e598e6e2574c9cfbbc524c6d42bad15b61edbc998fcfa1b571937974",
+    "guard39/guard39.did": "bf21cbf7b5227e0dd8500f996dc361c5b10c886996438a60465cde5b7cc04a92",
+    "specialist/transformer.hpp": "397a03db15134dfae54a00400b3a213cb8b1ccd5a7916789ffbffa3b6d47a1ef",
+    "specialist/codec.hpp": "c9d15af032753596a3e7351c263fa3a61e5952267602fa7bf220ee6eb8849488",
+    "specialist/pack.py": "0acce228cad5bacee0848a69697761d4b36ab2f3e18ba151c2a6003fdeb6884f",
+    "specialist/weights.S": "cecbd430901148ec6a6c8e7e3f5ed0819fd088cdbf55718f76393f25a5219963"
+  },
+  "constants": "8f6d567f136936a904301b46e102c8a7adb5565c8d9259da9f064309c718b4d4",
+  "pins": "ca7482736d72c70224be49eb4b7fe0c814695d2939a23c163ebc1ed903df9d64",
+  "wasm": "c9bb8fd2d4d1defe05e8275d2e42f4638aa42f68268ef2b9728b8ebf00b14a58"
+}
