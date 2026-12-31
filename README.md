@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 36 · What could generate the 49% premium?
+
+[**Test the assumptions**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?premium36) · [Economic comparison and model errors](governor/premium36/) · [Signed Training Lab result](governor/premium36/receipt.json)
+
+The 49% target represents $503.84M in additional network value in the original scenario. Under the original acquisition assumptions, even full credit for incremental sales reaches at most 39.17% without investor repricing. Nine of 20 scenarios have at least one plan meeting both the premium and holder tests. None establishes actual customer demand or a lower required return. The Training Lab verified 24,500 economic comparisons and 52 decisions. Of the 50 new requests, 35 decisions were correct, including 27 with both the correct objective and plan. Three proposals should have been withheld.
+
 ## Phase 35 · ICP value after staking
 
 [**Test unlock pressure**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?valuation35) · [Code and report](governor/valuation35/) · [Certified Lab result](governor/valuation35/receipt.json)

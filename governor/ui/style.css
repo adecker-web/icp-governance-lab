@@ -1915,3 +1915,35 @@
  .p35 #heroFunds35 b{font-size:18px}
  .p35 .trial-panel table :is(td,th){font-size:12px;padding:8px 3px}
 }
+
+/* Phase 36 · Net incremental demand */
+.p36 [hidden]{display:none!important}
+.p36 .fund36{padding:18px 24px;border-radius:14px;background:#0c342e;min-width:0}
+.p36 #topBars36 div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 8px;margin:12px 0;color:#f6fffb;font-size:14px}
+.p36 #topBars36 svg{display:block;width:100%;height:8px;grid-column:1/3}
+.p36 #topBars36 b{font-variant-numeric:tabular-nums}
+.p36 #topBars36 small{color:#ffce8c}
+.p36 .small36{font-size:13px;color:#c8e6dc;margin-top:9px}
+.p36 .knobs36{display:grid;gap:6px}
+.p36 .knobs36 label{font-size:14px}
+.p36 #bars36 svg{display:block;width:100%;margin:12px 0 14px;overflow:visible}
+.p36 #bars36 text{font-size:13px;fill:#34584f;font-family:inherit}
+.p36 #cash36{font-size:14px;line-height:1.5}
+.p36 .trial-panel h3{margin-top:14px}
+.p36 #result36{margin-top:0}
+.p36 .trial-panel .actions27{margin:14px 0 8px}
+.p36 #bridge36 .actions27 button{padding:8px 12px;border:1px solid #cbdcd5;border-radius:8px}
+.p36 #bridge36 .actions27 button:hover{background:#e7f4ee}
+.p36 .trial-panel select{min-width:0;text-overflow:ellipsis}
+.p36 #choice36,.p36 #holder36{margin:14px 0}
+@media(max-width:800px){
+ .p36 .fund36{padding:16px}
+ .p36 .trial-panel .pair31{gap:16px}
+ .p36 .trial-panel .actions27{gap:8px}
+}
+@media(max-width:425px){
+ .p36 .fund36{padding:14px}
+ .p36 #topBars36 div,.p36 .knobs36 label{font-size:13px}
+ .p36 #bars36 text{font-size:16px}
+ .p36 #bridge36 .actions27 button{font-size:13px;padding:7px 9px}
+}

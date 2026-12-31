@@ -857,3 +857,22 @@ refit35: | build
 	python3 valuation35/bundle.py
 	node tests/valuation35-worker.mjs
 	$(MAKE) test35
+
+.PHONY: test36 verify36 refit36
+test36:
+	node tests/premium36.mjs
+	node tests/premium36-ui.mjs
+	node premium36/report.mjs
+	cmp build/36/summary.json premium36/summary.json
+	node premium36/prepare.mjs
+	cmp build/36/train-worlds.json premium36/train-worlds.json
+
+verify36:
+	node tests/premium36-ui.mjs --live
+
+refit36: | build
+	python3 premium36/restore.py
+	python3 premium36/fit.py --embed --fit --test
+	python3 premium36/bundle.py
+	node tests/premium36-worker.mjs
+	$(MAKE) test36

@@ -1,0 +1,43 @@
+name: Verify the Phase 36 premium and holder tests
+on:
+  push:
+    branches: [main]
+    paths:
+      - governor/premium36/**
+      - governor/deploy/premium36/**
+      - governor/valuation35/**
+      - governor/parity34/**
+      - governor/cashflow/**
+      - governor/revenue/**
+      - governor/optimizer/**
+      - governor/economics/**
+      - governor/specialist/**
+      - governor/ui/premium36.mjs
+      - governor/ui/app.mjs
+      - governor/ui/index.html
+      - governor/ui/style.css
+      - governor/tests/premium36*.mjs
+      - governor/Makefile
+      - .github/workflows/icp-premium36-verify.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Verify signed output, holder economics and dashboard
+        working-directory: governor
+        run: |
+          set -eu
+          npm ci --ignore-scripts --no-fund --no-audit
+          make test36
+          git diff --exit-code -- premium36
