@@ -6,6 +6,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 46 · Autonomous curriculum generation
+
+[Try a panel](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?curriculum46) · [Results and proof index](curriculum46/DASHBOARD.md) · [Reproduce the study](curriculum46/) · [Verification runs](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-curriculum46-verify.yml)
+
+An active learner generated seven-seat panels and tested them against the SSGI proposal. Seeking an even split identified the rule in **14 verified questions**. Following recent mistakes took 15. Both matched all 128 unseen panel decisions. Random selection matched 98 after 24 questions. [Lean checked the joint decision](curriculum46/Release.lean#L45) for the learned panel rule and the fixed Phase 45 payment scores under the model assumptions. All panels and claims are simulated.
+
 ## Phase 45 · Learning from verified proofs and errors
 
 [Replay a decision](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?learn45) · [Results and proof index](learn45/DASHBOARD.md) · [Reproduce the study](learn45/) · [Verification runs](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-learn45-verify.yml)

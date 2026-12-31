@@ -1077,3 +1077,25 @@ verify45: refit45 test45 dashboard
 	node tests/learn45-ui.mjs --bundle
 	node tests/proof44-ui.mjs --bundle
 	$(MAKE) ui
+
+.PHONY: test46 refit46 verify46
+test46:
+	node tests/curriculum46.mjs
+	node curriculum46/report.mjs
+	cmp build/46/DASHBOARD.md curriculum46/DASHBOARD.md
+	node tests/curriculum46-ui.mjs
+
+refit46:
+	python3 expert42/restore.py
+	python3 learn45/features.py
+	node learn45/lab.mjs
+	python3 curriculum46/proofs.py
+	python3 curriculum46/train.py
+	python3 curriculum46/score.py
+	python3 curriculum46/certificate.py
+	python3 tests/curriculum46-checks.py
+
+verify46: refit46 test46 dashboard
+	node tests/curriculum46-ui.mjs --bundle
+	node tests/learn45-ui.mjs --bundle
+	$(MAKE) ui

@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 46 · Autonomous curriculum generation
+
+[Try a panel](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?curriculum46) · [Results and proof index](governor/curriculum46/DASHBOARD.md) · [Reproduce the study](governor/curriculum46/) · [Verification runs](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-curriculum46-verify.yml)
+
+An active learner generated seven-seat panels and tested them against the SSGI proposal. Seeking an even split identified the rule in **14 verified questions**. Following recent mistakes took 15. Both matched all 128 unseen panel decisions. Random selection matched 98 after 24 questions. [Lean checked the joint decision](governor/curriculum46/Release.lean#L45) for the learned panel rule and the fixed Phase 45 payment scores under the model assumptions. All panels and claims are simulated.
+
 ## Phase 45 · Learning from verified proofs and errors
 
 [Replay a decision](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?learn45) · [Results and proof index](governor/learn45/DASHBOARD.md) · [Reproduce the study](governor/learn45/) · [Verification runs](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-learn45-verify.yml)
