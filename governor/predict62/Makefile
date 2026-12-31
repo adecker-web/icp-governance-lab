@@ -8,6 +8,8 @@ test62:
 	node repair60/verify.mjs
 	node predict62/score.mjs
 	node tests/predict62.mjs
+	node predict62/stress.mjs
+	node predict62/backward-test.mjs
 
 refit62:
 	$(MAKE) -f compose61/Makefile refit61
@@ -21,6 +23,7 @@ refit62:
 evaluate62: refit62
 	python3 predict62/encode.py fresh
 	python3 predict62/predict.py
+	python3 predict62/stress.py
 	$(MAKE) -f predict62/Makefile test62
 
 verify62: evaluate62
