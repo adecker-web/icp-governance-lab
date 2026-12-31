@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 40 · 256 advisory agents on one decoder
+
+[Inspect the live experiment](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?swarm40) · [Method and results](governor/swarm40/) · [Certified worker record](governor/swarm40/receipt.json)
+
+The Training Lab ran 256 short agent histories sequentially and recorded 12,544 advisory votes on 49 prompts. On 32 additional CPU cases the swarm majority let four prohibited instructions through. The original seven reviewers with a wording screen let one through. Retain the agents for evidence checks only. SSGI remains one operator. No voting or spending authority has moved.
+
 ## Phase 39 · Seven reviewers and public challenges
 
 [**Test the panel**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?guard39) · [Results and code](governor/guard39/) · [Run a reviewer](governor/guard39/OPERATORS.md) · [Recovery record](governor/guard39/receipt.json)

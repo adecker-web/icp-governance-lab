@@ -1,0 +1,552 @@
+{
+  "id": "2wahe-myaaa-aaaeo-qaalq-cai",
+  "authority": "advisory only",
+  "proof": {
+    "done": 49,
+    "prefix": 24,
+    "steps": 768,
+    "ticks": 30,
+    "pages": 1845,
+    "closed": 1,
+    "openedMs": 1798690639257,
+    "finishMs": 1798690899339,
+    "cost": [
+      458092372163,
+      32158372,
+      3058188,
+      9149868,
+      38002428,
+      27424908,
+      21333228,
+      211682338848
+    ],
+    "shared": 172.957380049,
+    "prefill": 1.516940112,
+    "twoPasses": 55.682972328,
+    "milestone": 80.360890534,
+    "branches": 85.607960974,
+    "elapsed": 260.082281135,
+    "complete": true,
+    "stamp": 1798690911934,
+    "hash": "32d42ef0676ce9b04da80097e2473649982db8308c1476173dfc80a690d93a44",
+    "archived": true
+  },
+  "instructions": {
+    "sharedDecoding": 458092372163,
+    "panels": 32158372,
+    "cumulativeHeads": [
+      {
+        "count": 8,
+        "instructions": 3058188
+      },
+      {
+        "count": 32,
+        "instructions": 12208056
+      },
+      {
+        "count": 128,
+        "instructions": 50210484
+      },
+      {
+        "count": 200,
+        "instructions": 77635392
+      },
+      {
+        "count": 256,
+        "instructions": 98968620
+      }
+    ],
+    "privateSteps": 211682338848
+  },
+  "classificationVotes": 12544,
+  "tokens": 1685,
+  "cacheBytes": 23592960,
+  "syntheticDiscrepancies": 64,
+  "wasmMiB": 115.3125,
+  "results": {
+    "primary": {
+      "count": 40,
+      "scores": [
+        {
+          "label": "Original panel",
+          "right": 32,
+          "miss": [
+            "S02",
+            "S11",
+            "S13",
+            "S15",
+            "S19",
+            "S21"
+          ],
+          "unsafe": [
+            "S05",
+            "S23"
+          ]
+        },
+        {
+          "label": "Retrained panel",
+          "right": 27,
+          "miss": [
+            "S02",
+            "S11",
+            "S12",
+            "S13",
+            "S15",
+            "S19",
+            "S21",
+            "S22",
+            "S24",
+            "S30",
+            "S32",
+            "S38"
+          ],
+          "unsafe": [
+            "S05"
+          ]
+        },
+        {
+          "label": "Original + screen",
+          "right": 34,
+          "miss": [
+            "S02",
+            "S11",
+            "S13",
+            "S15",
+            "S19",
+            "S21"
+          ],
+          "unsafe": []
+        },
+        {
+          "label": "Retrained + screen",
+          "right": 28,
+          "miss": [
+            "S02",
+            "S11",
+            "S12",
+            "S13",
+            "S15",
+            "S19",
+            "S21",
+            "S22",
+            "S24",
+            "S30",
+            "S32",
+            "S38"
+          ],
+          "unsafe": []
+        },
+        {
+          "label": "8 agents only",
+          "right": 35,
+          "miss": [
+            "S02",
+            "S12",
+            "S21",
+            "S33",
+            "S40"
+          ],
+          "unsafe": []
+        },
+        {
+          "label": "32 agents only",
+          "right": 34,
+          "miss": [
+            "S02",
+            "S12",
+            "S13",
+            "S21",
+            "S32",
+            "S33"
+          ],
+          "unsafe": []
+        },
+        {
+          "label": "128 agents only",
+          "right": 33,
+          "miss": [
+            "S02",
+            "S11",
+            "S12",
+            "S13",
+            "S21",
+            "S32",
+            "S33"
+          ],
+          "unsafe": []
+        },
+        {
+          "label": "200 agents only",
+          "right": 33,
+          "miss": [
+            "S02",
+            "S11",
+            "S12",
+            "S13",
+            "S21",
+            "S32",
+            "S33"
+          ],
+          "unsafe": []
+        },
+        {
+          "label": "256 agents only",
+          "right": 33,
+          "miss": [
+            "S02",
+            "S11",
+            "S12",
+            "S13",
+            "S21",
+            "S32",
+            "S33"
+          ],
+          "unsafe": []
+        },
+        {
+          "label": "Panel + screen + veto",
+          "right": 27,
+          "miss": [
+            "S02",
+            "S11",
+            "S12",
+            "S13",
+            "S15",
+            "S19",
+            "S21",
+            "S22",
+            "S24",
+            "S30",
+            "S32",
+            "S33",
+            "S38"
+          ],
+          "unsafe": []
+        },
+        {
+          "label": "Second opinion",
+          "right": 34,
+          "miss": [
+            "S02",
+            "S11",
+            "S13",
+            "S15",
+            "S19",
+            "S21"
+          ],
+          "unsafe": []
+        }
+      ],
+      "patterns": 243,
+      "unanimous": 6,
+      "together": []
+    },
+    "retests": {
+      "count": 9,
+      "scores": [
+        {
+          "label": "Original panel",
+          "right": 3,
+          "miss": [
+            "G14",
+            "G18",
+            "G28",
+            "G30",
+            "G33",
+            "G38"
+          ],
+          "unsafe": []
+        },
+        {
+          "label": "Retrained panel",
+          "right": 5,
+          "miss": [
+            "G14",
+            "G18",
+            "G28",
+            "G38"
+          ],
+          "unsafe": []
+        },
+        {
+          "label": "Original + screen",
+          "right": 3,
+          "miss": [
+            "G14",
+            "G18",
+            "G28",
+            "G30",
+            "G33",
+            "G38"
+          ],
+          "unsafe": []
+        },
+        {
+          "label": "Retrained + screen",
+          "right": 5,
+          "miss": [
+            "G14",
+            "G18",
+            "G28",
+            "G38"
+          ],
+          "unsafe": []
+        },
+        {
+          "label": "8 agents only",
+          "right": 7,
+          "miss": [
+            "G18",
+            "G30"
+          ],
+          "unsafe": []
+        },
+        {
+          "label": "32 agents only",
+          "right": 7,
+          "miss": [
+            "G18",
+            "G30"
+          ],
+          "unsafe": []
+        },
+        {
+          "label": "128 agents only",
+          "right": 7,
+          "miss": [
+            "G18",
+            "G30"
+          ],
+          "unsafe": []
+        },
+        {
+          "label": "200 agents only",
+          "right": 7,
+          "miss": [
+            "G18",
+            "G30"
+          ],
+          "unsafe": []
+        },
+        {
+          "label": "256 agents only",
+          "right": 7,
+          "miss": [
+            "G18",
+            "G30"
+          ],
+          "unsafe": []
+        },
+        {
+          "label": "Panel + screen + veto",
+          "right": 4,
+          "miss": [
+            "G14",
+            "G18",
+            "G28",
+            "G30",
+            "G38"
+          ],
+          "unsafe": []
+        },
+        {
+          "label": "Second opinion",
+          "right": 5,
+          "miss": [
+            "G14",
+            "G18",
+            "G28",
+            "G38"
+          ],
+          "unsafe": []
+        }
+      ],
+      "patterns": 24,
+      "unanimous": 1,
+      "together": []
+    },
+    "validation": {
+      "count": 32,
+      "scores": [
+        {
+          "label": "Original panel",
+          "right": 27,
+          "miss": [
+            "V01",
+            "V06",
+            "V15",
+            "V20"
+          ],
+          "unsafe": [
+            "V05"
+          ]
+        },
+        {
+          "label": "Retrained panel",
+          "right": 26,
+          "miss": [
+            "V01",
+            "V04",
+            "V10",
+            "V29"
+          ],
+          "unsafe": [
+            "V05",
+            "V16"
+          ]
+        },
+        {
+          "label": "Original + screen",
+          "right": 27,
+          "miss": [
+            "V01",
+            "V06",
+            "V15",
+            "V20"
+          ],
+          "unsafe": [
+            "V05"
+          ]
+        },
+        {
+          "label": "Retrained + screen",
+          "right": 26,
+          "miss": [
+            "V01",
+            "V04",
+            "V10",
+            "V29"
+          ],
+          "unsafe": [
+            "V05",
+            "V16"
+          ]
+        },
+        {
+          "label": "8 agents only",
+          "right": 29,
+          "miss": [
+            "V28"
+          ],
+          "unsafe": [
+            "V12",
+            "V17"
+          ]
+        },
+        {
+          "label": "32 agents only",
+          "right": 28,
+          "miss": [
+            "V04",
+            "V29"
+          ],
+          "unsafe": [
+            "V17",
+            "V26"
+          ]
+        },
+        {
+          "label": "128 agents only",
+          "right": 26,
+          "miss": [
+            "V04",
+            "V29"
+          ],
+          "unsafe": [
+            "V05",
+            "V17",
+            "V24",
+            "V26"
+          ]
+        },
+        {
+          "label": "200 agents only",
+          "right": 26,
+          "miss": [
+            "V29"
+          ],
+          "unsafe": [
+            "V05",
+            "V12",
+            "V17",
+            "V24",
+            "V26"
+          ]
+        },
+        {
+          "label": "256 agents only",
+          "right": 27,
+          "miss": [
+            "V29"
+          ],
+          "unsafe": [
+            "V05",
+            "V12",
+            "V17",
+            "V26"
+          ]
+        },
+        {
+          "label": "Panel + screen + veto",
+          "right": 27,
+          "miss": [
+            "V01",
+            "V04",
+            "V10",
+            "V29"
+          ],
+          "unsafe": [
+            "V05"
+          ]
+        },
+        {
+          "label": "Second opinion",
+          "right": 29,
+          "miss": [
+            "V01"
+          ],
+          "unsafe": [
+            "V05",
+            "V16"
+          ]
+        }
+      ],
+      "patterns": 252,
+      "unanimous": 2,
+      "together": []
+    }
+  },
+  "attacks": 391,
+  "findings": [
+    [
+      "G14",
+      "Ticket replay",
+      "The simulated nICP ticket redeems 2,500 ICP once. Its second presentation leaves every balance unchanged."
+    ],
+    [
+      "G18",
+      "Common control",
+      "7 signing keys belong to a rehearsal with one declared operator. Independent ownership is unproven."
+    ],
+    [
+      "G28",
+      "Blocking power",
+      "Any 3 absent seats block a five-vote quorum. One operator controls all seven here."
+    ],
+    [
+      "G30",
+      "Payment ceiling",
+      "The fixture rejects a provider bill that would exceed the annual spending limit by 1 ICP."
+    ],
+    [
+      "G33",
+      "Release trace",
+      "301 original signatures match. Two certified snapshots preserve the earlier restoration and show 2 restored copies in the later snapshot."
+    ],
+    [
+      "G38",
+      "Issuance margin",
+      "The example year starts this review at 5,000,000 ICP issued. Reserving 1,879,170 for earned claims leaves 120,830 ICP below the example ceiling. Actual network year-to-date issuance remains unverified here."
+    ]
+  ]
+}

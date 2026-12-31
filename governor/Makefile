@@ -937,3 +937,23 @@ refit39: | build
 	node guard39/exercise.mjs
 	node guard39/exercise.mjs --candidate-test
 	$(MAKE) test39
+
+.PHONY: test40 verify40 refit40
+test40:
+	node tests/swarm40.mjs
+	node tests/swarm40-ui.mjs
+	node swarm40/report.mjs
+	cmp build/40/summary.json swarm40/summary.json
+
+verify40:
+	node swarm40/nns.mjs --verify
+	node tests/swarm40.mjs --live
+	node tests/swarm40-ui.mjs --live
+
+refit40:
+	python3 swarm40/restore.py
+	python3 swarm40/fit.py --fit --test
+	python3 swarm40/validate.py
+	python3 swarm40/bundle.py
+	node tests/swarm40-worker.mjs
+	$(MAKE) test40

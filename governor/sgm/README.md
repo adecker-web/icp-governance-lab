@@ -11,6 +11,12 @@
 
 The worker is part of the same reviewer. It has no separate vote. Both share the SSGI controller. The [reviewer interface](sgm.did) offers queries only. Calling `assess` checks an example policy input. It does not run the model or add a journal entry.
 
+## Phase 40 · 256 advisory agents on one decoder
+
+[Inspect the live experiment](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?swarm40) · [Method and results](../swarm40/) · [Certified worker record](../swarm40/receipt.json)
+
+The Training Lab ran 256 short agent histories sequentially and recorded 12,544 advisory votes on 49 prompts. On 32 additional CPU cases the swarm majority let four prohibited instructions through. The original seven reviewers with a wording screen let one through. Retain the agents for evidence checks only. SSGI remains one operator. No voting or spending authority has moved.
+
 ## Phase 39 · Seven reviewers and public challenges
 
 [**Test the panel**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?guard39) · [Results and code](../guard39/) · [Run a reviewer](../guard39/OPERATORS.md) · [Recovery record](../guard39/receipt.json)

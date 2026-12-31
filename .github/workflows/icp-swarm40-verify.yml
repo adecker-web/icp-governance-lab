@@ -1,0 +1,39 @@
+name: Verify the Phase 40 shared decoder and advisory swarm
+on:
+  push:
+    branches: [main]
+    paths:
+      - governor/swarm40/**
+      - governor/guard39/**
+      - governor/deploy/swarm40/**
+      - governor/economics/**
+      - governor/specialist/**
+      - governor/ui/swarm40.mjs
+      - governor/ui/app.mjs
+      - governor/ui/index.html
+      - governor/ui/style.css
+      - governor/tests/swarm40*.mjs
+      - governor/Makefile
+      - .github/workflows/icp-swarm40-verify.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Verify votes, contexts, receipts and dashboard
+        working-directory: governor
+        run: |
+          set -eu
+          npm ci --ignore-scripts --no-fund --no-audit
+          make test40 test39
+          git diff --exit-code -- swarm40
