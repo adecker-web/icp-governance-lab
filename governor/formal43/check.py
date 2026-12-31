@@ -26,7 +26,7 @@ def config(sns,inv):
     ids={k+'_Process_Ids':'{'+','.join(k+str(i) for i in range(n))+'}' for k,n in counts.items()}
     ids.update(Ledger_Process_Id='LedgerP',Minting_Account_Id='M',Account_Ids='{M,G,U}',Governance_Account_Ids='{G}',
       MIN_STAKE=0,TRANSACTION_FEE=1,INITIAL_MAX_BALANCE=4,NUMBER_OF_TRANSFERS_CAP=1,MAX_NEURON_FEE=2,MAX_MATURITY=2)
-    if sns:ids.update(Idle_Process_Id='IdleP')
+    if sns:ids.update(Idle_Process_Id='IdleP',Account_Ids='{M,G,H,U}',Governance_Account_Ids='{G,H}')
     for k in ('OP_TRANSFER','OP_QUERY_BALANCE','TRANSFER_OK','TRANSFER_FAIL'):ids[k]=k
     return 'SPECIFICATION Spec\nCONSTANTS\n'+''.join('  '+k+' = '+str(v)+'\n' for k,v in ids.items())+'INVARIANT '+inv+'\n'
 def tlc(label,mod,path,config,expected=None,deadlocks=True):
@@ -50,6 +50,7 @@ def tlc(label,mod,path,config,expected=None,deadlocks=True):
         raise ValueError('Unexpected model result '+label)
     result=dict(name=label,config=sha(config.encode()),model=sha(path.read_bytes()),property=expected or 'Full_Invariant',
       distinct=int(stats[2].replace(',','')),generated=int(stats[1].replace(',','')),depth=int(depth[1]) if depth else None)
+    if 'changed since its last translation' in log:result['translationWarning']=True
     print(label,result['distinct'],result['depth'],flush=True)
     return result,log
 def upstream():
@@ -60,6 +61,6 @@ def upstream():
         sns=name.startswith('sns')
         a,_=tlc(name,'Governance',p,config(sns,'Full_Invariant'),deadlocks=False)
         b,log=tlc(name+'-witness','Governance',p,config(sns,'Can_Stake_Sanity'),'Can_Stake_Sanity',False)
-        results.append(dict(**a,witnessLength=log.count('State '),witnessConfig=b['config']))
+        results.append(dict(**a,witnessLength=len(re.findall(r'^State [0-9]+:',log,re.M)),witnessConfig=b['config']))
     return results
 if __name__=='__main__':print(json.dumps(upstream()))
