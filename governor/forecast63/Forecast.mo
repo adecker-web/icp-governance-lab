@@ -2,7 +2,7 @@ import Time "mo:core/Time";
 import Timer "mo:core/Timer";
 import Int "mo:core/Int";
 import Int32 "mo:core/Int32";
-import Nat "mo:core/Nat";
+
 import Nat64 "mo:core/Nat64";
 import Error "mo:core/Error";
 import List "mo:core/List";
@@ -31,8 +31,10 @@ persistent actor Forecast {
   func run():async () {
     let t=now();
     if (Book.slot(t) >= book.origin+90 and book.items.size()==0) return;
-    if (running and t < attempt+600) return;
+    if (running and t < attempt+240) return;
+    if (book.last > 0 and t < book.last+570) return;
     running:=true;attempt:=t;
+    if (book.scans==0) note:="Reading the initial public NNS page";
     try{
       let floor=switch(book.latest){case null 0;case (?a) a.id};
       let found=List.empty<Book.Filing>();
@@ -40,7 +42,7 @@ persistent actor Forecast {
       var anchored=false;var managed=false;
       var pages=0;
       label read while (pages < 8){
-        let response=await (with timeout=25) nns.list_proposals({limit=100;include_status=[];include_reward_status=[];
+        let response=await (with timeout=25) nns.list_proposals({limit=25;include_status=[];include_reward_status=[];
           exclude_topic=[1];include_all_manage_neuron_proposals=?false;before_proposal=cursor;
           omit_large_fields=?true;return_self_describing_action=?false});
         pages+=1;
@@ -58,17 +60,23 @@ persistent actor Forecast {
         };
         if (anchored and (book.managed!=null or managed)) break read;
         if (floor==0 and managed) break read;
-        if (response.proposal_info.size() < 100) break read
+        if (response.proposal_info.size() < 25) break read
       };
       if (List.size(found)==0 or List.at(found,0).id < floor) throw Error.reject("No current snapshot");
       if (attempt!=t) return;
-      if (Book.scan(book,List.toArray(found),anchored,t,now())) certify();
+      // Separate the callback from the atomic commit. A failed commit cannot
+      // erase the last successful poll or leave a partly appended pair.
+      let batch=List.toArray(found);
+      if (book.scans==0) note:="Fitting and recording the initial pair";
+      await async {
+        if (attempt==t and Book.scan(book,batch,anchored,t,now())) certify()
+      };
       note:=if (book.managed==null) "Awaiting an anchor for both targets" else ""
-    }catch(_){note:="NNS scan failed. Retrying without backdating."};
+    }catch(e){if (attempt==t) note:="NNS scan interrupted. Retrying without backdating. " # debug_show(Error.code(e))};
     if (attempt==t) running:=false
   };
   transient let _first=Timer.setTimer<system>(#seconds 2,run);
-  transient let _repeat=Timer.recurringTimer<system>(#seconds 600,run);
+  transient let _repeat=Timer.recurringTimer<system>(#seconds 60,run);
   public query func snapshot():async {wire:Text;proof:?Blob;last:Nat;clock:Nat;scans:Nat;note:Text}{
     {wire=book.wire;proof=CD.getCertificate();last=book.last;clock=now();scans=book.scans;note}
   };

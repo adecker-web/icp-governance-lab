@@ -1,6 +1,6 @@
 # Prospective ledger rules
 
-This forecast feed is separate from the 90-day reviewer. It reads public NNS proposal IDs, timestamps and topics directly from rrkah-fqaaa-aaaaa-aaaaq-cai. A timer attempts a scan every ten minutes. The observer may miss data during outages or NNS pruning. A missing previous anchor or a gap over two hours invalidates pending windows without a known first event. A missed date is never reconstructed. Intervention simulations are never written here.
+This forecast feed is separate from the 90-day reviewer. It reads public NNS proposal IDs, timestamps and topics directly from rrkah-fqaaa-aaaaa-aaaaq-cai. A timer wakes every minute and requests a scan about ten minutes after each success. Failed reads can retry sooner. The observer may miss data during outages or NNS pruning. A missing previous anchor or a gap over two hours invalidates pending windows without a known first event. A missed date is never reconstructed. Intervention simulations are never written here.
 
 **Post-replay correction, before the first live forecast.** In the frozen replay the separately fitted management CDF exceeded the broader CDF at 24 of 328 horizons, by at most 0.3703 percentage points. Keep the four raw comparators in the ledger. For the published adaptive forecast, retain the broad cumulative probability and cap the subset at the smaller cumulative probability at each horizon. Both curves remain monotone. The historical report retains the original, unmodified results. Treat any adjusted replay as exploratory.
 
