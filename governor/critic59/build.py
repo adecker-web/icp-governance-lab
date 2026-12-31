@@ -1,4 +1,5 @@
 """Install-time training and checks of data isolation."""
+from pathlib import Path
 import json, subprocess as sp, sys, os, struct
 from base64 import b64decode
 from encode import out, src, save, sha, corpus, prior, instances, lexical
@@ -72,7 +73,7 @@ def build():
     assert sp.check_output(['zig','version']).strip()==b'0.14.1'
     os.environ.update(ZIG_GLOBAL_CACHE_DIR=str(out.resolve()/'global'),ZIG_LOCAL_CACHE_DIR=str(out.resolve()/'local'))
     asm=out/'training.S'
-    asm.write_text('.section .rodata.training,"",@\n.global training\n.type training,@object\n.balign 4\ntraining:\n.incbin "build/59/training.bin"\n.size training,'+str((out/'training.bin').stat().st_size)+'\n')
+    asm.write_text('.section .rodata.training,"",@\n.global training\n.type training,@object\n.balign 4\ntraining:\n.incbin "build/59/train.bin"\n.size training,'+str((out/'train.bin').stat().st_size)+'\n')
     sp.run(['zig','cc','-target','wasm32-freestanding','-c','-o',out/'data.o',asm],check=True)
     sp.run(['zig','build-obj','economics/digest.zig','-target','wasm32-freestanding','-O','ReleaseSmall','-femit-bin=build/59/digest.o'],check=True)
     wasm=Path('deploy/critic59/train.wasm')
