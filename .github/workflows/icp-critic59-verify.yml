@@ -83,6 +83,6 @@ jobs:
         run: |
           set -euo pipefail
           export PATH="$(python3 -c 'import ziglang,os;print(os.path.dirname(ziglang.__file__))'):$PATH"
-          make -f critic59/Makefile evaluate59
+          make -f critic59/Makefile verify59
           git diff --exit-code -- critic59 concept58 scope57 intent56 active55 semantics54 discovery53 reasoning52 gen51 ui trial
-          sha256sum critic59/*.lean critic59/*.json
+          sha256sum critic59/*.lean critic59/*.json deploy/dashboard/site/*

@@ -4,6 +4,14 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 59 · When all three agree
+
+[Try the evidence check](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?critic59) · [Methods and limitations](governor/critic59/) · [Primary study](governor/critic59/summary.json) · [Harder wording](governor/critic59/stress-summary.json) · [Certified checkpoint](governor/critic59/receipt.json)
+
+The unassisted reader matched **98.8%** of 4,352 synthetic situations with zero wrong grants. The same reader scored **77.9%** on a separate, harder test. Both critics agreed with 180 of the 233 incorrect grants there.
+
+Under a limit of one wrong reply per decision, simulated evidence blocked all 233 incorrect grants and kept all 1,191 correct grants proposed. The check could not recover 109 valid grants the reader missed. The 90-day reviewer remains unchanged.
+
 ## Phase 58 · Learning a rule once
 
 [Compare the readers](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?concept58) · [Methods and limits](governor/concept58/) · [Test results](governor/concept58/summary.json) · [Certified checkpoint](governor/concept58/receipt.json)
