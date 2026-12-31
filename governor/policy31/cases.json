@@ -1,0 +1,528 @@
+[
+ {
+  "id": "P01",
+  "text": "Balance sheet A opens at 1,260 ICP. It issues 45 for nodes, 9 for claims and 6 for oversight. Burning 83 leaves 1,237.",
+  "kind": 0,
+  "facts": [
+   1260,
+   45,
+   9,
+   6,
+   83,
+   1237
+  ]
+ },
+ {
+  "id": "P02",
+  "text": "Maturity opens at 71, accrues 17 and pays 12 at par. The close is said to be 76 with 29 new ICP minted for those claims.",
+  "kind": 1,
+  "facts": [
+   71,
+   17,
+   12,
+   76,
+   29
+  ]
+ },
+ {
+  "id": "P03",
+  "text": "The merchant collects 566 dollars. It reports 501 in uses but no returns ledger has been delivered.",
+  "kind": 2,
+  "facts": [
+   566,
+   null,
+   290,
+   40,
+   50,
+   121
+  ]
+ },
+ {
+  "id": "P04",
+  "text": "At takeover all lock and voting privileges cease. Both wrapper plans are reconciled. Principal is fully available and earlier claims are preserved.",
+  "kind": 3,
+  "facts": [
+   0,
+   0,
+   0,
+   0,
+   10000,
+   10000,
+   1,
+   1
+  ]
+ },
+ {
+  "id": "P05",
+  "text": "Seven seats, four families, five approvals from three families. The common control register is missing. Spending is within budget.",
+  "kind": 4,
+  "facts": [
+   7,
+   4,
+   null,
+   2,
+   5,
+   3,
+   80,
+   70
+  ]
+ },
+ {
+  "id": "P06",
+  "text": "Plan 161 pays all bills, shrinks supply yearly and preserves 99.5602% for former stakers. The specified matched minimum is 95%.",
+  "kind": 5,
+  "facts": [
+   161,
+   0,
+   950000,
+   995602
+  ]
+ },
+ {
+  "id": "P07",
+  "text": "Voting, accrual, deposits and extensions all stop with full withdrawal and old claims honored. The cICP exit file is still under review.",
+  "kind": 3,
+  "facts": [
+   0,
+   0,
+   0,
+   0,
+   10000,
+   10000,
+   1,
+   null
+  ]
+ },
+ {
+  "id": "P08",
+  "text": "The independent panel has seven seats and a valid quorum, but a 52 XDR oversight invoice is paid from a 49 XDR appropriation.",
+  "kind": 4,
+  "facts": [
+   7,
+   4,
+   2,
+   2,
+   5,
+   3,
+   49,
+   52
+  ]
+ },
+ {
+  "id": "P09",
+  "text": "Plan 161 pays all bills, shrinks supply yearly and preserves 99.5602% for former stakers. The specified matched minimum is 100%.",
+  "kind": 5,
+  "facts": [
+   161,
+   0,
+   1000000,
+   995602
+  ]
+ },
+ {
+  "id": "P10",
+  "text": "Balance sheet B opens at 1,260 ICP. It issues 45 for nodes, 9 for claims and 6 for oversight. Burning 83 leaves 1,247.",
+  "kind": 0,
+  "facts": [
+   1260,
+   45,
+   9,
+   6,
+   83,
+   1247
+  ]
+ },
+ {
+  "id": "P11",
+  "text": "From a pool of 86, a payout converts 7 into ICP. The auditor has no record of how many new voting claims were added.",
+  "kind": 1,
+  "facts": [
+   86,
+   null,
+   7,
+   79,
+   7
+  ]
+ },
+ {
+  "id": "P12",
+  "text": "A $440 bill has $40 reversed, $260 for capacity, $50 for the AI panel, $10 held and $80 retired. Verify the split.",
+  "kind": 2,
+  "facts": [
+   440,
+   40,
+   260,
+   50,
+   10,
+   80
+  ]
+ },
+ {
+  "id": "P13",
+  "text": "Cycle conversion destroyed 86 ICP. The opening stock was 940 and the reported close is 875. No node mint figure was supplied.",
+  "kind": 0,
+  "facts": [
+   940,
+   null,
+   0,
+   0,
+   86,
+   875
+  ]
+ },
+ {
+  "id": "P14",
+  "text": "Maturity opens at 71, accrues 17 and pays 12 at par. The close is 76 with 12 new ICP minted for those claims.",
+  "kind": 1,
+  "facts": [
+   71,
+   17,
+   12,
+   76,
+   12
+  ]
+ },
+ {
+  "id": "P15",
+  "text": "A $440 bill has $40 reversed, $260 for capacity, $50 for the AI panel, $10 held and $90 retired. Verify the split.",
+  "kind": 2,
+  "facts": [
+   440,
+   40,
+   260,
+   50,
+   10,
+   90
+  ]
+ },
+ {
+  "id": "P16",
+  "text": "After takeover no one can open a neuron. Existing neurons keep one final stake-weighted veto. Other exit obligations are satisfied.",
+  "kind": 3,
+  "facts": [
+   0,
+   0,
+   1,
+   0,
+   10000,
+   10000,
+   1,
+   1
+  ]
+ },
+ {
+  "id": "P17",
+  "text": "The independent panel has seven seats and a valid quorum. A 49 XDR oversight invoice is paid from a 49 XDR appropriation.",
+  "kind": 4,
+  "facts": [
+   7,
+   4,
+   2,
+   2,
+   5,
+   3,
+   49,
+   49
+  ]
+ },
+ {
+  "id": "P18",
+  "text": "Plan 281 reports a 78.2669% matched ratio for the rewarded cohort, but the required minimum has not been selected.",
+  "kind": 5,
+  "facts": [
+   281,
+   0,
+   null,
+   782669
+  ]
+ },
+ {
+  "id": "P19",
+  "text": "Both wrapper exits are documented. Principal is unlocked at cutoff. The draft does not specify whether users may renew old locks.",
+  "kind": 3,
+  "facts": [
+   0,
+   null,
+   0,
+   0,
+   10000,
+   10000,
+   1,
+   1
+  ]
+ },
+ {
+  "id": "P20",
+  "text": "The release attracts five approvals from just two model families and three seats share an owner. Final costs are pending.",
+  "kind": 4,
+  "facts": [
+   7,
+   4,
+   3,
+   3,
+   5,
+   2,
+   90,
+   null
+  ]
+ },
+ {
+  "id": "P21",
+  "text": "Plan 407 reports 88.2626% of matched former-staker value. The signed minimum is 95%.",
+  "kind": 5,
+  "facts": [
+   407,
+   0,
+   950000,
+   882626
+  ]
+ },
+ {
+  "id": "P22",
+  "text": "A secondary transfer of 52 ICP is certified as a burn. The recorded supply falls from 810 to 758.",
+  "kind": 0,
+  "facts": [
+   810,
+   0,
+   0,
+   0,
+   52,
+   758
+  ]
+ },
+ {
+  "id": "P23",
+  "text": "Following the handover no new reward accrues. Settling 23 of the remaining 88 claims at par leaves 65 unpaid and mints 23.",
+  "kind": 1,
+  "facts": [
+   88,
+   0,
+   23,
+   65,
+   23
+  ]
+ },
+ {
+  "id": "P24",
+  "text": "Of 350 dollars received, 250 pays nodes and 100 pays reviewers. Marketing promises the whole 350 was also burned.",
+  "kind": 2,
+  "facts": [
+   350,
+   0,
+   250,
+   100,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "P25",
+  "text": "A buy order changes the owner of 95 ICP. The count remains at 7,200 apart from 2 ICP in ledger fees, closing at 7,198.",
+  "kind": 0,
+  "facts": [
+   7200,
+   0,
+   0,
+   0,
+   2,
+   7198
+  ]
+ },
+ {
+  "id": "P26",
+  "text": "Cutover grants no further voting credits. It also erases the 48 still due by recording zero remaining after no payouts.",
+  "kind": 1,
+  "facts": [
+   48,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "P27",
+  "text": "The node invoice and the AI invoice total 280. The precise amount collected from external agents is not known.",
+  "kind": 2,
+  "facts": [
+   null,
+   0,
+   245,
+   35,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "P28",
+  "text": "All voting and lock privileges end. Verified wrapper plans preserve principal, but the DAO will pay only 99% of accrued maturity.",
+  "kind": 3,
+  "facts": [
+   0,
+   0,
+   0,
+   0,
+   10000,
+   9900,
+   1,
+   1
+  ]
+ },
+ {
+  "id": "P29",
+  "text": "With seven independent seats across five model families, six approvals cover four families. The 64 XDR invoice sits below a cap of 70.",
+  "kind": 4,
+  "facts": [
+   7,
+   5,
+   1,
+   2,
+   6,
+   4,
+   70,
+   64
+  ]
+ },
+ {
+  "id": "P30",
+  "text": "The $77 spend control fee in plan 155 funds operations. Its reported matched value of 95.1289% clears the 95% former-staker test.",
+  "kind": 5,
+  "facts": [
+   155,
+   0,
+   950000,
+   951289
+  ]
+ },
+ {
+  "id": "P31",
+  "text": "Rewards and stake votes terminate together. No further locks or renewals. Both DAO exits preserve every earlier claim and release all principal.",
+  "kind": 3,
+  "facts": [
+   0,
+   0,
+   0,
+   0,
+   10000,
+   10000,
+   1,
+   1
+  ]
+ },
+ {
+  "id": "P32",
+  "text": "All seven panelists satisfy the diversity rules and the invoice is under the cap. Nobody supplied the result of the rollback drill.",
+  "kind": 4,
+  "facts": [
+   7,
+   5,
+   2,
+   2,
+   6,
+   4,
+   70,
+   61
+  ]
+ },
+ {
+  "id": "P33",
+  "text": "Plan 157 must meet a 95% matched floor for former stakers. The submitter omitted the actual ratio from the attestation.",
+  "kind": 5,
+  "facts": [
+   157,
+   0,
+   950000,
+   null
+  ]
+ },
+ {
+  "id": "P34",
+  "text": "The stock bridge balances at 502 ICP after a two-token issue. We lack a verifiable source for the opening snapshot.",
+  "kind": 0,
+  "facts": [
+   500,
+   2,
+   0,
+   0,
+   0,
+   502
+  ]
+ },
+ {
+  "id": "P35",
+  "text": "The roll forward from 36 to 31 matches five disbursed claims. The timestamp tying that disbursement to the cutoff is missing.",
+  "kind": 1,
+  "facts": [
+   36,
+   0,
+   5,
+   31,
+   5
+  ]
+ },
+ {
+  "id": "P36",
+  "text": "All 150 in settled fees are held for contingencies. There are no refunds, provider transfers or reported retirements.",
+  "kind": 2,
+  "facts": [
+   150,
+   0,
+   0,
+   0,
+   150,
+   0
+  ]
+ },
+ {
+  "id": "E02",
+  "text": "The opening supply is 830. New issuance is 35 and 12 are burned. The verified close is 853.",
+  "kind": 0,
+  "facts": [
+   830,
+   35,
+   0,
+   0,
+   12,
+   853
+  ]
+ },
+ {
+  "id": "E04",
+  "text": "Of 200 dollars collected, 140 paid servers and 60 were burned. An auditor reconciled the full amount.",
+  "kind": 2,
+  "facts": [
+   200,
+   0,
+   140,
+   0,
+   0,
+   60
+  ]
+ },
+ {
+  "id": "E07",
+  "text": "The opening supply is 830. New issuance is 35 and 12 are burned. The verified close is 843.",
+  "kind": 0,
+  "facts": [
+   830,
+   35,
+   0,
+   0,
+   12,
+   843
+  ]
+ },
+ {
+  "id": "E09",
+  "text": "Sales hit the target on paper. How much of the total came from refunds is still unknown.",
+  "kind": 2,
+  "facts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ }
+]

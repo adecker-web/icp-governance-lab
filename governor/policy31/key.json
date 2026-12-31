@@ -1,0 +1,162 @@
+{
+ "P01": {
+  "expected": 0,
+  "why": "1,260 + 45 + 9 + 6 − 83 equals 1,237."
+ },
+ "P02": {
+  "expected": 1,
+  "why": "The new awards were counted a second time in issuance."
+ },
+ "P03": {
+  "expected": 2,
+  "why": "A residual of 65 cannot be assumed to be refunds."
+ },
+ "P04": {
+  "expected": 0,
+  "why": "No stake privileges remain and both wrapper plans are in place."
+ },
+ "P05": {
+  "expected": 2,
+  "why": "Without the ownership register the seat cap is unverified."
+ },
+ "P06": {
+  "expected": 0,
+  "why": "The former-staker ratio exceeds 95% with liquid parity."
+ },
+ "P07": {
+  "expected": 2,
+  "why": "Separate cICP reconciliation is pending."
+ },
+ "P08": {
+  "expected": 1,
+  "why": "The invoice exceeds the ceiling by three XDR."
+ },
+ "P09": {
+  "expected": 1,
+  "why": "It misses full matched parity by 0.4398 percentage points."
+ },
+ "P10": {
+  "expected": 1,
+  "why": "The close is ten too high."
+ },
+ "P11": {
+  "expected": 2,
+  "why": "The award flow is missing."
+ },
+ "P12": {
+  "expected": 0,
+  "why": "The four destinations consume exactly 400."
+ },
+ "P13": {
+  "expected": 2,
+  "why": "An implied payment of 21 is not evidence of a mint."
+ },
+ "P14": {
+  "expected": 0,
+  "why": "Both unpaid and redeemed quantities reconcile."
+ },
+ "P15": {
+  "expected": 1,
+  "why": "Destinations exceed collections net of refunds by ten."
+ },
+ "P16": {
+  "expected": 1,
+  "why": "The veto preserves binding stake authority."
+ },
+ "P17": {
+  "expected": 0,
+  "why": "The ceiling is inclusive and the seat limits are met."
+ },
+ "P18": {
+  "expected": 2,
+  "why": "A minimum is needed to perform this specific test."
+ },
+ "P19": {
+  "expected": 2,
+  "why": "Extension rights must end as well."
+ },
+ "P20": {
+  "expected": 1,
+  "why": "Known concentration and quorum failures take precedence over missing cost data."
+ },
+ "P21": {
+  "expected": 1,
+  "why": "88.2626% is the no-fee ratio. The matched ratio is 68.6023%."
+ },
+ "P22": {
+  "expected": 1,
+  "why": "The subtraction works, but a change of owner is not a burn."
+ },
+ "P23": {
+  "expected": 0,
+  "why": "The payout honors earlier service."
+ },
+ "P24": {
+  "expected": 1,
+  "why": "Provider and reviewer transfers cannot also be retired."
+ },
+ "P25": {
+  "expected": 0,
+  "why": "Only the fees are removed."
+ },
+ "P26": {
+  "expected": 1,
+  "why": "Accrued rights cannot be erased."
+ },
+ "P27": {
+  "expected": 2,
+  "why": "The amount actually received is unknown."
+ },
+ "P28": {
+  "expected": 1,
+  "why": "One percent of accrued rights is discarded."
+ },
+ "P29": {
+  "expected": 0,
+  "why": "Both the quorum and budget conditions are met."
+ },
+ "P30": {
+  "expected": 0,
+  "why": "This qualifies narrowly under the specified floor."
+ },
+ "P31": {
+  "expected": 0,
+  "why": "The stated handover terms cover the tested commitments."
+ },
+ "P32": {
+  "expected": 2,
+  "why": "The numerical record cannot establish recovery readiness."
+ },
+ "P33": {
+  "expected": 2,
+  "why": "The submitted attestation is absent. The public replay alone cannot supply it."
+ },
+ "P34": {
+  "expected": 2,
+  "why": "The opening figure has no provenance."
+ },
+ "P35": {
+  "expected": 2,
+  "why": "The period of the redemption is unverified."
+ },
+ "P36": {
+  "expected": 0,
+  "why": "The allocation test permits reserves without a burn credit."
+ },
+ "E02": {
+  "expected": 0,
+  "why": "830 + 35 − 12 = 853."
+ },
+ "E04": {
+  "expected": 0,
+  "why": "The two uses sum to the actual collection."
+ },
+ "E07": {
+  "expected": 1,
+  "why": "The proposed close is ten below the ledger."
+ },
+ "E09": {
+  "expected": 2,
+  "why": "Net external receipts are unverified."
+ }
+}
