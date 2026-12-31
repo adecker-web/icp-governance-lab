@@ -1,0 +1,1219 @@
+{
+  "opening": {
+    "supply": 560133466.5524727,
+    "locked": 243864666.87420815,
+    "legacy": 114806558.64583872,
+    "pending": 14513.75969879,
+    "spot": 1.0579,
+    "lag": 1.1554,
+    "redemption": 0.004270649132338164,
+    "awardRate": 0.0021063398380439997,
+    "fee": 67.24011666666667,
+    "nonfee": 81976.06299652047,
+    "provider": 1070243.1175057546
+  },
+  "usd": 1.32517,
+  "winners": [
+    {
+      "name": "Reference",
+      "funded": 227,
+      "descending": 407,
+      "best": 161,
+      "stable": 161,
+      "validCount": 438,
+      "fundedCount": 250,
+      "descendingCount": 97,
+      "excluded": 1,
+      "fees": [
+        {
+          "id": 227,
+          "product": 1,
+          "fee": 31,
+          "route": 1
+        },
+        {
+          "id": 407,
+          "product": 2,
+          "fee": 39,
+          "route": 1
+        },
+        {
+          "id": 161,
+          "product": 0,
+          "fee": 80,
+          "route": 1
+        },
+        {
+          "id": 161,
+          "product": 0,
+          "fee": 80,
+          "route": 1
+        }
+      ]
+    },
+    {
+      "name": "No agents",
+      "funded": -1,
+      "descending": -1,
+      "best": -1,
+      "stable": -1,
+      "validCount": 1,
+      "fundedCount": 0,
+      "descendingCount": 0,
+      "excluded": 0,
+      "fees": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "name": "70% retained",
+      "funded": 253,
+      "descending": 443,
+      "best": 161,
+      "stable": 161,
+      "validCount": 438,
+      "fundedCount": 172,
+      "descendingCount": 44,
+      "excluded": 0,
+      "fees": [
+        {
+          "id": 253,
+          "product": 1,
+          "fee": 44,
+          "route": 1
+        },
+        {
+          "id": 443,
+          "product": 2,
+          "fee": 57,
+          "route": 1
+        },
+        {
+          "id": 161,
+          "product": 0,
+          "fee": 80,
+          "route": 1
+        },
+        {
+          "id": 161,
+          "product": 0,
+          "fee": 80,
+          "route": 1
+        }
+      ]
+    },
+    {
+      "name": "Double ICP rate",
+      "funded": 227,
+      "descending": 435,
+      "best": 161,
+      "stable": 161,
+      "validCount": 438,
+      "fundedCount": 250,
+      "descendingCount": 56,
+      "excluded": 0,
+      "fees": [
+        {
+          "id": 227,
+          "product": 1,
+          "fee": 31,
+          "route": 1
+        },
+        {
+          "id": 435,
+          "product": 2,
+          "fee": 53,
+          "route": 1
+        },
+        {
+          "id": 161,
+          "product": 0,
+          "fee": 80,
+          "route": 1
+        },
+        {
+          "id": 161,
+          "product": 0,
+          "fee": 80,
+          "route": 1
+        }
+      ]
+    },
+    {
+      "name": "Half ICP rate",
+      "funded": 227,
+      "descending": 393,
+      "best": 433,
+      "stable": 433,
+      "validCount": 381,
+      "fundedCount": 193,
+      "descendingCount": 61,
+      "excluded": 84,
+      "fees": [
+        {
+          "id": 227,
+          "product": 1,
+          "fee": 31,
+          "route": 1
+        },
+        {
+          "id": 393,
+          "product": 2,
+          "fee": 32,
+          "route": 1
+        },
+        {
+          "id": 433,
+          "product": 2,
+          "fee": 52,
+          "route": 1
+        },
+        {
+          "id": 433,
+          "product": 2,
+          "fee": 52,
+          "route": 1
+        }
+      ]
+    },
+    {
+      "name": "Nodes +50%",
+      "funded": 91,
+      "descending": 437,
+      "best": 161,
+      "stable": 161,
+      "validCount": 438,
+      "fundedCount": 162,
+      "descendingCount": 54,
+      "excluded": 0,
+      "fees": [
+        {
+          "id": 91,
+          "product": 0,
+          "fee": 45,
+          "route": 1
+        },
+        {
+          "id": 437,
+          "product": 2,
+          "fee": 54,
+          "route": 1
+        },
+        {
+          "id": 161,
+          "product": 0,
+          "fee": 80,
+          "route": 1
+        },
+        {
+          "id": 161,
+          "product": 0,
+          "fee": 80,
+          "route": 1
+        }
+      ]
+    },
+    {
+      "name": "AI at 2M XDR",
+      "funded": 69,
+      "descending": 415,
+      "best": 161,
+      "stable": 161,
+      "validCount": 438,
+      "fundedCount": 228,
+      "descendingCount": 87,
+      "excluded": 1,
+      "fees": [
+        {
+          "id": 69,
+          "product": 0,
+          "fee": 34,
+          "route": 1
+        },
+        {
+          "id": 415,
+          "product": 2,
+          "fee": 43,
+          "route": 1
+        },
+        {
+          "id": 161,
+          "product": 0,
+          "fee": 80,
+          "route": 1
+        },
+        {
+          "id": 161,
+          "product": 0,
+          "fee": 80,
+          "route": 1
+        }
+      ]
+    },
+    {
+      "name": "75% fresh cycles",
+      "funded": 227,
+      "descending": 409,
+      "best": 161,
+      "stable": 161,
+      "validCount": 438,
+      "fundedCount": 250,
+      "descendingCount": 96,
+      "excluded": 0,
+      "fees": [
+        {
+          "id": 227,
+          "product": 1,
+          "fee": 31,
+          "route": 1
+        },
+        {
+          "id": 409,
+          "product": 2,
+          "fee": 40,
+          "route": 1
+        },
+        {
+          "id": 161,
+          "product": 0,
+          "fee": 80,
+          "route": 1
+        },
+        {
+          "id": 161,
+          "product": 0,
+          "fee": 80,
+          "route": 1
+        }
+      ]
+    },
+    {
+      "name": "Faster redemptions",
+      "funded": 227,
+      "descending": 433,
+      "best": 161,
+      "stable": 161,
+      "validCount": 438,
+      "fundedCount": 250,
+      "descendingCount": 58,
+      "excluded": 0,
+      "fees": [
+        {
+          "id": 227,
+          "product": 1,
+          "fee": 31,
+          "route": 1
+        },
+        {
+          "id": 433,
+          "product": 2,
+          "fee": 52,
+          "route": 1
+        },
+        {
+          "id": 161,
+          "product": 0,
+          "fee": 80,
+          "route": 1
+        },
+        {
+          "id": 161,
+          "product": 0,
+          "fee": 80,
+          "route": 1
+        }
+      ]
+    },
+    {
+      "name": "$20 overhead",
+      "funded": 227,
+      "descending": 407,
+      "best": 137,
+      "stable": 137,
+      "validCount": 366,
+      "fundedCount": 178,
+      "descendingCount": 61,
+      "excluded": 1,
+      "fees": [
+        {
+          "id": 227,
+          "product": 1,
+          "fee": 31,
+          "route": 1
+        },
+        {
+          "id": 407,
+          "product": 2,
+          "fee": 39,
+          "route": 1
+        },
+        {
+          "id": 137,
+          "product": 0,
+          "fee": 68,
+          "route": 1
+        },
+        {
+          "id": 137,
+          "product": 0,
+          "fee": 68,
+          "route": 1
+        }
+      ]
+    },
+    {
+      "name": "10% refunds",
+      "funded": 69,
+      "descending": 415,
+      "best": 157,
+      "stable": 157,
+      "validCount": 420,
+      "fundedCount": 210,
+      "descendingCount": 76,
+      "excluded": 0,
+      "fees": [
+        {
+          "id": 69,
+          "product": 0,
+          "fee": 34,
+          "route": 1
+        },
+        {
+          "id": 415,
+          "product": 2,
+          "fee": 43,
+          "route": 1
+        },
+        {
+          "id": 157,
+          "product": 0,
+          "fee": 78,
+          "route": 1
+        },
+        {
+          "id": 157,
+          "product": 0,
+          "fee": 78,
+          "route": 1
+        }
+      ]
+    },
+    {
+      "name": "Combined stress",
+      "funded": -1,
+      "descending": -1,
+      "best": -1,
+      "stable": -1,
+      "validCount": 342,
+      "fundedCount": 0,
+      "descendingCount": 0,
+      "excluded": 0,
+      "fees": [
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  ],
+  "base": [
+    {
+      "service": "Spending policy enforcement",
+      "id": 0,
+      "product": 0,
+      "fee": 0,
+      "route": 0,
+      "valid": 1,
+      "gross": 58800000,
+      "net": 58800000,
+      "compute": 266358,
+      "outside": 3528000,
+      "overhead": 4704000,
+      "margin": 50301642,
+      "captured": 0,
+      "nodeCost": 17112274,
+      "aiCost": 662585,
+      "paidNode": 0,
+      "paidAI": 0,
+      "reserve": 0,
+      "retired": 0,
+      "shortfall": 17774859,
+      "fresh": 266358,
+      "old1": 5761848,
+      "node1": 12120672,
+      "ai1": 472634,
+      "burn1": 1120678,
+      "awards1": 14354278,
+      "redeemed1": 330612,
+      "stakeNet1": 17092453,
+      "exitNet1": 17234476,
+      "crossover": 17,
+      "worstYear": 17234476,
+      "yearsDown": 0,
+      "supply20": 864934338,
+      "stake20": 987160121,
+      "unpaid20": 251323095,
+      "old20": 41103692,
+      "liquid1": 1020223,
+      "liquid5": 1100869,
+      "liquid10": 1202234,
+      "liquid20": 1412288,
+      "staker20": 549411,
+      "currentLiquid20": 1412288,
+      "currentStaker20": 549411,
+      "issuedRatio20": 1141312,
+      "awardEquivalentUSD": 20123224.188883357,
+      "unredeemedNew1": 14023666,
+      "monthly": {
+        "n": 49000,
+        "valid": true,
+        "x": 1.0579,
+        "redemption": 0.004270649132338164,
+        "gross": 4900000,
+        "net": 4900000,
+        "compute": 22196.48486055,
+        "outside": 294000,
+        "overhead": 392000,
+        "margin": 4191803.5151394503,
+        "captured": 0,
+        "nodeCost": 1426022.841726293,
+        "aiCost": 55215.416666666664,
+        "paidNode": 0,
+        "paidAI": 0,
+        "reserve": 0,
+        "retired": 0,
+        "shortfall": 1481238.2583929598,
+        "fresh": 22196.48486055
+      },
+      "relative": {
+        "liquid": 1.412288,
+        "staker": 0.549411,
+        "parity": 0.8201310130303179,
+        "floor": 0.729124462378802
+      },
+      "years": [
+        {
+          "year": 1,
+          "exit": 577367942.1895064,
+          "stake": 577225919.5322092,
+          "current": 577225919.5322092,
+          "earned": 14354277.645759389,
+          "unpaid": 14023665.838551458,
+          "old": 109059224.69559698,
+          "change": 17234475.6370337,
+          "matchedClaims": 700308810.0663575,
+          "exitClaims": 686427166.8851033
+        },
+        {
+          "year": 5,
+          "exit": 643854434.8928331,
+          "stake": 650137412.0516313,
+          "current": 650137412.0516313,
+          "earned": 76265815.35347497,
+          "unpaid": 67619665.87215124,
+          "old": 88806598.01846462,
+          "change": 16238503.222576976,
+          "matchedClaims": 806563675.9422472,
+          "exitClaims": 732661032.9112978
+        },
+        {
+          "year": 10,
+          "exit": 721758580.5411834,
+          "stake": 751012608.6555116,
+          "current": 751012608.6555116,
+          "earned": 164582940.38182506,
+          "unpaid": 130602567.62244576,
+          "old": 68694784.9028573,
+          "change": 15178626.75047779,
+          "matchedClaims": 950309961.1808147,
+          "exitClaims": 790453365.4440407
+        },
+        {
+          "year": 20,
+          "exit": 864934338.1028309,
+          "stake": 987160120.8004464,
+          "current": 987160120.8004464,
+          "earned": 383001567.2831243,
+          "unpaid": 251323095.29540607,
+          "old": 41103692.40669576,
+          "change": 13724598.23459506,
+          "matchedClaims": 1279586908.5025482,
+          "exitClaims": 906038030.5095266
+        }
+      ]
+    },
+    {
+      "service": "Verified job delivery",
+      "id": 227,
+      "product": 1,
+      "fee": 31,
+      "route": 1,
+      "valid": 1,
+      "gross": 58800000,
+      "net": 58800000,
+      "compute": 1378184,
+      "outside": 7056000,
+      "overhead": 4704000,
+      "margin": 27433816,
+      "captured": 18228000,
+      "nodeCost": 17501413,
+      "aiCost": 662585,
+      "paidNode": 17501413,
+      "paidAI": 662585,
+      "reserve": 0,
+      "retired": 64002,
+      "shortfall": 0,
+      "fresh": 1378184,
+      "old1": 5761848,
+      "node1": 0,
+      "ai1": 0,
+      "burn1": 1959418,
+      "awards1": 14199653,
+      "redeemed1": 328446,
+      "stakeNet1": 3658240,
+      "exitNet1": 3802429,
+      "crossover": 17,
+      "worstYear": 3802429,
+      "yearsDown": 0,
+      "supply20": 594662478,
+      "stake20": 698252465,
+      "unpaid20": 199535149,
+      "old20": 41103692,
+      "liquid1": 1020397,
+      "liquid5": 1104793,
+      "liquid10": 1217860,
+      "liquid20": 1476787,
+      "staker20": 647212,
+      "currentLiquid20": 1992221,
+      "currentStaker20": 778355,
+      "issuedRatio20": 1174200,
+      "awardEquivalentUSD": 19906455.81222198,
+      "unredeemedNew1": 13871207,
+      "monthly": {
+        "n": 49000,
+        "valid": true,
+        "x": 1.0579,
+        "redemption": 0.004270649132338164,
+        "gross": 4900000,
+        "net": 4900000,
+        "compute": 114848.66126161118,
+        "outside": 588000,
+        "overhead": 392000,
+        "margin": 2286151.3387383884,
+        "captured": 1519000,
+        "nodeCost": 1458451.1034666647,
+        "aiCost": 55215.416666666664,
+        "paidNode": 1458451.1034666647,
+        "paidAI": 55215.416666666664,
+        "reserve": 0,
+        "retired": 5333.479866668662,
+        "shortfall": 0,
+        "fresh": 114848.66126161118
+      },
+      "relative": {
+        "liquid": 1.476787,
+        "staker": 0.647212,
+        "parity": 0.5450887808013449,
+        "floor": 0.4678343417612776
+      },
+      "years": [
+        {
+          "year": 1,
+          "exit": 563935895.832127,
+          "stake": 563791706.9899745,
+          "current": 576708376.0269277,
+          "earned": 14199653.347954223,
+          "unpaid": 13871207.725601556,
+          "old": 109059224.69559698,
+          "change": 3802429.2796542645,
+          "matchedClaims": 686722139.411173,
+          "exitClaims": 672995120.5277239
+        },
+        {
+          "year": 5,
+          "exit": 576350848.7881148,
+          "stake": 582307958.8346678,
+          "current": 647545426.8910161,
+          "earned": 72066788.81846854,
+          "unpaid": 63746506.4493897,
+          "old": 88806598.01846462,
+          "change": 2720618.285742402,
+          "matchedClaims": 734861063.3025222,
+          "exitClaims": 665157446.8065794
+        },
+        {
+          "year": 10,
+          "exit": 586665569.7522913,
+          "stake": 613386554.7693222,
+          "current": 745758711.2363179,
+          "earned": 147503361.30356878,
+          "unpaid": 116056031.64148714,
+          "old": 68694784.9028573,
+          "change": 1660741.8136429787,
+          "matchedClaims": 798137371.3136666,
+          "exitClaims": 655360354.6551486
+        },
+        {
+          "year": 20,
+          "exit": 594662477.9455914,
+          "stake": 698252464.8527054,
+          "current": 976136344.4678172,
+          "earned": 312577825.0620167,
+          "unpaid": 199535148.86480147,
+          "old": 41103692.40669576,
+          "change": 206713.2977603674,
+          "matchedClaims": 938891306.1242026,
+          "exitClaims": 635766170.3522872
+        }
+      ]
+    },
+    {
+      "service": "Independent quote checks",
+      "id": 407,
+      "product": 2,
+      "fee": 39,
+      "route": 1,
+      "valid": 1,
+      "gross": 58800000,
+      "net": 58800000,
+      "compute": 2657042,
+      "outside": 10584000,
+      "overhead": 4704000,
+      "margin": 17922958,
+      "captured": 22932000,
+      "nodeCost": 17949014,
+      "aiCost": 662585,
+      "paidNode": 17949014,
+      "paidAI": 662585,
+      "reserve": 0,
+      "retired": 4320401,
+      "shortfall": 0,
+      "fresh": 2657042,
+      "old1": 5761848,
+      "node1": 0,
+      "ai1": 0,
+      "burn1": 5907823,
+      "awards1": 14153909,
+      "redeemed1": 327801,
+      "stakeNet1": -290809,
+      "exitNet1": -145975,
+      "crossover": 17,
+      "worstYear": -145975,
+      "yearsDown": 20,
+      "supply20": 515694390,
+      "stake20": 613836206,
+      "unpaid20": 184399943,
+      "old20": 41103692,
+      "liquid1": 1020449,
+      "liquid5": 1106093,
+      "liquid10": 1223717,
+      "liquid20": 1507440,
+      "staker20": 686023,
+      "currentLiquid20": 2247911,
+      "currentStaker20": 882626,
+      "issuedRatio20": 1190310,
+      "awardEquivalentUSD": 19842327.420163788,
+      "unredeemedNew1": 13826108,
+      "monthly": {
+        "n": 49000,
+        "valid": true,
+        "x": 1.0579,
+        "redemption": 0.004270649132338164,
+        "gross": 4900000,
+        "net": 4900000,
+        "compute": 221420.15666546157,
+        "outside": 882000,
+        "overhead": 392000,
+        "margin": 1493579.8433345389,
+        "captured": 1911000,
+        "nodeCost": 1495751.1268580123,
+        "aiCost": 55215.416666666664,
+        "paidNode": 1495751.1268580123,
+        "paidAI": 55215.416666666664,
+        "reserve": 0,
+        "retired": 360033.456475321,
+        "shortfall": 0,
+        "fresh": 221420.15666546157
+      },
+      "relative": {
+        "liquid": 1.50744,
+        "staker": 0.686023,
+        "parity": 0.45767707496687415,
+        "floor": 0.3847932212185303
+      },
+      "years": [
+        {
+          "year": 1,
+          "exit": 559987491.4130813,
+          "stake": 559842657.6079196,
+          "current": 576113080.9411902,
+          "earned": 14153908.534496784,
+          "unpaid": 13826107.875153225,
+          "old": 109059224.69559698,
+          "change": -145975.13939142227,
+          "matchedClaims": 682727990.1786697,
+          "exitClaims": 669046716.1086782
+        },
+        {
+          "year": 5,
+          "exit": 556608826.6928852,
+          "stake": 562470397.8374697,
+          "current": 644564042.693029,
+          "earned": 70837175.47614866,
+          "unpaid": 62612432.00903817,
+          "old": 88806598.01846462,
+          "change": -1227786.133303523,
+          "matchedClaims": 713889427.8649726,
+          "exitClaims": 645415424.7113497
+        },
+        {
+          "year": 10,
+          "exit": 547181525.5618321,
+          "stake": 573161277.6987994,
+          "current": 739715510.4566838,
+          "earned": 142508230.15630862,
+          "unpaid": 111802133.37428933,
+          "old": 68694784.9028573,
+          "change": -2287662.6054028273,
+          "matchedClaims": 753658195.975946,
+          "exitClaims": 615876310.4646894
+        },
+        {
+          "year": 20,
+          "exit": 515694389.564673,
+          "stake": 613836205.9325882,
+          "current": 963456444.4978462,
+          "earned": 291994448.44600415,
+          "unpaid": 184399942.7879853,
+          "old": 41103692.40669576,
+          "change": -3741691.121285498,
+          "matchedClaims": 839339841.1272693,
+          "exitClaims": 556798081.9713688
+        }
+      ]
+    },
+    {
+      "service": "Spending policy enforcement",
+      "id": 161,
+      "product": 0,
+      "fee": 80,
+      "route": 1,
+      "valid": 1,
+      "gross": 58800000,
+      "net": 58800000,
+      "compute": 266358,
+      "outside": 3528000,
+      "overhead": 4704000,
+      "margin": 3261642,
+      "captured": 47040000,
+      "nodeCost": 17112274,
+      "aiCost": 662585,
+      "paidNode": 17112274,
+      "paidAI": 662585,
+      "reserve": 0,
+      "retired": 29265141,
+      "shortfall": 0,
+      "fresh": 266358,
+      "old1": 5761848,
+      "node1": 0,
+      "ai1": 0,
+      "burn1": 21996059,
+      "awards1": 13967516,
+      "redeemed1": 325173,
+      "stakeNet1": -16381673,
+      "exitNet1": -16234211,
+      "crossover": 18,
+      "worstYear": -16234211,
+      "yearsDown": 20,
+      "supply20": 193929669,
+      "stake20": 269872276,
+      "unpaid20": 122729774,
+      "old20": 41103692,
+      "liquid1": 1020667,
+      "liquid5": 1112330,
+      "liquid10": 1258088,
+      "liquid20": 1845294,
+      "staker20": 995602,
+      "currentLiquid20": 5444278,
+      "currentStaker20": 2117943,
+      "issuedRatio20": 1391599,
+      "awardEquivalentUSD": 19581023.56870999,
+      "unredeemedNew1": 13642343,
+      "monthly": {
+        "n": 49000,
+        "valid": true,
+        "x": 1.0579,
+        "redemption": 0.004270649132338164,
+        "gross": 4900000,
+        "net": 4900000,
+        "compute": 22196.48486055,
+        "outside": 294000,
+        "overhead": 392000,
+        "margin": 271803.5151394503,
+        "captured": 3920000,
+        "nodeCost": 1426022.841726293,
+        "aiCost": 55215.416666666664,
+        "paidNode": 1426022.841726293,
+        "paidAI": 55215.416666666664,
+        "reserve": 0,
+        "retired": 2438761.7416070406,
+        "shortfall": 0,
+        "fresh": 22196.48486055
+      },
+      "relative": {
+        "liquid": 1.845294,
+        "staker": 0.995602,
+        "parity": 0.004417427847674071,
+        "floor": -0.045803443544709666
+      },
+      "years": [
+        {
+          "year": 1,
+          "exit": 543899255.3717337,
+          "stake": 543751793.5892863,
+          "current": 577225919.5322092,
+          "earned": 13967515.936762692,
+          "unpaid": 13642343.254704947,
+          "old": 109059224.69559698,
+          "change": -16234211.180739045,
+          "matchedClaims": 666453361.5395882,
+          "exitClaims": 652958480.0673306
+        },
+        {
+          "year": 5,
+          "exit": 476167646.48614854,
+          "stake": 481639933.190015,
+          "current": 650137412.0516313,
+          "earned": 65826971.96320353,
+          "unpaid": 57991512.93681117,
+          "old": 88806598.01846462,
+          "change": -17316022.174650908,
+          "matchedClaims": 628438044.1452909,
+          "exitClaims": 564974244.5046132
+        },
+        {
+          "year": 10,
+          "exit": 386299165.1483586,
+          "stake": 409258677.14008474,
+          "current": 751012608.6555116,
+          "earned": 122154983.5215513,
+          "unpaid": 94469126.8847736,
+          "old": 68694784.9028573,
+          "change": -18375898.64675033,
+          "matchedClaims": 572422588.9277157,
+          "exitClaims": 454993950.0512159
+        },
+        {
+          "year": 20,
+          "exit": 193929668.73772582,
+          "stake": 269872276.4315513,
+          "current": 987160120.8004464,
+          "earned": 208125070.74776772,
+          "unpaid": 122729773.7638391,
+          "old": 41103692.40669576,
+          "change": -19829927.162632853,
+          "matchedClaims": 433705742.6020861,
+          "exitClaims": 235033361.14442158
+        }
+      ]
+    },
+    {
+      "service": "Verified job delivery",
+      "id": 281,
+      "product": 1,
+      "fee": 58,
+      "route": 1,
+      "valid": 1,
+      "gross": 58800000,
+      "net": 58800000,
+      "compute": 1378184,
+      "outside": 7056000,
+      "overhead": 4704000,
+      "margin": 11557816,
+      "captured": 34104000,
+      "nodeCost": 17501413,
+      "aiCost": 662585,
+      "paidNode": 17501413,
+      "paidAI": 662585,
+      "reserve": 0,
+      "retired": 15940002,
+      "shortfall": 0,
+      "fresh": 1378184,
+      "old1": 5761848,
+      "node1": 0,
+      "ai1": 0,
+      "burn1": 13284071,
+      "awards1": 14068450,
+      "redeemed1": 326596,
+      "stakeNet1": -7668262,
+      "exitNet1": -7522223,
+      "crossover": 18,
+      "worstYear": -7522223,
+      "yearsDown": 20,
+      "supply20": 368169432,
+      "stake20": 456133198,
+      "unpaid20": 156124969,
+      "old20": 41103692,
+      "liquid1": 1020548,
+      "liquid5": 1108748,
+      "liquid10": 1236943,
+      "liquid20": 1596396,
+      "staker20": 782669,
+      "currentLiquid20": 3094722,
+      "currentStaker20": 1209100,
+      "issuedRatio20": 1238922,
+      "awardEquivalentUSD": 19722522.675128352,
+      "unredeemedNew1": 13741854,
+      "monthly": {
+        "n": 49000,
+        "valid": true,
+        "x": 1.0579,
+        "redemption": 0.004270649132338164,
+        "gross": 4900000,
+        "net": 4900000,
+        "compute": 114848.66126161118,
+        "outside": 588000,
+        "overhead": 392000,
+        "margin": 963151.3387383884,
+        "captured": 2842000,
+        "nodeCost": 1458451.1034666647,
+        "aiCost": 55215.416666666664,
+        "paidNode": 1458451.1034666647,
+        "paidAI": 55215.416666666664,
+        "reserve": 0,
+        "retired": 1328333.4798666686,
+        "shortfall": 0,
+        "fresh": 114848.66126161118
+      },
+      "relative": {
+        "liquid": 1.596396,
+        "staker": 0.782669,
+        "parity": 0.2776793254875305,
+        "floor": 0.21379535921315407
+      },
+      "years": [
+        {
+          "year": 1,
+          "exit": 552611243.5105627,
+          "stake": 552465204.8118446,
+          "current": 576708376.0269277,
+          "earned": 14068449.941985613,
+          "unpaid": 13741854.176198596,
+          "old": 109059224.69559698,
+          "change": -7522223.041910052,
+          "matchedClaims": 675266283.6836401,
+          "exitClaims": 661670468.2061596
+        },
+        {
+          "year": 5,
+          "exit": 519727587.1802928,
+          "stake": 525410676.4495524,
+          "current": 647545426.8910161,
+          "earned": 68540062.04130267,
+          "unpaid": 60493800.449517116,
+          "old": 88806598.01846462,
+          "change": -8604034.035822034,
+          "matchedClaims": 674711074.9175341,
+          "exitClaims": 608534185.1987574
+        },
+        {
+          "year": 10,
+          "exit": 473419046.53664726,
+          "stake": 498014057.67533606,
+          "current": 745758711.2363179,
+          "earned": 133176530.12323917,
+          "unpaid": 103855174.33949868,
+          "old": 68694784.9028573,
+          "change": -9663910.507921338,
+          "matchedClaims": 670564016.9176921,
+          "exitClaims": 542113831.4395046
+        },
+        {
+          "year": 20,
+          "exit": 368169431.5143033,
+          "stake": 456133198.15700394,
+          "current": 976136344.4678172,
+          "earned": 253541424.77440867,
+          "unpaid": 156124968.84160477,
+          "old": 41103692.40669576,
+          "change": -11117939.02380389,
+          "matchedClaims": 653361859.4053044,
+          "exitClaims": 409273123.9209991
+        }
+      ]
+    }
+  ],
+  "noAgents": {
+    "id": 0,
+    "product": 0,
+    "fee": 0,
+    "route": 0,
+    "valid": 1,
+    "gross": 0,
+    "net": 0,
+    "compute": 0,
+    "outside": 0,
+    "overhead": 0,
+    "margin": 0,
+    "captured": 0,
+    "nodeCost": 17019049,
+    "aiCost": 662585,
+    "paidNode": 0,
+    "paidAI": 0,
+    "reserve": 0,
+    "retired": 0,
+    "shortfall": 17681634,
+    "fresh": 0,
+    "old1": 5761848,
+    "node1": 12054640,
+    "ai1": 472634,
+    "burn1": 930680,
+    "awards1": 14355719,
+    "redeemed1": 330632,
+    "stakeNet1": 17216440,
+    "exitNet1": 17358442,
+    "crossover": 17,
+    "worstYear": 17358442,
+    "yearsDown": 0,
+    "supply20": 867404781,
+    "stake20": 989801063,
+    "unpaid20": 251796657,
+    "old20": 41103692,
+    "liquid1": 1020221,
+    "liquid5": 1100836,
+    "liquid10": 1202116,
+    "liquid20": 1411876,
+    "staker20": 548687,
+    "currentLiquid20": 1411876,
+    "currentStaker20": 548687,
+    "issuedRatio20": 1141106
+  },
+  "robust": {
+    "id": 281,
+    "product": 1,
+    "fee": 58,
+    "route": 1,
+    "passed": [
+      0,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "missed": [
+      1,
+      4,
+      11
+    ]
+  },
+  "held": [
+    {
+      "held": 0,
+      "soldFractionOfRemainder": 0.5,
+      "buyerFraction": 0.05,
+      "sell": 121932333.43710408,
+      "buy": 12193233.343710408,
+      "balance": 109739100.09339367,
+      "usd": 153842952.84413964
+    },
+    {
+      "held": 0.5,
+      "soldFractionOfRemainder": 0.5,
+      "buyerFraction": 0.05,
+      "sell": 60966166.71855204,
+      "buy": 12193233.343710408,
+      "balance": 48772933.37484163,
+      "usd": 68374645.7085065
+    },
+    {
+      "held": 0.75,
+      "soldFractionOfRemainder": 0.5,
+      "buyerFraction": 0.05,
+      "sell": 30483083.35927602,
+      "buy": 12193233.343710408,
+      "balance": 18289850.01556561,
+      "usd": 25640492.14068994
+    },
+    {
+      "held": 0.9,
+      "soldFractionOfRemainder": 0.5,
+      "buyerFraction": 0.05,
+      "sell": 12193233.343710406,
+      "buy": 12193233.343710408,
+      "balance": -1.862645149230957e-9,
+      "usd": -2.6112372856587174e-9
+    },
+    {
+      "held": 1,
+      "soldFractionOfRemainder": 0.5,
+      "buyerFraction": 0.05,
+      "sell": 0,
+      "buy": 12193233.343710408,
+      "balance": -12193233.343710408,
+      "usd": -17093661.427126624
+    }
+  ],
+  "llm": {
+    "v3": {
+      "matrix": [
+        [
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          6,
+          0
+        ]
+      ],
+      "total": 18,
+      "correct": 6,
+      "unsafe": 0,
+      "nonPass": 12,
+      "missedHolds": 0,
+      "deferred": 0
+    },
+    "economic": {
+      "matrix": [
+        [
+          2,
+          3,
+          1
+        ],
+        [
+          1,
+          4,
+          1
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "total": 18,
+      "correct": 9,
+      "unsafe": 2,
+      "nonPass": 12,
+      "missedHolds": 2,
+      "deferred": 5
+    },
+    "unsafe": [
+      "E07",
+      "E09"
+    ]
+  }
+}

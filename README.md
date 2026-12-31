@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 30 · Funding ICP after governance staking ends
+
+[**Follow the $100 bill**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?revenue) · [Economics and evidence](governor/revenue/) · [Governance LLM challenge](governor/review30/) · [Results](governor/revenue/summary.json)
+
+Pay node providers under either system. Ending staking avoids new reward obligations even with zero new customers. Under a hypothetical 49,000-agent book, a $39 fee on quote checks funds nodes and AI and reduces supply in each of 20 years if the surplus is retired. A $58 fee on job delivery covers more scenarios. These are conditional tests of an unapproved fee. The economic LLM readout improves from 6 to 9 correct answers out of 18 but makes two unsafe approvals. It remains advisory.
+
 ## Phase 29 · Verifiable services for 49,000 agents
 
 [**Test the six $100 offers**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?verification) · [Study and results](governor/verification/) · [Paid pilot design](governor/verification/PILOT.md) · [Training Lab certificate](governor/verification/receipt.json)

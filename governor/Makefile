@@ -701,3 +701,33 @@ test29:
 replay29: verification
 	node tests/verification-worker.mjs
 	$(MAKE) test29
+
+.PHONY: test30 replay30 refit30 verify30
+test30:
+	node tests/revenue.mjs
+	node tests/review30.mjs
+	node tests/revenue-ui.mjs
+	node revenue/archive.mjs --offline
+	node review30/archive.mjs --offline
+	node revenue/report.mjs
+	cmp build/30/summary.json revenue/summary.json
+
+replay30: | build
+	python3 revenue/build.py
+	node tests/revenue-worker.mjs
+	$(MAKE) test30
+
+refit30: | build
+	mkdir -p build/30
+	python3 specialist/pack.py
+	python3 sgm2/train.py
+	python3 sgm3/build.py --native
+	python3 review30/train.py --fit --test
+	python3 review30/bundle.py
+	node tests/review30-worker.mjs
+	$(MAKE) replay30
+
+verify30:
+	node revenue/archive.mjs
+	node review30/archive.mjs
+	node tests/revenue-ui.mjs --live

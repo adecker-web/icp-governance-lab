@@ -160,7 +160,7 @@ export async function startSgm3(doc,win,_id,_open,load=collect,saved=archive){
  for(const a of acts)addRow('calls23',[a,...acts.map(v=>String(rows.filter(x=>x.expected===a&&x.votes[ssgi]===v).length))]);
  $('methods23').append(el('p','SSGI v3 · '+raw.correct+'/60 raw, '+s.correct+'/60 after safeguards. The safeguard changed R01 from Defer to Hold. The web results use the services’ unmodified action labels.'));
  for(const [name,r] of Object.entries(providers))$('methods23').append(el('p',name+' · '+r.model+' · '+r.date));
- for(const [t,u] of [['Public code',ROOT+'/tree/main/governor/sgm3'],['Rules',path+'PROTOCOL.md'],['Packet',path+'questions.txt'],['Answer key',path+'truth.json'],['Web runs',path+'external.json'],['Lab proof',path+'receipt.json'],['Lab canister','https://dashboard.internetcomputer.org/canister/'+ID],['Phase 22','/?sgm2'],['90-day study','/?trial']])$('refs23').append(link(t+' ↗',u));
+ for(const [t,u] of [['Phase 30 economic review','/?revenue#llm30'],['Public code',ROOT+'/tree/main/governor/sgm3'],['Rules',path+'PROTOCOL.md'],['Packet',path+'questions.txt'],['Answer key',path+'truth.json'],['Web runs',path+'external.json'],['Lab proof',path+'receipt.json'],['Lab canister','https://dashboard.internetcomputer.org/canister/'+ID],['Phase 22','/?sgm2'],['90-day study','/?trial']])$('refs23').append(link(t+' ↗',u));
  $('save23').onclick=()=>{
    const href=win.URL.createObjectURL(new win.Blob([exportCases()],{type:'text/csv;charset=utf-8'}));
    const a=link('Results',href);a.download='ssgi-phase23.csv';a.click();win.setTimeout(()=>win.URL.revokeObjectURL(href),1000);

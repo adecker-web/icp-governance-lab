@@ -1572,3 +1572,60 @@
  .verify29 .metrics27 strong{font-size:17px}
  #record29 div{padding:6px;font-size:11px}
 }
+
+/* Phase 30 · agent settlement and the economic reviewer */
+.revenue30 [hidden]{display:none!important}
+.revenue30 .hero27{margin-top:14px;grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);gap:clamp(20px,4vw,60px)}
+.revenue30 .hero27 p{color:#d4eee5;font-size:14px;max-width:54ch;line-height:1.5}
+#headline30{font-size:clamp(32px,4.2vw,56px);letter-spacing:-.055em;line-height:1.06;margin:14px 0}
+.cap30{color:#c2e8db;font-weight:620;font-size:14px}
+#bar30 svg{display:block;width:100%;margin:14px 0}
+#legend30{display:grid;grid-template-columns:1fr 1fr;gap:7px 23px;margin:15px 0}
+#legend30 div{display:flex;gap:7px;align-items:center;line-height:1.33;font-size:14px}
+#legend30 b{margin-left:auto}
+.revenue30 h3{margin:17px 0 9px;font-size:16px;letter-spacing:-.015em}
+.revenue30 .split30{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 30px}
+.revenue30 .controls30{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 17px;margin:15px 0 0}
+.revenue30 label{display:block;font-size:13px;font-weight:600;margin-top:8px;min-width:0}
+.revenue30 select{display:block;margin-top:6px;padding:0 12px}
+.revenue30 output{float:right;color:#07583c}
+.revenue30 input[type=range]{height:44px;margin-top:6px}
+.revenue30 .trial-panel .actions27{margin-top:17px}
+.revenue30 .trial-panel .actions27 button:hover{background:#d6f0e0}
+.revenue30 .warn30{background:#fff2da;color:#72400a;border-radius:10px;padding:12px 15px;margin:16px 0}
+.revenue30 .lines30{display:flex;flex-wrap:wrap;gap:5px 17px;color:#07583c;font-size:13px;font-weight:600}
+.lines30 span::before{content:"";display:inline-block;width:23px;border-top:3px solid currentColor;margin:0 6px 3px 0}
+.lines30 span+span{color:#97561a}
+.lines30 span+span::before{border-top-style:dashed}
+#trend30 svg{margin-top:10px;width:100%;fill:#3d584d;font-size:14px}
+.revenue30 details{margin-top:16px}
+.revenue30 summary{cursor:pointer;font-weight:580;color:#07624b}
+.revenue30 table th:first-child{width:34%}
+.revenue30 table :is(td,th){padding:11px 8px;line-height:1.35}
+.revenue30 #results30 small{display:block;margin:3px 0 0}
+.revenue30 #results30 button{text-align:left}
+.revenue30 #stress30 th:first-child{width:24%}
+.revenue30 #method30 p{overflow-wrap:anywhere}
+.revenue30 #seller30 tr:last-child,.revenue30 #network30 tr:last-child,#first30 tr:nth-child(5){background:#edf6f1;font-weight:650}
+@media(max-width:1000px){
+ .revenue30 .controls30{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #legend30{grid-template-columns:1fr;gap:4px}
+ .revenue30 .metrics27 strong{font-size:20px}
+}
+@media(max-width:760px){
+ .revenue30 .split30,.revenue30 .hero27{grid-template-columns:1fr;gap:15px}
+ .revenue30 .hero27{padding:20px 17px}
+ #legend30{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .revenue30 .metrics27 strong{font-size:18px}
+ .revenue30 table :is(td,th),.revenue30 table tbody th,.revenue30 table button{font-size:12px;padding:9px 3px}
+ .revenue30 #results30 button{padding:6px 0}
+}
+@media(max-width:540px){
+ .revenue30 .controls30,#legend30{grid-template-columns:1fr;gap:4px}
+ .revenue30 #stress30 table :is(th,td,button,small){font-size:11px;padding:7px 1px}
+ .revenue30 #stress30 table :is(small,button){padding:0}
+ .revenue30 .metrics27 div{padding:12px 9px}
+ .revenue30 .metrics27 strong{font-size:17px}
+ .revenue30 .metrics27 span{font-size:12px}
+ #headline30{font-size:32px}
+}
