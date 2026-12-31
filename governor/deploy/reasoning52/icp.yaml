@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-reasoning52
+    build:
+      steps:
+        - type: pre-built
+          path: train.wasm
