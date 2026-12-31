@@ -1015,3 +1015,20 @@ refit42:
 	node tests/expert42-worker.mjs
 	node expert42/blind.mjs smoke
 	$(MAKE) test42
+
+.PHONY: test43 proofs43 refit43 verify43
+test43:
+	node tests/formal43.mjs
+	node tests/formal43-ui.mjs
+
+proofs43:
+	python3 formal43/attest.py
+
+refit43: proofs43
+	python3 expert42/restore.py
+	python3 formal43/train.py
+	node tests/formal43.mjs --refit
+
+verify43: refit43 dashboard
+	node tests/formal43-ui.mjs --bundle
+	node formal43/live.mjs

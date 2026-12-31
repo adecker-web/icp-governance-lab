@@ -4,7 +4,9 @@ on:
     branches: [main]
     paths:
       - governor/formal43/**
-      - governor/ui/formal43.mjs
+      - governor/ui/**
+      - governor/build-ui.mjs
+      - governor/Makefile
       - governor/tests/formal43*
       - governor/deploy/formal43/**
       - .github/workflows/icp-formal43-verify.yml
@@ -57,3 +59,13 @@ jobs:
       - name: Compare seven deployed SSGI departments
         working-directory: governor
         run: node formal43/live.mjs
+      - name: Build the dashboard and exercise all 48 cases in the production bundle
+        working-directory: governor
+        env:
+          OBSERVER_ID: r2wfj-uqaaa-aaack-qaaia-cai
+        run: |
+          make dashboard
+          node tests/formal43-ui.mjs --bundle
+          node tests/expert42-ui.mjs
+          make ui
+          sha256sum deploy/dashboard/site/*

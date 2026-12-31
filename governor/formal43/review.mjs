@@ -45,11 +45,11 @@ export function score(row,i,f=receipt){
  const bound=route===k;
  return {...row,expected:k,typed,route,bound,raw,valid,why,passed:bound&&valid,votes:total(row.bits)};
 }
-const capture=JSON.stringify(trial);
-const pin=trial.formal;
+const capture='6d0655082b8e9f1a72ee3b4b3af180fdf517b603eee823aeb3ae3048ebb970b2';
+const pin='6ab8ea78be9cec5c80ba145219fbec051869256c37c15e3a66f3027a53645e09';
 export async function review(t=trial,f=receipt){
  check(t.rows.length===48&&new Set(t.rows.map(x=>x.id)).size===48,'Invalid test');
- check(JSON.stringify(t)===capture&&t.formal===pin,'Prediction archive mismatch');
+ check(await hash(t)===capture&&t.formal===pin,'Prediction archive mismatch');
  check(await hash(f)===pin&&await hash(source,2)===f.inputs['sources.json'],'Evidence mismatch');
  check(f.upstream.length===2&&f.upstream.every(m=>m.model===source.models[m.name]&&m.distinct>1&&m.witnessLength>1),'Unverified upstream');
  check(f.exit.length===7&&f.exit[0].steps.length===0&&f.exit.slice(1).every(m=>m.steps.length>1),'Incomplete TLC run');
