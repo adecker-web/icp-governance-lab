@@ -81,11 +81,11 @@ jobs:
           cd "$GITHUB_WORKSPACE/governor"
           npm ci --ignore-scripts --no-fund --no-audit
           python3 -m pip install numpy==2.3.5 ziglang==0.14.1
-      - name: Reproduce the forecasts and decision tests
+      - name: Reproduce the forecasts, stress tests and dashboard
         working-directory: governor
         run: |
           set -euo pipefail
           export PATH="$(python3 -c 'import ziglang,os;print(os.path.dirname(ziglang.__file__))'):$PATH"
-          make -f predict62/Makefile evaluate62
+          make -f predict62/Makefile verify62
           git diff --exit-code -- predict62 compose61 repair60 critic59 concept58 scope57 intent56 active55 semantics54 discovery53 reasoning52 gen51 ui trial
-          sha256sum predict62/*.lean predict62/*.json predict62/score.mjs
+          sha256sum predict62/*.lean predict62/*.json deploy/dashboard/site/*

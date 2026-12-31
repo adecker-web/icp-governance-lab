@@ -4,6 +4,14 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 62 · Before the next amendment
+
+[Replay the four examples](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?predict62) · [Study and limitations](governor/predict62/) · [Primary scores](governor/predict62/summary.json) · [Harder cases](governor/predict62/stress-summary.json) · [Certified checkpoint](governor/predict62/receipt.json)
+
+Forecasting future conflicts corrected **both wrong approvals** and recovered all **29 missed approvals** on the Phase 61 amendment replay. Direct retraining did the same. The three readers tied on fresh synthetic cases. On a harder follow-up, exact agreement after amendments reached **49.8%**, up from 46.1% for Phase 61. The new reader made 465 wrong approvals and missed 479 valid ones. It missed negative conditions late in the wording.
+
+A separate backward check matched all 4,096 harder amendment outcomes using a simulated source with known definitions. The new reader remains advisory. The original reviewer and 90-day experiment continue unchanged.
+
 ## Phase 61 · When the order matters
 
 [Replay the two wrong approvals](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?compose61) · [Methods and limits](governor/compose61/) · [Results](governor/compose61/summary.json) · [Certified checkpoint](governor/compose61/receipt.json)

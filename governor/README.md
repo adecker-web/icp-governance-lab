@@ -6,6 +6,14 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 62 · Before the next amendment
+
+[Replay the four examples](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?predict62) · [Study and limitations](predict62/) · [Primary scores](predict62/summary.json) · [Harder cases](predict62/stress-summary.json) · [Certified checkpoint](predict62/receipt.json)
+
+Forecasting future conflicts corrected **both wrong approvals** and recovered all **29 missed approvals** on the Phase 61 amendment replay. Direct retraining did the same. The three readers tied on fresh synthetic cases. On a harder follow-up, exact agreement after amendments reached **49.8%**, up from 46.1% for Phase 61. The new reader made 465 wrong approvals and missed 479 valid ones. It missed negative conditions late in the wording.
+
+A separate backward check matched all 4,096 harder amendment outcomes using a simulated source with known definitions. The new reader remains advisory. The original reviewer and 90-day experiment continue unchanged.
+
 ## Phase 61 · When the order matters
 
 [Replay the two wrong approvals](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?compose61) · [Methods and limits](compose61/) · [Results](compose61/summary.json) · [Certified checkpoint](compose61/receipt.json)
