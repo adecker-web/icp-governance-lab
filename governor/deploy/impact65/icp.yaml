@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-impact65
+    build:
+      steps:
+        - type: pre-built
+          path: impact.wasm

@@ -1,0 +1,1 @@
+{"n":58,"positives":2,"incidents":1,"losses":{"gen2":0.03455848,"history":0.03445011,"pooled":0.03431068},"risk":{"flagged":0,"hits":0,"misses":2,"falseAlarms":0},"exposure":{"flagged":58,"hits":2,"misses":0,"falseAlarms":56},"source":{"covered":58,"missing":0,"flagged":2,"hits":2,"falseAlarms":0,"missed":0}}
