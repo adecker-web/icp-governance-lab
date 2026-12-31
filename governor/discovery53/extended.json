@@ -1,0 +1,12 @@
+{
+  "targeted": 12288,
+  "recovered": 12288,
+  "exactHolds": 12288,
+  "agreementDefers": 12288,
+  "laws": 6561,
+  "pairs": 28,
+  "clean": 6561,
+  "single": 52488,
+  "double": 183708,
+  "wrong": 0
+}

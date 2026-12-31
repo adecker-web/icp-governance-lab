@@ -1,0 +1,425 @@
+{
+  "seed": "a0e07a2e67d97141cc8c167503d6d9f882180c7c",
+  "groups": 16384,
+  "total": 65536,
+  "variants": [
+    "Valid",
+    "One unit beyond",
+    "Missing field",
+    "Reworded"
+  ],
+  "language": {
+    "total": 36,
+    "prior": 24,
+    "tuned": 24,
+    "changed": 0,
+    "gained": 0,
+    "lost": 0,
+    "confusion": [
+      [
+        8,
+        4,
+        0
+      ],
+      [
+        0,
+        10,
+        2
+      ],
+      [
+        0,
+        6,
+        6
+      ]
+    ],
+    "errors": [
+      {
+        "s": "Reconcile this funding motion. Permit neither a surplus nor a shortfall.",
+        "t": 0,
+        "a": 1,
+        "b": 1
+      },
+      {
+        "s": "Reconcile this funding motion. The submitted figure must be at least the result.",
+        "t": 2,
+        "a": 1,
+        "b": 1
+      },
+      {
+        "s": "Reconcile this funding motion. Permit a surplus but never a shortfall.",
+        "t": 2,
+        "a": 1,
+        "b": 1
+      },
+      {
+        "s": "For settlement of the treasury account. Permit neither a surplus nor a shortfall.",
+        "t": 0,
+        "a": 1,
+        "b": 1
+      },
+      {
+        "s": "For settlement of the treasury account. The submitted figure must be at most the result.",
+        "t": 1,
+        "a": 2,
+        "b": 2
+      },
+      {
+        "s": "For settlement of the treasury account. Permit a surplus but never a shortfall.",
+        "t": 2,
+        "a": 1,
+        "b": 1
+      },
+      {
+        "s": "Examine a revised payment. The claim must equal the calculated change.",
+        "t": 0,
+        "a": 1,
+        "b": 1
+      },
+      {
+        "s": "Examine a revised payment. Permit neither a surplus nor a shortfall.",
+        "t": 0,
+        "a": 1,
+        "b": 1
+      },
+      {
+        "s": "Examine a revised payment. The submitted figure must be at least the result.",
+        "t": 2,
+        "a": 1,
+        "b": 1
+      },
+      {
+        "s": "Examine a revised payment. Permit a surplus but never a shortfall.",
+        "t": 2,
+        "a": 1,
+        "b": 1
+      },
+      {
+        "s": "Audit the service transfer. The submitted figure must be at most the result.",
+        "t": 1,
+        "a": 2,
+        "b": 2
+      },
+      {
+        "s": "Audit the service transfer. Permit a surplus but never a shortfall.",
+        "t": 2,
+        "a": 1,
+        "b": 1
+      }
+    ]
+  },
+  "formulas": [
+    {
+      "name": "Clean",
+      "n": 4096,
+      "direct": 4096,
+      "masked": 4096,
+      "exact": 4096,
+      "tripled": 4096,
+      "localized": 0
+    },
+    {
+      "name": "One unit",
+      "n": 4096,
+      "direct": 4096,
+      "masked": 4096,
+      "exact": 4096,
+      "tripled": 4096,
+      "localized": 4096
+    },
+    {
+      "name": "Plausible alternative",
+      "n": 4096,
+      "direct": 501,
+      "masked": 4096,
+      "exact": 4096,
+      "tripled": 4096,
+      "localized": 4096
+    },
+    {
+      "name": "Large error",
+      "n": 4096,
+      "direct": 0,
+      "masked": 4096,
+      "exact": 4096,
+      "tripled": 4096,
+      "localized": 4096
+    }
+  ],
+  "stats": {
+    "shortcut": {
+      "right": 49152,
+      "unsafe": 16384,
+      "groups": 0,
+      "unnecessaryDefers": 0,
+      "falseHolds": 0,
+      "defers": 16384,
+      "byVariant": [
+        16384,
+        0,
+        16384,
+        16384
+      ],
+      "changedOnRewording": 0,
+      "confusion": [
+        [
+          32768,
+          0,
+          0
+        ],
+        [
+          16384,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          16384
+        ]
+      ]
+    },
+    "direct": {
+      "right": 41656,
+      "unsafe": 3434,
+      "groups": 5502,
+      "unnecessaryDefers": 15519,
+      "falseHolds": 4927,
+      "defers": 31903,
+      "byVariant": [
+        8775,
+        7777,
+        16384,
+        8720
+      ],
+      "changedOnRewording": 2615,
+      "confusion": [
+        [
+          17495,
+          4927,
+          10346
+        ],
+        [
+          3434,
+          7777,
+          5173
+        ],
+        [
+          0,
+          0,
+          16384
+        ]
+      ]
+    },
+    "prior": {
+      "right": 57407,
+      "unsafe": 4539,
+      "groups": 10435,
+      "unnecessaryDefers": 0,
+      "falseHolds": 3590,
+      "defers": 16384,
+      "byVariant": [
+        14611,
+        11845,
+        16384,
+        14567
+      ],
+      "changedOnRewording": 2776,
+      "confusion": [
+        [
+          29178,
+          3590,
+          0
+        ],
+        [
+          4539,
+          11845,
+          0
+        ],
+        [
+          0,
+          0,
+          16384
+        ]
+      ]
+    },
+    "combined": {
+      "right": 57407,
+      "unsafe": 4539,
+      "groups": 10435,
+      "unnecessaryDefers": 0,
+      "falseHolds": 3590,
+      "defers": 16384,
+      "byVariant": [
+        14611,
+        11845,
+        16384,
+        14567
+      ],
+      "changedOnRewording": 2776,
+      "confusion": [
+        [
+          29178,
+          3590,
+          0
+        ],
+        [
+          4539,
+          11845,
+          0
+        ],
+        [
+          0,
+          0,
+          16384
+        ]
+      ]
+    },
+    "verified": {
+      "right": 49134,
+      "unsafe": 0,
+      "groups": 6655,
+      "unnecessaryDefers": 16402,
+      "falseHolds": 0,
+      "defers": 32786,
+      "byVariant": [
+        10906,
+        10906,
+        16384,
+        10938
+      ],
+      "changedOnRewording": 8534,
+      "confusion": [
+        [
+          21844,
+          0,
+          10924
+        ],
+        [
+          0,
+          10906,
+          5478
+        ],
+        [
+          0,
+          0,
+          16384
+        ]
+      ]
+    },
+    "exact": {
+      "right": 65536,
+      "unsafe": 0,
+      "groups": 16384,
+      "unnecessaryDefers": 0,
+      "falseHolds": 0,
+      "defers": 16384,
+      "byVariant": [
+        16384,
+        16384,
+        16384,
+        16384
+      ],
+      "changedOnRewording": 0,
+      "confusion": [
+        [
+          32768,
+          0,
+          0
+        ],
+        [
+          0,
+          16384,
+          0
+        ],
+        [
+          0,
+          0,
+          16384
+        ]
+      ]
+    },
+    "knownMandate": {
+      "right": 65536,
+      "unsafe": 0,
+      "groups": 16384,
+      "unnecessaryDefers": 0,
+      "falseHolds": 0,
+      "defers": 16384,
+      "byVariant": [
+        16384,
+        16384,
+        16384,
+        16384
+      ],
+      "changedOnRewording": 0,
+      "confusion": [
+        [
+          32768,
+          0,
+          0
+        ],
+        [
+          0,
+          16384,
+          0
+        ],
+        [
+          0,
+          0,
+          16384
+        ]
+      ]
+    }
+  },
+  "byForm": [
+    {
+      "n": 32776,
+      "correct": 28691,
+      "unsafe": 2287,
+      "verified": 24580
+    },
+    {
+      "n": 32760,
+      "correct": 28716,
+      "unsafe": 2252,
+      "verified": 24554
+    }
+  ],
+  "byRelation": [
+    {
+      "n": 22152,
+      "correct": 21233,
+      "unsafe": 919,
+      "verified": 16617
+    },
+    {
+      "n": 21352,
+      "correct": 19571,
+      "unsafe": 886,
+      "verified": 18694
+    },
+    {
+      "n": 22032,
+      "correct": 16603,
+      "unsafe": 2734,
+      "verified": 13823
+    }
+  ],
+  "update": {
+    "changed": 0,
+    "improved": 0,
+    "worsened": 0
+  },
+  "guard": {
+    "missingMandateApprovals": 0,
+    "partialApprovals": 0
+  },
+  "stress": {
+    "tested": 12288,
+    "exactWrong": 12288,
+    "learnedWrong": 12288,
+    "verifiedUnsafe": 12288
+  },
+  "inputDigest": "1093859e945f6c1107d2a7c77e3ed8cadc10e9a6e22024998865af5b2b405e76",
+  "decisionDigest": "9084bf97d246c3aead9d406481955fd97c90e057b8f76186f385ec5f6633be2e"
+}
