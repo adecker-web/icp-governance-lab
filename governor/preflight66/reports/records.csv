@@ -1,0 +1,4 @@
+index,origin,ref,revision,sha256,recorded_utc,certified_utc,probes,reference_conflicts,changes,known_separations,verdict
+1,Source change,91557bb73f70a9f98c18613c0e68f4d40c3b6bd8,91557bb73f70a9f98c18613c0e68f4d40c3b6bd8,14ef75b19d1e493ce2ec326049bdad2960fd0271ae3aece567fcd0633e464976,2026-12-31 21:20:56 UTC,2026-12-31 21:21:29 UTC,15,0,1,0,Review change
+2,Release candidate,rc--2026-12-31_03-19,539df96322afb38c06bcb03f59ebeecb3c682884,14ef75b19d1e493ce2ec326049bdad2960fd0271ae3aece567fcd0633e464976,2026-12-31 21:21:09 UTC,2026-12-31 21:21:29 UTC,15,0,1,0,Review change
+3,Release tag,release-2026-12-11_03-25-prefer-post-quantum,7a4b215330c455badfad2721089dc71363babffa,65f264954a99d94d264b360955675766e221a918950d7d8f36b79612578ca851,2026-12-31 21:21:20 UTC,2026-12-31 21:21:29 UTC,12,0,0,0,No tracked change

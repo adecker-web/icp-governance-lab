@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 66 · Before the vote
+
+[Live dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?preflight66) · [Study and source](governor/preflight66/) · [Certified opening](governor/preflight66/opening.json) · [Source records](governor/preflight66/reports/records.csv) · [Advance coverage](governor/preflight66/reports/scores.csv)
+
+The SSGI Training Lab checks six execution limits in upstream IC revisions and records potential conflicts before proposals arrive. The first three certified records produced 42 numeric checks with no reference conflicts. A November replay flagged both stages of one known reversal. The prospective test requires an exact revision certified before filing and counts missed coverage separately. The observer has no voting authority.
+
 ## Phase 65 · Proposal consequences
 
 [Live dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?impact65) · [Model and study](governor/impact65/) · [Replay](governor/impact65/replay.csv) · [Prospective scores](governor/impact65/reports/scores.csv) · [Permanent exit scenarios](governor/impact65/scenarios.csv)

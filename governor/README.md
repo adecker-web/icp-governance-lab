@@ -6,6 +6,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 66 · Before the vote
+
+[Live dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?preflight66) · [Study and source](preflight66/) · [Certified opening](preflight66/opening.json) · [Source records](preflight66/reports/records.csv) · [Advance coverage](preflight66/reports/scores.csv)
+
+The SSGI Training Lab checks six execution limits in upstream IC revisions and records potential conflicts before proposals arrive. The first three certified records produced 42 numeric checks with no reference conflicts. A November replay flagged both stages of one known reversal. The prospective test requires an exact revision certified before filing and counts missed coverage separately. The observer has no voting authority.
+
 ## Phase 65 · Proposal consequences
 
 [Live dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?impact65) · [Model and study](impact65/) · [Replay](impact65/replay.csv) · [Prospective scores](impact65/reports/scores.csv) · [Permanent exit scenarios](impact65/scenarios.csv)
