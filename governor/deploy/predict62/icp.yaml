@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-predict62
+    build:
+      steps:
+        - type: pre-built
+          path: train.wasm
