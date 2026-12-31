@@ -4,6 +4,14 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 58 · Learning a rule once
+
+[Compare the readers](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?concept58) · [Methods and limits](governor/concept58/) · [Test results](governor/concept58/summary.json) · [Certified checkpoint](governor/concept58/receipt.json)
+
+On the same 2,176 synthetic situations with unfamiliar wording and no test replies, exact matches rose from **55.7% to 93.0%**. Incorrect grants fell from 265 to 96. The candidate missed the 95% target. It still interpreted “place a moratorium on settlement” as an order to pay. The original 90-day reviewer remains unchanged.
+
+A separate checker learned 48 reusable definitions from 140 simulated replies, including one false reply per group. Those definitions matched all 544 drafts and 512 nested programs. This result depends on stable meanings and a source that respects the one-error limit.
+
 ## Phase 57 · When instructions conflict
 
 [Try one false reply](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?scope57) · [Study and limitations](governor/scope57/) · [Independent checker](governor/scope57/verify.mjs) · [Certified model](governor/scope57/receipt.json)

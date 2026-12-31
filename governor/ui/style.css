@@ -3004,3 +3004,40 @@
  .p57 #log57 li{grid-template-columns:16px minmax(0,1fr) 66px 45px;gap:4px;padding:6px 2px;font-size:12px}
  .p57 .probe57{padding:12px}
 }
+.p58 .bars47 meter:first-of-type::-webkit-meter-optimum-value{background:#f3ca87}
+.p58 .bars47 meter:last-of-type::-webkit-meter-optimum-value{background:#99efb6}
+.p58 .bars47 meter:first-of-type::-moz-meter-bar{background:#f3ca87}
+.p58 .box47 #text58{padding:13px 18px;border-radius:10px;background:#eff6f2;border-left:4px solid #1b7055;margin:16px 0}
+.p58 .box47 #text58 p{margin:4px 0;font-size:16px;font-weight:550;max-width:100%;color:#173e32}
+.p58 .box47 #matrix58 .wrong58{background:#fff2df;color:#793814}
+.p58 .box47 #matrix58 td:last-child{color:#184b3b;font-weight:650}
+.p58 .box47 td small{display:block;margin-top:4px}
+.p58 .box47 #scores58 th:first-child{width:34%}
+.p58 .box47 label,.p58 .box47 select{min-width:0;max-width:100%}
+.p58 .box47 select{display:block;width:100%;text-overflow:ellipsis;margin-top:4px}
+.p58 .box47 .choose57{display:grid;grid-template-columns:minmax(0,1fr) auto auto}
+.p58 #counts58{font-size:14px;display:grid;gap:7px}
+.p58 .box47 #truth58{background:#145941;color:white;border-color:#145941}
+.p58 .box47 #lie58{background:#fff2dc;color:#793814}
+.p58 .box47 .old57>div{overflow-wrap:anywhere;align-content:start}
+.p58 .box47 .old57 b{line-height:1.27}
+.p58 .box47 .old57 strong{font-size:13px}
+.p58 .box47 #words58 b{font-size:16px}
+.p58 #log58{padding:0;counter-reset:item}
+.p58 #log58:empty{display:none}
+.p58 #log58 li{counter-increment:item;display:grid;grid-template-columns:26px minmax(0,1fr) 100px 58px;gap:7px;align-items:center;border-bottom:1px solid var(--line);font-size:13px;padding:8px}
+.p58 #log58 li:before{content:counter(item);font-weight:630;color:#576b62}
+@media(max-width:770px){
+ .p58 .box47 .choose57{grid-template-columns:1fr 1fr}
+ .p58 .box47 #words58{grid-template-columns:minmax(0,1fr);gap:6px}
+ .p58 .box47 .old57>div{padding:12px}
+}
+@media(max-width:550px){
+ .p58 .box47 .choose57 button{min-width:0;line-height:1.3}
+ .p58 .box47 #text58{padding:9px 11px}
+ .p58 .box47 #text58 p{font-size:14px}
+ .p58 #log58 li{grid-template-columns:16px minmax(0,1fr) 66px 45px;gap:4px;padding:6px 2px;font-size:12px}
+ .p58 .box47 #impact58>div{padding:9px 6px}
+ .p58 .box47 #scores58 th{font-size:11px}
+ .p58 .box47 #scores58 th:first-child{width:29%}
+}

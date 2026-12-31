@@ -6,6 +6,14 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 58 · Learning a rule once
+
+[Compare the readers](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?concept58) · [Methods and limits](concept58/) · [Test results](concept58/summary.json) · [Certified checkpoint](concept58/receipt.json)
+
+On the same 2,176 synthetic situations with unfamiliar wording and no test replies, exact matches rose from **55.7% to 93.0%**. Incorrect grants fell from 265 to 96. The candidate missed the 95% target. It still interpreted “place a moratorium on settlement” as an order to pay. The original 90-day reviewer remains unchanged.
+
+A separate checker learned 48 reusable definitions from 140 simulated replies, including one false reply per group. Those definitions matched all 544 drafts and 512 nested programs. This result depends on stable meanings and a source that respects the one-error limit.
+
 ## Phase 57 · When instructions conflict
 
 [Try one false reply](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?scope57) · [Study and limitations](scope57/) · [Independent checker](scope57/verify.mjs) · [Certified model](scope57/receipt.json)
