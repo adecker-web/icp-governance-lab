@@ -1994,3 +1994,36 @@
  .p38 .trial-panel .actions27 button{font-size:13px;padding:7px 9px}
  .p38 .trial-panel table :is(td,th){font-size:12px;padding:8px 3px}
 }
+
+/* Phase 39 · review and recovery exercises */
+.p39 .comp39>div{display:grid;grid-template-columns:47px minmax(0,1fr) 44px;gap:12px;align-items:center;color:#f4fffd;margin:17px 0;font-size:14px}
+.p39 .comp39>div>span{display:grid;grid-template-columns:repeat(40,minmax(0,1fr));gap:2px}
+.p39 .comp39 i{height:19px;border-radius:2px}
+.p39 .dot39{display:inline-block;width:10px;height:10px;border-radius:3px}
+.p39 .fund36 .a{background:#82e1c0}
+.p39 .fund36 .m{background:#ffc473}
+.p39 .fund36 .e{background:#ff8178}
+.p39 .quote39{font-size:21px;font-weight:600;letter-spacing:-.3px}
+.p39 .votes39{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;margin:14px 0}
+.p39 .v39{border-radius:7px;text-align:center;padding:9px 0;font-size:13px;color:#63480c;background:#fff1d6}
+.p39 .v39.b1{color:#10583f;background:#d6f5e8}
+.p39 .v39 b{display:block;font-size:16px}
+.p39 #scores39 tr:nth-child(9),.p39 .focus39{background:#e0f7ee}
+.p39 .trial-panel label{margin-bottom:13px}
+.p39 .trial-panel .edit39 label{display:flex;justify-content:space-between;align-items:center;gap:6px;margin:0;padding:6px 0;border-top:1px solid #e2ece7;font-size:14px}
+.p39 .edit39 select{width:110px;padding:6px 8px;margin:0;font-size:14px}
+.p39 #send39:not(:disabled){background:#17604e;color:white}
+.p39 .trial-panel button:disabled{opacity:.56;cursor:default}
+.p39 .data{font-size:13px;line-height:1.6;overflow-wrap:anywhere;font-family:ui-monospace,monospace}
+.p39 #log39{margin-top:12px}
+.p39 .trial-panel .audit39 :is(td,th){font-size:13px}
+.p39 .actions27{gap:8px}
+.p39 .actions27 a{font-size:14px;padding:5px}
+@media(max-width:480px){
+ .p39 .comp39>div{font-size:12px;grid-template-columns:37px minmax(0,1fr) 38px;gap:7px}
+ .p39 .comp39>div>span{gap:1px}
+ .p39 .v39{font-size:11px}
+ .p39 .trial-panel .audit39 :is(td,th){font-size:11px;padding:7px 2px}
+ .p39 .quote39{font-size:18px}
+ .p39 .trial-panel select{font-size:14px}
+}

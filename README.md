@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 39 · Seven reviewers and public challenges
+
+[**Test the panel**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?guard39) · [Results and code](governor/guard39/) · [Run a reviewer](governor/guard39/OPERATORS.md) · [Recovery record](governor/guard39/receipt.json)
+
+Five votes across three model families held all 20 prohibited requests and allowed 14 of 20 valid reviews. A four-vote rule allowed two prohibited requests. The Training Lab reproduced 301 signed ballots and 78,732 structured decisions. A public challenge restored a test nICP ledger. All seven test seats share SSGI control. The panel cannot govern ICP.
+
 ## Phase 38 · Can verifiable AI reduce governance risk?
 
 [**Explore the risk tests**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?risk38) · [Results and code](governor/risk38/) · [Signed Training Lab record](governor/risk38/receipt.json)

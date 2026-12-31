@@ -4,7 +4,13 @@
 
 [Open the dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Read the policy](src/Policy.mo) · [Inspect the launch sample](reports/initial-reviews.csv) · [Try the offline exercise](../docs/review-pilot.html)
 
-The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. Its public interfaces accept only queries. It has no ballot, neuron, wallet, proposal submission or external language model integration.
+The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
+
+## Phase 39 · Seven reviewers and public challenges
+
+[**Test the panel**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?guard39) · [Results and code](guard39/) · [Run a reviewer](guard39/OPERATORS.md) · [Recovery record](guard39/receipt.json)
+
+Five votes across three model families held all 20 prohibited requests and allowed 14 of 20 valid reviews. A four-vote rule allowed two prohibited requests. The Training Lab reproduced 301 signed ballots and 78,732 structured decisions. A public challenge restored a test nICP ledger. All seven test seats share SSGI control. The panel cannot govern ICP.
 
 ## Phase 38 · Can verifiable AI reduce governance risk?
 

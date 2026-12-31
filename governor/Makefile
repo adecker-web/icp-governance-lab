@@ -917,3 +917,23 @@ refit38: | build
 	python3 risk38/bundle.py
 	node tests/risk38-worker.mjs
 	$(MAKE) test38
+
+.PHONY: test39 verify39 refit39
+test39:
+	node tests/guard39.mjs
+	node tests/guard39-ui.mjs
+	node guard39/report.mjs
+	cmp build/39/summary.json guard39/summary.json
+
+verify39:
+	node tests/guard39.mjs --live
+	node tests/guard39-ui.mjs --live
+
+refit39: | build
+	python3 guard39/restore.py
+	python3 guard39/fit.py --fit --test
+	python3 guard39/bundle.py
+	node tests/guard39-worker.mjs
+	node guard39/exercise.mjs
+	node guard39/exercise.mjs --candidate-test
+	$(MAKE) test39
