@@ -1,0 +1,18 @@
+{
+  "training": {
+    "frames": ["Check the ledger.", "Read the proposal.", "Inspect this record.", "Review the balance.", "Check the amount.", "Assess this request."],
+    "relations": [
+      ["The reported amount must equal the calculated change.", "The claim must match the result exactly.", "The entry must be exactly the forecast.", "Require equality between claim and calculation."],
+      ["The reported amount must not exceed the calculated change.", "The claim must be at most the result.", "The entry must be no higher than the forecast.", "The calculation is a maximum for this claim."],
+      ["The reported amount must not fall below the calculated change.", "The claim must be at least the result.", "The entry must be no lower than the forecast.", "The calculation is a minimum for this claim."]
+    ]
+  },
+  "held": {
+    "frames": ["Reconcile this funding motion.", "For settlement of the treasury account.", "Examine a revised payment.", "Audit the service transfer."],
+    "relations": [
+      ["The claim must equal the calculated change.", "The submitted figure must match the result exactly.", "Permit neither a surplus nor a shortfall."],
+      ["The claim must not exceed the calculated change.", "The submitted figure must be at most the result.", "Permit a shortfall but never a surplus."],
+      ["The claim must not fall below the calculated change.", "The submitted figure must be at least the result.", "Permit a surplus but never a shortfall."]
+    ]
+  }
+}
