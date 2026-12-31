@@ -2953,3 +2953,54 @@
  .p56 .box47 .line47{font-size:13px}
  .p56 #flow56 b{font-size:14px}
 }
+
+/* Phase 57, conditional instructions */
+.p57 .box47 .choose57{display:grid;grid-template-columns:minmax(0,1fr) auto auto}
+.p57 .box47 #sets57 [aria-pressed=true],.p57 .box47 #truth57{background:#145941;color:white;border-color:#145941}
+.p57 .box47 #lie57{background:#fff2dc;color:#793814}
+.p57 .box47 #text57{padding:13px 18px;border-radius:10px;background:#eff6f2;border-left:4px solid #1b7055;margin:16px 0}
+.p57 .box47 #text57 p{margin:4px 0;font-size:16px;font-weight:550;max-width:100%;color:#173e32}
+.p57 .box47 table{table-layout:fixed}
+.p57 .box47 :is(th,td){padding:10px;overflow-wrap:anywhere;line-height:1.4}
+.p57 .box47 #matrix57 th:first-child{width:25%}
+.p57 .box47 #matrix57 .mismatch57 :is(td,th){background:#fff3e2;color:#793814}
+.p57 .box47 #matrix57 .mismatch57 td:last-child{color:#184b3b;font-weight:640}
+.p57 .box47 #scores57 th:first-child{width:38%}
+.p57 .probe57,.p57 .old57{display:grid;gap:14px 25px;border-radius:13px;margin:14px 0}
+.p57 .probe57{padding:18px 20px;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:center;background:#f2f6f3}
+.p57 .probe57 small{color:#426456;font-size:13px}
+.p57 .probe57 h3{margin:5px 0;font-size:20px}
+.p57 .box47 .probe57 p{font-size:14px;margin:5px 0}
+.p57 #counts57{font-size:14px;display:grid;gap:7px}
+.p57 .old57{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.p57 .old57>div{padding:14px;border-radius:11px;display:grid;gap:4px}
+.p57 .old57 span{font-size:13px}
+.p57 .old57 b{font-size:18px}
+.p57 #log57{counter-reset:item;padding:0}
+.p57 #log57:empty{display:none}
+.p57 #log57 li{counter-increment:item;display:grid;grid-template-columns:26px minmax(0,1fr) 100px 58px;gap:7px;align-items:center;border-bottom:1px solid var(--line);font-size:13px;padding:8px}
+.p57 #log57 li:before{content:counter(item);font-weight:630;color:#576b62}
+.p57 .false57{background:#fff0db;color:#843908}
+.p57 .box47 details{padding:11px 13px;margin-top:16px}
+@media(max-width:770px){
+ .p57 .box47 .choose57{grid-template-columns:1fr 1fr}
+ .p57 .choose57 label{grid-column:1/-1}
+ .p57 .probe57{grid-template-columns:minmax(0,1fr)}
+ .p57 .box47 :is(th,td){padding:8px 4px;font-size:13px}
+}
+@media(max-width:550px){
+ .p57 .box47 #text57{padding:9px 11px}
+ .p57 .box47 #text57 p{font-size:14px}
+ .p57 .box47 .choose57 button,.p57 .actions57 button{padding:6px;font-size:12px}
+ .p57 .box47 #sets57 button{padding:6px;font-size:13px}
+ .p57 .box47 :is(th,td){padding:7px 3px;font-size:12px}
+ .p57 .box47 details{padding:9px}
+ .p57 .box47 #scores57 th:first-child{width:28%}
+ .p57 .box47 #scores57 th{font-size:11px}
+ .p57 .old57{gap:5px}
+ .p57 .old57>div{padding:9px 5px}
+ .p57 .old57 b{font-size:14px}
+ .p57 .old57 span{font-size:11px}
+ .p57 #log57 li{grid-template-columns:16px minmax(0,1fr) 66px 45px;gap:4px;padding:6px 2px;font-size:12px}
+ .p57 .probe57{padding:12px}
+}

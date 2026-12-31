@@ -6,6 +6,14 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 57 · When instructions conflict
+
+[Try one false reply](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?scope57) · [Study and limitations](scope57/) · [Independent checker](scope57/verify.mjs) · [Certified model](scope57/receipt.json)
+
+On the same 288 handover clauses, incorrect grants fell from 56 to 16. The new reader with a negation rule scored **100% on related wording and 49.1% on unfamiliar wording** in a separate synthetic test. It missed 28 of 50 conflicts in unfamiliar settings. The original 90-day reviewer remains unchanged.
+
+For the 21 finite rule families and 16 permitted binary questions in this study, **15 replies suffice and are sometimes necessary** when one reply may be false. The evidence checker requires a fixed, supported interpretation and a source that respects that error budget.
+
 ## Phase 56 · Testing the staking handover
 
 [Try the claim simulator](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?intent56) · [Six upgrades and results](intent56/) · [Settlement proof](intent56/Settlement56.lean) · [Certified model](intent56/receipt.json)

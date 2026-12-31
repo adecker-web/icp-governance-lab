@@ -81,6 +81,6 @@ jobs:
         run: |
           set -euo pipefail
           export PATH="$(python3 -c 'import ziglang,os;print(os.path.dirname(ziglang.__file__))'):$PATH"
-          make -f scope57/Makefile evaluate57
+          make -f scope57/Makefile verify57
           git diff --exit-code -- scope57 intent56 active55 semantics54 discovery53 reasoning52 gen51 ui trial
-          sha256sum scope57/*.lean scope57/*.json
+          sha256sum scope57/*.lean scope57/*.json deploy/dashboard/site/*

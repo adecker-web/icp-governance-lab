@@ -110,3 +110,17 @@ for(const family of families.values())for(const key of family){
  }
 }
 console.log('Tested',seen.size,'drafts,',families.size,'families,',tables,'table cases,',paths,'one-error or honest transcripts, maximum',cap);
+import {reader,unpack} from '../scope57/inference.mjs';
+import {existsSync} from 'node:fs';
+const infer=reader(unpack(get('receipt').checkpoint)),sample=get('sample');
+for(const [s,x] of Object.entries(sample))assert.deepEqual(infer(unpack(x)),ranks.arms.native[s]);
+if(existsSync('build/57/held.bin')){
+ const raw=read('build/57/held.bin'),keys=Object.keys(ranks.arms.native).sort();
+ assert.equal(raw.length,keys.length*13636);
+ keys.forEach((s,i)=>{
+  const b=raw.subarray(i*13636,(i+1)*13636);
+  assert.deepEqual(infer(b),ranks.arms.native[s]);
+  if(sample[s])assert.equal(sample[s],b.toString('base64'));
+ });
+ console.log('JS inference matched all',keys.length,'frozen command, connector and root rankings.');
+}
