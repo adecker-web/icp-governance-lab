@@ -61,3 +61,13 @@ assert.throws(()=>parse(opening.wire+line+line));
 assert.throws(()=>parse(opening.wire+line.replace(' 00\n',' 11\n')));
 assert.equal(END,1806388800);archive();
 console.log('59,049 decision vectors, blinded scores, journal integrity, late calls, coverage and incident counts verified.');
+const {reasons,timing,votes}=await import('../integrated68/details.mjs');
+assert.equal(sha(read('integrated68/inputs.json')),predictions.inputs);
+assert.equal(JSON.parse(read('integrated68/profile.json')).inputs,predictions.inputs);
+assert.equal(reasons(Array(10).fill(0)),'All ten checks passed');
+assert.match(reasons([0,0,0,0,0,2,1,0,0,0]),/Runtime · Defer \/ Recovery · Hold/);
+assert.deepEqual(votes([{status:'Rejected',call:1},{status:'Following',call:0},{status:'Rejected',call:2},
+ {status:'Execution failed',call:0},{status:'Open',call:0},{status:'Incomplete',call:1}],'call'),{decided:4,definite:3,aligned:3});
+assert.equal(timing([]),null);
+assert.deepEqual(timing([{timely:true,ms:345,seconds:679,instructions:'23456789012345678'},{timely:false}]),
+ {count:1,ms:345,latency:679,instructions:'23456789012345678'});

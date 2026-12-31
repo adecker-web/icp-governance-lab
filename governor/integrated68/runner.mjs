@@ -7,6 +7,7 @@ import {verify} from '../sgm/api.mjs';
 import {collect} from '../impact65/watch.mjs';
 import {review} from '../rehearse67/run.mjs';
 import {compare} from './review.mjs';
+import {reasons} from './details.mjs';
 import {actions,decode,evaluate,START,END,ensure} from './kernel.mjs';
 const root='integrated68/',path=root+'feed.txt';
 const sha=bytes=>createHash('sha256').update(bytes).digest('hex');
@@ -21,7 +22,7 @@ export function archive(){
   const d=JSON.parse(bytes);
   ensure(d.id===r.id&&d.filed===r.filed&&d.v.join()===r.v.join()&&d.call===r.call&&d.rules===r.rules);
   const v=compare(d,d.model,actions[d.original],d.channel);
-  ensure(v.v.join()===d.v.join()&&v.call===d.call&&v.rules===d.rules);
+  ensure(v.v.join()===d.v.join()&&v.call===d.call&&v.rules===d.rules&&d.reason===reasons(v.v));
   return r;
  });
  return {seen,records,data};
@@ -74,6 +75,7 @@ async function commit(){
   const [[rules,call]]=await book.check([assessment.v]);
   ensure(rules===assessment.rules&&call===assessment.call&&evaluate(assessment.v)[1]===call);
   const item={...input,...assessment,ms,at,channel,model,proof,health,
+    reason:reasons(assessment.v),originalInstructions:String(x.instructions),originalOutput:x.output.map(Number),
     horizon:output.forecast.questions,outlook:output.outlook,exitScenarios:output.impact.permanentExit,
     impact:prior.consequences.impact,source:prior.preflight,rehearsal:prior.rehearsal};
   // Reject a late calculation even though the later on-chain stamp is the

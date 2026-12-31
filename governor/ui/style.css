@@ -3444,3 +3444,50 @@
  .p67 .box47 table :is(th,td):first-child{width:39%}
  .p67 .box47 .banner67 strong{font-size:14px}
 }
+
+/* Phase 68 */
+.p68 .intro47 {grid-template-columns:1fr 1fr 1.3fr}
+.p68 .bars47 .line47{font-size:13px}
+.p68 .bars47 meter{margin:1px 0 7px;height:7px}
+.p68 .intro47 h2 {font-size:clamp(38px,4vw,56px)}
+.p68 .nav68{margin:0 4px 19px;font-size:14px;font-weight:620;color:#126044}
+.p68 .box47{scroll-margin-top:18px}
+.p68 .box47 select{margin-left:7px}
+.p68 .controls47 select{margin-left:0}
+.p68 .box47 button{cursor:pointer;color:#fff;background:#115c48;border-color:#115c48}
+.p68 .box47 button:disabled{opacity:.6;cursor:wait}
+.p68 .box47 .note68,.p68 .health68,.p68 .result68{padding:14px 18px;border-radius:10px;background:#edf5f0;color:var(--ink);margin:15px 0;max-width:none}
+.p68 #finding68{background:#fff2df;color:#73421c;border-left:3px solid #cc894a}
+.p68 .result68{display:flex;align-items:center;gap:12px 30px;flex-wrap:wrap}
+.p68 .result68 h3{font-size:24px;color:var(--accent)}
+.p68 .result68>div:first-child{min-width:144px}
+.p68 .health68{font-weight:570;font-size:14px;white-space:pre-wrap}
+.p68 .box47 .scroll68{max-width:100%;overflow-x:auto}
+.p68 .box47 table{width:100%;border-collapse:collapse;margin:10px 0}
+.p68 .box47 table :is(th,td){padding:11px 12px;text-align:right;border-bottom:1px solid #dae3df;font-size:14px}
+.p68 .box47 table th:first-child{text-align:left}
+.p68 .box47 table thead th{color:#4c695f;font-size:12px}
+.p68 #scores68 tbody tr:last-child{background:#e3f2e9;font-weight:650}
+.p68 #scores68 tbody td:nth-child(3){color:#8b4110;font-weight:660}
+.p68 .box47 details{margin-top:14px}
+@media(max-width:800px){
+ .p68 .intro47{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px 12px}
+ .p68 .bars47{grid-column:1/-1;padding:12px 0 0;border:none;border-top:1px solid #427065}
+ .p68 .box47 table :is(th,td),.p68 .box47 table thead th{font-size:12px;line-height:1.35;padding:10px 4px}
+ .p68 .intro47 .kicker{font-size:10px;letter-spacing:.05em}
+ .p68 .intro47 h2{font-size:35px}
+ .p68 .intro47 p{font-size:12px}
+ .p68 .controls47 :is(label,select,button){min-width:0;width:100%}
+ .p68 .box47 label>select{display:block;margin:4px 0 0}
+ .p68 .box47 .line47 label{width:100%}
+ .p68 #group68{width:100%}
+ .p68 .nav68{gap:10px 15px;font-size:13px}
+}
+.p68 #packet68{max-width:100%;min-width:0}
+.p68 #detail68 .controls47 label{max-width:100%}
+.p68 #detail68 #line68{font-size:17px;color:var(--ink);line-height:1.5}
+.p68 #answer68 table :is(th,td){text-align:center}
+@media(max-width:480px){
+ .p68 #answer68 table :is(th,td),.p68 #answer68 table thead th{font-size:11px;padding:9px 3px}
+ .p68 #packet68{font-size:13px}
+}

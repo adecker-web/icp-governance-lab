@@ -2,6 +2,7 @@
 // into an empty success rate or a predictive win.
 import {ensure,START,END,actions} from './kernel.mjs';
 import {live} from './api.mjs';
+import {votes,reasons} from './details.mjs';
 import {connect,read,verify} from '../sgm/api.mjs';
 import {enforce} from '../sgm/model.mjs';
 import {collect} from '../impact65/watch.mjs';
@@ -51,7 +52,7 @@ export function summarize(rows){
  const policies={};
  for(const key of ['original','rules','raw','call']){
   const accepted=timely.filter(r=>r[key]===0),misses=mature.filter(r=>r.incident&&r[key]===0);
-  policies[key]={proceed:accepted.length,hold:timely.filter(r=>r[key]===1).length,
+  policies[key]={vote:votes(timely,key),proceed:accepted.length,hold:timely.filter(r=>r[key]===1).length,
    defer:timely.filter(r=>r[key]===2).length,misses:misses.length,missedIncidents:countIncident(misses),
    failures:failed.filter(r=>r[key]===0).length,delayed:mature.filter(r=>!r.incident&&r[key]!==0).length};
  }
@@ -80,6 +81,7 @@ export async function board(load=published){
     const at=await verify(x),item=await load(rec.hash);
     if(matched(r,rec,x,at,decision,item)){
      rows.push({id:r.id,status:r.status,timely:true,original:item.original,call:rec.call,raw:rec.v[0],rules:rec.rules,
+      revision:r.next.slice(0,10),reason:reasons(rec.v),originalSeconds:at-rec.filed,
       incident:result.ok?r.incident:null,seconds:rec.certified-rec.filed,ms:item.ms,instructions:String(x.instructions),hash:rec.hash});
      continue;
     }
@@ -87,6 +89,9 @@ export async function board(load=published){
   }
   rows.push({id:r.id,status:r.status,timely:false,message});
  }
- return {seen:book.seen,healthy:result.ok,monitor:book.status,committed:book.rows.length,excluded:result.skipped.length,
+ const h=v1.h,originalOk=!h.issues.some(Boolean)&&!Number(h.pending)&&!Number(h.gaps)&&
+  Number(h.lastScan)>0&&Math.min(book.seen,END)-Number(h.lastScan)<=180;
+ const healthy=result.ok&&result.sourceAvailable&&originalOk&&rows.every(r=>r.timely);
+ return {seen:book.seen,healthy,originalOk,sourceAvailable:result.sourceAvailable,monitor:book.status,committed:book.rows.length,excluded:result.skipped.length,
   rows,summary:summarize(rows)};
 }

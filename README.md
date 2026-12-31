@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 68 · Upgrade review and recovery
+
+[Live dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?integrated68) · [Study and reproduction](governor/integrated68/) · [Locked answers](governor/integrated68/predictions.json) · [Results](governor/integrated68/results.json) · [Collection runs](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-review68.yml)
+
+Gen 2 with checks made 8 unsafe approvals and missed 7 valid requests in 124 synthetic cases. The structured rules made 20 unsafe approvals and missed no valid requests. **The candidate failed the safety requirement and stays advisory.** The SSGI Training Lab verified 240 recovery scenarios and records paired calls separately from the original 90-day experiment. Outside grading and seven-day outcomes are separate tests.
+
 ## Phase 67 · Upgrade rehearsals
 
 [Live dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?rehearse67) · [Study and source](governor/rehearse67/) · [Runtime pairs](governor/rehearse67/pairs.csv) · [IC receipt](governor/rehearse67/opening.json) · [Prospective scores](governor/rehearse67/reports/scores.csv)
