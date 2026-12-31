@@ -69,7 +69,7 @@ theorem preservesSafety (cap budget : Nat) (b : Book) (t : Ticket) (h : Safe cap
   simp only [Safe] at h
   rcases t with ⟨i,k,x⟩
   cases k <;> simp only [step,Safe] <;> split <;> try exact h
-  all_goals split <;> simp only <;> omega
+  all_goals split <;> (try simp only) <;> omega
 
 theorem allHistories (cap budget : Nat) (b : Book) (ts : List Ticket) (h : Safe cap budget b) :
     Safe cap budget (run budget b ts) ∧ Preserves b (run budget b ts) := by

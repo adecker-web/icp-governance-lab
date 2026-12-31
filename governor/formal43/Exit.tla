@@ -10,11 +10,11 @@ Tickets == {"principal","maturity","nICP","cICP","provider","reviewer"}
 NewTokens == {"maturity"}
 Work == {"provider","reviewer"}
 Amount(t) == IF t \in {"principal","provider"} THEN 2 ELSE 1
-Init == /\ ~live /\ staking /\ locked /\ rewards
+Init == /\ live = FALSE /\ staking = TRUE /\ locked = TRUE /\ rewards = TRUE
         /\ owed = [t \in Tickets |-> Amount(t)]
         /\ paid = [t \in Tickets |-> 0]
         /\ inFlight = {} /\ used = {} /\ mint = 0 /\ burn = 0 /\ cash = 3
-Cutover == /\ ~live /\ live' /\ ~staking' /\ ~locked'
+Cutover == /\ ~live /\ live' = TRUE /\ staking' = FALSE /\ locked' = FALSE
            /\ rewards' = (Fault = 1)
            /\ UNCHANGED <<owed,paid,inFlight,used,mint,burn,cash>>
 Start(t) == /\ live /\ t \notin inFlight
