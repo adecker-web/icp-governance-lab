@@ -41,8 +41,8 @@ export function scorecards(cards,calls,prior){
  });
  return {groups,rows,summary:{stats,routing,differences}};
 }
-if(import.meta.main){
- const {readFileSync:read,writeFileSync:write,existsSync}=await import('node:fs');
+if(typeof process!=='undefined'&&process.argv?.[1]?.replaceAll('\\','/').endsWith('/reasoning52/score.mjs')){
+ const {readFileSync:read,writeFileSync:write,existsSync}=process.getBuiltinModule('node:fs');
  const files=['cards','calls','prior'].map(f=>JSON.parse(read('build/52/'+f+'.json')));
  const {summary}=scorecards(...files);
  console.table(summary.stats.map(({topics,...s},i)=>({method:labels[i],...s})));

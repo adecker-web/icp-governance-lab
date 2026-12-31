@@ -2751,3 +2751,37 @@
  .p51 .case51 .line47{font-size:12px}
  .p51 .case51 .tag51{font-size:11px;padding:3px 6px}
 }
+
+/* Phase 52 */
+.p52 .modes52,.p52 .measure52{display:flex;gap:7px;flex-wrap:wrap;margin:15px 0 18px}
+.p52 .box47 button[aria-pressed="true"]{background:#145641;color:white;border-color:#145641}
+.p52 .box47 button:focus-visible,.p52 :is(input,select):focus-visible{outline:3px solid #278768;outline-offset:3px}
+.p52 .fields52{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(106px,100%),1fr));gap:9px;margin:12px 0 6px}
+.p52 .fields52 label{font-size:13px;color:#435d54}
+.p52 .fields52 input{background:white;color:#143d33;border:1px solid #b0c7bc;border-radius:8px;display:block;width:100%;font-size:16px;padding:9px 8px;margin-top:3px;font-variant-numeric:tabular-nums}
+.p52 .fields52 input[aria-invalid=true]{border-color:#b95629}
+.p52 .detail49 #hint52{font-size:12px;color:#576b62;margin-bottom:10px}
+.p52 .detail49 #prompt52{display:block;font-size:15px;line-height:1.55}
+.p52 .box47 .scope47{margin:13px 0 4px}
+.p52 .evidence52{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:17px 0 24px}
+.p52 .evidence52>div{padding:18px 15px;border-radius:12px;background:#edf6f0;display:flex;flex-direction:column;gap:5px}
+.p52 .evidence52 b{font-size:32px;letter-spacing:-.04em}
+.p52 .evidence52 :is(small,span){font-size:13px;color:#3d5b50;line-height:1.45}
+.p52 .caseProof52{padding:17px 18px;border:1px solid var(--line);border-radius:12px;margin-top:16px;font-size:14px}
+.p52 .caseProof52 .line47{padding:5px 0}
+.p52 .caseProof52 p{margin:10px 0 0;font-size:14px}
+.p52 .measure52{margin:8px 0 10px}
+.p52 .measure52 span{font-size:12px;background:#edf1f7;border-radius:6px;padding:6px 10px;color:#374b60;font-weight:600}
+.p52 .caseProof52 .ambiguous52,.p52 #cut52[aria-pressed="true"]{background:#fff3e5;color:#7c3a07;border-color:#e9bf8d}
+.p52 #cut52[aria-pressed="true"]:hover{background:#f7e4cc}
+@media(max-width:700px){
+ .p52 .evidence52{grid-template-columns:1fr}
+ .p52 .evidence52>div{display:grid;grid-template-columns:1fr auto;align-items:center;padding:10px 12px;gap:3px 9px}
+ .p52 .evidence52 span{grid-column:1/-1}
+ .p52 .evidence52 b{font-size:23px}
+ .p52 .caseProof52{padding:10px}
+ .p52 .modes52{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .p52 .modes52 button{font-size:13px;padding:6px}
+ .p52 .caseProof52 .line47 span{overflow-wrap:anywhere}
+ .p52 .controls47 label{max-width:100%}
+}

@@ -13,8 +13,8 @@ export function panel(x){
  const {seats,records,epoch}=attachment(7,x);
  return inspect(seats,records,epoch);
 }
-if(import.meta.main){
- const {readFileSync}=await import('node:fs');
+if(typeof process!=='undefined'&&process.argv?.[1]?.replaceAll('\\','/').endsWith('/reasoning52/oracle.mjs')){
+ const {readFileSync}=process.getBuiltinModule('node:fs');
  const rows=JSON.parse(readFileSync('build/52/fit.json'));
  if(rows.length!==10000||new Set(rows.map(r=>r.text)).size!==10000)throw Error('Wrong training bank');
  for(const r of rows){

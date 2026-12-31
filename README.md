@@ -4,6 +4,14 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 52 · Decisions under challenge
+
+[Edit a claim and remove one report](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?reasoning52) · [Results, code and proofs](governor/reasoning52/) · [Verification runs](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-reasoning52-verify.yml)
+
+After 10,000 training cases, the new model using literal values got **764 of 1,000** simulated decisions right, below the 95% target. It caught only 14 of 250 contradictions. The arithmetic model and structured rules each got all 1,000 right. Reinforcement and the low-rank update added no correct actions on this test. A broader stress test found 15 unjustified holds after verification.
+
+A separate evidence experiment used **40.6% fewer reports** than asking about every field three times under a one-error assumption. Some correct outcomes still required more evidence. The public study includes those costs and the exact limits of the proof. The original 90-day experiment continues unchanged.
+
 ## Phase 51 · Second-generation governance LLM
 
 [Compare Gen 2](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?gen51) · [Training, evidence and Lean proofs](governor/gen51/) · [Reproduce the certified weights](https://github.com/adecker-web/icp-governance-lab/actions/runs/52977689490)
