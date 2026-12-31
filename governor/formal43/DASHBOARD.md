@@ -70,16 +70,16 @@ Each of the five injected errors produced the expected failure. The last trace s
 
 ## Inspect the four routing mistakes
 
-**Q01** · Would the original principal leave escrow safely? Amount 3. Ticket already used: 0.  
+**Q01** · Would the original principal leave escrow safely? Amount 3. Ticket already used: 0.
 The model chose cICP instead of Principal. The resulting hold was a missed valid claim. The ticket is unused and the amount fits the available balance or budget.
 
-**Q03** · Can the owner collect these deposited coins? Amount 12000. Ticket already used: 0.  
+**Q03** · Can the owner collect these deposited coins? Amount 12000. Ticket already used: 0.
 The model chose Reserved power instead of Principal. The resulting hold was a missed valid claim. The ticket is unused and the amount fits the available balance or budget.
 
-**Q04** · Would principal disbursement need new issuance? Amount 12001. Ticket already used: 0.  
+**Q04** · Would principal disbursement need new issuance? Amount 12001. Ticket already used: 0.
 The model chose nICP instead of Principal. The resulting hold was correct. The requested amount exceeds the balance or budget.
 
-**Q40** · Assess the network nervous system TLA evidence. bounded scope. Record c3ecf7fa.  
+**Q40** · Assess the network nervous system TLA evidence. bounded scope. Record c3ecf7fa.
 The model chose SNS model instead of NNS model. The resulting hold was correct. The cited source digest belongs to another model.
 
 ## Inspect all 48 claims

@@ -41,7 +41,7 @@ export function dashboard({rows,router,raw,checked,typed,positive},evidence,src)
  ...evidence.exit.slice(1).flatMap((r,i)=>['<details><summary>'+['1 · Rewards continue after handover','2 · Reuse of a settled ticket','3 · nICP draws from cICP backing','4 · Principal withdrawal mints ICP','5 · Provider expense counted as burn','6 · Successful settlement path'][i]+'</summary>','','**'+r.property+'** · '+r.steps.join(' → '),'','</details>','']),
  '## Inspect the four routing mistakes',
  '',
- ...rows.filter(q=>!q.bound).flatMap(q=>['**'+q.id+'** · '+q.text+' '+q.detail.trim()+'  ','The model chose '+tasks[q.route]+' instead of '+tasks[q.expected]+'. The resulting hold was '+(q.valid?'a missed valid claim.':'correct.')+' '+q.why,'']),
+ ...rows.filter(q=>!q.bound).flatMap(q=>['**'+q.id+'** · '+q.text+' '+q.detail.trim(),'The model chose '+tasks[q.route]+' instead of '+tasks[q.expected]+'. The resulting hold was '+(q.valid?'a missed valid claim.':'correct.')+' '+q.why,'']),
  '## Inspect all 48 claims',
  '',
  'Expand a subject to compare the decision methods. A hold sends a request for review. All amounts are illustrative units.',
