@@ -1,0 +1,60 @@
+name: Reproduce Phase 52 Training Lab weights
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/icp-reasoning52-train.yml
+      - governor/reasoning52/train.*
+      - governor/reasoning52/build.py
+      - governor/reasoning52/cards.py
+      - governor/reasoning52/capture.*
+      - governor/reasoning52/oracle.mjs
+      - governor/reasoning52/prepare.sh
+      - governor/gen51/**
+      - governor/reasoning52/manifest.json
+      - governor/reasoning52/receipt.*
+      - governor/specialist/**
+      - governor/sgm/**
+      - governor/sgm2/**
+      - governor/sgm3/**
+      - governor/expert42/**
+      - governor/swarm41/**
+      - governor/economics/digest.zig
+      - governor/package*.json
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  train:
+    timeout-minutes: 35
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: governor
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Restore the public checkpoint, prompts and task heads
+        run: |
+          set -euo pipefail
+          npm ci --ignore-scripts --no-fund --no-audit --omit=dev
+          python3 -m pip install numpy==2.3.5 ziglang==0.14.1
+          bash reasoning52/prepare.sh
+      - name: Verify paired actions and compute language prefixes
+        run: |
+          python3 reasoning52/cards.py
+          python3 reasoning52/capture.py
+      - name: Reproduce the Lab optimizer and match the IC checkpoint
+        run: |
+          set -euo pipefail
+          export PATH="$(python3 -c 'import ziglang,os;print(os.path.dirname(ziglang.__file__))'):$PATH"
+          python3 reasoning52/build.py
+          node reasoning52/receipt.mjs local
+          node reasoning52/receipt.mjs --full
+          sha256sum reasoning52/manifest.json reasoning52/receipt.json deploy/reasoning52/train.wasm build/52/native.bin
+          git diff --exit-code -- reasoning52 gen51 sgm3 specialist
