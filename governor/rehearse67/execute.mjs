@@ -63,7 +63,7 @@ async function model(pic){
  }
  return sha(JSON.stringify(out));
 }
-async function branch(pic,origin,seed,checkpoint,key,fingerprint){
+async function branch(pic,src,seed,key,fingerprint){
  const a=await app(pic);
  await a.load(seed);
  const loaded=fingerprint(await a.get());
@@ -78,13 +78,32 @@ async function branch(pic,origin,seed,checkpoint,key,fingerprint){
  const version=await a.version(),kept=fingerprint(await a.get());
  const count=await a.append(tail),latest=fingerprint(await a.get());
  const image=await a.image();
- await origin.load(image);
- const returned=fingerprint(await origin.get());
+ // Cross-runtime return always uses a fresh v1, independent of any previous branch.
+ const clean=await app(src);
+ await clean.load(image);
+ await src.tick(2);
+ const returned=fingerprint(await clean.get());
+ const copied=sha(await clean.image())===sha(image);
+ // Restore the old snapshot on a separate application. Verify it first had the complete journal.
+ const origin=await app(src);
+ await origin.append(start);
+ const checkpoint=await origin.snapshot();
+ await origin.append(tail);
+ const committed=fingerprint(await origin.get());
  await origin.restore(checkpoint);
  const restored=fingerprint(await origin.get());
  const replayCount=await origin.append(tail);
  const recovered=fingerprint(await origin.get());
- return [loaded,upgrade,version,kept,count,latest,returned,restored,replayCount,recovered];
+ // Keep a parallel diagnostic for the original in-place import. This canister is never reused.
+ const reused=await app(src);
+ await reused.append(start);
+ await reused.load(image);
+ const immediate=fingerprint(await reused.get());
+ await src.tick(2);
+ const afterTick=fingerprint(await reused.get());
+ const stored=sha(await reused.image())===sha(image);
+ return [loaded,upgrade,version,kept,count,latest,returned,restored,replayCount,recovered,
+   committed,+copied,immediate,afterTick,+stored];
 }
 async function run(left,right,fingerprint){
  const src=await fresh(left);
@@ -98,7 +117,7 @@ async function run(left,right,fingerprint){
    const pic=await fresh(url);
    try{
     const result=[await model(pic)];
-    for(const key of ['two','library'])result.push(await branch(pic,origin,seed,checkpoint,key,fingerprint));
+    for(const key of ['two','library'])result.push(await branch(pic,src,seed,key,fingerprint));
     arms.push(result);
    }finally{await pic.tearDown()}
   }

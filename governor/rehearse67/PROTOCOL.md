@@ -17,3 +17,9 @@ A compatibility warning needs a reproducible new rejection or behavior mismatch 
 ## Reporting
 
 Replay the known rollout pairs separately from new source revisions. Count a release pair once even when multiple stages use it. Freeze the current reference at the same revision as Phase 66. Link new runs to the exact certified source observation. A source timestamp alone cannot establish that a runtime test finished before filing. To earn advance credit require the test record itself to have an IC time certificate strictly before filing, a matching target revision and a matching base for rollout comparisons. Follow the Phase 65 enrollment and reversal criteria. Keep untested candidates in coverage totals. Distinguish an execution warning from an observed reversal or a proven cause. No automatic execution, promotion, vote or change to a review decision.
+
+## Engineering amendment before enrollment
+
+The [first runner](https://github.com/adecker-web/icp-governance-lab/actions/runs/53043658368) reused the old application across branches. The first return on the unchanged runtime read 128 records in 32 of 32 runs. Every subsequent branch read 190. A later branch could therefore inherit a previous result. All 16 initial pairs are unverified. The [original traces](initial.json) and original code at commit f151078a8cf3d156d12cf8497a3a4dc4e5975c0e remain available.
+
+For each branch use a new, empty version 1 destination on the old runtime, allow two ticks, compare every exported stable byte and query the returned journal. Use a separate fresh application for snapshot restoration and verify its complete journal before restoring. Record an additional independent in-place overwrite on an already populated instance, both immediately and after two ticks, with an image comparison. Treat the overwrite as a harness diagnostic. Retain the original workloads, references, repeated trials and controls. No failed initial trial earns forecast credit.
