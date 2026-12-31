@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 64 · Weekly network outlook
+
+[Live dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?outlook64) · [Study and source](governor/outlook64/) · [First forecast](governor/outlook64/opening.csv) · [Public ledger](governor/outlook64/reports/ledger.json) · [Scores](governor/outlook64/reports/scores.csv)
+
+The Training Lab recorded seven estimates before January 1, 2027 UTC, covering upgrade failures, rollout reversals, workload and ICP flows. In 12 historical weeks, Gen 2 led on issuance and net supply error. The historical average did better on failures and rollbacks. The dashboard separates future results from the replay and hypothetical changes to staking. The trial and advisory calls remain unchanged.
+
 ## Phase 63 · Public prediction ledger
 
 [Live forecasts and outcomes](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?forecast63) · [Study and source](governor/forecast63/) · [Opening CSV](governor/forecast63/opening.csv) · [Certified record](governor/forecast63/opening.json)

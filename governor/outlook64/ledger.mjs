@@ -27,11 +27,11 @@ export function append(rows,record,seen){
  const {index,kind,period}=record;
  ensure(Number.isInteger(index)&&index>=0&&index<spec.dates.length,'week index');
  const start=spec.dates[index][0];
- ensure(period.coverage.latest<=seen,'future filing');
  const row=rows.find(r=>r.index===index);
  if(kind==='forecast'){
   ensure(!row&&index>rows.at(-1).index,'duplicate or reordered week');
   ensure(seen>=start-3*DAY&&seen<start&&record.issued===seen,'outside issuance window');
+  ensure(period.coverage.latest<=seen,'future filing');
   const x=checkPeriod(period,start-10*DAY);
   const result=issue(index,x);
   ensure(same(result,record.result),'weekly projection mismatch');
@@ -39,6 +39,7 @@ export function append(rows,record,seen){
  }else{
   ensure(kind==='outcome'&&row&&!row.actual,'missing forecast or duplicate outcome');
   ensure(seen>=start+WEEK,'premature observation');
+  ensure(period.coverage.latest<=seen,'future filing');
   const x=checkPeriod(period,start);
   row.actual={seen,y:[...x.slice(0,6),x[5]-x[4]],failed:period.summary.failed,rollback:period.summary.rollback};
  }

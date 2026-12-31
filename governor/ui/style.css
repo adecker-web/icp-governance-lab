@@ -3245,3 +3245,55 @@
  .p63 #issue63{width:100%}
  .p63 #effects63 table{table-layout:fixed}
 }
+
+/* Phase 64 · Weekly network outlook */
+.p64 #toolbar64{display:flex;padding:14px 20px;gap:10px}
+.p64 #toolbar64 label{margin-right:auto;min-width:0}
+.p64 #toolbar64 select{min-width:min(220px,100%)}
+.p64 #refresh64{background:#155f49;border-color:#155f49;color:white}
+.p64 #last64{white-space:normal;display:block}
+.p64 #lead64 .kicker{letter-spacing:.065em}
+.p64 #lead64 .bars47 h2{color:#bdedcf}
+.p64 #lead64 h2{font-size:clamp(36px,4vw,55px);font-weight:620}
+.p64 #outlook64 table:first-of-type tbody tr:last-child{background:var(--calm)}
+.p64 #scores64 td strong{color:#0b5e47;font-weight:740}
+.p64 #inputs64 label{flex:1 1 170px}
+.p64 #inputs64 input{width:100%;min-width:0}
+.p64 #simulation64{background:var(--calm);border-radius:12px;padding:16px 19px;margin:18px 0}
+.p64 #simulation64 strong{display:block;font-size:clamp(20px,2.1vw,28px);letter-spacing:-.035em;color:#154a3b}
+.p64 #simulation64 p{margin:10px 0 0}
+.p64 #source64 .links47{margin-top:18px}
+.p64 #outlook64 :is(td,th),.p64 #scores64 :is(td,th){font-variant-numeric:tabular-nums}
+@media(max-width:700px){
+ .p64 #toolbar64{padding:14px;gap:8px}
+ .p64 #toolbar64 label,.p64 #toolbar64 select{width:100%}
+ .p64 #outlook64 table small{display:inline}
+ .p64 #scores64 table :is(td,th),.p64 #outlook64 details table :is(td,th){padding:8px 3px;font-size:12px}
+ .p64 .intro47 .line47{font-size:13px}
+ .p64 #lead64 .bars47{display:block}
+}
+@media(max-width:455px){
+ .p64 #scores64 table,.p64 #outlook64 details table{display:block}
+ .p64 #scores64 table :is(thead,tbody),.p64 #outlook64 details table :is(thead,tbody){display:block}
+ .p64 #scores64 tr,.p64 #outlook64 details tr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+ .p64 #scores64 table tr :is(th,td):first-child,.p64 #outlook64 details table tr :is(th,td):first-child{grid-column:1/-1;border:0;padding:7px 0 1px}
+ .p64 #scores64 table tr :is(th,td):not(:first-child),.p64 #outlook64 details table tr :is(th,td):not(:first-child){text-align:left;padding:3px 1px 7px;font-size:11px}
+ .p64 #outlook64>table :is(th,td){font-size:11px}
+ .p64 #outlook64>table td b{font-size:13px}
+ .p64 .box47 #inputs64 label{flex-basis:100%}
+ .p64 #simulation64 .line47{display:grid;grid-template-columns:1fr}
+ .p64 #lead64 p{font-size:12px}
+ .p64 #lead64 .kicker{font-size:10px;letter-spacing:.02em}
+}
+.p64 .times64{display:flex;flex-wrap:wrap;gap:4px 24px}
+.p64 .box47 table :is(td,th){overflow-wrap:normal}
+@media(max-width:480px){
+ .p64 #outlook64>table,.p64 #outlook64>table :is(thead,tbody){display:block}
+ .p64 #outlook64>table tr{display:grid;grid-template-columns:1fr 1.5fr 1fr}
+ .p64 #outlook64>table tr :is(th,td):first-child{grid-column:1/-1;border:0;padding:8px 2px 1px;font-size:12px}
+ .p64 #outlook64>table thead tr th:first-child{display:none}
+ .p64 #outlook64>table tr :is(th,td):not(:first-child){text-align:left;padding:4px 1px 8px;font-size:11px}
+ .p64 #outlook64>table tr :is(th,td):last-child{text-align:right}
+ .p64 #outlook64>table td b{font-size:12px}
+ .p64 .box47 .times64{font-size:11px}
+}
