@@ -1,0 +1,31 @@
+{
+  "report": {
+    "training": {
+      "labels": 24,
+      "queries": 114,
+      "falseReplies": 14,
+      "weightedCost": 11220
+    },
+    "related": {
+      "labels": 24,
+      "queries": 117,
+      "falseReplies": 17,
+      "weightedCost": 11228
+    },
+    "distant": {
+      "labels": 12,
+      "queries": 58,
+      "falseReplies": 8,
+      "weightedCost": 5630
+    }
+  },
+  "lean": {
+    "declarations": 15,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "digest": "1dc09a64561c3a410c40a09baead454b6da37670fb83a6517aaed1e045d3f026"
+  }
+}
