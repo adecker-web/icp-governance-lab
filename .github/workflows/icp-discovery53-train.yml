@@ -1,0 +1,59 @@
+name: Reproduce Phase 53 Training Lab weights
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/icp-discovery53-train.yml
+      - governor/discovery53/train.*
+      - governor/discovery53/build.py
+      - governor/discovery53/lab.py
+      - governor/discovery53/pool.cpp
+      - governor/discovery53/design.json
+      - governor/discovery53/prompts.json
+      - governor/discovery53/manifest.json
+      - governor/discovery53/receipt.*
+      - governor/reasoning52/**
+      - governor/gen51/**
+      - governor/specialist/**
+      - governor/sgm/**
+      - governor/sgm2/**
+      - governor/sgm3/**
+      - governor/expert42/**
+      - governor/swarm41/**
+      - governor/economics/digest.zig
+      - governor/package*.json
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  train:
+    timeout-minutes: 35
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: governor
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Restore the public checkpoint, prompts and task heads
+        run: |
+          set -euo pipefail
+          npm ci --ignore-scripts --no-fund --no-audit --omit=dev
+          python3 -m pip install numpy==2.3.5 ziglang==0.14.1
+          bash reasoning52/prepare.sh
+      - name: Refit the instruction reader and six masked estimators
+        run: |
+          set -euo pipefail
+          export PATH="$(python3 -c 'import ziglang,os;print(os.path.dirname(ziglang.__file__))'):$PATH"
+          node reasoning52/receipt.mjs
+          python3 discovery53/lab.py prepare
+          python3 discovery53/build.py
+          node discovery53/receipt.mjs local
+          node discovery53/receipt.mjs --full
+          sha256sum discovery53/manifest.json discovery53/receipt.json deploy/discovery53/train.wasm build/53/native.bin
+          git diff --exit-code -- discovery53 reasoning52 gen51 sgm3 specialist
