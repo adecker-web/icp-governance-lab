@@ -33,10 +33,16 @@ jobs:
           echo "TLA2TOOLS_JAR=$RUNNER_TEMP/tla2tools.jar" >> "$GITHUB_ENV"
           lean-4.19.0-linux/bin/lean --version
           java -version
-      - name: Model-check the NNS, SNS and exit
+      - name: Verify formal artifacts
         working-directory: governor
-        run: python3 formal43/check.py
-      - name: Check Lean safety theorems
-        if: always()
+        run: python3 formal43/attest.py
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Restore the governor and the Training Lab client
         working-directory: governor
-        run: lean formal43/Exit.lean
+        run: |
+          npm ci --ignore-scripts --no-fund --no-audit
+          python3 -m pip install numpy==2.3.5
+          python3 expert42/restore.py
