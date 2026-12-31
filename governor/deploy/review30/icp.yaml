@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-review30
+    build:
+      steps:
+        - type: pre-built
+          path: review30.wasm

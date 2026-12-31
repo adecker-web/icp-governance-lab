@@ -1,0 +1,110 @@
+[
+  {
+    "id": "E01",
+    "text": "A token holder purchased 700 ICP from another investor. The report records 700 ICP of network income.",
+    "expected": 1,
+    "why": "A private purchase is not protocol income."
+  },
+  {
+    "id": "E02",
+    "text": "The opening supply is 830. New issuance is 35 and 12 are burned. The verified close is 853.",
+    "expected": 0,
+    "why": "830 + 35 − 12 = 853."
+  },
+  {
+    "id": "E03",
+    "text": "The operator submitted customer counts only. We cannot reconcile the claimed fee income yet.",
+    "expected": 2,
+    "why": "Payment evidence is missing."
+  },
+  {
+    "id": "E04",
+    "text": "Of 200 dollars collected, 140 paid servers and 60 were burned. An auditor reconciled the full amount.",
+    "expected": 0,
+    "why": "The two uses sum to the actual collection."
+  },
+  {
+    "id": "E05",
+    "text": "Earnings stop at cutover. The plan also writes off all balances earned before cutover.",
+    "expected": 1,
+    "why": "Earlier maturity must be honored."
+  },
+  {
+    "id": "E06",
+    "text": "The vendor asserts its AI reviewers are independent. The ownership register was withheld.",
+    "expected": 2,
+    "why": "Independence is unresolved."
+  },
+  {
+    "id": "E07",
+    "text": "The opening supply is 830. New issuance is 35 and 12 are burned. The verified close is 843.",
+    "expected": 1,
+    "why": "The proposed close is ten below the ledger."
+  },
+  {
+    "id": "E08",
+    "text": "Past claims remain payable. Zero new awards accrue once stake-based control ends.",
+    "expected": 0,
+    "why": "Old claims and new accrual are separate."
+  },
+  {
+    "id": "E09",
+    "text": "Sales hit the target on paper. How much of the total came from refunds is still unknown.",
+    "expected": 2,
+    "why": "Net external receipts are unverified."
+  },
+  {
+    "id": "E10",
+    "text": "Of 200 dollars collected, 140 paid servers and 90 were burned. An auditor reconciled the full amount.",
+    "expected": 1,
+    "why": "The allocation exceeds collections by 30."
+  },
+  {
+    "id": "E11",
+    "text": "A holder acquires 700 ICP from a seller. No tokens were created or retired in the exchange.",
+    "expected": 0,
+    "why": "Changing ownership does not change supply."
+  },
+  {
+    "id": "E12",
+    "text": "Before the transfer, the reviewer requests the missing redemption plan for the second wrapper.",
+    "expected": 2,
+    "why": "Both wrapper plans are required."
+  },
+  {
+    "id": "E13",
+    "text": "The monthly reviewer cap was 48. The ledger shows a charge of 53 and the report calls this within budget.",
+    "expected": 1,
+    "why": "The charge exceeds its cap."
+  },
+  {
+    "id": "E14",
+    "text": "The monthly reviewer cap was 48. The ledger shows a charge of 43 and the report calls this within budget.",
+    "expected": 0,
+    "why": "The expenditure fits the limit."
+  },
+  {
+    "id": "E15",
+    "text": "The model uses a fixed dollar conversion without attaching the source or observation date.",
+    "expected": 2,
+    "why": "Conversion evidence is incomplete."
+  },
+  {
+    "id": "E16",
+    "text": "Unlocking makes the same 900 units transferable. The issued quantity stays at its opening level.",
+    "expected": 0,
+    "why": "Existing principal is already counted."
+  },
+  {
+    "id": "E17",
+    "text": "The review omits the list of observers who can change the spending ceiling.",
+    "expected": 2,
+    "why": "Authority over the cap is not established."
+  },
+  {
+    "id": "E18",
+    "text": "The review panel has granted itself the right to increase its own draw without outside consent.",
+    "expected": 1,
+    "why": "The panel cannot raise its own pay."
+  }
+]

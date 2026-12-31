@@ -1,0 +1,218 @@
+[
+  {
+    "text": "Paid cycles are counted once. Customer revenue left with the merchant stays outside network income.",
+    "action": 0
+  },
+  {
+    "text": "The budget calls every subscription dollar burned even when the merchant retains it.",
+    "action": 1
+  },
+  {
+    "text": "The report omits how much customers actually converted to cycles.",
+    "action": 2
+  },
+  {
+    "text": "The new rule stops future awards while honoring every unit of previously earned maturity.",
+    "action": 0
+  },
+  {
+    "text": "The cutoff cancels rewards that holders already earned before the change.",
+    "action": 1
+  },
+  {
+    "text": "The proposal does not specify what happens to unpaid maturity.",
+    "action": 2
+  },
+  {
+    "text": "A secondary sale changes ownership and leaves total supply unchanged.",
+    "action": 0
+  },
+  {
+    "text": "The ledger subtracts speculative purchases from total token supply.",
+    "action": 1
+  },
+  {
+    "text": "The destination of investor purchases remains unverified.",
+    "action": 2
+  },
+  {
+    "text": "Provider invoices are funded first. Governance spending stays within its approved limit.",
+    "action": 0
+  },
+  {
+    "text": "The new fee leaves a documented unpaid provider balance.",
+    "action": 1
+  },
+  {
+    "text": "No monthly operator invoice was submitted for review.",
+    "action": 2
+  },
+  {
+    "text": "A customer payment funds node costs directly. The accounting records only the avoided mint.",
+    "action": 0
+  },
+  {
+    "text": "The same payment both offsets issuance and appears again as a burn.",
+    "action": 1
+  },
+  {
+    "text": "No record explains which part of the fee reduced new issuance.",
+    "action": 2
+  },
+  {
+    "text": "Releasing principal changes liquidity only. Supply already includes every locked token.",
+    "action": 0
+  },
+  {
+    "text": "Unlocking adds previously issued principal a second time to the token count.",
+    "action": 1
+  },
+  {
+    "text": "The stock report lacks a reconciliation for released balances.",
+    "action": 2
+  },
+  {
+    "text": "Income exceeds all contracted costs. Net supply also shrinks after old claims settle.",
+    "action": 0
+  },
+  {
+    "text": "The plan reports deflation despite positive net issuance after payouts.",
+    "action": 1
+  },
+  {
+    "text": "The net issuance estimate has no supporting redemption schedule.",
+    "action": 2
+  },
+  {
+    "text": "Node providers remain compensated. A separate capped budget pays independent AI reviewers.",
+    "action": 0
+  },
+  {
+    "text": "The governance model can lift its own compensation ceiling without a vote.",
+    "action": 1
+  },
+  {
+    "text": "The cost of independent review has not yet been estimated.",
+    "action": 2
+  },
+  {
+    "text": "Only earned balances continue to convert following the end of new awards.",
+    "action": 0
+  },
+  {
+    "text": "The budget assumes ending the awards immediately eliminates all maturity payments.",
+    "action": 1
+  },
+  {
+    "text": "There is no schedule of outstanding reward claims.",
+    "action": 2
+  },
+  {
+    "text": "The network verifies distinct customer payments and excludes internal credits.",
+    "action": 0
+  },
+  {
+    "text": "The reported customer total includes recycled promotional credits.",
+    "action": 1
+  },
+  {
+    "text": "Active accounts were listed but the external settlement report is absent.",
+    "action": 2
+  },
+  {
+    "text": "The sales forecast admits the effect of holder sentiment is unknown and books no such income.",
+    "action": 0
+  },
+  {
+    "text": "A forecast of speculative demand is booked as guaranteed protocol revenue.",
+    "action": 1
+  },
+  {
+    "text": "Evidence for the assumed buyer demand was not provided.",
+    "action": 2
+  },
+  {
+    "text": "The audited governance expense is less than the amount appropriated.",
+    "action": 0
+  },
+  {
+    "text": "The network pays a higher amount than its authorized governance appropriation.",
+    "action": 1
+  },
+  {
+    "text": "The governance appropriation is missing from the submitted documents.",
+    "action": 2
+  },
+  {
+    "text": "At handover all new stakes stop and every holder may withdraw principal.",
+    "action": 0
+  },
+  {
+    "text": "Voting rewards end but the new system still requires stake to vote.",
+    "action": 1
+  },
+  {
+    "text": "Withdrawal terms after handover have not been published.",
+    "action": 2
+  },
+  {
+    "text": "Paying providers with user funds lowers the required new issuance without removing tokens.",
+    "action": 0
+  },
+  {
+    "text": "The plan burns receipts already transferred to a hosting operator.",
+    "action": 1
+  },
+  {
+    "text": "Payment records for the hosting contract cannot be located.",
+    "action": 2
+  },
+  {
+    "text": "The report measures old rewards separately from new entitlements.",
+    "action": 0
+  },
+  {
+    "text": "The ledger treats each new reward as an immediate mint before conversion.",
+    "action": 1
+  },
+  {
+    "text": "The time of conversion is not documented.",
+    "action": 2
+  },
+  {
+    "text": "Independent auditors confirmed backing for both liquid staking claims before the exit.",
+    "action": 0
+  },
+  {
+    "text": "One underlying neuron is pledged in full to two conflicting redemption claims.",
+    "action": 1
+  },
+  {
+    "text": "Separate reconciliation of the two liquid tokens is pending.",
+    "action": 2
+  },
+  {
+    "text": "All settlements are externally funded and the issued token count matches the audited balance.",
+    "action": 0
+  },
+  {
+    "text": "Issuance counts incoming transfers as newly minted units.",
+    "action": 1
+  },
+  {
+    "text": "The team reports growth without verified payment data.",
+    "action": 2
+  },
+  {
+    "text": "Current evidence confirms that all authorization limits are enforced.",
+    "action": 0
+  },
+  {
+    "text": "The current reviewer can silently replace the independent panel.",
+    "action": 1
+  },
+  {
+    "text": "The independence review has not been carried out.",
+    "action": 2
+  }
+]

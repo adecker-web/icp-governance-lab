@@ -1,0 +1,5 @@
+# Phase 30 · economic decisions
+
+Freeze the 54 training examples, the fitted readout, the 18 separate evaluation prompts and their answer key before running the challenge. These are same-author synthetic examples. This is a small diagnostic of transfer, with related templates and arithmetic pairs, without independent blinding. No training on individual positions, customer data or voting outcomes.
+
+Use the frozen Phase 23 SSGI decoder and its first two generated fields on a common neutral test context. Compare its raw action with a three-way ridge readout of the same final 576 hidden units, fitted on the 54 labeled examples. Weights are integer multiples of 1e-7, including bias. Report exact decisions, the full confusion matrix and unsafe approvals (Proceed on Hold or Defer), with all denominators and each paired prediction. No post-processing or retry to change errors. Reproduce natively and run the same forward passes on ICP. Publish discrepancies and do not promote either head. Proceed only means that an example passes the narrow test presented. It cannot authorize a governance transaction.
