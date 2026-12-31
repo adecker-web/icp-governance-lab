@@ -817,3 +817,23 @@ verifyCashflow:
 	python3 cashflow/capture.py --verify
 	node cashflow/settlements.mjs --verify
 	node cashflow/registry.mjs --verify
+
+.PHONY: test34 verify34 refit34
+test34:
+	node tests/parity34.mjs
+	node tests/parity34-ui.mjs
+	node parity34/report.mjs
+	cmp build/34/summary.json parity34/summary.json
+	cmp build/34/valuation.json parity34/valuation.json
+	node parity34/prepare.mjs
+	cmp build/34/train-worlds.json parity34/train-worlds.json
+
+verify34:
+	node tests/parity34-ui.mjs --live
+
+refit34: | build
+	python3 parity34/restore.py
+	python3 parity34/fit.py --embed --fit --test
+	python3 parity34/bundle.py
+	node tests/parity34-worker.mjs
+	$(MAKE) test34

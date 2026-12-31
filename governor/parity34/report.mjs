@@ -1,0 +1,14 @@
+import {mkdirSync,writeFileSync} from 'node:fs';
+import {run} from './replay.mjs';
+import {report,forecasts,evaluations} from './score.mjs';
+const study=await run(),result=await report(study);
+mkdirSync('build/34',{recursive:true});
+const stringify=x=>JSON.stringify(x,(_,v)=>typeof v==='number'?Number(v.toPrecision(12)):v,2)+'\n';
+writeFileSync('build/34/summary.json',stringify(result));
+writeFileSync('build/34/paths.csv',forecasts(study));
+writeFileSync('build/34/decisions.csv',evaluations(study));
+console.log(result.metrics,result.errors,result.record,result.reference.map(r=>r.stress));
+import {valuationStudy} from './valuation.mjs';
+const addendum=valuationStudy();
+writeFileSync('build/34/valuation.json',stringify(addendum));
+console.log('Additional sensitivity outside the certificate',addendum.eligible,addendum.parity,addendum.terminal.bp,addendum.allYears.bp);

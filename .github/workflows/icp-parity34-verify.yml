@@ -1,0 +1,41 @@
+name: Verify the Phase 34 staking exit and former-staker comparison
+on:
+  push:
+    branches: [main]
+    paths:
+      - governor/parity34/**
+      - governor/deploy/parity34/**
+      - governor/cashflow/**
+      - governor/revenue/**
+      - governor/optimizer/**
+      - governor/economics/**
+      - governor/specialist/**
+      - governor/ui/parity34.mjs
+      - governor/ui/app.mjs
+      - governor/ui/index.html
+      - governor/ui/style.css
+      - governor/tests/parity34*.mjs
+      - governor/Makefile
+      - .github/workflows/icp-parity34-verify.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Verify signed output, holder economics and dashboard
+        working-directory: governor
+        run: |
+          set -eu
+          npm ci --ignore-scripts --no-fund --no-audit
+          make test34
+          git diff --exit-code -- parity34

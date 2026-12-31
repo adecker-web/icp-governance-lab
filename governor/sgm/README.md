@@ -11,6 +11,12 @@
 
 The worker is part of the same reviewer. It has no separate vote. Both share the SSGI controller. The [reviewer interface](sgm.did) offers queries only. Calling `assess` checks an example policy input. It does not run the model or add a journal entry.
 
+## Phase 34 · Can former stakers break even?
+
+[**Test the exit plans**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?parity34) · [Public code and findings](../parity34/) · [Certified Lab result](../parity34/receipt.json)
+
+At a fixed conversion price, saving $2.59 per agent each month or adding 1,569 paying agents closes the original year-20 gap. Both fall short when monthly conversions adjust with supply. No tested self-funded plan protects both groups across both assumptions. The Training Lab reproduced all 12 policy searches and 40 model decisions. The model answered 33 correctly after checks, including 15 of 20 eligible proposals. It should have withheld two recommendations. The [full results](../parity34/) explain the shortfalls, cost of an outside settlement and limits of the handover proposal.
+
 ## Phase 33 audit · Mission 70 and Cloud Engine revenue
 
 [Review the correction](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?cashflow) · [Data, source and replay](../cashflow/)

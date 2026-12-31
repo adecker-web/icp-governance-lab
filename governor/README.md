@@ -6,6 +6,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. Its public interfaces accept only queries. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 34 · Can former stakers break even?
+
+[**Test the exit plans**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?parity34) · [Public code and findings](parity34/) · [Certified Lab result](parity34/receipt.json)
+
+At a fixed conversion price, saving $2.59 per agent each month or adding 1,569 paying agents closes the original year-20 gap. Both fall short when monthly conversions adjust with supply. No tested self-funded plan protects both groups across both assumptions. The Training Lab reproduced all 12 policy searches and 40 model decisions. The model answered 33 correctly after checks, including 15 of 20 eligible proposals. It should have withheld two recommendations. The [full results](parity34/) explain the shortfalls, cost of an outside settlement and limits of the handover proposal.
+
 ## Phase 33 audit · Mission 70 and Cloud Engine revenue
 
 [Review the correction](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?cashflow) · [Data, source and replay](cashflow/)

@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 34 · Can former stakers break even?
+
+[**Test the exit plans**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?parity34) · [Public code and findings](governor/parity34/) · [Certified Lab result](governor/parity34/receipt.json)
+
+At a fixed conversion price, saving $2.59 per agent each month or adding 1,569 paying agents closes the original year-20 gap. Both fall short when monthly conversions adjust with supply. No tested self-funded plan protects both groups across both assumptions. The Training Lab reproduced all 12 policy searches and 40 model decisions. The model answered 33 correctly after checks, including 15 of 20 eligible proposals. It should have withheld two recommendations. The [full results](governor/parity34/) explain the shortfalls, cost of an outside settlement and limits of the handover proposal.
+
 ## Phase 33 audit · Mission 70 and Cloud Engine revenue
 
 [Review the correction](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?cashflow) · [Data, source and replay](governor/cashflow/)
