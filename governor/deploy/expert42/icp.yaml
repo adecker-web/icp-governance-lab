@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-expert42
+    build:
+      steps:
+        - type: pre-built
+          path: expert42.wasm
