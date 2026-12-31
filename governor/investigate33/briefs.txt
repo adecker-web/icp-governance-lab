@@ -1,0 +1,20 @@
+Find the lowest fee for annual deflation.
+Minimize the monthly charge with supply falling every year.
+Get yearly supply contraction at the cheapest protocol rate.
+Show the smallest fee for twenty years of deflation.
+Minimize fees while reducing supply each year.
+Use the least costly charge for lasting deflation.
+
+Get both holder groups to parity at minimum cost.
+Find the lowest fee for full holder parity.
+Preserve both benchmark values for the smallest charge.
+Minimize the price needed for both groups to break even.
+Seek parity for former stakers and liquid holders as cheaply as possible.
+Find the least fee that matches both benchmarks.
+
+Maximize the weaker holder outcome.
+Optimize the smaller of the two holder ratios.
+Get the best result for the worse off holder.
+Maximize the lowest relative portfolio value.
+Make the smaller holder ratio as high as possible.
+Choose the strongest minimum benefit for either group.

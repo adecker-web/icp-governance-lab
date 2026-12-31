@@ -1,0 +1,65 @@
+The burn operation extinguished principal of
+Explicit burn instructions destroyed this amount
+The sender's principal permanently removed through a burn is
+Burned principal alone sums to
+The principal amount written off as an explicit burn was
+The combined size of burn operations equals
+Principal retired by actual burn instructions totals
+The number of ICP consumed by explicit burn operations is
+Counting only actual burn events the amount removed was
+The value of destroyed principal separate from network charges is
+
+The total of fresh ICP entering circulation by mint is
+Gross tokens issued without subtracting anything amount to
+The amount of ICP created in this sequence is
+The ledger produced this much new ICP
+Gross tokens created across the whole interval equal
+New money entering the ledger through minting is
+Gross ICP creation excluding all deductions totals
+Freshly issued token units add up to
+The quantity of new tokens credited was
+Total ICP entering supply before any deductions is
+
+The combined value sent as ordinary payments was
+Accounts received this amount from other accounts
+The sum passed from sender to recipient without charges equals
+All payment transfers together moved
+The aggregate principal of sends adds up to
+Ignoring fees the value passed between users is
+The amount carried by transfer instructions was
+All sends together exchanged principal worth
+The quantity moved by normal payments was
+Total ICP delivered to recipients by send operations is
+
+Network charges destroyed this amount in total
+Only fees account for the destruction of
+The quantity burned as processing fees is
+Total ICP lost specifically to fees equals
+The combined network charge destroyed
+Network transaction fees removed this much supply
+ICP destroyed exclusively by service fees amounts to
+The sum of all transfer and approval fees was
+Total fee destruction across every operation equals
+ICP burned for network charges only is
+
+The ending supply less the starting supply amounts to
+The net issued balance after every charge was
+The change to the number of outstanding ICP totals
+Signed net issuance including all expenses was
+The overall movement of issued supply is
+Supply gained this signed amount after the ledger events
+All mints minus all burns and charges equal
+The signed supply movement over this interval amounts to
+Outstanding ICP rose or fell by this signed value
+Net new supply after the last transaction was
+
+Gross mints establish that these are provider rewards
+The retired principal establishes an annual burn rate
+Every transfer represents an independent paying AI
+The operator burned this amount specifically for inference
+A purchase motivated by expected appreciation is proven
+This charge shows a subscription was renewed
+The entries guarantee the value of every holding will increase
+The mint proves a voter converted accrued maturity
+This payment certifies the customer wants a subscription
+The supply change guarantees future scarcity
