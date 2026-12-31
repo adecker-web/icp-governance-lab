@@ -1032,3 +1032,26 @@ refit43: proofs43
 verify43: refit43 dashboard
 	node tests/formal43-ui.mjs --bundle
 	node formal43/live.mjs
+
+.PHONY: test44 proofs44 refit44 verify44
+test44:
+	node tests/proof44.mjs
+	node proof44/report.mjs
+	cmp build/44/lines.json proof44/lines.json
+	cmp build/44/DASHBOARD.md proof44/DASHBOARD.md
+	node tests/proof44-ui.mjs
+
+proofs44:
+	python3 proof44/prove.py --audit
+	python3 proof44/prove.py NC --guess 3
+	python3 tests/proof44-checks.py
+
+refit44: proofs44
+	python3 expert42/restore.py
+	python3 proof44/learn.py
+	node tests/proof44.mjs --refit
+
+verify44: refit44 test44 dashboard
+	node tests/proof44-ui.mjs --bundle
+	node tests/formal43-ui.mjs --bundle
+	node proof44/live.mjs

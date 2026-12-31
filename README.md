@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 44 · Which payments can follow each other?
+
+[Try a payment rule](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?proof44) · [35 proofs and results](governor/proof44/DASHBOARD.md) · [Run the search](governor/proof44/) · [Verification runs](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-proof44-verify.yml)
+
+The model proposed the right rule first on **7 of 12 held-out pairs**. Counterexamples corrected five overly strict rules. Guided search took 17 proposals compared with 22 in fixed order. Lean verified 35 rules across training and evaluation and refuted 133 alternatives. The results apply to a fixed set of payment conditions after the proposed staking exit. SSGI has no payment or voting authority.
+
 ## Phase 43 · Formal verification for the staking exit
 
 [Inspect the live decisions](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?formal43) · [All 48 claims](governor/formal43/DASHBOARD.md) · [Run a new question](governor/formal43/) · [Verification runs](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-formal43-verify.yml)

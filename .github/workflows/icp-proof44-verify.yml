@@ -1,0 +1,63 @@
+name: Verify Phase 44 payment theorems
+on:
+  push:
+    branches: [main]
+    paths:
+      - governor/proof44/**
+      - governor/formal43/Exit.lean
+      - governor/expert42/**
+      - governor/swarm41/**
+      - governor/specialist/**
+      - governor/ui/**
+      - governor/tests/proof44*
+      - governor/build-ui.mjs
+      - governor/Makefile
+      - governor/package*.json
+      - .github/workflows/icp-proof44-verify.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OBSERVER_ID: r2wfj-uqaaa-aaack-qaaia-cai
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Verify Lean and restore the Training Lab dependencies
+        run: |
+          set -euo pipefail
+          echo "SOURCE_TREE=$(git rev-parse HEAD^{tree})"
+          cd "$RUNNER_TEMP"
+          curl --retry 3 -fsSL https://github.com/leanprover/lean4/releases/download/v4.19.0/lean-4.19.0-linux.tar.zst -o lean.tar.zst
+          echo "6fe3ce97a58f44e2b3567d455b994eacec5bfe9ae7774f2a573444480ba813fe  lean.tar.zst" | sha256sum -c -
+          tar --zstd -xf lean.tar.zst
+          echo "$RUNNER_TEMP/lean-4.19.0-linux/bin" >> "$GITHUB_PATH"
+          cd "$GITHUB_WORKSPACE/governor"
+          npm ci --ignore-scripts --no-fund --no-audit
+          python3 -m pip install numpy==2.3.5
+      - name: Replay evidence and regenerate the proof index
+        working-directory: governor
+        run: make test44
+      - name: Prove each rule, try a false theorem and refit from the frozen decoder
+        working-directory: governor
+        run: make refit44
+      - name: Compare 512 advisory classifiers across seven SSGI departments
+        working-directory: governor
+        run: node proof44/live.mjs
+      - name: Test all 168 conditions in the dashboard and check earlier routes
+        working-directory: governor
+        run: |
+          make dashboard
+          node tests/proof44-ui.mjs --bundle
+          node tests/formal43-ui.mjs --bundle
+          make ui
+          git diff --exit-code -- proof44
+          sha256sum proof44/{proposal.json,record.json,Training.lean,Evaluation.lean} deploy/dashboard/site/*
