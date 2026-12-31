@@ -60,7 +60,7 @@ with sync_playwright() as p:
     assert '216 new' in page.locator('#round51').inner_text()
     if online:
         page.locator('#live51').click()
-        page.wait_for_function("document.getElementById('live51').disabled===false",timeout=35000)
+        page.locator('#live51:enabled').wait_for(state='visible',timeout=35000)
         note=page.locator('#status51').inner_text()
         print('Journal',note)
         assert 'certified rollout' in note
