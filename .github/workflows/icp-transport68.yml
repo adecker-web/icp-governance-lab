@@ -1,0 +1,45 @@
+name: Rehearse Phase 68 feed upgrades
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/icp-transport68.yml
+      - governor/integrated68/upgrade-check.mjs
+      - governor/preflight66/*.mo
+      - governor/rehearse67/*.mo
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Check stable declarations and upgrade both readers in isolation
+        working-directory: governor
+        run: |
+          set -euo pipefail
+          npm ci --ignore-scripts --no-fund --no-audit
+          bash forecast63/deps.sh
+          python3 rapid/deps.py
+          mkdir -p build/68 "$RUNNER_TEMP/prior"
+          git -C .. archive 81fd61958404928d6387368c3d8e18d0009a05af governor | tar x -C "$RUNNER_TEMP/prior"
+          build() {
+            "$GOV/build/motoko/moc" --package core "$GOV/build/motoko/core/src" --package sha2 "$GOV/build/7/sha2.tar.gz-dir/src" --stable-types --public-metadata candid:service --release -o "$1" "$2"
+          }
+          GOV=$PWD
+          for d in preflight66 rehearse67; do
+            n=${d%??}
+            (cd "$RUNNER_TEMP/prior/governor" && build "$GOV/build/68/$d.wasm" "$d/${n^}.mo")
+            build "deploy/$d/$n.wasm" "$d/${n^}.mo"
+            build/motoko/moc --stable-compatible "build/68/$d.most" "deploy/$d/$n.most"
+          done
+          node integrated68/upgrade-check.mjs

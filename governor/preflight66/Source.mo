@@ -35,13 +35,21 @@ module {
   type Response={status:Nat;headers:[Header];body:Blob};
   type Args={url:Text;method:{#get};max_response_bytes:?Nat64;body:?Blob;headers:[Header];
     is_replicated:?Bool;transform:?{function:shared query ({response:Response;context:Blob})->async Response;context:Blob}};
-  func get(url:Text,limit:Nat64,json:Bool):async* Blob{
+  func fetch(url:Text,limit:Nat64,json:Bool):async* Blob{
     let ic:actor {http_request:shared Args->async Response}=actor("aaaaa-aa");
     let hs:[Header]=if(json) [{name="Accept";value="application/json"}] else [];
-    let r=await (with timeout=22) ic.http_request({url;method=#get;is_replicated=?false;headers=hs;
+    let r=await (with timeout=15) ic.http_request({url;method=#get;is_replicated=?false;headers=hs;
       max_response_bytes=?limit;transform=null;body=null});
     if(r.status!=200 or r.body.size()==0)throw Error.reject("Public source HTTP "#Nat.toText(r.status));
     r.body
+  };
+  // A transport error gets a second request on the same allowlisted origin.
+  // Do not retry a malformed 200 response through a different parser.
+  func get(url:Text,limit:Nat64,json:Bool):async* Blob{
+    try { await* fetch(url,limit,json) } catch(_) {
+      let sep=if(Text.contains(url,#char '?'))"&" else "?";
+      await* fetch(url#sep#"ssgi_retry=1",limit,json)
+    }
   };
   public func utf8(b:Blob):async* Text{
     switch(Text.decodeUtf8(b)){case null throw Error.reject("Source encoding");case(?t)t}

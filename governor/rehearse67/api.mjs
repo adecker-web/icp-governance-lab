@@ -58,7 +58,8 @@ export async function verify(receipt,{agent,earlier}={}){
   return Certificate.create({certificate:unpack(s),principal:{canisterId},rootKey,disableTimeVerification:archive||!agent});
  };
  const [m,p]=await Promise.all([check(receipt.module),check(receipt.proof)]);
- ensure(leaf(m,'module_hash')===manifest.wasm,'unexpected module');
+ // Old module pins are valid only for archived envelopes. Live reads require the upgrade.
+ ensure(leaf(m,'module_hash')===manifest.wasm||(!agent&&leaf(m,'module_hash')==='7c5c49cf3d59848e74200908dbd8e0eb1fada6c539e7b0d751df6d39bc1b4a7f'),'unexpected module');
  ensure(leaf(p,'certified_data')===await rootOf(receipt.wire),'incorrect certified journal');
  const seen=time(p),moduleTime=time(m);
  ensure(Math.abs(seen-moduleTime)<=180&&Math.min(seen,moduleTime)>=issued&&seen>=(rows.at(-1)?.time??issued),'invalid time');

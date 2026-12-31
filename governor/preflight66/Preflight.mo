@@ -110,7 +110,7 @@ persistent actor Preflight {
       if(clock>=pending+3)await* seal(clock)
     } else {
       for(i in [0,1,2].values()){
-        let delay=if(errors[i]=="")900 else 180;
+        let delay=if(errors[i]=="")900 else 60;
         if(clock>=attempts[i]+delay and started==clock and now() < F.finish){
           try {await* poll(i,clock)} catch(e){
             if(started==clock)errors[i]:=if(Text.contains(Error.message(e),#text "Unrecognized source"))"Source format changed" else "Read failed. Retrying"

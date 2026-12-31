@@ -39,19 +39,28 @@ persistent actor Rehearse {
     accepted#=line#"\n";count+=1;pending:=at
   };
   do {
-    for(line in F.opening.values()){
+    if(count==0)for(line in F.opening.values()){
       assert R.valid(line);
       append(line,opened)
     };
     CD.set(Proof.digest(wire))
   };
-  func read():async* ?Text{
+  func request(branch:Text):async* ?Text{
     let ic:actor {http_request:shared Args->async Response}=actor("aaaaa-aa");
-    let url="https://raw.githubusercontent.com/adecker-web/icp-governance-lab/main/governor/rehearse67/feed.txt";
-    let r=await (with timeout=22) ic.http_request({url;method=#get;is_replicated=?false;headers=[];
+    let url="https://raw.githubusercontent.com/adecker-web/icp-governance-lab/"#branch#"/governor/rehearse67/feed.txt";
+    let r=await (with timeout=15) ic.http_request({url;method=#get;is_replicated=?false;headers=[];
       max_response_bytes=?65536;transform=null;body=null});
     if(r.status!=200)return null;
     Text.decodeUtf8(r.body)
+  };
+  func read():async* ?Text{
+    let main=try {await* request("main")} catch(_){null};
+    // An older CDN copy must never erase or replace a certified prefix.
+    switch(main){
+      case(?text) if(Text.startsWith(text,#text accepted))return ?text;
+      case null {}
+    };
+    await* request("refs/heads/main")
   };
   func observe(text:Text,at:Nat):Bool{
     let ?extra=Text.stripStart(text,#text accepted) else return false;
@@ -75,7 +84,7 @@ persistent actor Rehearse {
   func tick():async (){
     let clock=now();
     if(clock >= F.finish+3600 or (busy and clock < token+180))return;
-    if(pending==0 and clock < attempts+(if(issue=="")600 else 180))return;
+    if(pending==0 and clock < attempts+(if(issue=="")600 else 60))return;
     busy:=true;token:=clock;
     if(pending > 0){
       try{
