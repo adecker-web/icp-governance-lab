@@ -1,6 +1,7 @@
 """Compare all native margins with an independent JS implementation on the IC bytes."""
-from encode import src,out,save,sha,sequence
+# Resolve the local scorer before the prior extractors extend the module path.
 from build import logits
+from encode import src,out,save,sha,sequence
 from base64 import b64decode
 import json,subprocess as sp
 seq=sequence('fresh')
