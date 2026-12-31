@@ -1446,3 +1446,62 @@
 .growth27 #exit27 h3{margin:22px 0 9px}
 #channels27 article p{margin-bottom:12px}
 #cursor27{min-height:1.55em}
+
+/* Phase 28 */
+.products28 .hero h1{max-width:35ch}
+.products28 .hero27{margin-top:18px;padding:clamp(20px,2.6vw,32px)}
+#title28{font-size:clamp(25px,3vw,37px);line-height:1.12;max-width:21ch;margin:14px 0}
+#selected28{color:#e0f0ea;font-size:15px;max-width:43ch}
+#status28{display:inline-block;color:#fff0bf;font-weight:640;font-size:14px;margin-top:16px}
+.chartLabel28{display:flex;flex-wrap:wrap;justify-content:space-between;gap:5px;font-size:14px;font-weight:620;margin-bottom:7px}
+.chartLabel28 span,.products28 .hint28{color:#bfdbd3;font-size:12px;font-weight:450}
+#bars28 button{color:white;display:grid;width:100%;grid-template-columns:112px minmax(20px,1fr) 62px;align-items:center;gap:12px;font-size:13px;padding:5px 0;font-weight:500}
+#bars28 button[aria-pressed=true]{font-weight:700;color:#9ff6ce}
+#bars28 svg{width:100%;height:10px;display:block}
+#bars28 b{text-align:right;font-weight:650}
+#warning28{font-size:14px;color:#744510;padding:13px 17px;background:#fff2d9;border-radius:10px}
+.detail28{margin:18px 0 0;display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:30px;padding:20px;background:#f0f6f3;border-radius:12px}
+.detail28 label{font-size:13px;display:block;font-weight:650}
+.detail28 select{margin-top:5px;display:block;padding:0 10px}
+.detail28 p,#test28{color:#2b5045}
+.detail28 a,#alt28 a{text-decoration:underline;text-underline-offset:3px}
+#test28,#answer28{font-size:14px;font-weight:600}
+#trial28 .actions27{margin-top:14px;gap:10px}
+#solve28{background:#13654f;color:white}
+#solve28:disabled{opacity:.75}
+#stress28 th:last-child{width:36%}
+#gates28{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+#gates28 span,#capacity28 strong{padding:5px 8px;font-size:13px;font-weight:600;border-radius:6px}
+#capacity28 small{display:block;margin:0}
+.products28 .trial-panel p{max-width:112ch}
+@media(max-width:760px){
+ .detail28{grid-template-columns:minmax(0,1fr);gap:16px;padding:13px}
+ #bars28 button{grid-template-columns:94px minmax(10px,1fr) 55px;gap:7px;font-size:12px}
+ .products28 #content28 table :is(th,td,button){font-size:11px;padding-inline:2px}
+ .products28 #offers28 table th:first-child{width:21%}
+ .products28 #scale28 table th:first-child{width:31%}
+ #capacity28 strong{padding:3px;font-size:11px}
+ #capacity28 small{font-size:10px}
+ #title28{margin:8px 0}#status28{margin-top:10px}
+ #selected28,.chartLabel28{font-size:14px}
+ #bars28 button{padding:7px 0}
+}
+@media(max-width:370px){
+ .products28 #content28 table :is(th,td,button){font-size:10px;letter-spacing:-.02em}
+ #capacity28 strong{font-size:10px}
+ .products28 .metrics27 strong{font-size:18px}
+}
+@media(max-width:540px){
+ #offers28 thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ #offers28 table,#offersTable28{display:block;width:100%}
+ #offersTable28 tr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:center;gap:6px 4px;padding:10px;border-bottom:1px solid var(--line)}
+ .products28 #offers28 #offersTable28 th:first-child{width:auto;grid-column:1/4}
+ .products28 #offers28 #offersTable28 td:last-child{grid-area:1/4;font-weight:660;text-align:right}
+ #offersTable28 td:last-child:before{content:""}
+ .products28 #offers28 #offersTable28 :is(td,th,button){border:0;padding:0;text-align:left;font-size:12px}
+ #offersTable28 td:before{display:block;color:var(--muted);font-size:11px}
+ #offersTable28 td:nth-child(2):before{content:"Value"}
+ #offersTable28 td:nth-child(3):before{content:"ICP cost"}
+ #offersTable28 td:nth-child(4):before{content:"Outside"}
+ #offersTable28 td:nth-child(5):before{content:"Left over"}
+}

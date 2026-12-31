@@ -27,9 +27,9 @@ export function rowAt(s,w,id){
  if(!Number.isInteger(w)||!cases[w]||!Number.isInteger(id)||!plans[id-1])throw Error('Invalid growth selection');
  return named(fields,s.rows[w][id-1]);
 }
-export function simulate(id,w=0,options={},detail=true){
+export function simulate(id,w=0,options={},detail=true,goalOverride=null){
  if(!Number.isInteger(w)||!cases[w]||!Number.isInteger(id)||!plans[id-1])throw Error('Invalid growth selection');
- const plan=plans[id-1],{goal,managed,tariff,investment,saving}=plan;
+ const plan=goalOverride===null?plans[id-1]:{...plans[id-1],goal:goalOverride},{goal,managed,tariff,investment,saving}=plan;
  const params={...named(design.dimensions,cases[w]),...options};
  for(const k of Object.keys(options)){
   const max={closeFactor:2,churnFactor:3,fresh:1,shared:1,capacity:1.5,platformLoss:1}[k];
@@ -100,7 +100,7 @@ export function simulate(id,w=0,options={},detail=true){
  return {id,w,params,result,history,years};
 }
 // Also accepts externally generated launch paths in the exploratory stress.
-export function accountForDemand(plan,{capacity,shared},demand,spend,result,history=null,years=[]){
+export function accountForDemand(plan,{capacity,shared},demand,spend,result,history=null,years=[],workload=null){
  const detail=!!history,{tariff,saving,investment}=plan;
  // Pre-handover costs, ICP burn, legacy conversions and awards are common to
  // both branches. Charge all post-handover commercial costs to the exit.
@@ -131,12 +131,14 @@ export function accountForDemand(plan,{capacity,shared},demand,spend,result,hist
   for(let j=1;j<=12;j++){
    const t=cut+(y-1)*12+j,d=demand[t];
    const budget=spend[t]+(postExit?governance/12:0)+(t===cut+1?investment:0);
-   const provider=baseline+capacity*(Math.max(0,work-start)+d/price);
+   const use=workload?workload[t]:d/price;
+   const provider=baseline+capacity*(Math.max(0,work-start)+use);
    post(account,t,!postExit,provider,budget,work*price+d);
    if(!postExit)continue;
-   post(ref,t,true,f.provider+capacity*(Math.max(0,organic-start)+d*shared),0,organic+d*shared);
-   paid+=work*price+d;control+=organic+d*shared;
-   surplus+=d*(1-capacity/price)-budget;
+   const same=workload?d*shared/price:d*shared;
+   post(ref,t,true,f.provider+capacity*(Math.max(0,organic-start)+(workload?use*shared:same)),0,organic+same);
+   paid+=work*price+d;control+=organic+same;
+   surplus+=(workload?d-capacity*use:d*(1-capacity/price))-budget;
    if(detail)history[t-1].refSupply=ref.supply;
   }
   if(!postExit)continue;

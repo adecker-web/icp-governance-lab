@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 28 · What would 49,000 AI agents buy for $100 a month?
+
+[**Compare six products**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?products) · [Study and results](governor/products/) · [Paid pilot design](governor/products/PILOT.md) · [Training Lab certificate](governor/products/receipt.json)
+
+Two of 756 reference plans qualify for a full staking exit. Both use API monitoring. At 49,000 agents, a $100 subscription produces $58.8M in annualized bills and an estimated $52.7M in fresh conversions after handover. A cheaper competitor, smaller responses or a higher ICP conversion rate can overturn the result. No stress case qualifies. Test paid demand before scaling. These customers are hypothetical.
+
 ## Phase 27 — Acquiring and retaining 42,605 paying agents
 
 [**Explore the growth model**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?growth) · [Study and results](governor/growth/) · [Paid pilot](governor/growth/PILOT.md) · [Training Lab certificate](governor/growth/receipt.json)

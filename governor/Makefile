@@ -671,3 +671,18 @@ test27:
 replay27: growth
 	node tests/growth-worker.mjs
 	$(MAKE) test27
+
+.PHONY: products test28 replay28
+products: | build
+	python3 products/build.py
+
+test28:
+	node tests/products.mjs
+	node tests/products-ui.mjs
+	node products/archive.mjs --offline
+	node products/report.mjs
+	cmp build/28/summary.json products/summary.json
+
+replay28: products
+	node tests/products-worker.mjs
+	$(MAKE) test28

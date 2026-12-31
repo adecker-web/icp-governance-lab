@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-products
+    build:
+      steps:
+        - type: pre-built
+          path: products.wasm

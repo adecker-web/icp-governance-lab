@@ -1,0 +1,38 @@
+name: Verify the Phase 28 product economics study
+on:
+  push:
+    branches: [main]
+    paths:
+      - governor/growth/**
+      - governor/products/**
+      - governor/demand/design.json
+      - governor/economics/observations.json
+      - governor/optimizer/replay.mjs
+      - governor/optimizer/design.json
+      - governor/optimizer/handover.json
+      - governor/sgm/agent-products.mjs
+      - governor/ui/products.mjs
+      - governor/tests/products*.mjs
+      - .github/workflows/icp-products-verify.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Recalculate the results and check the dashboard and archived IC proof
+        working-directory: governor
+        run: |
+          set -eu
+          npm ci --ignore-scripts --no-fund --no-audit
+          make test28
+          git diff --exit-code -- growth products

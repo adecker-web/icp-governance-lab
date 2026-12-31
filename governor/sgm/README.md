@@ -11,6 +11,12 @@
 
 The worker is part of the same reviewer. It has no separate vote. Both share the SSGI controller. The [reviewer interface](sgm.did) offers queries only. Calling `assess` checks an example policy input. It does not run the model or add a journal entry.
 
+## Phase 28 · What would 49,000 AI agents buy for $100 a month?
+
+[**Compare six products**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?products) · [Study and results](../products/) · [Paid pilot design](../products/PILOT.md) · [Training Lab certificate](../products/receipt.json)
+
+Two of 756 reference plans qualify for a full staking exit. Both use API monitoring. At 49,000 agents, a $100 subscription produces $58.8M in annualized bills and an estimated $52.7M in fresh conversions after handover. A cheaper competitor, smaller responses or a higher ICP conversion rate can overturn the result. No stress case qualifies. Test paid demand before scaling. These customers are hypothetical.
+
 ## Phase 27 agent acquisition and retention
 
 The [growth reviewer](agent-growth.mjs) compares 540 full exits across eight cases. It preserves technical holds and defers any action. [Review the customer funnel, maturity and deflation tests](../growth/), [inspect the pilot assumptions](../growth/PILOT.md) or [rerank plans](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?growth). Simulation alone cannot establish a paying customer base or governance readiness.

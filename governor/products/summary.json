@@ -1,0 +1,1000 @@
+{
+  "reference": {
+    "id": 377,
+    "seats": [
+      0,
+      49000,
+      0,
+      0,
+      0,
+      0
+    ],
+    "tariff": 1.1,
+    "investment": 1000000,
+    "saving": 0.04
+  },
+  "passes": [
+    376,
+    377
+  ],
+  "paths": [
+    {
+      "name": "Reference",
+      "winner": 377,
+      "passes": 2,
+      "diversified": -1,
+      "commercial": 168,
+      "capacity": 63,
+      "retained": 168,
+      "funded": 518,
+      "deflation": 12,
+      "parity": 378,
+      "awardMatchEligible": 2,
+      "referenceFailures": [],
+      "referenceResult": {
+        "buyerMask": 2,
+        "vendorMask": 2,
+        "qualified": 49000,
+        "cyclesCents": 8962,
+        "freshCents": 8962,
+        "marginCents": 738,
+        "cpuPpm": 220375,
+        "storagePpm": 204860,
+        "ingressPpm": 192157,
+        "deliveryPpm": 562960,
+        "rawPpm": 720588,
+        "signPpm": 0,
+        "callsPerSec": 4900,
+        "active36": 46765,
+        "active48": 49000,
+        "lowExit": 45137,
+        "endActive": 49000,
+        "grossUsd": 58800000,
+        "freshUsd": 52698356,
+        "net1Icp": -1920984,
+        "net5Icp": -5825685,
+        "net10Icp": -7577555,
+        "net20Icp": -11097192,
+        "close20Icp": 440018190,
+        "maxNetIcp": -1920984,
+        "minCoverXdr": 21532760,
+        "valueNano": 825701196,
+        "liquidPpm": 1889804,
+        "formerPpm": 1215326,
+        "minParityPpm": 1215326,
+        "scale": 1,
+        "retained": 1,
+        "funded": 1,
+        "deflation": 1,
+        "parity": 1,
+        "eligible": 1,
+        "awardMatch": 1
+      }
+    },
+    {
+      "name": "No extra time saved",
+      "winner": -1,
+      "passes": 0,
+      "diversified": -1,
+      "commercial": 3,
+      "capacity": 63,
+      "retained": 3,
+      "funded": 0,
+      "deflation": 0,
+      "parity": 0,
+      "awardMatchEligible": 0,
+      "referenceFailures": [
+        "Buyer and seller",
+        "Paying agents",
+        "Coverage",
+        "Deflation",
+        "Both holder groups"
+      ],
+      "referenceResult": {
+        "buyerMask": 0,
+        "vendorMask": 2,
+        "qualified": 0,
+        "cyclesCents": 8962,
+        "freshCents": 8962,
+        "marginCents": 738,
+        "cpuPpm": 220375,
+        "storagePpm": 204860,
+        "ingressPpm": 192157,
+        "deliveryPpm": 562960,
+        "rawPpm": 720588,
+        "signPpm": 0,
+        "callsPerSec": 4900,
+        "active36": 0,
+        "active48": 0,
+        "lowExit": 0,
+        "endActive": 0,
+        "grossUsd": 0,
+        "freshUsd": 0,
+        "net1Icp": 23130429,
+        "net5Icp": 19868723,
+        "net10Icp": 18102277,
+        "net20Icp": 14562645,
+        "close20Icp": 1005443266,
+        "maxNetIcp": 23130429,
+        "minCoverXdr": -4885518,
+        "valueNano": 22086398,
+        "liquidPpm": 1130022,
+        "formerPpm": 592690,
+        "minParityPpm": 592690,
+        "scale": 1,
+        "retained": 0,
+        "funded": 0,
+        "deflation": 0,
+        "parity": 0,
+        "eligible": 0,
+        "awardMatch": 0
+      }
+    },
+    {
+      "name": "75% utilization",
+      "winner": -1,
+      "passes": 0,
+      "diversified": -1,
+      "commercial": 0,
+      "capacity": 99,
+      "retained": 0,
+      "funded": 0,
+      "deflation": 0,
+      "parity": 0,
+      "awardMatchEligible": 0,
+      "referenceFailures": [
+        "Buyer and seller",
+        "Paying agents",
+        "Coverage",
+        "Deflation",
+        "Both holder groups"
+      ],
+      "referenceResult": {
+        "buyerMask": 0,
+        "vendorMask": 2,
+        "qualified": 0,
+        "cyclesCents": 6723,
+        "freshCents": 6723,
+        "marginCents": 3052,
+        "cpuPpm": 165281,
+        "storagePpm": 153645,
+        "ingressPpm": 144118,
+        "deliveryPpm": 422220,
+        "rawPpm": 540441,
+        "signPpm": 0,
+        "callsPerSec": 3675,
+        "active36": 0,
+        "active48": 0,
+        "lowExit": 0,
+        "endActive": 0,
+        "grossUsd": 0,
+        "freshUsd": 0,
+        "net1Icp": 23130429,
+        "net5Icp": 19868723,
+        "net10Icp": 18102277,
+        "net20Icp": 14562645,
+        "close20Icp": 1005443266,
+        "maxNetIcp": 23130429,
+        "minCoverXdr": -4885518,
+        "valueNano": 22086398,
+        "liquidPpm": 1130022,
+        "formerPpm": 592690,
+        "minParityPpm": 592690,
+        "scale": 1,
+        "retained": 0,
+        "funded": 0,
+        "deflation": 0,
+        "parity": 0,
+        "eligible": 0,
+        "awardMatch": 0
+      }
+    },
+    {
+      "name": "125% utilization",
+      "winner": -1,
+      "passes": 0,
+      "diversified": -1,
+      "commercial": 18,
+      "capacity": 63,
+      "retained": 18,
+      "funded": 0,
+      "deflation": 0,
+      "parity": 0,
+      "awardMatchEligible": 0,
+      "referenceFailures": [
+        "Buyer and seller",
+        "Paying agents",
+        "Coverage",
+        "Deflation",
+        "Both holder groups"
+      ],
+      "referenceResult": {
+        "buyerMask": 2,
+        "vendorMask": 0,
+        "qualified": 0,
+        "cyclesCents": 11202,
+        "freshCents": 11202,
+        "marginCents": -1577,
+        "cpuPpm": 275468,
+        "storagePpm": 256075,
+        "ingressPpm": 240196,
+        "deliveryPpm": 703699,
+        "rawPpm": 900735,
+        "signPpm": 0,
+        "callsPerSec": 6125,
+        "active36": 0,
+        "active48": 0,
+        "lowExit": 0,
+        "endActive": 0,
+        "grossUsd": 0,
+        "freshUsd": 0,
+        "net1Icp": 23130429,
+        "net5Icp": 19868723,
+        "net10Icp": 18102277,
+        "net20Icp": 14562645,
+        "close20Icp": 1005443266,
+        "maxNetIcp": 23130429,
+        "minCoverXdr": -4885518,
+        "valueNano": 22086398,
+        "liquidPpm": 1130022,
+        "formerPpm": 592690,
+        "minParityPpm": 592690,
+        "scale": 1,
+        "retained": 0,
+        "funded": 0,
+        "deflation": 0,
+        "parity": 0,
+        "eligible": 0,
+        "awardMatch": 0
+      }
+    },
+    {
+      "name": "75% fresh cycles",
+      "winner": -1,
+      "passes": 0,
+      "diversified": -1,
+      "commercial": 168,
+      "capacity": 63,
+      "retained": 168,
+      "funded": 327,
+      "deflation": 0,
+      "parity": 198,
+      "awardMatchEligible": 0,
+      "referenceFailures": [
+        "Deflation"
+      ],
+      "referenceResult": {
+        "buyerMask": 2,
+        "vendorMask": 2,
+        "qualified": 49000,
+        "cyclesCents": 8962,
+        "freshCents": 6722,
+        "marginCents": 738,
+        "cpuPpm": 220375,
+        "storagePpm": 204860,
+        "ingressPpm": 192157,
+        "deliveryPpm": 562960,
+        "rawPpm": 720588,
+        "signPpm": 0,
+        "callsPerSec": 4900,
+        "active36": 46765,
+        "active48": 49000,
+        "lowExit": 45137,
+        "endActive": 49000,
+        "grossUsd": 58800000,
+        "freshUsd": 39523767,
+        "net1Icp": 7265953,
+        "net5Icp": 3596753,
+        "net10Icp": 1839277,
+        "net20Icp": -1688050,
+        "close20Icp": 648300647,
+        "maxNetIcp": 7265953,
+        "minCoverXdr": 11846058,
+        "valueNano": 531360270,
+        "liquidPpm": 1756166,
+        "formerPpm": 1100539,
+        "minParityPpm": 1100539,
+        "scale": 1,
+        "retained": 1,
+        "funded": 1,
+        "deflation": 0,
+        "parity": 1,
+        "eligible": 0,
+        "awardMatch": 0
+      }
+    },
+    {
+      "name": "All sales shared",
+      "winner": -1,
+      "passes": 0,
+      "diversified": -1,
+      "commercial": 168,
+      "capacity": 63,
+      "retained": 168,
+      "funded": 518,
+      "deflation": 12,
+      "parity": 0,
+      "awardMatchEligible": 0,
+      "referenceFailures": [
+        "Both holder groups"
+      ],
+      "referenceResult": {
+        "buyerMask": 2,
+        "vendorMask": 2,
+        "qualified": 49000,
+        "cyclesCents": 8962,
+        "freshCents": 8962,
+        "marginCents": 738,
+        "cpuPpm": 220375,
+        "storagePpm": 204860,
+        "ingressPpm": 192157,
+        "deliveryPpm": 562960,
+        "rawPpm": 720588,
+        "signPpm": 0,
+        "callsPerSec": 4900,
+        "active36": 46765,
+        "active48": 49000,
+        "lowExit": 45137,
+        "endActive": 49000,
+        "grossUsd": 58800000,
+        "freshUsd": 52698356,
+        "net1Icp": -1920984,
+        "net5Icp": -5825685,
+        "net10Icp": -7577555,
+        "net20Icp": -11097192,
+        "close20Icp": 440018190,
+        "maxNetIcp": -1920984,
+        "minCoverXdr": 21532760,
+        "valueNano": 825701196,
+        "liquidPpm": 1342313,
+        "formerPpm": 873772,
+        "minParityPpm": 873772,
+        "scale": 1,
+        "retained": 1,
+        "funded": 1,
+        "deflation": 1,
+        "parity": 0,
+        "eligible": 0,
+        "awardMatch": 1
+      }
+    },
+    {
+      "name": "Half capacity",
+      "winner": -1,
+      "passes": 0,
+      "diversified": -1,
+      "commercial": 168,
+      "capacity": 42,
+      "retained": 168,
+      "funded": 518,
+      "deflation": 12,
+      "parity": 378,
+      "awardMatchEligible": 0,
+      "referenceFailures": [
+        "Capacity"
+      ],
+      "referenceResult": {
+        "buyerMask": 2,
+        "vendorMask": 2,
+        "qualified": 49000,
+        "cyclesCents": 8962,
+        "freshCents": 8962,
+        "marginCents": 738,
+        "cpuPpm": 440749,
+        "storagePpm": 409720,
+        "ingressPpm": 384314,
+        "deliveryPpm": 1125919,
+        "rawPpm": 1441176,
+        "signPpm": 0,
+        "callsPerSec": 4900,
+        "active36": 46765,
+        "active48": 49000,
+        "lowExit": 45137,
+        "endActive": 49000,
+        "grossUsd": 58800000,
+        "freshUsd": 52698356,
+        "net1Icp": -1920984,
+        "net5Icp": -5825685,
+        "net10Icp": -7577555,
+        "net20Icp": -11097192,
+        "close20Icp": 440018190,
+        "maxNetIcp": -1920984,
+        "minCoverXdr": 21532760,
+        "valueNano": 825701196,
+        "liquidPpm": 1889804,
+        "formerPpm": 1215326,
+        "minParityPpm": 1215326,
+        "scale": 0,
+        "retained": 1,
+        "funded": 1,
+        "deflation": 1,
+        "parity": 1,
+        "eligible": 0,
+        "awardMatch": 1
+      }
+    },
+    {
+      "name": "70% close rate",
+      "winner": -1,
+      "passes": 0,
+      "diversified": -1,
+      "commercial": 168,
+      "capacity": 63,
+      "retained": 0,
+      "funded": 457,
+      "deflation": 6,
+      "parity": 378,
+      "awardMatchEligible": 0,
+      "referenceFailures": [
+        "Paying agents",
+        "Deflation"
+      ],
+      "referenceResult": {
+        "buyerMask": 2,
+        "vendorMask": 2,
+        "qualified": 49000,
+        "cyclesCents": 8962,
+        "freshCents": 8962,
+        "marginCents": 738,
+        "cpuPpm": 220375,
+        "storagePpm": 204860,
+        "ingressPpm": 192157,
+        "deliveryPpm": 562960,
+        "rawPpm": 720588,
+        "signPpm": 0,
+        "callsPerSec": 4900,
+        "active36": 36758,
+        "active48": 44174,
+        "lowExit": 41246,
+        "endActive": 49000,
+        "grossUsd": 58800000,
+        "freshUsd": 52698356,
+        "net1Icp": 633048,
+        "net5Icp": -5409935,
+        "net10Icp": -7165840,
+        "net20Icp": -10691011,
+        "close20Icp": 463408558,
+        "maxNetIcp": 633048,
+        "minCoverXdr": 18853993,
+        "valueNano": 796468842,
+        "liquidPpm": 1872565,
+        "formerPpm": 1192294,
+        "minParityPpm": 1192294,
+        "scale": 1,
+        "retained": 0,
+        "funded": 1,
+        "deflation": 0,
+        "parity": 1,
+        "eligible": 0,
+        "awardMatch": 1
+      }
+    }
+  ],
+  "unitEconomics": [
+    {
+      "name": "Verified web changes",
+      "quantity": 100000,
+      "storage": 0.125,
+      "calls": 100000,
+      "load": [
+        270061.72839506174,
+        0.125,
+        0.038580246913580245,
+        0.001808449074074074,
+        0.004822530864197531,
+        0
+      ],
+      "cycles": 60882878000000,
+      "charge": 88.748179783186,
+      "fresh": 88.748179783186,
+      "other": 3,
+      "margin": 8.251820216813996,
+      "alt": 99,
+      "minutes": 30,
+      "value": 129,
+      "buyer": true,
+      "vendor": true,
+      "ok": true,
+      "requiredMinutes": 21
+    },
+    {
+      "name": "API reliability monitoring",
+      "quantity": 86400,
+      "storage": 0.0625,
+      "calls": 259200,
+      "load": [
+        300000,
+        0.0625,
+        0.03333333333333333,
+        0.0001953125,
+        0.025,
+        0
+      ],
+      "cycles": 61483058424000,
+      "charge": 89.62305498490528,
+      "fresh": 89.62305498490528,
+      "other": 3,
+      "margin": 7.376945015094719,
+      "alt": 103.68,
+      "minutes": 30,
+      "value": 133.68,
+      "buyer": true,
+      "vendor": true,
+      "ok": true,
+      "requiredMinutes": 16.319999999999993
+    },
+    {
+      "name": "Durable workflows",
+      "quantity": 2500000,
+      "storage": 0.125,
+      "calls": 0,
+      "load": [
+        964506.1728395062,
+        0.125,
+        0.04822530864197531,
+        0,
+        0,
+        0
+      ],
+      "cycles": 3915790000000,
+      "charge": 5.70799617773,
+      "fresh": 5.70799617773,
+      "other": 4,
+      "margin": 90.29200382227,
+      "alt": 125,
+      "minutes": 30,
+      "value": 155,
+      "buyer": true,
+      "vendor": true,
+      "ok": true,
+      "requiredMinutes": 0
+    },
+    {
+      "name": "Invoice reconciliation",
+      "quantity": 6000,
+      "storage": 0.125,
+      "calls": 12000,
+      "load": [
+        50925.92592592593,
+        0.125,
+        0.0023148148148148147,
+        0.00001808449074074074,
+        0.00003616898148148148,
+        0
+      ],
+      "cycles": 1334495280000,
+      "charge": 1.9452764212173603,
+      "fresh": 1.9452764212173603,
+      "other": 64,
+      "margin": 34.05472357878264,
+      "alt": 60,
+      "minutes": 90,
+      "value": 150,
+      "buyer": true,
+      "vendor": true,
+      "ok": true,
+      "requiredMinutes": 60
+    },
+    {
+      "name": "Policy-controlled signing",
+      "quantity": 2000,
+      "storage": 0.0625,
+      "calls": 0,
+      "load": [
+        2314.814814814815,
+        0.0625,
+        0.0007716049382716049,
+        0,
+        0,
+        0.0007716049382716049
+      ],
+      "cycles": 52405495306000,
+      "charge": 76.39080923611724,
+      "fresh": 76.39080923611724,
+      "other": 6,
+      "margin": 17.609190763882765,
+      "alt": 1.03,
+      "minutes": 45,
+      "value": 46.03,
+      "buyer": false,
+      "vendor": true,
+      "ok": false,
+      "requiredMinutes": 118.97
+    },
+    {
+      "name": "Audit archive",
+      "quantity": 25000,
+      "storage": 40,
+      "calls": 0,
+      "load": [
+        9645.061728395061,
+        40,
+        0.009645061728395061,
+        0,
+        0,
+        0
+      ],
+      "cycles": 33149920000000,
+      "charge": 48.32220743504,
+      "fresh": 48.32220743504,
+      "other": 3,
+      "margin": 48.67779256496,
+      "alt": 0.6442450944,
+      "minutes": 30,
+      "value": 30.6442450944,
+      "buyer": false,
+      "vendor": true,
+      "ok": false,
+      "requiredMinutes": 119.3557549056
+    }
+  ],
+  "limits": [
+    66704619493,
+    14949.216828800272,
+    8500,
+    17,
+    1700,
+    3.5
+  ],
+  "use": [
+    14700000000,
+    3062.5,
+    1633.3333333333333,
+    9.5703125,
+    1225,
+    0
+  ],
+  "preHandoverSpendUsd": 18073331.978625,
+  "firstYearFreshUsd": 51346107.38970505,
+  "firstYearGrossUsd": 57291181.82632023,
+  "postExitRecoveryMonth": 55,
+  "milestones": [
+    {
+      "month": 6,
+      "active": 1282.2813893888,
+      "buyers": 366.5213525277333
+    },
+    {
+      "month": 12,
+      "active": 8732.235087162802,
+      "buyers": 1555.7847484743772
+    },
+    {
+      "month": 24,
+      "active": 34345.06866611164,
+      "buyers": 4435.498508559007
+    },
+    {
+      "month": 36,
+      "active": 46764.821279344,
+      "buyers": 6315.196799662567
+    },
+    {
+      "month": 48,
+      "active": 49000,
+      "buyers": 6329.166666666667
+    },
+    {
+      "month": 49,
+      "active": 45136.84,
+      "buyers": 5834.785249999999
+    },
+    {
+      "month": 55,
+      "active": 49000,
+      "buyers": 6329.166666666667
+    },
+    {
+      "month": 60,
+      "active": 49000,
+      "buyers": 6329.166666666667
+    },
+    {
+      "month": 288,
+      "active": 49000,
+      "buyers": 6329.166666666667
+    }
+  ],
+  "years": [
+    {
+      "year": 1,
+      "net": -1920984.0157437325,
+      "awards": 14996386.791278783,
+      "surplus": 21532760.366487917,
+      "paid": 39430928.45033346,
+      "control": 27138405.018556632,
+      "paidIndex": 0.051455402889436855,
+      "liquid": 0.034510303011212516,
+      "former": 0.036632504061794934,
+      "supply": 590110907.859928,
+      "refSupply": 594578577.7806822,
+      "unpaid": 139710706.2373348
+    },
+    {
+      "year": 5,
+      "net": -5825684.520173788,
+      "awards": 15273626.98228287,
+      "surplus": 23666720.117791563,
+      "paid": 40768863.12520821,
+      "control": 28168366.592947174,
+      "paidIndex": 0.24722233678940894,
+      "liquid": 0.15714063359390207,
+      "former": 0.1852657301454377,
+      "supply": 569102619.2409741,
+      "refSupply": 606081186.404845,
+      "unpaid": 113766007.0693287
+    },
+    {
+      "year": 10,
+      "net": -7577555.4644706845,
+      "awards": 15759950.849884719,
+      "surplus": 23666720.117791563,
+      "paid": 41380362.72319052,
+      "control": 28812050.38029698,
+      "paidIndex": 0.4625269024088311,
+      "liquid": 0.27594682296991135,
+      "former": 0.3627121075985214,
+      "supply": 534654112.4220378,
+      "refSupply": 625891432.4453975,
+      "unpaid": 88001697.61327378
+    },
+    {
+      "year": 20,
+      "net": -11097192.017752111,
+      "awards": 16991148.007737637,
+      "surplus": 23666720.117791563,
+      "paid": 43951261.41235783,
+      "control": 31518259.52678887,
+      "paidIndex": 0.8257011960048984,
+      "liquid": 0.436924348969225,
+      "former": 0.6794070901189868,
+      "supply": 440018190.35303855,
+      "refSupply": 674972140.6819623,
+      "unpaid": 52656030.804641254
+    }
+  ],
+  "exploratory": {
+    "conversion": {
+      "openingXdrPerIcp": 1.0579,
+      "openingUsdPerIcp": 1.4018973430000001,
+      "firstNetAtDouble": 2720426,
+      "limitingYear": 1,
+      "maximumRateMultiple": 1.2609380117355344,
+      "limitUsd": 1.7677056483397484
+    },
+    "transfer": {
+      "upstreamGiB": 822.65625,
+      "extraUsdPerGiBAtMargin": 0.0028893538645026026,
+      "marginAtCent": -0.8496174849052807
+    },
+    "twoProductScreen": [
+      {
+        "name": "Verified web changes",
+        "count": 18,
+        "widest": {
+          "pct": 9,
+          "agents": 4410,
+          "investment": 1000000,
+          "valueNano": 824631340,
+          "net1Icp": -1898975
+        },
+        "best": {
+          "pct": 1,
+          "agents": 490,
+          "investment": 1000000,
+          "valueNano": 825582269,
+          "net1Icp": -1918539
+        }
+      },
+      {
+        "name": "Durable workflows",
+        "count": 20,
+        "widest": {
+          "pct": 12,
+          "agents": 5880,
+          "investment": 0,
+          "valueNano": 695009166,
+          "net1Icp": -51543
+        },
+        "best": {
+          "pct": 1,
+          "agents": 490,
+          "investment": 1000000,
+          "valueNano": 814354866,
+          "net1Icp": -1686425
+        }
+      },
+      {
+        "name": "Invoice reconciliation",
+        "count": 18,
+        "widest": {
+          "pct": 11,
+          "agents": 5390,
+          "investment": 0,
+          "valueNano": 700111051,
+          "net1Icp": -170409
+        },
+        "best": {
+          "pct": 1,
+          "agents": 490,
+          "investment": 1000000,
+          "valueNano": 813848954,
+          "net1Icp": -1675907
+        }
+      },
+      {
+        "name": "Policy-controlled signing",
+        "count": 0,
+        "widest": null,
+        "best": null
+      },
+      {
+        "name": "Audit archive",
+        "count": 0,
+        "widest": null,
+        "best": null
+      }
+    ],
+    "oneFactorPassPct": {
+      "fresh": [
+        [
+          95,
+          100
+        ]
+      ],
+      "shared": [
+        [
+          0,
+          89
+        ]
+      ],
+      "volume": [
+        [
+          93,
+          102
+        ]
+      ],
+      "headroom": [
+        [
+          73,
+          100
+        ]
+      ],
+      "closeFactor": [
+        [
+          87,
+          100
+        ]
+      ],
+      "timeCredit": [
+        [
+          55,
+          100
+        ]
+      ]
+    },
+    "continuousGoal": {
+      "goal": 53194,
+      "low": 49000.18504,
+      "previous": 48999.26388
+    },
+    "alternative": {
+      "requests": 259200,
+      "packs": 24,
+      "alt": 67.2,
+      "value": 97.2,
+      "required": 52.8,
+      "short": 22.799999999999997
+    },
+    "cheaper": {
+      "passes": 0,
+      "winner": -1,
+      "value": 97.2,
+      "charge": 89.62305498490528,
+      "margin": 7.376945015094719,
+      "referenceFailures": [
+        "Buyer and seller",
+        "Paying agents",
+        "Coverage",
+        "Deflation",
+        "Both holder groups"
+      ],
+      "referenceMaxNetIcp": 23130429
+    },
+    "cheaperWithPremium": {
+      "passes": 2,
+      "winner": 377,
+      "value": 120.2,
+      "charge": 89.62305498490528,
+      "margin": 7.376945015094719,
+      "referenceFailures": [],
+      "referenceMaxNetIcp": -1920984
+    },
+    "smallerResponses": {
+      "passes": 0,
+      "winner": -1,
+      "value": 133.68,
+      "charge": 41.337878863643205,
+      "margin": 55.662121136356795,
+      "referenceFailures": [
+        "Deflation"
+      ],
+      "referenceMaxNetIcp": 11575676
+    },
+    "directPurchases": [
+      {
+        "name": "Verified web changes",
+        "quantity": 112683.76724280487,
+        "perDay": 3756.125574760162,
+        "scale": 1.1268376724280487,
+        "peakRatio": 5.873741101257657,
+        "externalUsd": 3.380513017284146,
+        "unit": "page observations",
+        "agentEquivalents": 55213,
+        "job": 0
+      },
+      {
+        "name": "API reliability monitoring",
+        "quantity": 96407.98492778616,
+        "perDay": 3213.599497592872,
+        "scale": 1.1158331588864139,
+        "peakRatio": 0.8040562468446218,
+        "externalUsd": 3.347499476659242,
+        "unit": "three-step runs",
+        "agentEquivalents": 54674,
+        "job": 1
+      },
+      {
+        "name": "Durable workflows",
+        "quantity": 44073396.349859715,
+        "perDay": 1469113.2116619905,
+        "scale": 17.629358539943887,
+        "peakRatio": 12.490553696978878,
+        "externalUsd": 70.51743415977555,
+        "unit": "workflow actions",
+        "agentEquivalents": 858445,
+        "job": 2
+      },
+      {
+        "name": "Invoice reconciliation",
+        "quantity": 314430.1162579115,
+        "perDay": 10481.003875263716,
+        "scale": 52.40501937631858,
+        "peakRatio": 21.471408660122506,
+        "externalUsd": 3353.921240084389,
+        "unit": "invoice pages",
+        "agentEquivalents": 2518923,
+        "job": 3
+      },
+      {
+        "name": "Policy-controlled signing",
+        "quantity": 2618.421875441065,
+        "perDay": 87.28072918136883,
+        "scale": 1.3092109377205325,
+        "peakRatio": 14.142710746981063,
+        "externalUsd": 7.855265626323195,
+        "unit": "approvals",
+        "agentEquivalents": 64144,
+        "job": 4
+      },
+      {
+        "name": "Audit archive",
+        "quantity": 51756.96843962951,
+        "perDay": 1725.2322813209837,
+        "scale": 2.0702787375851806,
+        "peakRatio": 271.4353783302909,
+        "externalUsd": 6.210836212755542,
+        "unit": "index writes",
+        "agentEquivalents": 101403,
+        "job": 5
+      }
+    ],
+    "selfHostedUpperBound": {
+      "freshUsd": 58800000,
+      "net1Icp": -4821545,
+      "scale": 1,
+      "formerPpm": 1265193,
+      "liquidPpm": 1951850
+    }
+  }
+}
