@@ -77,3 +77,11 @@ export function csv(rows){
  }
  return result.join('\n')+'\n';
 }
+
+export function schedule(r){
+ const deadlines=horizons.map((d,i)=>({until:r.issued+d,p:probability(r.probs,i),
+  baseline:probability(r.raw,i,1),observed:r.outcomes[i]?.value??null}));
+ const i=deadlines.findIndex(a=>a.p>=.5);
+ return {target:topics[r.k],issued:r.issued,throughId:r.id,updates:r.n,deadlines,
+  medianHours:i<0?[168,null]:[i?horizons[i-1]/3600:0,horizons[i]/3600]};
+}

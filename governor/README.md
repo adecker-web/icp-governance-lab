@@ -6,6 +6,14 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 63 · Public prediction ledger
+
+[Live forecasts and outcomes](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?forecast63) · [Study and source](forecast63/) · [Opening CSV](forecast63/opening.csv) · [Certified record](forecast63/opening.json)
+
+The Training Lab records daily probabilities for the next public NNS filing and the next canister management filing. The first pair was issued on December 31, 2026 at 19:24:12 UTC. The ledger scores each deadline separately and preserves missed forecasts. The fixed model beat the adaptive model on both questions in the adjusted historical replay. Live accuracy remains to be measured.
+
+The advisory reviewer compares four review policies on matched simulated futures. The separate forecasting study leaves the original reviewer and 90-day trial unchanged.
+
 ## Phase 62 · Before the next amendment
 
 [Replay the four examples](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?predict62) · [Study and limitations](predict62/) · [Primary scores](predict62/summary.json) · [Harder cases](predict62/stress-summary.json) · [Certified checkpoint](predict62/receipt.json)

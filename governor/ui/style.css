@@ -3202,3 +3202,46 @@
  .p62 .box47 :is(td,th){font-size:12px;padding:7px 2px}
  .p62 .box47 blockquote{font-size:16px}
 }
+.p63 #toolbar63{display:flex;gap:9px;align-items:end;flex-wrap:wrap;padding:14px 20px}
+.p63 #filters63{margin-right:auto;gap:12px}
+.p63 #refresh63{color:white;border-color:#155f49;background:#155f49}
+.p63 .pair63{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:14px}
+.p63 article{border:1px solid var(--line);border-radius:13px;padding:16px 18px 8px}
+.p63 .box47 table{font-size:15px;overflow-wrap:anywhere}
+.p63 .box47 :is(td,th){text-align:right;padding:10px 7px}
+.p63 .box47 :is(td,th):first-child{text-align:left;padding-left:1px}
+.p63 .box47 tbody th{color:var(--ink)}
+.p63 .box47 td b{font-size:18px;color:var(--accent)}
+.p63 .box47 small{display:block;color:var(--muted);font-size:12px;font-weight:480}
+.p63 .pending63{font-weight:620;color:#844603;background:#fff2d9;padding:3px 7px;border-radius:6px;font-size:13px}
+.p63 #origin63{font-size:14px;color:var(--muted)}
+.p63 .box47 details{margin-top:18px;border-top:1px solid var(--line);padding-top:13px}
+.p63 .box47 details h3{margin-top:15px}
+.p63 .box47 article h3:first-child{margin:0}
+.p63 .box47 details code{overflow-wrap:anywhere;font-size:13px}
+.p63 .box47 #effects63 tr:last-child,.p63 #scores63>table tbody tr:first-child{background:#e8f5ef}
+.p63 .box47 select{max-width:100%;min-width:0}
+.p63 .monitor{max-width:360px}
+.p63 #last63{white-space:normal;display:block}
+.p63 .controls47 label,.p63 #filters63{max-width:100%;min-width:0}
+.p63 #lead63 .kicker{letter-spacing:.065em}
+.p63 #lead63 .line47 b{color:white}
+@media(max-width:850px){
+ .p63 .pair63{grid-template-columns:1fr}
+ .p63 #filters63{width:100%}
+ .p63 .monitor{max-width:100%}
+}
+@media(max-width:560px){
+ .p63 .box47,.p63 #toolbar63{padding:15px}
+ .p63 article{padding:12px 9px 5px}
+ .p63 .box47 :is(button,select){font-size:13px;padding:7px 9px}
+ .p63 .box47 :is(td,th){padding:9px 3px;font-size:12px}
+ .p63 .box47 td b{font-size:15px}
+ .p63 .box47 small,.p63 .pending63{font-size:11px}
+ .p63 .pending63{padding:3px 4px}
+ .p63 .intro47 .line47{font-size:13px}
+ .p63 #filters63{gap:8px}
+ .p63 #filters63 label:first-child{width:100%}
+ .p63 #issue63{width:100%}
+ .p63 #effects63 table{table-layout:fixed}
+}

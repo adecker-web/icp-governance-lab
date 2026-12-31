@@ -4,6 +4,14 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 63 · Public prediction ledger
+
+[Live forecasts and outcomes](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?forecast63) · [Study and source](governor/forecast63/) · [Opening CSV](governor/forecast63/opening.csv) · [Certified record](governor/forecast63/opening.json)
+
+The Training Lab records daily probabilities for the next public NNS filing and the next canister management filing. The first pair was issued on December 31, 2026 at 19:24:12 UTC. The ledger scores each deadline separately and preserves missed forecasts. The fixed model beat the adaptive model on both questions in the adjusted historical replay. Live accuracy remains to be measured.
+
+The advisory reviewer compares four review policies on matched simulated futures. The separate forecasting study leaves the original reviewer and 90-day trial unchanged.
+
 ## Phase 62 · Before the next amendment
 
 [Replay the four examples](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?predict62) · [Study and limitations](governor/predict62/) · [Primary scores](governor/predict62/summary.json) · [Harder cases](governor/predict62/stress-summary.json) · [Certified checkpoint](governor/predict62/receipt.json)
