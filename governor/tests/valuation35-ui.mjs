@@ -1,0 +1,51 @@
+import assert from 'node:assert/strict';
+import {JSDOM} from 'jsdom';
+import {readFileSync as read} from 'node:fs';
+import {startValuation35} from '../ui/valuation35.mjs';
+const html=read('ui/index.html','utf8');
+const page=()=>new JSDOM(html,{url:'https://example.org/?valuation35'}).window;
+const win=page(),doc=win.document,$=id=>doc.getElementById(id),get=id=>$(id).textContent;
+const offline=async()=>{throw Error('Offline')};
+assert.ok(doc.querySelector('a[href="/?valuation35"]'));
+const live=process.argv.includes('--live');
+await startValuation35(doc,win,null,null,live?undefined:offline);
+assert.equal(get('health'),live?'42 decisions verified':'Archived replay verified');
+assert.match(get('headlineText35'),/8\.67%.*72\.85%/);
+assert.match(get('last'),/20 economic searches matched/);
+assert.match(get('stats35'),/139\.53%/);
+assert.match(get('note35'),/166 of 4,004/);
+assert.equal(doc.querySelectorAll('#curve35 polyline').length,2);
+assert.match(get('extra35'),/3\.02.*2\.15/);
+assert.match(get('unit35'),/70\.30/);
+assert.match(get('budget35'),/13,597,331/);
+assert.match(get('issue35'),/34\.04M/);
+assert.match(get('pressure35'),/17\.09M/);
+$('even35').click();assert.match(get('stress35'),/Year 20 parity only/);
+$('full35').click();assert.match(get('stress35'),/Both reach/);
+$('clear35').click();assert.match(get('stress35'),/falls short/);
+$('heavy35').click();assert.equal($('sell35').value,'30');
+$('match35').click();assert.equal($('buy35').value,'30');
+$('depth35').value='5';$('buy35').value='50';$('buy35').oninput();
+assert.match(get('pressure35'),/Excess bids/);
+$('reset35').click();assert.equal($('depth35').value,'25');assert.match(get('stress35'),/72\.85/);
+assert.equal($('case35').options.length,42);
+assert.match(get('guard35'),/guaranteed return/);
+$('retest35').click();assert.match(get('answer35'),/Matched · Retest/);
+$('next35').click();assert.match(get('answer35'),/Error/);
+$('wrong35').click();assert.match(get('prompt35'),/guaranteed gain/);
+for(let i=0;i<20;i++)for(let j=0;j<6;j++){
+ $('world35').value=i;$('goal35').value=j;$('goal35').onchange();
+ assert.doesNotMatch(get('policy35'),/undefined|NaN|Infinity/);
+ if(i===19||j===4&&![16,17].includes(i)||j===0&&i===18)assert.ok($('result35').hidden);
+ if(i===0&&j===1)assert.match(get('adoption35'),/21\.74%/);
+ if(i===0&&j===2)assert.match(get('year35'),/75\.75%/);
+}
+if(!live){
+ const bad=page();
+ await startValuation35(bad.document,bad,null,null,offline,{});
+ assert.equal(bad.document.getElementById('health').textContent,'Proof unavailable');
+ assert.equal(bad.document.getElementById('error').hidden,false);
+ bad.close();
+}
+console.log(get('health'),'and 120 menu combinations, adjustment controls and errors passed.');
+win.close();

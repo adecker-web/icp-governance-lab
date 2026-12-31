@@ -1857,3 +1857,61 @@
 .p34 #value34 label{display:block;margin-top:18px;font-weight:600}
 .p34 #cash34 th:first-child{width:55%}
 .p34 #value34 .wide24{flex-wrap:wrap;gap:10px}
+
+/* Phase 35 · Growth, dilution and unlock pressure */
+.p35 .hero27{grid-template-columns:repeat(2,minmax(0,1fr))}
+.p35 .hero27 h2{font-size:clamp(32px,3.4vw,49px);max-width:16ch}
+#mix35{padding:18px 24px;border-radius:14px;background:#0c342e;min-width:0}
+#shares35 svg{display:block;width:100%;margin:15px auto 10px}
+#heroFunds35{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;color:#98f0c7;font-size:14px}
+#heroFunds35 span:last-child{color:#f7c88c}
+#heroFunds35 b{display:block;font-size:22px}
+.p35 #heroNote35{color:#d5ece5;font-size:14px;line-height:1.5;margin:14px 0 0}
+.p35 td,.p35 output{font-variant-numeric:tabular-nums}
+.p35 .pair31{gap:22px;margin-top:18px}
+.p35 .trial-panel label{display:block;font-weight:600;white-space:normal}
+.p35 .trial-panel .wide24{flex-wrap:wrap;gap:10px}
+.p35 .trial-panel h3{margin:0 0 12px;font-size:18px}
+.p35 .trial-panel table td{text-align:right}
+.p35 .trial-panel table th:first-child{text-align:left}
+.p35 .trial-panel table thead th:not(:first-child){text-align:right}
+.p35 .trial-panel .small{font-size:14px;line-height:1.52;color:#405b53}
+.p35 .controls35{row-gap:12px}
+.p35 .trial-panel>p{margin-top:14px}
+.p35 table{font-size:14px;width:100%;margin:10px 0}
+.p35 table :is(td,th){padding:9px 5px;white-space:normal;overflow-wrap:break-word}
+.p35 select,.p35 input{width:100%}
+.p35 input[type=range]{height:32px;background:transparent;padding:0;accent-color:#11694e;cursor:pointer}
+.p35 output{float:right;font-weight:700;color:#09664c}
+.p35 .ceNotice{color:#673f04;line-height:1.55}
+.p35 .metrics27{margin-top:17px}
+.p35 #sync{min-width:27px;justify-content:center}
+.p35 .actions27{flex-wrap:wrap}
+.p35 .actions27 button:not(.button24){font-size:14px}
+.plot35 svg{display:block;width:100%;margin:10px 0 0;overflow:visible}
+.plot35 svg text{font-size:14px;fill:#44615a;font-family:inherit}
+.plot35 path,.plot35 polyline{fill:none;stroke-width:1.5}
+.plot35 .par35{stroke:#62776f;stroke-dasharray:6 4}
+.plot35 .grid35{stroke:#dce5e1}
+.plot35 .series0 polyline{stroke:#007a58;stroke-width:3.5}
+.plot35 .series1 polyline{stroke:#b85a17;stroke-width:3.5;stroke-dasharray:7 4}
+.plot35 .series0 circle{fill:#007a58}
+.plot35 .series1 circle{fill:#b85a17}
+.key35{display:flex;flex-wrap:wrap;align-items:center;gap:7px 15px;font-size:12px;color:#3b554d}
+.key35 span:before{content:"";display:inline-block;width:19px;vertical-align:middle;margin-right:6px;border-top:3px solid #007a58}
+.key35 span:nth-child(2):before{border-top:3px dashed #b85a17}
+.key35 span:last-child:before{border-top:2px dashed #62776f}
+@media(max-width:800px){
+ .p35 .hero27,.p35 .pair31{grid-template-columns:minmax(0,1fr);gap:14px}
+ .p35 .trial-panel .metrics27 strong{font-size:16px}
+ .p35 table :is(td,th){font-size:13px}
+ .p35 .hero{align-items:start;flex-wrap:wrap}
+ .p35 #mix35{padding:16px}
+}
+@media(max-width:425px){
+ .p35 .trial-panel .metrics27 :is(span,strong){font-size:13px}
+ .p35 .hero27{padding:18px 13px}
+ .p35 .actions27{gap:9px 16px}
+ .p35 #heroFunds35 b{font-size:18px}
+ .p35 .trial-panel table :is(td,th){font-size:12px;padding:8px 3px}
+}

@@ -6,6 +6,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. Its public interfaces accept only queries. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 35 · ICP value after staking
+
+[**Test unlock pressure**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?valuation35) · [Code and report](valuation35/) · [Certified Lab result](valuation35/receipt.json)
+
+The shared growth plan reduces year-20 supply by 34.04M ICP against continued staking with identical demand. The modeled liquid holder reaches 139.53% of that benchmark and the former staker reaches 72.85%. No allocation restores parity in the reference scenario. The dashboard separates paid usage, speculative buying and issuance, and shows what it would take to cover the shortfall. The Training Lab verified 80,080 economic comparisons and 42 decisions. The model got 34 of 40 new decisions right and made one unwarranted suggestion.
+
 ## Phase 34 · Can former stakers break even?
 
 [**Test the exit plans**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?parity34) · [Public code and findings](parity34/) · [Certified Lab result](parity34/receipt.json)

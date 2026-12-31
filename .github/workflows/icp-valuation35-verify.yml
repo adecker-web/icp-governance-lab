@@ -1,0 +1,42 @@
+name: Verify the Phase 35 network valuation and unlock tests
+on:
+  push:
+    branches: [main]
+    paths:
+      - governor/valuation35/**
+      - governor/deploy/valuation35/**
+      - governor/parity34/**
+      - governor/cashflow/**
+      - governor/revenue/**
+      - governor/optimizer/**
+      - governor/economics/**
+      - governor/specialist/**
+      - governor/ui/valuation35.mjs
+      - governor/ui/app.mjs
+      - governor/ui/index.html
+      - governor/ui/style.css
+      - governor/tests/valuation35*.mjs
+      - governor/Makefile
+      - .github/workflows/icp-valuation35-verify.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Verify signed output, holder economics and dashboard
+        working-directory: governor
+        run: |
+          set -eu
+          npm ci --ignore-scripts --no-fund --no-audit
+          make test35
+          git diff --exit-code -- valuation35

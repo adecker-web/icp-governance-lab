@@ -1,0 +1,45 @@
+{
+  "id": 1518,
+  "reference": {
+    "terminal": 490,
+    "annual": null
+  },
+  "atThreshold": {
+    "former": 1.00014350542,
+    "liquid": 1.91548083501,
+    "min": 0.949917706923,
+    "first": 0.949917706923
+  },
+  "matched": {
+    "terminal": 494,
+    "annual": 991
+  },
+  "atMatchedAnnual": {
+    "former": 1.27197118236,
+    "liquid": 2.43608683083,
+    "min": 1.00001686957,
+    "first": 1.00001686957
+  },
+  "buyers": [
+    {
+      "premium": 0,
+      "bidFraction": null,
+      "bidICP": null,
+      "bidUSD": null
+    },
+    {
+      "premium": 50,
+      "bidFraction": null,
+      "bidICP": null,
+      "bidUSD": null
+    },
+    {
+      "premium": 100,
+      "bidFraction": 0.1,
+      "bidICP": 24386466.6874,
+      "bidUSD": 34187322.8543
+    }
+  ],
+  "equalizeICP": 12193233.3437,
+  "equalizeUSD": 17093661.4271
+}

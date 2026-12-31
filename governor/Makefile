@@ -837,3 +837,23 @@ refit34: | build
 	python3 parity34/bundle.py
 	node tests/parity34-worker.mjs
 	$(MAKE) test34
+
+.PHONY: test35 verify35 refit35
+test35:
+	node tests/valuation35.mjs
+	node tests/valuation35-ui.mjs
+	node valuation35/report.mjs
+	cmp build/35/summary.json valuation35/summary.json
+	cmp build/35/sensitivity.json valuation35/sensitivity.json
+	node valuation35/prepare.mjs
+	cmp build/35/train-worlds.json valuation35/train-worlds.json
+
+verify35:
+	node tests/valuation35-ui.mjs --live
+
+refit35: | build
+	python3 valuation35/restore.py
+	python3 valuation35/fit.py --embed --fit --test
+	python3 valuation35/bundle.py
+	node tests/valuation35-worker.mjs
+	$(MAKE) test35
