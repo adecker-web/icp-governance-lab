@@ -1,0 +1,33 @@
+name: Phase 68 interrupted upgrades
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/icp-recover68.yml
+      - governor/integrated68/Safety.mo
+      - governor/integrated68/crash.*
+      - governor/integrated68/upgrade-check.mjs
+      - governor/tests/Crash68.mo
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  rehearse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Recover a disposable ledger after a failed upgrade
+        working-directory: governor
+        run: |
+          set -euo pipefail
+          npm ci --ignore-scripts --no-fund --no-audit
+          bash forecast63/deps.sh
+          export CORE="$PWD/build/motoko/core/src" PATH="$PWD/build/motoko:$PATH"
+          bash integrated68/crash.sh

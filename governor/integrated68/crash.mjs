@@ -1,0 +1,40 @@
+import {subnet} from './upgrade-check.mjs';
+import {IDL} from '@icp-sdk/core/candid';
+import {readFileSync as read} from 'node:fs';
+import assert from 'node:assert/strict';
+import {expected} from './kernel.mjs';
+const v=IDL.Vec(IDL.Nat),t=[IDL.Nat,v,v,v,v];
+const change=read('build/68/Crash68.wasm'),bad=read('build/68/Reject68.wasm');
+await subnet(async pic=>{
+ const canisterId=await pic.createCanister();
+ const upgrade=wasm=>pic.upgradeCanister({canisterId,wasm,upgradeModeOptions:{skip_pre_upgrade:[],wasm_memory_persistence:[{keep:null}]}});
+ const state=async()=>IDL.decode(t,await pic.queryCall({canisterId,method:'state',arg:IDL.encode([],[])}));
+ await pic.installCode({canisterId,wasm:change});
+ let n=0;
+ for(const cut of [0,11,23])for(let f=0;f<10;f++){
+  const book=Array.from({length:24},(_,i)=>BigInt((i+1)*10000+11+37*i));
+  const snapshot=book.slice(0,f===0?24:cut);
+  const tail=book.slice(f===7?0:snapshot.length);
+  if(f===2)tail.push(book.at(-1));
+  if(f===3)tail.push(tail[0]);
+  if(f===4)tail.reverse();
+  if(f===5)tail.pop();
+  if(f===6)tail.push(tail[0]+1n);
+  if(f===7&&cut)snapshot[0]++;
+  if(f===9)book.length=0;
+  const arg=IDL.encode([v,v,v,IDL.Nat],[book,snapshot,tail,f===8?BigInt(cut+1):0n]);
+  await pic.updateCall({canisterId,method:'seed',arg});
+  const before=await state();
+  await assert.rejects(upgrade(bad),/injected interruption/);
+  assert.deepEqual(await state(),before,'failed upgrade must preserve all evidence');
+  await upgrade(change);
+  const after=await state();
+  assert.equal(after[0],before[0]+1n);
+  assert.deepEqual(after.slice(1,4),before.slice(1,4));
+  assert.deepEqual(Array.from(after[4],Number),expected(cut,f));
+  await upgrade(change);
+  assert.deepEqual((await state()).slice(1),after.slice(1),'second recovery must not duplicate effects');
+  n++;
+ }
+ console.log(n,'failed upgrades preserved state, first restart and second restart matched expected balances');
+});
