@@ -1,0 +1,31 @@
+{
+  "files": {
+    "parity34/PROTOCOL.md": "4eda86c1a6610e8b399e1a46b1a52633e6282dad443cc95a63ec9e0399ee1f32",
+    "parity34/cases.json": "6b99407a9969edadac239eadd36edac51ddaabf245aeb048ca51685e5d7aa115",
+    "parity34/rules.json": "86f877c98189a51cc5c6637a042abb84dede58d3daa534f99f06ff0ec0a9701f",
+    "parity34/lessons.txt": "c0c0bf602a6646ae869a61eb5a93654abd2a1ffd9a01fba2ce9ea74236cd8b52",
+    "parity34/train-worlds.json": "7ef93670ca57a83bc835ecc4bbe923044fc979d5a3caca7651fa7d00ab969bda",
+    "parity34/weights.csv": "92b27f0a5e90cc6783dba80bf9a40282dc295199ea334b8e33e616aa15b0fa2b",
+    "parity34/fit.py": "4fbd8104a4549c3bd25bb7e8a111766d6b07f4afa714abe4cc70fd24d19c77bd",
+    "parity34/native.cpp": "56074076d77933aa13abf9283bf2c5c73a6ee65679bef4989ddac40028f2cebf",
+    "parity34/infer.hpp": "3110d2f7191c8c473fbd63733ff0fbc110044ad4c6f29db8d4d3a783072163e8",
+    "parity34/lab.cpp": "1554085a207b5c1d8e167e6bcd4db1019df44ef2ce02557ac24853080237fbde",
+    "parity34/search.hpp": "b45182b8458e206cc344d1ffa0885aa27833e97daf8a5edb1144844bd0d3a512",
+    "parity34/economy.mjs": "ca472f6bb7dd9a56080a4db592abbcc39b42bee21697a913e10d836321a991c9",
+    "parity34/constants.mjs": "605231efefb513b0a480c85d9bc36204bd36de417cebb3f3458ca2c027c54da6",
+    "parity34/prepare.mjs": "98f710a301a208a02c602f6080309cb681e7ca288ccdba945c1a1885fa54ed3d",
+    "cashflow/nns.json": "19b6dd9986c3c50b3a6ac51dc40268d39bb894524def39e0eb16339bef0b4b0b",
+    "cashflow/window.json": "9b56f3a7be0a6fec026343524c006726bc1cd167dc6834f9638ebb24279f07c9",
+    "cashflow/model.mjs": "07448bde7762c6388eb97129016bdd9357d0b706e99e5c64c8d696ef6fc87f18",
+    "cashflow/audit.mjs": "f6a6abc1bb2ff16c52ba8de0f2f34b5320434ed366fe1c637f6334db92685697",
+    "economics/observations.json": "42e1058d193d7a0d1f411478cd39bce22194105a727a81d7153682a1618c8cac",
+    "revenue/design.json": "afaa236c295c6870a23cce7272450cc45fe246dce30f8a33939043e7970478a9",
+    "optimizer/replay.mjs": "17e4e424b4f5a081727b5e36442f46020796aebd2fe01884d20f63e9091af9ad",
+    "specialist/transformer.hpp": "397a03db15134dfae54a00400b3a213cb8b1ccd5a7916789ffbffa3b6d47a1ef",
+    "specialist/codec.hpp": "c9d15af032753596a3e7351c263fa3a61e5952267602fa7bf220ee6eb8849488",
+    "specialist/pack.py": "0acce228cad5bacee0848a69697761d4b36ab2f3e18ba151c2a6003fdeb6884f"
+  },
+  "constants": "7d61e4195ac9363823d236c9ea4ff630159947b6e5400ac643b871edaa925317",
+  "pins": "731c0a02db259d182427ba607b485af2f8ff7e27045a9546893544c5ad36a502",
+  "wasm": "2e260d292ae3ab4b5c0c9c233e6de4b4d7010893d63e207f9410917a0bcd6b02"
+}

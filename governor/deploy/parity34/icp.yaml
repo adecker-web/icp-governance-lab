@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-parity34
+    build:
+      steps:
+        - type: pre-built
+          path: parity34.wasm
