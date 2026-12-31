@@ -2833,3 +2833,39 @@
  .p53 .reports53>div{padding:6px 4px}
  .p53 .reports53 small{font-size:10px}
 }
+/* Phase 54. Scoped to the advisory simulation. */
+.p54 .fields54{display:grid;grid-template-columns:1fr 1.5fr 1.22fr .73fr;gap:11px}
+.p54 .fields54 select,.p54 .controls47 select{width:100%;text-overflow:ellipsis}
+.p54 #text54,.p54 #ask54{font-size:17px;line-height:1.5}
+.p54 .box47 #meaning54{font-size:13px;margin-top:9px}
+.p54 .case51 .modes52{margin:12px 0}
+.p54 .box47 .modes52 button{font-size:14px;min-width:60px}
+.p54 .game54{margin-top:14px}
+.p54 .box47 #true54{background:#145641;color:white}
+.p54 .box47 #lie54{border-color:#dba476;color:#873c16;background:#fff2de}
+.p54 .box47 #lie54:hover:not(:disabled){background:#873c16;color:white}
+.p54 #track54{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:5px;margin:12px 0}
+.p54 #track54 span{border-radius:3px;height:11px;background:#dbe4df}
+.p54 #track54 .in54{background:#228463}
+.p54 #history54{color:#395a50;font-size:14px;line-height:1.65;padding-left:24px}
+.p54 #history54:empty{display:none}
+.p54 #reason54{min-height:2.2em}
+.p54 .box47 #table54 th:first-child{width:32%}
+@media(max-width:970px){
+ .p54 .fields54{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .p54 .box47 .game54{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:620px){
+ .p54 .fields54{grid-template-columns:minmax(0,1fr)}
+ .p54 .box47 .modes52 button{min-width:0}
+ .p54 .box47 .game54 .modes52{display:grid;grid-template-columns:1fr 1fr}
+ .p54 #finish54{grid-column:span 2}
+ .p54 .box47 #table54 th:first-child{width:29%}
+ .p54 .box47 #table54 th:last-child{width:21%}
+ .p54 .box47 #table54 thead th{line-height:1.3}
+ .p54 .box47 #table54 tr :is(th,td){padding:8px 2px}
+}
+@media(max-width:420px){
+ .p54 .box47 #claim54{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) minmax(74px,1.75fr)}
+ .p54 .box47 #claim54 button{padding:5px 2px;font-size:13px}
+}

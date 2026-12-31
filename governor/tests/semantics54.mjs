@@ -84,3 +84,25 @@ function fails(s,c,d,used){
 }
 assert.ok(a.codes.some(c=>fails(a.start,c,a.limit,0)));
 console.log(checkedCount,'pairs, orders and flags checked,',recovered,'additional resolved outcomes. Two lies can break the guarantee.');
+
+// Descriptive vocabulary audit only. Preserve every published split and score.
+const vocab=new Set(Object.values(json('training')).flat().flatMap(s=>s.split(' ')));
+const familiar=s=>s.split(' ').every(w=>vocab.has(w));
+const known=expressions('primary').filter(x=>familiar(x.s));
+assert.equal(known.length,62);
+assert.equal(known.filter(x=>archive.calls[x.s][4]===x.m).length,54);
+assert.ok(expressions('transfer').every(x=>!familiar(x.s)));
+let total=0,right=0;
+for(const {text,limit,mandate} of cases('primary',seed)){
+ let covered=true;
+ const p=compile(text,s=>{
+  if(!familiar(s))covered=false;
+  return archive.calls[s][4];
+ });
+ if(!covered)continue;
+ for(const x of [limit-1,limit,limit+1])for(const flag of [true,false]){
+  total++;right+=Number(decide(p,x,limit,flag)===decide(mandate,x,limit,flag));
+ }
+}
+assert.deepEqual([right,total],[10236,11232]);
+console.log('Familiar-word primary decisions',right,'of',total);

@@ -4,6 +4,14 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 54 · Reading a payment rule
+
+[Try a limit and one false reply](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?semantics54) · [Study and results](governor/semantics54/) · [Lean proofs](governor/semantics54/Meaning54.lean) · [Verification](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-semantics54-verify.yml)
+
+The new comparison model scored **88.9% on recombined wording and 58.4% on unfamiliar wording**, missing the primary 95% target. Across 20,736 related simulations it made 2,180 unsafe approvals. A trusted reference rule caught all of them. Checking the actual decision reduced extra deferrals from 7,848 to 4,404 compared with requiring agreement on the entire rule. The reference alone got every decision right.
+
+A separate search found the minimum number of yes-or-no questions needed to recover a fixed comparison with one potentially false reply. Six questions suffice for one comparison and eleven for two audit outcomes. Each question tests one amount against one limit in the six-comparison family. The original 90-day reviewer remains unchanged.
+
 ## Phase 53 · Learning a ledger rule
 
 [Try two false reports](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?discovery53) · [Study, code and results](governor/discovery53/) · [Lean proofs](governor/discovery53/Reports53.lean) · [Reproduction](https://github.com/adecker-web/icp-governance-lab/actions/runs/52989341956)

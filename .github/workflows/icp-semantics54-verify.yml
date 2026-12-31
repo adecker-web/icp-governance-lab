@@ -74,6 +74,6 @@ jobs:
         working-directory: governor
         run: |
           set -euo pipefail
-          make -f semantics54/Makefile evaluate54
+          make -f semantics54/Makefile verify54
           git diff --exit-code -- semantics54 discovery53 reasoning52 gen51 ui trial
-          sha256sum semantics54/*.lean semantics54/*.json semantics54/SEED
+          sha256sum semantics54/*.lean semantics54/*.json semantics54/SEED deploy/dashboard/site/*
