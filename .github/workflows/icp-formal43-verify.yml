@@ -49,6 +49,11 @@ jobs:
       - name: Fit the two readouts and replay fresh claims
         working-directory: governor
         run: python3 formal43/train.py
+      - name: Replay every score and check the evidence controls
+        working-directory: governor
+        run: |
+          sha256sum formal43/trial.json formal43/formal.json
+          node tests/formal43.mjs --refit
       - name: Compare seven deployed SSGI departments
         working-directory: governor
         run: node formal43/live.mjs
