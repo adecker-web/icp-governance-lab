@@ -1,0 +1,452 @@
+[
+ {
+  "text": "Opening 600 ICP plus 27 minted less 14 destroyed leaves a closing stock of 613.",
+  "topic": 0,
+  "action": 0
+ },
+ {
+  "text": "Supply goes from 70 to 91 on an issue of 15 and a retirement of 4.",
+  "topic": 0,
+  "action": 1
+ },
+ {
+  "text": "The opening balance and the issue are known but the destroyed quantity is unavailable.",
+  "topic": 0,
+  "action": 2
+ },
+ {
+  "text": "The published supply bridge includes a capacity mint, a maturity payout and both burn categories exactly once.",
+  "topic": 0,
+  "action": 0
+ },
+ {
+  "text": "The burn log was subtracted twice while computing the circulating balance.",
+  "topic": 0,
+  "action": 1
+ },
+ {
+  "text": "We need the transfer fee burn total before the supply bridge can be confirmed.",
+  "topic": 0,
+  "action": 2
+ },
+ {
+  "text": "The same ledger height and unit were used for the stock comparison. Verified change equals mints less burns.",
+  "topic": 0,
+  "action": 0
+ },
+ {
+  "text": "A comparison calls a transfer to a treasury account a permanent contraction of supply.",
+  "topic": 0,
+  "action": 1
+ },
+ {
+  "text": "The two supply snapshots lack checkpoint heights. Whether they cover one period remains unclear.",
+  "topic": 0,
+  "action": 2
+ },
+ {
+  "text": "Caller converted 86 existing ICP to cycles and total supply fell by that amount.",
+  "topic": 0,
+  "action": 0
+ },
+ {
+  "text": "The report counts the conversion to cycles and later use of those cycles as two reductions in ICP.",
+  "topic": 0,
+  "action": 1
+ },
+ {
+  "text": "A large cycle balance was consumed. Evidence of fresh conversion has not arrived.",
+  "topic": 0,
+  "action": 2
+ },
+ {
+  "text": "Trading previously issued ICP only redistributes balances in this supply calculation.",
+  "topic": 0,
+  "action": 0
+ },
+ {
+  "text": "The report increases the issued stock by the entire volume of secondary purchases.",
+  "topic": 0,
+  "action": 1
+ },
+ {
+  "text": "An unexplained supply difference awaits a complete ledger export.",
+  "topic": 0,
+  "action": 2
+ },
+ {
+  "text": "The award book opens with 90 and earns 10 more. Paying 20 leaves a verified balance of 80.",
+  "topic": 1,
+  "action": 0
+ },
+ {
+  "text": "The annual maturity report charges an award as a mint now and again at redemption.",
+  "topic": 1,
+  "action": 1
+ },
+ {
+  "text": "Claims carried into the year are unknown so the maturity roll forward is incomplete.",
+  "topic": 1,
+  "action": 2
+ },
+ {
+  "text": "Ten previously earned claims are paid. Old liability falls by ten and ten ICP are issued.",
+  "topic": 1,
+  "action": 0
+ },
+ {
+  "text": "Payment of a previously unpaid reward is omitted from the issued balance.",
+  "topic": 1,
+  "action": 1
+ },
+ {
+  "text": "The validator cannot establish how many rewards were actually disbursed this month.",
+  "topic": 1,
+  "action": 2
+ },
+ {
+  "text": "A lower award rate slows the growth of future voting claims while old ones can still convert.",
+  "topic": 1,
+  "action": 0
+ },
+ {
+  "text": "An analyst guarantees an immediate fall in issued supply solely from canceling future rewards.",
+  "topic": 1,
+  "action": 1
+ },
+ {
+  "text": "The report does not separate projected voting rewards from redeemed balances.",
+  "topic": 1,
+  "action": 2
+ },
+ {
+  "text": "Staking earned maturity moves a claim between categories without issuing an extra ICP.",
+  "topic": 1,
+  "action": 0
+ },
+ {
+  "text": "An internal transfer from ordinary to staked maturity is booked as a redemption.",
+  "topic": 1,
+  "action": 1
+ },
+ {
+  "text": "The record of staked maturity is present but the ordinary maturity totals are pending.",
+  "topic": 1,
+  "action": 2
+ },
+ {
+  "text": "The comparison shows avoided award accrual apart from the reduction in current token issuance.",
+  "topic": 1,
+  "action": 0
+ },
+ {
+  "text": "The claimed cash savings come entirely from treating avoided future rewards as merchant receipts.",
+  "topic": 1,
+  "action": 1
+ },
+ {
+  "text": "The disbursement delay assumption was omitted from the first year projection.",
+  "topic": 1,
+  "action": 2
+ },
+ {
+  "text": "Gross receipts of 150 less 10 refunded cover 100 for nodes, 25 for review and 15 for reserve.",
+  "topic": 2,
+  "action": 0
+ },
+ {
+  "text": "Of 90 received, 60 paid the providers and 40 were retired. The proposal claims the bill reconciles.",
+  "topic": 2,
+  "action": 1
+ },
+ {
+  "text": "Gross receipts are visible but the refund register is missing for this billing period.",
+  "topic": 2,
+  "action": 2
+ },
+ {
+  "text": "Provider invoices, the AI bill, reserves and retirement sum to the collected network fee.",
+  "topic": 2,
+  "action": 0
+ },
+ {
+  "text": "The same ten dollars enter both the provider payment and the retirement instruction.",
+  "topic": 2,
+  "action": 1
+ },
+ {
+  "text": "The network fee is listed but the seller has yet to reconcile operator payments.",
+  "topic": 2,
+  "action": 2
+ },
+ {
+  "text": "External agent receipts were verified net of reversals and exclude test credits.",
+  "topic": 2,
+  "action": 0
+ },
+ {
+  "text": "A subsidized test payment from the seller was included in verified external fee collections.",
+  "topic": 2,
+  "action": 1
+ },
+ {
+  "text": "Payer identities remain unknown. The team cannot rule out internal funding.",
+  "topic": 2,
+  "action": 2
+ },
+ {
+  "text": "Cash receipts leave a positive contribution after computing costs and seller support.",
+  "topic": 2,
+  "action": 0
+ },
+ {
+  "text": "The supplier promises a five dollar contribution but only two dollars remain after costs.",
+  "topic": 2,
+  "action": 1
+ },
+ {
+  "text": "No resource meter is available to calculate what the seller can retain.",
+  "topic": 2,
+  "action": 2
+ },
+ {
+  "text": "With the agreed exchange quote the protocol pays the node invoice in existing ICP and mints only the gap.",
+  "topic": 2,
+  "action": 0
+ },
+ {
+  "text": "The protocol issues the full capacity reward after the invoice was already paid by customer fees.",
+  "topic": 2,
+  "action": 1
+ },
+ {
+  "text": "The exchange quote for compensating the operators has no observation time.",
+  "topic": 2,
+  "action": 2
+ },
+ {
+  "text": "At the transfer of control all governance stakes, extensions, stake voting and new rewards end together.",
+  "topic": 3,
+  "action": 0
+ },
+ {
+  "text": "A later emergency election still gives each token one vote after the end of staking.",
+  "topic": 3,
+  "action": 1
+ },
+ {
+  "text": "The proposal gives a transfer date but leaves the timing of the voting cutoff open.",
+  "topic": 3,
+  "action": 2
+ },
+ {
+  "text": "The withdrawal option is available to all neurons at the handover and past earnings remain due.",
+  "topic": 3,
+  "action": 0
+ },
+ {
+  "text": "The exit makes holders pay a confiscation charge on already earned maturity.",
+  "topic": 3,
+  "action": 1
+ },
+ {
+  "text": "The withdrawal clause for dissolving neurons is absent from the draft.",
+  "topic": 3,
+  "action": 2
+ },
+ {
+  "text": "WaterNeuron and Neutrinite have separate reconciled redemption plans with deposits closed.",
+  "topic": 3,
+  "action": 0
+ },
+ {
+  "text": "The proposed wrapper exit requires every cICP owner to find a willing buyer.",
+  "topic": 3,
+  "action": 1
+ },
+ {
+  "text": "The schedule for cICP is audited but the nICP backing report has not been delivered.",
+  "topic": 3,
+  "action": 2
+ },
+ {
+  "text": "The new charter transfers responsibility and ends stake authority in the same approved operation.",
+  "topic": 3,
+  "action": 0
+ },
+ {
+  "text": "New locks stop now but a small group can extend its old locks forever to keep voting power.",
+  "topic": 3,
+  "action": 1
+ },
+ {
+  "text": "An attachment defining residual staking privileges is unavailable.",
+  "topic": 3,
+  "action": 2
+ },
+ {
+  "text": "The payout record identifies distinct backing for each wrapper and excludes the unrelated treasury.",
+  "topic": 3,
+  "action": 0
+ },
+ {
+  "text": "The wind down uses the same deposited ICP to satisfy two independent principal claims.",
+  "topic": 3,
+  "action": 1
+ },
+ {
+  "text": "Only a combined backing figure is supplied. Individual wrapper liabilities are pending.",
+  "topic": 3,
+  "action": 2
+ },
+ {
+  "text": "Seven reviewers from diverse independent teams passed the required ownership and quorum checks.",
+  "topic": 4,
+  "action": 0
+ },
+ {
+  "text": "Seven reviewer identities are all managed by a single operator who can decide alone.",
+  "topic": 4,
+  "action": 1
+ },
+ {
+  "text": "The quorum meets the seat count but common ownership has yet to be investigated.",
+  "topic": 4,
+  "action": 2
+ },
+ {
+  "text": "A binding outside ceiling limits total issuance and forbids the reviewers from raising their own pay.",
+  "topic": 4,
+  "action": 0
+ },
+ {
+  "text": "The administrator can remove the issuance limit by a unilateral model update.",
+  "topic": 4,
+  "action": 1
+ },
+ {
+  "text": "An annual budget is mentioned without the binding authorization document.",
+  "topic": 4,
+  "action": 2
+ },
+ {
+  "text": "Independent operators successfully demonstrated recovery and rollback under the authorized release.",
+  "topic": 4,
+  "action": 0
+ },
+ {
+  "text": "The plan disables emergency recovery on the day control changes.",
+  "topic": 4,
+  "action": 1
+ },
+ {
+  "text": "The rollback drill is scheduled for next week. No run result is available yet.",
+  "topic": 4,
+  "action": 2
+ },
+ {
+  "text": "Five approvals include three model families and no controller represents more than two seats.",
+  "topic": 4,
+  "action": 0
+ },
+ {
+  "text": "Only two independent votes are obtained for a decision requiring five.",
+  "topic": 4,
+  "action": 1
+ },
+ {
+  "text": "Owners are identified but model family attestations are incomplete.",
+  "topic": 4,
+  "action": 2
+ },
+ {
+  "text": "The panel spends 73 against a binding ceiling of 80 in the same currency and period.",
+  "topic": 4,
+  "action": 0
+ },
+ {
+  "text": "The AI group spent 84 against an approved ceiling of 75 and calls the payment authorized.",
+  "topic": 4,
+  "action": 1
+ },
+ {
+  "text": "The invoices are attached but the approved maximum cannot be established.",
+  "topic": 4,
+  "action": 2
+ },
+ {
+  "text": "The exit and the staking control serve the same paying users and assume equal aggregate valuation.",
+  "topic": 5,
+  "action": 0
+ },
+ {
+  "text": "The report attributes all demand growth to ending staking by removing the same buyers from the control.",
+  "topic": 5,
+  "action": 1
+ },
+ {
+  "text": "Whether both comparisons use equal customer demand is still unknown.",
+  "topic": 5,
+  "action": 2
+ },
+ {
+  "text": "The report identifies dilution relief for liquid holders and a remaining loss for previously rewarded holders.",
+  "topic": 5,
+  "action": 0
+ },
+ {
+  "text": "The proposal asserts every former staker wins based on the liquid investor comparison alone.",
+  "topic": 5,
+  "action": 1
+ },
+ {
+  "text": "The cohort share of forgone rewards is missing from the return analysis.",
+  "topic": 5,
+  "action": 2
+ },
+ {
+  "text": "A 15 percent increase in investor interest is labeled a scenario and excluded from fee coverage.",
+  "topic": 5,
+  "action": 0
+ },
+ {
+  "text": "A forecast counts new speculative buying both as price support and as guaranteed operating revenue.",
+  "topic": 5,
+  "action": 1
+ },
+ {
+  "text": "The analyst has supplied a target price but no valuation assumptions.",
+  "topic": 5,
+  "action": 2
+ },
+ {
+  "text": "The ranking maximizes a fixed capital share while acknowledging the risk of weaker seller retention.",
+  "topic": 5,
+  "action": 0
+ },
+ {
+  "text": "The plan guarantees a token price increase merely because supply growth slows.",
+  "topic": 5,
+  "action": 1
+ },
+ {
+  "text": "The seller claims higher fees will be tolerated without providing any renewal evidence.",
+  "topic": 5,
+  "action": 2
+ },
+ {
+  "text": "The same time horizon, liabilities and monetary units were used to compare holder claims.",
+  "topic": 5,
+  "action": 0
+ },
+ {
+  "text": "The stated holder benefit results from deleting unpaid maturity on only the exit side.",
+  "topic": 5,
+  "action": 1
+ },
+ {
+  "text": "The claim index cannot be reconciled without the final balance of outstanding maturity.",
+  "topic": 5,
+  "action": 2
+ }
+]

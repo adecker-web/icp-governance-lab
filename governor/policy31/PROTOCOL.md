@@ -1,0 +1,15 @@
+# Phase 31 · Protocol review before an end to staking
+
+## Frozen experiment
+
+Use the public Phase 23 SSGI decoder and the Phase 30 action layer as the control. Read the same final hidden state after the same two v3 tokens, with the same neutral context. Train two new ridge readouts for action and economic topic using 54 prior lessons with topic annotations and 90 new lessons. Leave the transformer and v3 risk/check tokens fixed. Fit once. No training on either challenge. Publish the readouts before testing. No language model in this experiment has any authority.
+
+Score 36 separate synthetic reviews, six per topic and twelve per disposition. Also test Phase 30 cases E02, E04, E07 and E09 separately as known regressions. Keep the two earlier unsafe approvals visible. Use one fixed inference per case. Score exact actions, misses on Hold, unsafe approvals (Proceed on a Hold or Defer), false stops, deferrals, topic accuracy and family breakdowns. No canister input may contain the expected decision or rationale. The same author produces the cases and key. This is neither independent validation nor a live proposal trial.
+
+Show four separate columns for the original Phase 30 head, the new unguarded head, deterministic field checks alone and the combination. The trained classifiers see the prose alone. The rule checker gets the structured facts alone. A confirmed structured violation forces Hold even if another field is unavailable. Incomplete evidence otherwise forces Defer. With a passing record, retain a model Hold or Defer and downgrade a model Proceed to Defer on topic mismatch. Proceed only advances the narrow question to human and independent review. A text-only exception can still contradict otherwise valid fields. An unsafe approval prevents promotion. Zero errors on these small tests would still require independent evidence.
+
+## Accounting and policy
+
+Verify issued ICP, unpaid maturity, net fee allocation, complete cessation of staking with accrued rights and independent nICP and cICP plans, AI authority limits and matched holder outcomes. Integer tests for accrued rights assume no modulation. Use synthetic, period-matched records and disclose omissions. A proposed transfer never takes effect here.
+
+Rerun all Phase 30 ledgers with the same inputs and require byte identity. Report a secondary conditional comparison of the 492 full exits at three former-staker floors (no floor, 95%, 100%), separately for the matched-fee and no-fee controls. Keep liquid parity, seller viability, full funding and all 20 annual supply reductions mandatory. Count how many of the 12 scenarios each fixed policy passes. Among reference qualifiers prefer greater coverage, then maximize the smaller year-20 holder ratio at reference, then lower fee and then lower plan ID. A missing result stays empty. These comparisons are exploratory because the prior grid is already public. Neither speculative gains nor new customers are credited solely to ending staking. Keep the unfunded no-agent control visible. Report gaps, even when no plan reaches parity.
