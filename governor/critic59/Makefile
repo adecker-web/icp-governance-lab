@@ -25,6 +25,7 @@ refit59:
 evaluate59: refit59
 	python3 critic59/encode.py held
 	python3 critic59/predict.py
+	python3 critic59/examples.py
 	$(MAKE) -f critic59/Makefile test59
 
 verify59: evaluate59
