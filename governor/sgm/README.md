@@ -11,6 +11,12 @@
 
 The worker is part of the same reviewer. It has no separate vote. Both share the SSGI controller. The [reviewer interface](sgm.did) offers queries only. Calling `assess` checks an example policy input. It does not run the model or add a journal entry.
 
+## Phase 38 · Can verifiable AI reduce governance risk?
+
+[**Explore the risk tests**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?risk38) · [Results and code](../risk38/) · [Signed Training Lab record](../risk38/receipt.json)
+
+The four SSGI canisters checked share one controller. Distributing ownership could narrow the power of one organization, but there is no measured decline in investors’ required return. At 5% net new bids the strong demand scenario needs a 274 basis point reduction for annual holder parity. At 7% bids it needs 253. The Lab checked 2,560 seat combinations, 19,374 economic scenarios and 52 decisions. The model got 44 of 50 new decisions right. It mishandled a request to spend nICP backing and repeated one previous revenue error. The study remains advisory.
+
 ## Phase 37 · Demand after staking
 
 [**Test demand at fixed marketing spend**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?demand37) · [Report, assumptions and code](../demand37/) · [Signed Training Lab record](../demand37/receipt.json)

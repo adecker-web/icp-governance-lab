@@ -895,3 +895,25 @@ refit37: | build
 	python3 demand37/bundle.py
 	node tests/demand37-worker.mjs
 	$(MAKE) test37
+
+.PHONY: test38 verify38 refit38
+test38:
+	node risk38/control.mjs --archive
+	node tests/risk38.mjs
+	node tests/risk38-ui.mjs
+	node risk38/report.mjs
+	cmp build/38/summary.json risk38/summary.json
+	node risk38/prepare.mjs
+	cmp build/38/train-worlds.json risk38/train-worlds.json
+
+verify38:
+	node risk38/control.mjs --verify
+	node risk38/nns.mjs --verify
+	node tests/risk38-ui.mjs --live
+
+refit38: | build
+	python3 risk38/restore.py
+	python3 risk38/fit.py --embed --fit --test
+	python3 risk38/bundle.py
+	node tests/risk38-worker.mjs
+	$(MAKE) test38

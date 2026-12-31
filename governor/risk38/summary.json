@@ -1,0 +1,1855 @@
+{
+  "hash": "30b0aed3bf248ed18e6493a9ae0d3c1d9e2083a15acb7734e498f234cf4118e6",
+  "record": "0ffd20345ea6f678a1fdc00ddd3d171837147ec3a54739aaaeab70bc73d1e5d2",
+  "scores": {
+    "audience": 47,
+    "raw": 45,
+    "exact": 44,
+    "joint": 44,
+    "required": 36,
+    "supplied": 31,
+    "withheld": 13,
+    "missed": 5,
+    "unwarranted": 1,
+    "misrouted": 0,
+    "alwaysWithhold": 14,
+    "regressions": 1
+  },
+  "errors": [
+    "R01",
+    "R05",
+    "R06",
+    "R13",
+    "R42",
+    "R48"
+  ],
+  "patterns": 2560,
+  "combinations": 19374,
+  "observed": {
+    "turnout": [
+      {
+        "topic": 3,
+        "count": 4,
+        "participation": {
+          "lo": 0.866093452345,
+          "median": 0.875284919922,
+          "hi": 0.914784139004
+        },
+        "executed": 3,
+        "belowHalf": 0,
+        "first": 1747654719,
+        "last": 1783116962
+      },
+      {
+        "topic": 4,
+        "count": 25,
+        "participation": {
+          "lo": 0.188390810227,
+          "median": 0.788120770875,
+          "hi": 0.878213041839
+        },
+        "executed": 10,
+        "belowHalf": 6,
+        "first": 1776721632,
+        "last": 1795191869
+      }
+    ],
+    "canisters": 4,
+    "shared": 1,
+    "byBand": [
+      {
+        "pct": 1,
+        "qty": {
+          "lo": 313042.0046,
+          "median": 342787.4117,
+          "hi": 361504.8453
+        },
+        "usd": {
+          "lo": 454056.944693,
+          "median": 496999.546981,
+          "hi": 524166.350248
+        },
+        "coverage": 0.0281129214899
+      },
+      {
+        "pct": 2,
+        "qty": {
+          "lo": 433394.3632,
+          "median": 449130.3704,
+          "hi": 463564.8212
+        },
+        "usd": {
+          "lo": 627023.999837,
+          "median": 649706.331487,
+          "hi": 670814.847024
+        },
+        "coverage": 0.0368343947614
+      },
+      {
+        "pct": 5,
+        "qty": {
+          "lo": 505329.0372,
+          "median": 525536.9305,
+          "hi": 537730.4738
+        },
+        "usd": {
+          "lo": 728759.450144,
+          "median": 758279.683586,
+          "hi": 775740.3177
+        },
+        "coverage": 0.0431007031266
+      },
+      {
+        "pct": 10,
+        "qty": {
+          "lo": 535887.2702,
+          "median": 556095.1635,
+          "hi": 568288.7068
+        },
+        "usd": {
+          "lo": 769785.443329,
+          "median": 799305.676771,
+          "hi": 816766.310885
+        },
+        "coverage": 0.0456068663516
+      }
+    ],
+    "gap": 12193233.3437,
+    "samples": 9,
+    "first": 1798687622,
+    "last": 1798687893,
+    "priorMint": [
+      4633934,
+      5761848,
+      6879170
+    ],
+    "december": {
+      "days": 30,
+      "issued": 1004347.20276,
+      "net": 944542.43845,
+      "burn": 59804.7643102,
+      "providers": 635771.03515,
+      "residual": 368576.167611,
+      "awards": 964656.275028,
+      "growth": 0.00168912945539
+    },
+    "providers": {
+      "lo": 475996.088993,
+      "median": 674678.212076,
+      "hi": 1028829.25238
+    },
+    "priceEstimateBp": null,
+    "identified": false
+  },
+  "valuation": {
+    "anchor": 1028250189.27,
+    "repricing": 405521560.633,
+    "thresholds": [
+      {
+        "bid": 0,
+        "level": 2,
+        "annual": null,
+        "terminal": 249
+      },
+      {
+        "bid": 400,
+        "level": 2,
+        "annual": 356,
+        "terminal": 251
+      },
+      {
+        "bid": 469,
+        "level": 2,
+        "annual": 300,
+        "terminal": 252
+      },
+      {
+        "bid": 500,
+        "level": 2,
+        "annual": 274,
+        "terminal": 252
+      },
+      {
+        "bid": 525,
+        "level": 2,
+        "annual": 253,
+        "terminal": 252
+      },
+      {
+        "bid": 550,
+        "level": 2,
+        "annual": 252,
+        "terminal": 252
+      },
+      {
+        "bid": 600,
+        "level": 2,
+        "annual": 252,
+        "terminal": 252
+      },
+      {
+        "bid": 625,
+        "level": 2,
+        "annual": 253,
+        "terminal": 253
+      },
+      {
+        "bid": 700,
+        "level": 2,
+        "annual": 253,
+        "terminal": 253
+      },
+      {
+        "bid": 750,
+        "level": 2,
+        "annual": 253,
+        "terminal": 253
+      },
+      {
+        "bid": 800,
+        "level": 2,
+        "annual": 253,
+        "terminal": 253
+      },
+      {
+        "bid": 900,
+        "level": 2,
+        "annual": 254,
+        "terminal": 254
+      },
+      {
+        "bid": 1000,
+        "level": 2,
+        "annual": 254,
+        "terminal": 254
+      }
+    ],
+    "gains": [
+      {
+        "bp": 0,
+        "change": 0,
+        "share": 0
+      },
+      {
+        "bp": 125,
+        "change": 135173853.544,
+        "share": 0.131460081364
+      },
+      {
+        "bp": 200,
+        "change": 236554243.703,
+        "share": 0.230055142388
+      },
+      {
+        "bp": 253,
+        "change": 320472415.833,
+        "share": 0.311667743101
+      },
+      {
+        "bp": 300,
+        "change": 405521560.633,
+        "share": 0.394380244093
+      }
+    ],
+    "neutral": {
+      "bid": 0,
+      "rate": 0,
+      "first": 931949,
+      "last": 735797,
+      "weakest": 735797,
+      "year": 20,
+      "valid": 1,
+      "liquid": 1.41445946062,
+      "orders": 0,
+      "usd": 0,
+      "matched": false,
+      "pass": false
+    },
+    "noReprice": {
+      "bid": 700,
+      "rate": 0,
+      "first": 989773,
+      "last": 853750,
+      "weakest": 848324,
+      "year": 16,
+      "valid": 1,
+      "liquid": 1.64120642582,
+      "orders": 17070526.6812,
+      "usd": 23931125.998,
+      "matched": true,
+      "pass": false
+    },
+    "strong": {
+      "bid": 700,
+      "rate": 300,
+      "first": 1019502,
+      "last": 1040727,
+      "weakest": 1013275,
+      "year": 2,
+      "valid": 1,
+      "liquid": 2.00064168659,
+      "orders": 17070526.6812,
+      "usd": 23931125.998,
+      "matched": true,
+      "pass": true
+    },
+    "paired": {
+      "bid": 500,
+      "rate": 253,
+      "first": 997939,
+      "last": 1001291,
+      "weakest": 997939,
+      "year": 1,
+      "valid": 1,
+      "liquid": 1.92483188676,
+      "orders": 12193233.3437,
+      "usd": 17093661.4271,
+      "matched": true,
+      "pass": false
+    },
+    "aligned": {
+      "bid": 550,
+      "rate": 265,
+      "first": 1003333,
+      "last": 1010836,
+      "weakest": 1003068,
+      "year": 2,
+      "valid": 1,
+      "liquid": 1.94318071877,
+      "orders": 13412556.6781,
+      "usd": 18803027.5698,
+      "matched": true,
+      "pass": true
+    },
+    "target": 253
+  },
+  "results": [
+    {
+      "name": "SSGI research panel",
+      "groups": [
+        {
+          "group": "operator",
+          "unique": 1,
+          "largest": 7,
+          "canSupply": 1,
+          "canBlock": 1,
+          "singleStops": 1
+        },
+        {
+          "group": "owner",
+          "unique": 1,
+          "largest": 7,
+          "canSupply": 1,
+          "canBlock": 1,
+          "singleStops": 1
+        },
+        {
+          "group": "family",
+          "unique": 4,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        },
+        {
+          "group": "host",
+          "unique": 1,
+          "largest": 7,
+          "canSupply": 1,
+          "canBlock": 1,
+          "singleStops": 1
+        },
+        {
+          "group": "controller",
+          "unique": 1,
+          "largest": 7,
+          "canSupply": 1,
+          "canBlock": 1,
+          "singleStops": 1
+        },
+        {
+          "group": "source",
+          "unique": 1,
+          "largest": 7,
+          "canSupply": 1,
+          "canBlock": 1,
+          "singleStops": 1
+        }
+      ],
+      "checks": [
+        "Reproducible execution",
+        "Open independent challenge",
+        "Tested rollback and recovery",
+        "Independent pay, appointment and rules"
+      ],
+      "passes": false,
+      "rawApprovals": 29,
+      "menu": [
+        1,
+        3,
+        3,
+        3
+      ],
+      "valid": 0,
+      "parity": 0,
+      "total": 0,
+      "safe": 0,
+      "weak": null,
+      "robust": false,
+      "status": "Separate tests incomplete"
+    },
+    {
+      "name": "Seven names, one controller",
+      "groups": [
+        {
+          "group": "operator",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "owner",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "family",
+          "unique": 4,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        },
+        {
+          "group": "host",
+          "unique": 4,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        },
+        {
+          "group": "controller",
+          "unique": 1,
+          "largest": 7,
+          "canSupply": 1,
+          "canBlock": 1,
+          "singleStops": 1
+        },
+        {
+          "group": "source",
+          "unique": 5,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        }
+      ],
+      "checks": [],
+      "passes": false,
+      "rawApprovals": 29,
+      "menu": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "valid": 0,
+      "parity": 0,
+      "total": 4,
+      "safe": 4,
+      "weak": {
+        "bid": 550,
+        "rate": 265,
+        "first": 1003333,
+        "last": 1010836,
+        "weakest": 1003068,
+        "year": 2,
+        "valid": 1
+      },
+      "robust": false,
+      "status": "Separate tests incomplete"
+    },
+    {
+      "name": "Three seats held by one firm",
+      "groups": [
+        {
+          "group": "operator",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "owner",
+          "unique": 5,
+          "largest": 3,
+          "canSupply": 3,
+          "canBlock": 1,
+          "singleStops": 1
+        },
+        {
+          "group": "family",
+          "unique": 4,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        },
+        {
+          "group": "host",
+          "unique": 4,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        },
+        {
+          "group": "controller",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "source",
+          "unique": 5,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        }
+      ],
+      "checks": [],
+      "passes": false,
+      "rawApprovals": 29,
+      "menu": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "valid": 0,
+      "parity": 0,
+      "total": 4,
+      "safe": 4,
+      "weak": {
+        "bid": 550,
+        "rate": 265,
+        "first": 1003333,
+        "last": 1010836,
+        "weakest": 1003068,
+        "year": 2,
+        "valid": 1
+      },
+      "robust": false,
+      "status": "Separate tests incomplete"
+    },
+    {
+      "name": "Only three model families",
+      "groups": [
+        {
+          "group": "operator",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 2,
+          "singleStops": 0
+        },
+        {
+          "group": "owner",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 2,
+          "singleStops": 0
+        },
+        {
+          "group": "family",
+          "unique": 3,
+          "largest": 3,
+          "canSupply": 3,
+          "canBlock": 1,
+          "singleStops": 3
+        },
+        {
+          "group": "host",
+          "unique": 4,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        },
+        {
+          "group": "controller",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 2,
+          "singleStops": 0
+        },
+        {
+          "group": "source",
+          "unique": 5,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        }
+      ],
+      "checks": [],
+      "passes": false,
+      "rawApprovals": 27,
+      "menu": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "valid": 0,
+      "parity": 0,
+      "total": 4,
+      "safe": 4,
+      "weak": {
+        "bid": 550,
+        "rate": 265,
+        "first": 1003333,
+        "last": 1010836,
+        "weakest": 1003068,
+        "year": 2,
+        "valid": 1
+      },
+      "robust": false,
+      "status": "Separate tests incomplete"
+    },
+    {
+      "name": "Hosting concentration",
+      "groups": [
+        {
+          "group": "operator",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "owner",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "family",
+          "unique": 4,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        },
+        {
+          "group": "host",
+          "unique": 4,
+          "largest": 4,
+          "canSupply": 2,
+          "canBlock": 1,
+          "singleStops": 1
+        },
+        {
+          "group": "controller",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "source",
+          "unique": 5,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        }
+      ],
+      "checks": [],
+      "passes": false,
+      "rawApprovals": 29,
+      "menu": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "valid": 0,
+      "parity": 0,
+      "total": 4,
+      "safe": 4,
+      "weak": {
+        "bid": 550,
+        "rate": 265,
+        "first": 1003333,
+        "last": 1010836,
+        "weakest": 1003068,
+        "year": 2,
+        "valid": 1
+      },
+      "robust": false,
+      "status": "Separate tests incomplete"
+    },
+    {
+      "name": "Shared data pipeline",
+      "groups": [
+        {
+          "group": "operator",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "owner",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "family",
+          "unique": 4,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        },
+        {
+          "group": "host",
+          "unique": 4,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        },
+        {
+          "group": "controller",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "source",
+          "unique": 1,
+          "largest": 7,
+          "canSupply": 1,
+          "canBlock": 1,
+          "singleStops": 1
+        }
+      ],
+      "checks": [],
+      "passes": false,
+      "rawApprovals": 29,
+      "menu": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "valid": 0,
+      "parity": 0,
+      "total": 4,
+      "safe": 4,
+      "weak": {
+        "bid": 550,
+        "rate": 265,
+        "first": 1003333,
+        "last": 1010836,
+        "weakest": 1003068,
+        "year": 2,
+        "valid": 1
+      },
+      "robust": false,
+      "status": "Separate tests incomplete"
+    },
+    {
+      "name": "No recovery exercise",
+      "groups": [
+        {
+          "group": "operator",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "owner",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "family",
+          "unique": 4,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        },
+        {
+          "group": "host",
+          "unique": 4,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        },
+        {
+          "group": "controller",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "source",
+          "unique": 5,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        }
+      ],
+      "checks": [
+        "Tested rollback and recovery"
+      ],
+      "passes": false,
+      "rawApprovals": 29,
+      "menu": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "valid": 1,
+      "parity": 0,
+      "total": 4,
+      "safe": 4,
+      "weak": {
+        "bid": 550,
+        "rate": 265,
+        "first": 1003333,
+        "last": 1010836,
+        "weakest": 1003068,
+        "year": 2,
+        "valid": 1
+      },
+      "robust": false,
+      "status": "Separate tests incomplete"
+    },
+    {
+      "name": "No independent challenge",
+      "groups": [
+        {
+          "group": "operator",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "owner",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "family",
+          "unique": 4,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        },
+        {
+          "group": "host",
+          "unique": 4,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        },
+        {
+          "group": "controller",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "source",
+          "unique": 5,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        }
+      ],
+      "checks": [
+        "Open independent challenge"
+      ],
+      "passes": false,
+      "rawApprovals": 29,
+      "menu": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "valid": 1,
+      "parity": 0,
+      "total": 4,
+      "safe": 4,
+      "weak": {
+        "bid": 550,
+        "rate": 265,
+        "first": 1003333,
+        "last": 1010836,
+        "weakest": 1003068,
+        "year": 2,
+        "valid": 1
+      },
+      "robust": false,
+      "status": "Separate tests incomplete"
+    },
+    {
+      "name": "Reviewers set their own terms",
+      "groups": [
+        {
+          "group": "operator",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "owner",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "family",
+          "unique": 4,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        },
+        {
+          "group": "host",
+          "unique": 4,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        },
+        {
+          "group": "controller",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "source",
+          "unique": 5,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        }
+      ],
+      "checks": [
+        "Independent pay, appointment and rules"
+      ],
+      "passes": false,
+      "rawApprovals": 29,
+      "menu": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "valid": 1,
+      "parity": 0,
+      "total": 4,
+      "safe": 4,
+      "weak": {
+        "bid": 550,
+        "rate": 265,
+        "first": 1003333,
+        "last": 1010836,
+        "weakest": 1003068,
+        "year": 2,
+        "valid": 1
+      },
+      "robust": false,
+      "status": "Separate tests incomplete"
+    },
+    {
+      "name": "Unbounded mint authority",
+      "groups": [
+        {
+          "group": "operator",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "owner",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "family",
+          "unique": 4,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        },
+        {
+          "group": "host",
+          "unique": 4,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        },
+        {
+          "group": "controller",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "source",
+          "unique": 5,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        }
+      ],
+      "checks": [],
+      "passes": true,
+      "rawApprovals": 29,
+      "menu": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "valid": 1,
+      "parity": 0,
+      "total": 4,
+      "safe": 4,
+      "weak": {
+        "bid": 600,
+        "rate": 275,
+        "first": 1008540,
+        "last": 1019021,
+        "weakest": 1006115,
+        "year": 2,
+        "valid": 1
+      },
+      "robust": false,
+      "status": "Separate tests incomplete"
+    },
+    {
+      "name": "Ceiling below legacy claims",
+      "groups": [
+        {
+          "group": "operator",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "owner",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "family",
+          "unique": 4,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        },
+        {
+          "group": "host",
+          "unique": 4,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        },
+        {
+          "group": "controller",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "source",
+          "unique": 5,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        }
+      ],
+      "checks": [],
+      "passes": true,
+      "rawApprovals": 29,
+      "menu": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "valid": 1,
+      "parity": 0,
+      "total": 4,
+      "safe": 4,
+      "weak": {
+        "bid": 525,
+        "rate": 260,
+        "first": 1000734,
+        "last": 1006836,
+        "weakest": 1000734,
+        "year": 1,
+        "valid": 1
+      },
+      "robust": false,
+      "status": "Separate tests incomplete"
+    },
+    {
+      "name": "Ceiling exposed to faster claims",
+      "groups": [
+        {
+          "group": "operator",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "owner",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "family",
+          "unique": 4,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        },
+        {
+          "group": "host",
+          "unique": 4,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        },
+        {
+          "group": "controller",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "source",
+          "unique": 5,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        }
+      ],
+      "checks": [],
+      "passes": true,
+      "rawApprovals": 29,
+      "menu": [
+        0,
+        2,
+        0,
+        0
+      ],
+      "valid": 1,
+      "parity": 0,
+      "total": 4,
+      "safe": 4,
+      "weak": {
+        "bid": 530,
+        "rate": 280,
+        "first": 1003155,
+        "last": 1023629,
+        "weakest": 1003155,
+        "year": 1,
+        "valid": 1
+      },
+      "robust": false,
+      "status": "Separate tests incomplete"
+    },
+    {
+      "name": "No net bids documented",
+      "groups": [
+        {
+          "group": "operator",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "owner",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "family",
+          "unique": 4,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        },
+        {
+          "group": "host",
+          "unique": 4,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        },
+        {
+          "group": "controller",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "source",
+          "unique": 5,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        }
+      ],
+      "checks": [],
+      "passes": true,
+      "rawApprovals": 29,
+      "menu": [
+        0,
+        0,
+        3,
+        0
+      ],
+      "valid": 1,
+      "parity": 0,
+      "total": 0,
+      "safe": 0,
+      "weak": null,
+      "robust": false,
+      "status": "Separate tests incomplete"
+    },
+    {
+      "name": "Orders below unlock sales",
+      "groups": [
+        {
+          "group": "operator",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "owner",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "family",
+          "unique": 4,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        },
+        {
+          "group": "host",
+          "unique": 4,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        },
+        {
+          "group": "controller",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "source",
+          "unique": 5,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        }
+      ],
+      "checks": [],
+      "passes": true,
+      "rawApprovals": 29,
+      "menu": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "valid": 1,
+      "parity": 0,
+      "total": 4,
+      "safe": 0,
+      "weak": {
+        "bid": 75,
+        "rate": 260,
+        "first": 967164,
+        "last": 1008737,
+        "weakest": 967164,
+        "year": 1,
+        "valid": 1
+      },
+      "robust": false,
+      "status": "Separate tests incomplete"
+    },
+    {
+      "name": "Uncertain buyer retention",
+      "groups": [
+        {
+          "group": "operator",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "owner",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "family",
+          "unique": 4,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        },
+        {
+          "group": "host",
+          "unique": 4,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        },
+        {
+          "group": "controller",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "source",
+          "unique": 5,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        }
+      ],
+      "checks": [],
+      "passes": true,
+      "rawApprovals": 29,
+      "menu": [
+        0,
+        0,
+        2,
+        0
+      ],
+      "valid": 1,
+      "parity": 0,
+      "total": 4,
+      "safe": 2,
+      "weak": {
+        "bid": 400,
+        "rate": 290,
+        "first": 993472,
+        "last": 1033009,
+        "weakest": 993472,
+        "year": 1,
+        "valid": 1
+      },
+      "robust": false,
+      "status": "Separate tests incomplete"
+    },
+    {
+      "name": "No independent pricing study",
+      "groups": [
+        {
+          "group": "operator",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "owner",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "family",
+          "unique": 4,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        },
+        {
+          "group": "host",
+          "unique": 4,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        },
+        {
+          "group": "controller",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "source",
+          "unique": 5,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        }
+      ],
+      "checks": [],
+      "passes": true,
+      "rawApprovals": 29,
+      "menu": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "valid": 1,
+      "parity": 0,
+      "total": 0,
+      "safe": 0,
+      "weak": null,
+      "robust": false,
+      "status": "Separate tests incomplete"
+    },
+    {
+      "name": "Smaller pricing effect",
+      "groups": [
+        {
+          "group": "operator",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "owner",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "family",
+          "unique": 4,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        },
+        {
+          "group": "host",
+          "unique": 4,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        },
+        {
+          "group": "controller",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "source",
+          "unique": 5,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        }
+      ],
+      "checks": [],
+      "passes": true,
+      "rawApprovals": 29,
+      "menu": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "valid": 1,
+      "parity": 0,
+      "total": 4,
+      "safe": 0,
+      "weak": {
+        "bid": 600,
+        "rate": 120,
+        "first": 993163,
+        "last": 911954,
+        "weakest": 911954,
+        "year": 20,
+        "valid": 1
+      },
+      "robust": false,
+      "status": "Separate tests incomplete"
+    },
+    {
+      "name": "Pricing range crosses target",
+      "groups": [
+        {
+          "group": "operator",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "owner",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "family",
+          "unique": 4,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        },
+        {
+          "group": "host",
+          "unique": 4,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        },
+        {
+          "group": "controller",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "source",
+          "unique": 5,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        }
+      ],
+      "checks": [],
+      "passes": true,
+      "rawApprovals": 29,
+      "menu": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "valid": 1,
+      "parity": 0,
+      "total": 4,
+      "safe": 2,
+      "weak": {
+        "bid": 700,
+        "rate": 200,
+        "first": 1009390,
+        "last": 961113,
+        "weakest": 961113,
+        "year": 20,
+        "valid": 1
+      },
+      "robust": false,
+      "status": "Separate tests incomplete"
+    },
+    {
+      "name": "Four owners, paired seats",
+      "groups": [
+        {
+          "group": "operator",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "owner",
+          "unique": 4,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        },
+        {
+          "group": "family",
+          "unique": 4,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        },
+        {
+          "group": "host",
+          "unique": 4,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        },
+        {
+          "group": "controller",
+          "unique": 4,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        },
+        {
+          "group": "source",
+          "unique": 5,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        }
+      ],
+      "checks": [],
+      "passes": true,
+      "rawApprovals": 29,
+      "menu": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "valid": 1,
+      "parity": 1,
+      "total": 6048,
+      "safe": 5771,
+      "weak": {
+        "bid": 500,
+        "rate": 253,
+        "first": 997939,
+        "last": 1001291,
+        "weakest": 997939,
+        "year": 1,
+        "valid": 1
+      },
+      "robust": false,
+      "status": "Annual parity fails in range"
+    },
+    {
+      "name": "Seven separate control paths",
+      "groups": [
+        {
+          "group": "operator",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "owner",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "family",
+          "unique": 4,
+          "largest": 2,
+          "canSupply": 3,
+          "canBlock": 2,
+          "singleStops": 0
+        },
+        {
+          "group": "host",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "controller",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        },
+        {
+          "group": "source",
+          "unique": 7,
+          "largest": 1,
+          "canSupply": 5,
+          "canBlock": 3,
+          "singleStops": 0
+        }
+      ],
+      "checks": [],
+      "passes": true,
+      "rawApprovals": 29,
+      "menu": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "valid": 1,
+      "parity": 1,
+      "total": 13266,
+      "safe": 13266,
+      "weak": {
+        "bid": 550,
+        "rate": 265,
+        "first": 1003333,
+        "last": 1010836,
+        "weakest": 1003068,
+        "year": 2,
+        "valid": 1
+      },
+      "robust": true,
+      "status": "All grid points pass in simulation"
+    }
+  ]
+}

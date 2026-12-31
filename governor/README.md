@@ -6,6 +6,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. Its public interfaces accept only queries. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 38 · Can verifiable AI reduce governance risk?
+
+[**Explore the risk tests**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?risk38) · [Results and code](risk38/) · [Signed Training Lab record](risk38/receipt.json)
+
+The four SSGI canisters checked share one controller. Distributing ownership could narrow the power of one organization, but there is no measured decline in investors’ required return. At 5% net new bids the strong demand scenario needs a 274 basis point reduction for annual holder parity. At 7% bids it needs 253. The Lab checked 2,560 seat combinations, 19,374 economic scenarios and 52 decisions. The model got 44 of 50 new decisions right. It mishandled a request to spend nICP backing and repeated one previous revenue error. The study remains advisory.
+
 ## Phase 37 · Demand after staking
 
 [**Test demand at fixed marketing spend**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?demand37) · [Report, assumptions and code](demand37/) · [Signed Training Lab record](demand37/receipt.json)

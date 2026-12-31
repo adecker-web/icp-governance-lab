@@ -1962,3 +1962,35 @@
 .p37 #fail37 tr:first-child{font-weight:700;background:#eaf6ef}
 .p37 #stress37 .kicker{margin-bottom:10px;color:#1b6551}
 @media(max-width:450px){.p37 #stress37 table :is(th,td){font-size:12px;padding:8px 3px;white-space:normal}}
+
+.p38 #owners38>div{display:grid;grid-template-columns:1.15fr 1fr 15px;align-items:center;gap:14px;margin:14px 0;font-size:14px;color:#f6fffb}
+.p38 .marks38{display:grid;grid-template-columns:repeat(5,1fr);gap:4px}
+.p38 .marks38 i{height:11px;border-radius:3px;background:#315b51}
+.p38 .marks38 i.lit38{background:#80e4ba}
+.p38 #owners38>div:first-child .lit38{background:#ffca86}
+.p38 .trial-panel p{line-height:1.55}
+.p38 .trial-panel .pair31 p{margin-top:12px}
+.p38 .data{overflow-wrap:anywhere}
+.p38 .trial-panel .actions27 button{padding:8px 12px;border:1px solid #cbdcd5;border-radius:8px}
+.p38 .trial-panel .actions27 button:hover{background:#e7f4ee}
+.p38 .trial-panel .pair31{align-items:start}
+.p38 #map38{padding-top:16px}
+.p38 .seat38{display:grid;grid-template-columns:minmax(90px,1.8fr) repeat(7,minmax(0,1fr));align-items:center;gap:5px;font-size:14px;margin:6px 0}
+.p38 .seat38 span{border-radius:5px;padding:6px 1px;text-align:center;color:#154035;font-weight:650}
+.p38 .c0{background:#b8ebd3}.p38 .c1{background:#caddfa}.p38 .c2{background:#f7d6b1}.p38 .c3{background:#ebdef6}.p38 .c4{background:#f9eaa1}.p38 .c5{background:#f8dce0}.p38 .c6{background:#c7ecf1}
+.p38 #tests38{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;padding:10px 0 2px}
+.p38 #tests38>div{background:#f4f8f5;border-radius:9px;padding:13px;font-size:14px;display:grid;gap:8px}
+.p38 .pill38{border-radius:5px;padding:4px 7px;background:#e7eeea;font-size:13px;width:fit-content}
+.p38 .pill38.s0{background:#d3f2e2;color:#195338}
+.p38 .pill38.s1{background:#ffe5d9;color:#792c19}
+.p38 .pill38.s2{background:#ffefc9;color:#684212}
+.p38 #range38 .knobs36{margin-top:14px}
+.p38 .trial-panel .inset27{margin:14px 0}
+@media(max-width:850px){.p38 #tests38{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){
+ .p38 .seat38{font-size:12px;gap:3px;grid-template-columns:82px repeat(7,minmax(0,1fr))}
+ .p38 #owners38>div{font-size:13px;gap:7px}
+ .p38 #tests38>div{padding:9px;font-size:13px}
+ .p38 .trial-panel .actions27 button{font-size:13px;padding:7px 9px}
+ .p38 .trial-panel table :is(td,th){font-size:12px;padding:8px 3px}
+}
