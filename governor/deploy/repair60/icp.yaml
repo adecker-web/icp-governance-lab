@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-repair60
+    build:
+      steps:
+        - type: pre-built
+          path: train.wasm
