@@ -58,6 +58,9 @@ jobs:
           node tests/formal43.mjs --refit
           node formal43/report.mjs
           cmp build/43/DASHBOARD.md formal43/DASHBOARD.md
+      - name: Check fresh amounts and replay live inference
+        working-directory: governor
+        run: python3 formal43/ask.py --self-test
       - name: Compare seven deployed SSGI departments
         working-directory: governor
         run: node formal43/live.mjs
