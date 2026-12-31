@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 31 · Can AI verify the staking exit?
+
+[**Inspect decisions and holder outcomes**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?policy31) · [Training and protocol review](governor/policy31/) · [Scores](governor/policy31/summary.json) · [Lab proof](governor/policy31/receipt.json)
+
+The new LLM scored 15/36 on separate economic cases. Adding field checks raised that to 27/36 with two unsafe approvals. The standalone field checks scored 31/36 with five unsafe approvals. Keep the reviewer in research. Of 492 complete exits, four met the 95% matched former-staker floor at reference. None reached full parity. The dashboard separates this numerical comparison from the model's language decisions and from a new 171-block ledger audit.
+
 ## Phase 30 · Funding ICP after governance staking ends
 
 [**Follow the $100 bill**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?revenue) · [Economics and evidence](governor/revenue/) · [Governance LLM challenge](governor/review30/) · [Results](governor/revenue/summary.json)

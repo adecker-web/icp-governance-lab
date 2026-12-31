@@ -11,6 +11,12 @@
 
 The worker is part of the same reviewer. It has no separate vote. Both share the SSGI controller. The [reviewer interface](sgm.did) offers queries only. Calling `assess` checks an example policy input. It does not run the model or add a journal entry.
 
+## Phase 31 · Can AI verify the staking exit?
+
+[**Inspect decisions and holder outcomes**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?policy31) · [Training and protocol review](../policy31/) · [Scores](../policy31/summary.json) · [Lab proof](../policy31/receipt.json)
+
+The new LLM scored 15/36 on separate economic cases. Adding field checks raised that to 27/36 with two unsafe approvals. The standalone field checks scored 31/36 with five unsafe approvals. Keep the reviewer in research. Of 492 complete exits, four met the 95% matched former-staker floor at reference. None reached full parity. The dashboard separates this numerical comparison from the model's language decisions and from a new 171-block ledger audit.
+
 ## Phase 30 · Funding ICP after governance staking ends
 
 [**Follow the $100 bill**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?revenue) · [Economics and evidence](../revenue/) · [Governance LLM challenge](../review30/) · [Results](../revenue/summary.json)

@@ -1,0 +1,12 @@
+import {mkdirSync,writeFileSync} from 'node:fs';
+import {digest} from '../economics/format.mjs';
+import {run,record} from './replay.mjs';
+import {report,exportCases,exportRanks} from './score.mjs';
+import {historyAudit} from './audit.mjs';
+const s=await run(),r=report(s);
+const data={record:await digest(record(s)),...r,additionalLedgerChecksE8s:historyAudit()};
+mkdirSync('build/31',{recursive:true});
+writeFileSync('build/31/summary.json',JSON.stringify(data,(_,v)=>typeof v==='bigint'?v.toString():v,2)+'\n');
+writeFileSync('build/31/cases31.csv',exportCases(s));
+writeFileSync('build/31/policies31.csv',exportRanks(s));
+console.log('New combined review',r.fresh.combined.correct+'/36','unsafe',r.fresh.combined.unsafe.join(', '),'record',data.record);

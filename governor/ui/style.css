@@ -1629,3 +1629,74 @@
  .revenue30 .metrics27 span{font-size:12px}
  #headline30{font-size:32px}
 }
+
+/* Phase 31 · LLM decisions and holder comparisons */
+.policy31 [hidden]{display:none!important}
+.policy31 .hero27{grid-template-columns:minmax(0,.93fr) minmax(0,1.07fr);margin-top:14px;gap:clamp(24px,4vw,54px)}
+.policy31 .hero27 p{color:#d3ece2;line-height:1.52;font-size:14px}
+#headline31{font-size:clamp(32px,4vw,52px);letter-spacing:-.055em;line-height:1.08;margin:13px 0 15px}
+.legend31,.caseButtons31,.bar31 div{display:flex;align-items:center;flex-wrap:wrap;gap:4px 15px}
+.legend31,.bar31 div{font-size:13px;color:#e7f5ef}
+.legend31 span:before{content:"";display:inline-block;width:10px;height:10px;background:#92ecc3;border-radius:3px;margin-right:6px}
+.legend31 span:nth-child(2):before{background:#ffb294}
+.legend31 span:last-child:before{background:#53746e}
+.bar31 div{justify-content:space-between;margin:13px 0 5px}
+.bar31 svg{width:100%;display:block;border-radius:5px;overflow:hidden}
+.bar31 strong{font-weight:570}
+.caseButtons31{margin-top:20px;gap:8px}
+.caseButtons31 a{background:#225a50;color:white;border:1px solid #57847b;font-size:13px;padding:10px 14px;border-radius:10px;font-weight:610}
+.caseButtons31 a:hover{background:#29685c}
+.policy31 label{display:block;font-size:13px;font-weight:600;min-width:0;margin-top:9px}
+.policy31 select,.numbers31 input{width:100%;display:block;margin-top:6px;padding:0 12px;color:var(--ink)}
+.numbers31 input{border:1px solid #cbd9d1;border-radius:10px;font:inherit;font-weight:450;height:42px}
+.policy31 h3{margin:18px 0 10px;font-size:17px;letter-spacing:-.02em}
+.policy31 .actions27{margin-top:14px}
+.policy31 .actions27 button:hover{background:#d5f1e2}
+.controls31,.pair31,.numbers31{display:grid;gap:12px 22px;margin:12px 0 0}
+.controls31{grid-template-columns:minmax(180px,1fr) minmax(0,2.2fr) auto;align-items:end}
+.pair31{grid-template-columns:repeat(2,minmax(0,1fr))}
+.numbers31{grid-template-columns:repeat(4,minmax(0,1fr))}
+.brief31{background:#f0f6f3;border-radius:12px;padding:20px}
+#text31{font-size:clamp(17px,1.7vw,21px);font-weight:570;line-height:1.4;letter-spacing:-.02em;margin:12px 0 19px}
+#key31{font-size:13px;font-weight:600}
+.d31{display:inline-block;border-radius:6px;font-size:13px;font-weight:620;padding:4px 10px}
+.a31-0{background:#d4f1df;color:#125237}
+.a31-1{background:#ffe4d7;color:#883a1b}
+.a31-2{background:#e7edf8;color:#3a5681}
+.policy31 table th:first-child{width:34%}
+.policy31 table :is(td,th){padding:11px 7px;line-height:1.36}
+#details31 table th:first-child,#past31 th:first-child{width:58%}
+#scores31 table th:first-child{width:25%}
+#certificate31{overflow-wrap:anywhere;font-size:12px}
+#source31{display:inline-block;margin-top:9px}
+#ledger31 strong{font-size:clamp(17px,1.8vw,24px)}
+.policy31 details{margin-top:18px}
+.policy31 summary{font-weight:600;cursor:pointer;color:var(--accent);padding:4px 0}
+@media(max-width:1000px){
+ .policy31 .hero27{grid-template-columns:1fr 1.12fr}
+ .policy31 .metrics27 strong{font-size:19px}
+ .numbers31{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .controls31{grid-template-columns:minmax(0,1fr) minmax(0,1.6fr)}
+ .controls31 .actions27{grid-column:1/-1;margin-top:0}
+}
+@media(max-width:810px){
+ .policy31 .hero27,.pair31{grid-template-columns:minmax(0,1fr);gap:14px}
+ .policy31 .hero27{padding:20px 17px}
+ .policy31 .metrics27{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .policy31 .metrics27 div:nth-child(n+3){border-top:1px solid var(--line)}
+ .policy31 .metrics27 div:nth-child(3){border-left:0}
+ .policy31 table :is(td,th),.policy31 table tbody th{font-size:12px;padding:10px 3px}
+ .policy31 table .d31{font-size:12px;padding:4px 6px}
+}
+@media(max-width:540px){
+ .controls31{grid-template-columns:1fr;gap:7px}
+ .legend31,.bar31 div{font-size:12px;gap:5px 9px}
+ .bar31 div{margin-top:12px}
+ .brief31{padding:15px}
+ .policy31 .metrics27 div{padding:12px 9px}
+ .policy31 .metrics27 strong,#ledger31 strong{font-size:16px}
+ .policy31 .metrics27 span{font-size:12px}
+ .policy31 #strategy31 details table :is(th,td),.policy31 #scores31 table :is(th,td){font-size:11px;padding:9px 2px}
+ .numbers31{column-gap:12px}
+ #headline31{font-size:32px}
+}

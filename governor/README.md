@@ -6,6 +6,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. Its public interfaces accept only queries. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 31 · Can AI verify the staking exit?
+
+[**Inspect decisions and holder outcomes**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?policy31) · [Training and protocol review](policy31/) · [Scores](policy31/summary.json) · [Lab proof](policy31/receipt.json)
+
+The new LLM scored 15/36 on separate economic cases. Adding field checks raised that to 27/36 with two unsafe approvals. The standalone field checks scored 31/36 with five unsafe approvals. Keep the reviewer in research. Of 492 complete exits, four met the 95% matched former-staker floor at reference. None reached full parity. The dashboard separates this numerical comparison from the model's language decisions and from a new 171-block ledger audit.
+
 ## Phase 30 · Funding ICP after governance staking ends
 
 [**Follow the $100 bill**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?revenue) · [Economics and evidence](revenue/) · [Governance LLM challenge](review30/) · [Results](revenue/summary.json)

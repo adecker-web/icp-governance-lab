@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-policy31
+    build:
+      steps:
+        - type: pre-built
+          path: policy31.wasm

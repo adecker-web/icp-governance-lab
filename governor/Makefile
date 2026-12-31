@@ -731,3 +731,25 @@ verify30:
 	node revenue/archive.mjs
 	node review30/archive.mjs
 	node tests/revenue-ui.mjs --live
+
+.PHONY: test31 verify31 refit31
+test31:
+	node tests/policy31.mjs
+	node tests/policy31-ui.mjs
+	node policy31/archive.mjs --offline
+	node policy31/report.mjs
+	cmp build/31/summary.json policy31/summary.json
+
+verify31:
+	node policy31/archive.mjs
+	node tests/policy31-ui.mjs --live
+
+refit31: | build
+	python3 specialist/pack.py
+	python3 sgm2/train.py
+	python3 sgm3/build.py --native
+	python3 revenue/build.py
+	python3 policy31/fit.py --fit --test
+	python3 policy31/bundle.py
+	node tests/policy31-worker.mjs
+	$(MAKE) test31

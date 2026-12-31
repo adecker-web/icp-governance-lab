@@ -1,0 +1,12 @@
+{
+  "files": {
+    "review30/lessons.json": "ee86d1922490058b09dbeb11c3941df7a28d177a454b9871a9fce7de3ae0915b",
+    "review30/action.csv": "b92c817f54d5efb7795aa7bdb9d6dda777fe644f0165bbb047118af17872f7b3",
+    "policy31/lessons.json": "a3344bf99caf36f2738301e4d84184c181ab8d60b14a09315a1999c1eed222b7",
+    "policy31/weights.csv": "23e3caeb3b42c94a04271d565592aeaea4508dd0700bcd5a1d05d927130e7f26",
+    "policy31/cases.json": "5c6fedd5eda8fb9c3e6b3603bfce090e170480a4a8654e95bda86db5372752aa"
+  },
+  "pins": "60428e998215f43853e5721e8e2606b9a7e7a9a6d60cd32321c343da5e05b602",
+  "ledger": "a99f005b60a6feed383c7c8bc8b9af32bea212255c0f125f3f2e7d297da4f7b1",
+  "wasm": "e14cffc9ea616d5d39748db83d0c68e28c6f83ab6c49b870938bc7686421c2ac"
+}

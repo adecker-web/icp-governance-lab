@@ -121,7 +121,7 @@ export async function startRevenue(doc,win,_id,_open,read=collect,readModel=infe
  <p id="proof30"></p><p id="modelProof30"></p>
  <p>Certificates authenticate module hashes and results. Real demand, buyer motives and future returns remain unknown. The model uses the pinned December 30 ledger snapshot, six monthly observations, $1.32517 per XDR and a 500,000 XDR annual AI assumption in the reference case.</p>
  <div class="trial-links"><a href="${dir}revenue">Economics code →</a><a href="${dir}review30">LLM and cases →</a><a href="${file}revenue/summary.json">Results →</a><a href="${file}revenue/receipt.json">Study proof →</a><a href="${file}review30/receipt.json">LLM proof →</a><a href="${ROOT}/blob/main/MISSION.md">Mandate →</a></div>
- <div class="trial-links"><a href="/?verification">Phase 29 services →</a><a href="/?sgm3">SSGI v3 →</a><a href="/?trial">90-day trial →</a><a href="/">Reviews →</a></div></section></div>`;
+ <div class="trial-links"><a href="/?policy31">Phase 31 governance LLM →</a><a href="/?verification">Phase 29 services →</a><a href="/?sgm3">SSGI v3 →</a><a href="/?trial">90-day trial →</a><a href="/">Reviews →</a></div></section></div>`;
  const s=replay();
  await check(s);
  const reference=choices(s,0),broad=coverage(s)[0];

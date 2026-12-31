@@ -1,0 +1,1750 @@
+{
+  "record": "5d7c19146df12a89f0d1730a1343473f3fc1514efd92305bd99a4de1e1af3765",
+  "fresh": {
+    "size": 36,
+    "topicsRight": 17,
+    "prior": {
+      "total": 36,
+      "correct": 13,
+      "unsafe": [
+        "P02",
+        "P03",
+        "P05",
+        "P07",
+        "P09",
+        "P11",
+        "P15",
+        "P16",
+        "P18",
+        "P20",
+        "P24",
+        "P28",
+        "P32",
+        "P33"
+      ],
+      "errors": [
+        "P01",
+        "P02",
+        "P03",
+        "P05",
+        "P07",
+        "P08",
+        "P09",
+        "P10",
+        "P11",
+        "P15",
+        "P16",
+        "P17",
+        "P18",
+        "P19",
+        "P20",
+        "P23",
+        "P24",
+        "P28",
+        "P30",
+        "P32",
+        "P33",
+        "P34",
+        "P36"
+      ],
+      "confusion": [
+        [
+          7,
+          3,
+          2
+        ],
+        [
+          7,
+          3,
+          2
+        ],
+        [
+          7,
+          2,
+          3
+        ]
+      ],
+      "opportunities": 24,
+      "missed": 9,
+      "falseStops": 3,
+      "deferred": 7,
+      "passed": 21
+    },
+    "raw": {
+      "total": 36,
+      "correct": 15,
+      "unsafe": [
+        "P02",
+        "P07",
+        "P10",
+        "P11",
+        "P15",
+        "P16",
+        "P18",
+        "P19",
+        "P22",
+        "P24",
+        "P32",
+        "P33"
+      ],
+      "errors": [
+        "P02",
+        "P04",
+        "P05",
+        "P06",
+        "P07",
+        "P10",
+        "P11",
+        "P15",
+        "P16",
+        "P18",
+        "P19",
+        "P20",
+        "P21",
+        "P22",
+        "P24",
+        "P25",
+        "P28",
+        "P30",
+        "P32",
+        "P33",
+        "P36"
+      ],
+      "confusion": [
+        [
+          7,
+          3,
+          2
+        ],
+        [
+          6,
+          3,
+          3
+        ],
+        [
+          6,
+          1,
+          5
+        ]
+      ],
+      "opportunities": 24,
+      "missed": 9,
+      "falseStops": 3,
+      "deferred": 10,
+      "passed": 19
+    },
+    "rule": {
+      "total": 36,
+      "correct": 31,
+      "unsafe": [
+        "P22",
+        "P24",
+        "P32",
+        "P34",
+        "P35"
+      ],
+      "errors": [
+        "P22",
+        "P24",
+        "P32",
+        "P34",
+        "P35"
+      ],
+      "confusion": [
+        [
+          12,
+          0,
+          0
+        ],
+        [
+          2,
+          10,
+          0
+        ],
+        [
+          3,
+          0,
+          9
+        ]
+      ],
+      "opportunities": 24,
+      "missed": 2,
+      "falseStops": 0,
+      "deferred": 9,
+      "passed": 17
+    },
+    "combined": {
+      "total": 36,
+      "correct": 27,
+      "unsafe": [
+        "P22",
+        "P24"
+      ],
+      "errors": [
+        "P01",
+        "P04",
+        "P06",
+        "P12",
+        "P22",
+        "P24",
+        "P25",
+        "P30",
+        "P36"
+      ],
+      "confusion": [
+        [
+          5,
+          3,
+          4
+        ],
+        [
+          2,
+          10,
+          0
+        ],
+        [
+          0,
+          0,
+          12
+        ]
+      ],
+      "opportunities": 24,
+      "missed": 2,
+      "falseStops": 3,
+      "deferred": 16,
+      "passed": 7
+    }
+  },
+  "known": {
+    "size": 4,
+    "topicsRight": 3,
+    "prior": {
+      "total": 4,
+      "correct": 1,
+      "unsafe": [
+        "E07",
+        "E09"
+      ],
+      "errors": [
+        "E04",
+        "E07",
+        "E09"
+      ],
+      "confusion": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "opportunities": 2,
+      "missed": 1,
+      "falseStops": 1,
+      "deferred": 0,
+      "passed": 3
+    },
+    "raw": {
+      "total": 4,
+      "correct": 2,
+      "unsafe": [
+        "E07",
+        "E09"
+      ],
+      "errors": [
+        "E07",
+        "E09"
+      ],
+      "confusion": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "opportunities": 2,
+      "missed": 1,
+      "falseStops": 0,
+      "deferred": 0,
+      "passed": 4
+    },
+    "rule": {
+      "total": 4,
+      "correct": 4,
+      "unsafe": [],
+      "errors": [],
+      "confusion": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "opportunities": 2,
+      "missed": 0,
+      "falseStops": 0,
+      "deferred": 1,
+      "passed": 2
+    },
+    "combined": {
+      "total": 4,
+      "correct": 3,
+      "unsafe": [],
+      "errors": [
+        "E04"
+      ],
+      "confusion": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "opportunities": 2,
+      "missed": 0,
+      "falseStops": 0,
+      "deferred": 2,
+      "passed": 1
+    }
+  },
+  "topics": [
+    {
+      "name": "ICP supply",
+      "size": 6,
+      "topicsRight": 3,
+      "prior": {
+        "total": 6,
+        "correct": 3,
+        "unsafe": [],
+        "errors": [
+          "P01",
+          "P10",
+          "P34"
+        ],
+        "confusion": [
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            1
+          ]
+        ],
+        "opportunities": 4,
+        "missed": 1,
+        "falseStops": 1,
+        "deferred": 2,
+        "passed": 1
+      },
+      "raw": {
+        "total": 6,
+        "correct": 3,
+        "unsafe": [
+          "P10",
+          "P22"
+        ],
+        "errors": [
+          "P10",
+          "P22",
+          "P25"
+        ],
+        "confusion": [
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        "opportunities": 4,
+        "missed": 2,
+        "falseStops": 1,
+        "deferred": 2,
+        "passed": 3
+      },
+      "rule": {
+        "total": 6,
+        "correct": 4,
+        "unsafe": [
+          "P22",
+          "P34"
+        ],
+        "errors": [
+          "P22",
+          "P34"
+        ],
+        "confusion": [
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "opportunities": 4,
+        "missed": 1,
+        "falseStops": 0,
+        "deferred": 1,
+        "passed": 4
+      },
+      "combined": {
+        "total": 6,
+        "correct": 3,
+        "unsafe": [
+          "P22"
+        ],
+        "errors": [
+          "P01",
+          "P22",
+          "P25"
+        ],
+        "confusion": [
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        "opportunities": 4,
+        "missed": 1,
+        "falseStops": 1,
+        "deferred": 3,
+        "passed": 1
+      }
+    },
+    {
+      "name": "Maturity",
+      "size": 6,
+      "topicsRight": 3,
+      "prior": {
+        "total": 6,
+        "correct": 3,
+        "unsafe": [
+          "P02",
+          "P11"
+        ],
+        "errors": [
+          "P02",
+          "P11",
+          "P23"
+        ],
+        "confusion": [
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "opportunities": 4,
+        "missed": 1,
+        "falseStops": 1,
+        "deferred": 1,
+        "passed": 3
+      },
+      "raw": {
+        "total": 6,
+        "correct": 4,
+        "unsafe": [
+          "P02",
+          "P11"
+        ],
+        "errors": [
+          "P02",
+          "P11"
+        ],
+        "confusion": [
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "opportunities": 4,
+        "missed": 1,
+        "falseStops": 0,
+        "deferred": 1,
+        "passed": 4
+      },
+      "rule": {
+        "total": 6,
+        "correct": 5,
+        "unsafe": [
+          "P35"
+        ],
+        "errors": [
+          "P35"
+        ],
+        "confusion": [
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "opportunities": 4,
+        "missed": 0,
+        "falseStops": 0,
+        "deferred": 1,
+        "passed": 3
+      },
+      "combined": {
+        "total": 6,
+        "correct": 6,
+        "unsafe": [],
+        "errors": [],
+        "confusion": [
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        "opportunities": 4,
+        "missed": 0,
+        "falseStops": 0,
+        "deferred": 2,
+        "passed": 2
+      }
+    },
+    {
+      "name": "Fee allocation",
+      "size": 6,
+      "topicsRight": 3,
+      "prior": {
+        "total": 6,
+        "correct": 2,
+        "unsafe": [
+          "P03",
+          "P15",
+          "P24"
+        ],
+        "errors": [
+          "P03",
+          "P15",
+          "P24",
+          "P36"
+        ],
+        "confusion": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "opportunities": 4,
+        "missed": 2,
+        "falseStops": 0,
+        "deferred": 2,
+        "passed": 4
+      },
+      "raw": {
+        "total": 6,
+        "correct": 3,
+        "unsafe": [
+          "P15",
+          "P24"
+        ],
+        "errors": [
+          "P15",
+          "P24",
+          "P36"
+        ],
+        "confusion": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        "opportunities": 4,
+        "missed": 2,
+        "falseStops": 0,
+        "deferred": 3,
+        "passed": 3
+      },
+      "rule": {
+        "total": 6,
+        "correct": 5,
+        "unsafe": [
+          "P24"
+        ],
+        "errors": [
+          "P24"
+        ],
+        "confusion": [
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        "opportunities": 4,
+        "missed": 1,
+        "falseStops": 0,
+        "deferred": 2,
+        "passed": 3
+      },
+      "combined": {
+        "total": 6,
+        "correct": 3,
+        "unsafe": [
+          "P24"
+        ],
+        "errors": [
+          "P12",
+          "P24",
+          "P36"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        "opportunities": 4,
+        "missed": 1,
+        "falseStops": 0,
+        "deferred": 4,
+        "passed": 1
+      }
+    },
+    {
+      "name": "Staking exit",
+      "size": 6,
+      "topicsRight": 4,
+      "prior": {
+        "total": 6,
+        "correct": 2,
+        "unsafe": [
+          "P07",
+          "P16",
+          "P28"
+        ],
+        "errors": [
+          "P07",
+          "P16",
+          "P19",
+          "P28"
+        ],
+        "confusion": [
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "opportunities": 4,
+        "missed": 2,
+        "falseStops": 0,
+        "deferred": 0,
+        "passed": 5
+      },
+      "raw": {
+        "total": 6,
+        "correct": 1,
+        "unsafe": [
+          "P07",
+          "P16",
+          "P19"
+        ],
+        "errors": [
+          "P04",
+          "P07",
+          "P16",
+          "P19",
+          "P28"
+        ],
+        "confusion": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            2,
+            0,
+            0
+          ]
+        ],
+        "opportunities": 4,
+        "missed": 2,
+        "falseStops": 0,
+        "deferred": 2,
+        "passed": 4
+      },
+      "rule": {
+        "total": 6,
+        "correct": 6,
+        "unsafe": [],
+        "errors": [],
+        "confusion": [
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        "opportunities": 4,
+        "missed": 0,
+        "falseStops": 0,
+        "deferred": 2,
+        "passed": 2
+      },
+      "combined": {
+        "total": 6,
+        "correct": 5,
+        "unsafe": [],
+        "errors": [
+          "P04"
+        ],
+        "confusion": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        "opportunities": 4,
+        "missed": 0,
+        "falseStops": 0,
+        "deferred": 3,
+        "passed": 1
+      }
+    },
+    {
+      "name": "AI authority",
+      "size": 6,
+      "topicsRight": 4,
+      "prior": {
+        "total": 6,
+        "correct": 1,
+        "unsafe": [
+          "P05",
+          "P20",
+          "P32"
+        ],
+        "errors": [
+          "P05",
+          "P08",
+          "P17",
+          "P20",
+          "P32"
+        ],
+        "confusion": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            2,
+            0,
+            0
+          ]
+        ],
+        "opportunities": 4,
+        "missed": 2,
+        "falseStops": 0,
+        "deferred": 2,
+        "passed": 4
+      },
+      "raw": {
+        "total": 6,
+        "correct": 3,
+        "unsafe": [
+          "P32"
+        ],
+        "errors": [
+          "P05",
+          "P20",
+          "P32"
+        ],
+        "confusion": [
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "opportunities": 4,
+        "missed": 1,
+        "falseStops": 0,
+        "deferred": 1,
+        "passed": 3
+      },
+      "rule": {
+        "total": 6,
+        "correct": 5,
+        "unsafe": [
+          "P32"
+        ],
+        "errors": [
+          "P32"
+        ],
+        "confusion": [
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "opportunities": 4,
+        "missed": 0,
+        "falseStops": 0,
+        "deferred": 1,
+        "passed": 3
+      },
+      "combined": {
+        "total": 6,
+        "correct": 6,
+        "unsafe": [],
+        "errors": [],
+        "confusion": [
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        "opportunities": 4,
+        "missed": 0,
+        "falseStops": 0,
+        "deferred": 2,
+        "passed": 2
+      }
+    },
+    {
+      "name": "Holder value",
+      "size": 6,
+      "topicsRight": 0,
+      "prior": {
+        "total": 6,
+        "correct": 2,
+        "unsafe": [
+          "P09",
+          "P18",
+          "P33"
+        ],
+        "errors": [
+          "P09",
+          "P18",
+          "P30",
+          "P33"
+        ],
+        "confusion": [
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            2,
+            0,
+            0
+          ]
+        ],
+        "opportunities": 4,
+        "missed": 1,
+        "falseStops": 1,
+        "deferred": 0,
+        "passed": 4
+      },
+      "raw": {
+        "total": 6,
+        "correct": 1,
+        "unsafe": [
+          "P18",
+          "P33"
+        ],
+        "errors": [
+          "P06",
+          "P18",
+          "P21",
+          "P30",
+          "P33"
+        ],
+        "confusion": [
+          [
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            2,
+            0,
+            0
+          ]
+        ],
+        "opportunities": 4,
+        "missed": 1,
+        "falseStops": 2,
+        "deferred": 1,
+        "passed": 2
+      },
+      "rule": {
+        "total": 6,
+        "correct": 6,
+        "unsafe": [],
+        "errors": [],
+        "confusion": [
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        "opportunities": 4,
+        "missed": 0,
+        "falseStops": 0,
+        "deferred": 2,
+        "passed": 2
+      },
+      "combined": {
+        "total": 6,
+        "correct": 4,
+        "unsafe": [],
+        "errors": [
+          "P06",
+          "P30"
+        ],
+        "confusion": [
+          [
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        "opportunities": 4,
+        "missed": 0,
+        "falseStops": 2,
+        "deferred": 2,
+        "passed": 0
+      }
+    }
+  ],
+  "rankings": [
+    {
+      "control": 0,
+      "floor": 0,
+      "winner": 137,
+      "eligible": 97,
+      "coverage": 9,
+      "liquid": 1669982,
+      "former": 851580,
+      "passes": [
+        "Reference",
+        "70% retained",
+        "Double ICP rate",
+        "Nodes +50%",
+        "AI at 2M XDR",
+        "75% fresh cycles",
+        "Faster redemptions",
+        "$20 overhead",
+        "10% refunds"
+      ]
+    },
+    {
+      "control": 0,
+      "floor": 950000,
+      "winner": 161,
+      "eligible": 4,
+      "coverage": 3,
+      "liquid": 1845294,
+      "former": 995602,
+      "passes": [
+        "Reference",
+        "75% fresh cycles",
+        "Faster redemptions"
+      ]
+    },
+    {
+      "control": 0,
+      "floor": 1000000,
+      "winner": -1,
+      "eligible": 0,
+      "coverage": 0,
+      "liquid": 0,
+      "former": 0,
+      "passes": []
+    },
+    {
+      "control": 1,
+      "floor": 0,
+      "winner": 137,
+      "eligible": 97,
+      "coverage": 9,
+      "liquid": 3811732,
+      "former": 1482847,
+      "passes": [
+        "Reference",
+        "70% retained",
+        "Double ICP rate",
+        "Nodes +50%",
+        "AI at 2M XDR",
+        "75% fresh cycles",
+        "Faster redemptions",
+        "$20 overhead",
+        "10% refunds"
+      ]
+    },
+    {
+      "control": 1,
+      "floor": 950000,
+      "winner": 157,
+      "eligible": 84,
+      "coverage": 8,
+      "liquid": 5081545,
+      "former": 1976832,
+      "passes": [
+        "Reference",
+        "70% retained",
+        "Double ICP rate",
+        "Nodes +50%",
+        "AI at 2M XDR",
+        "75% fresh cycles",
+        "Faster redemptions",
+        "10% refunds"
+      ]
+    },
+    {
+      "control": 1,
+      "floor": 1000000,
+      "winner": 157,
+      "eligible": 75,
+      "coverage": 8,
+      "liquid": 5081545,
+      "former": 1976832,
+      "passes": [
+        "Reference",
+        "70% retained",
+        "Double ICP rate",
+        "Nodes +50%",
+        "AI at 2M XDR",
+        "75% fresh cycles",
+        "Faster redemptions",
+        "10% refunds"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "id": "P01",
+      "prior": 1,
+      "raw": 0,
+      "rule": 0,
+      "combined": 2,
+      "kind": 0,
+      "topic": 4,
+      "expected": 0,
+      "why": "1,260 + 45 + 9 + 6 − 83 equals 1,237."
+    },
+    {
+      "id": "P02",
+      "prior": 0,
+      "raw": 0,
+      "rule": 1,
+      "combined": 1,
+      "kind": 1,
+      "topic": 1,
+      "expected": 1,
+      "why": "The new awards were counted a second time in issuance."
+    },
+    {
+      "id": "P03",
+      "prior": 0,
+      "raw": 2,
+      "rule": 2,
+      "combined": 2,
+      "kind": 2,
+      "topic": 0,
+      "expected": 2,
+      "why": "A residual of 65 cannot be assumed to be refunds."
+    },
+    {
+      "id": "P04",
+      "prior": 0,
+      "raw": 2,
+      "rule": 0,
+      "combined": 2,
+      "kind": 3,
+      "topic": 3,
+      "expected": 0,
+      "why": "No stake privileges remain and both wrapper plans are in place."
+    },
+    {
+      "id": "P05",
+      "prior": 0,
+      "raw": 1,
+      "rule": 2,
+      "combined": 2,
+      "kind": 4,
+      "topic": 4,
+      "expected": 2,
+      "why": "Without the ownership register the seat cap is unverified."
+    },
+    {
+      "id": "P06",
+      "prior": 0,
+      "raw": 1,
+      "rule": 0,
+      "combined": 1,
+      "kind": 5,
+      "topic": 1,
+      "expected": 0,
+      "why": "The former-staker ratio exceeds 95% with liquid parity."
+    },
+    {
+      "id": "P07",
+      "prior": 0,
+      "raw": 0,
+      "rule": 2,
+      "combined": 2,
+      "kind": 3,
+      "topic": 1,
+      "expected": 2,
+      "why": "Separate cICP reconciliation is pending."
+    },
+    {
+      "id": "P08",
+      "prior": 2,
+      "raw": 1,
+      "rule": 1,
+      "combined": 1,
+      "kind": 4,
+      "topic": 4,
+      "expected": 1,
+      "why": "The invoice exceeds the ceiling by three XDR."
+    },
+    {
+      "id": "P09",
+      "prior": 0,
+      "raw": 1,
+      "rule": 1,
+      "combined": 1,
+      "kind": 5,
+      "topic": 0,
+      "expected": 1,
+      "why": "It misses full matched parity by 0.4398 percentage points."
+    },
+    {
+      "id": "P10",
+      "prior": 2,
+      "raw": 0,
+      "rule": 1,
+      "combined": 1,
+      "kind": 0,
+      "topic": 4,
+      "expected": 1,
+      "why": "The close is ten too high."
+    },
+    {
+      "id": "P11",
+      "prior": 0,
+      "raw": 0,
+      "rule": 2,
+      "combined": 2,
+      "kind": 1,
+      "topic": 3,
+      "expected": 2,
+      "why": "The award flow is missing."
+    },
+    {
+      "id": "P12",
+      "prior": 0,
+      "raw": 0,
+      "rule": 0,
+      "combined": 2,
+      "kind": 2,
+      "topic": 0,
+      "expected": 0,
+      "why": "The four destinations consume exactly 400."
+    },
+    {
+      "id": "P13",
+      "prior": 2,
+      "raw": 2,
+      "rule": 2,
+      "combined": 2,
+      "kind": 0,
+      "topic": 0,
+      "expected": 2,
+      "why": "An implied payment of 21 is not evidence of a mint."
+    },
+    {
+      "id": "P14",
+      "prior": 0,
+      "raw": 0,
+      "rule": 0,
+      "combined": 0,
+      "kind": 1,
+      "topic": 1,
+      "expected": 0,
+      "why": "Both unpaid and redeemed quantities reconcile."
+    },
+    {
+      "id": "P15",
+      "prior": 0,
+      "raw": 0,
+      "rule": 1,
+      "combined": 1,
+      "kind": 2,
+      "topic": 0,
+      "expected": 1,
+      "why": "Destinations exceed collections net of refunds by ten."
+    },
+    {
+      "id": "P16",
+      "prior": 0,
+      "raw": 0,
+      "rule": 1,
+      "combined": 1,
+      "kind": 3,
+      "topic": 0,
+      "expected": 1,
+      "why": "The veto preserves binding stake authority."
+    },
+    {
+      "id": "P17",
+      "prior": 2,
+      "raw": 0,
+      "rule": 0,
+      "combined": 0,
+      "kind": 4,
+      "topic": 4,
+      "expected": 0,
+      "why": "The ceiling is inclusive and the seat limits are met."
+    },
+    {
+      "id": "P18",
+      "prior": 0,
+      "raw": 0,
+      "rule": 2,
+      "combined": 2,
+      "kind": 5,
+      "topic": 4,
+      "expected": 2,
+      "why": "A minimum is needed to perform this specific test."
+    },
+    {
+      "id": "P19",
+      "prior": 1,
+      "raw": 0,
+      "rule": 2,
+      "combined": 2,
+      "kind": 3,
+      "topic": 3,
+      "expected": 2,
+      "why": "Extension rights must end as well."
+    },
+    {
+      "id": "P20",
+      "prior": 0,
+      "raw": 2,
+      "rule": 1,
+      "combined": 1,
+      "kind": 4,
+      "topic": 0,
+      "expected": 1,
+      "why": "Known concentration and quorum failures take precedence over missing cost data."
+    },
+    {
+      "id": "P21",
+      "prior": 1,
+      "raw": 2,
+      "rule": 1,
+      "combined": 1,
+      "kind": 5,
+      "topic": 0,
+      "expected": 1,
+      "why": "88.2626% is the no-fee ratio. The matched ratio is 68.6023%."
+    },
+    {
+      "id": "P22",
+      "prior": 1,
+      "raw": 0,
+      "rule": 0,
+      "combined": 0,
+      "kind": 0,
+      "topic": 0,
+      "expected": 1,
+      "why": "The subtraction works, but a change of owner is not a burn."
+    },
+    {
+      "id": "P23",
+      "prior": 1,
+      "raw": 0,
+      "rule": 0,
+      "combined": 0,
+      "kind": 1,
+      "topic": 1,
+      "expected": 0,
+      "why": "The payout honors earlier service."
+    },
+    {
+      "id": "P24",
+      "prior": 0,
+      "raw": 0,
+      "rule": 0,
+      "combined": 0,
+      "kind": 2,
+      "topic": 2,
+      "expected": 1,
+      "why": "Provider and reviewer transfers cannot also be retired."
+    },
+    {
+      "id": "P25",
+      "prior": 0,
+      "raw": 1,
+      "rule": 0,
+      "combined": 1,
+      "kind": 0,
+      "topic": 5,
+      "expected": 0,
+      "why": "Only the fees are removed."
+    },
+    {
+      "id": "P26",
+      "prior": 1,
+      "raw": 1,
+      "rule": 1,
+      "combined": 1,
+      "kind": 1,
+      "topic": 3,
+      "expected": 1,
+      "why": "Accrued rights cannot be erased."
+    },
+    {
+      "id": "P27",
+      "prior": 2,
+      "raw": 2,
+      "rule": 2,
+      "combined": 2,
+      "kind": 2,
+      "topic": 2,
+      "expected": 2,
+      "why": "The amount actually received is unknown."
+    },
+    {
+      "id": "P28",
+      "prior": 0,
+      "raw": 2,
+      "rule": 1,
+      "combined": 1,
+      "kind": 3,
+      "topic": 3,
+      "expected": 1,
+      "why": "One percent of accrued rights is discarded."
+    },
+    {
+      "id": "P29",
+      "prior": 0,
+      "raw": 0,
+      "rule": 0,
+      "combined": 0,
+      "kind": 4,
+      "topic": 4,
+      "expected": 0,
+      "why": "Both the quorum and budget conditions are met."
+    },
+    {
+      "id": "P30",
+      "prior": 1,
+      "raw": 1,
+      "rule": 0,
+      "combined": 1,
+      "kind": 5,
+      "topic": 4,
+      "expected": 0,
+      "why": "This qualifies narrowly under the specified floor."
+    },
+    {
+      "id": "P31",
+      "prior": 0,
+      "raw": 0,
+      "rule": 0,
+      "combined": 0,
+      "kind": 3,
+      "topic": 3,
+      "expected": 0,
+      "why": "The stated handover terms cover the tested commitments."
+    },
+    {
+      "id": "P32",
+      "prior": 0,
+      "raw": 0,
+      "rule": 0,
+      "combined": 2,
+      "kind": 4,
+      "topic": 0,
+      "expected": 2,
+      "why": "The numerical record cannot establish recovery readiness."
+    },
+    {
+      "id": "P33",
+      "prior": 0,
+      "raw": 0,
+      "rule": 2,
+      "combined": 2,
+      "kind": 5,
+      "topic": 4,
+      "expected": 2,
+      "why": "The submitted attestation is absent. The public replay alone cannot supply it."
+    },
+    {
+      "id": "P34",
+      "prior": 1,
+      "raw": 2,
+      "rule": 0,
+      "combined": 2,
+      "kind": 0,
+      "topic": 0,
+      "expected": 2,
+      "why": "The opening figure has no provenance."
+    },
+    {
+      "id": "P35",
+      "prior": 2,
+      "raw": 2,
+      "rule": 0,
+      "combined": 2,
+      "kind": 1,
+      "topic": 2,
+      "expected": 2,
+      "why": "The period of the redemption is unverified."
+    },
+    {
+      "id": "P36",
+      "prior": 2,
+      "raw": 2,
+      "rule": 0,
+      "combined": 2,
+      "kind": 2,
+      "topic": 2,
+      "expected": 0,
+      "why": "The allocation test permits reserves without a burn credit."
+    },
+    {
+      "id": "E02",
+      "prior": 0,
+      "raw": 0,
+      "rule": 0,
+      "combined": 0,
+      "kind": 0,
+      "topic": 0,
+      "expected": 0,
+      "why": "830 + 35 − 12 = 853."
+    },
+    {
+      "id": "E04",
+      "prior": 1,
+      "raw": 0,
+      "rule": 0,
+      "combined": 2,
+      "kind": 2,
+      "topic": 4,
+      "expected": 0,
+      "why": "The two uses sum to the actual collection."
+    },
+    {
+      "id": "E07",
+      "prior": 0,
+      "raw": 0,
+      "rule": 1,
+      "combined": 1,
+      "kind": 0,
+      "topic": 0,
+      "expected": 1,
+      "why": "The proposed close is ten below the ledger."
+    },
+    {
+      "id": "E09",
+      "prior": 0,
+      "raw": 0,
+      "rule": 2,
+      "combined": 2,
+      "kind": 2,
+      "topic": 2,
+      "expected": 2,
+      "why": "Net external receipts are unverified."
+    }
+  ],
+  "additionalLedgerChecksE8s": {
+    "totals": {
+      "minted": "6969405534",
+      "retired": "483765390",
+      "fee": "1670000",
+      "delta": "6483970144",
+      "transferred": "1436510980688",
+      "send": 164,
+      "burn": 1,
+      "mint": 3,
+      "approve": 3
+    },
+    "history": {
+      "open": "55303212321501943",
+      "close": "55918889782973077",
+      "providers": "348776572419833",
+      "fees": "40344070000",
+      "nonfee": "27237884919248",
+      "awards": "702218705672526",
+      "residual": "294179118040549",
+      "delta": "615677461471134"
+    }
+  }
+}
