@@ -1,7 +1,7 @@
 """Run the four predeclared readers and the two separate critics without test feedback."""
-import json, base64
+import json, base64, runpy
 from encode import src, out, sha, instances, save, prior
-from build import classify
+classify=runpy.run_path('critic59/build.py')['classify']
 manifest=json.loads((src/'manifest.json').read_bytes())
 assert sha((src/'language.json').read_bytes())==manifest['language']
 assert prior['model']==manifest['base']
