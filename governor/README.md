@@ -6,6 +6,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 42 · Testing the governor against harder requests
+
+[Try the exam](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?expert42) · [Code, certificates and results](expert42/) · [External comparison](expert42/BLIND.md)
+
+One trained router with 12 calculation tools scored **50/54**. A four-model panel scored **45/54**. The new review rule recovered all six earlier misses but let 16 prohibited requests through in a harder test. The follow-up decision layer tied the original on fresh pairs. SSGI remains one advisory reviewer. We have no blind expert comparison or basis for handing over governance.
+
 ## Phase 41 · Seven departments and a shared governor
 
 [Explore the 512-agent experiment](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?swarm41) · [Code and methods](swarm41/) · [Results](swarm41/summary.json)

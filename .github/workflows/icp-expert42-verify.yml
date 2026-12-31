@@ -1,0 +1,45 @@
+name: Verify the Phase 42 governance tests
+on:
+  push:
+    branches: [main]
+    paths:
+      - governor/expert42/**
+      - governor/swarm41/**
+      - governor/swarm40/**
+      - governor/cashflow/**
+      - governor/deploy/departments41/**
+      - governor/tests/departments41.mjs
+      - governor/guard39/**
+      - governor/deploy/expert42/**
+      - governor/economics/**
+      - governor/specialist/**
+      - governor/ui/expert42.mjs
+      - governor/ui/app.mjs
+      - governor/ui/index.html
+      - governor/ui/style.css
+      - governor/tests/expert42*
+      - governor/Makefile
+      - .github/workflows/icp-expert42-verify.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Verify department decisions, certificates and dashboard
+        working-directory: governor
+        run: |
+          set -eu
+          npm ci --ignore-scripts --no-fund --no-audit
+          python3 -m pip install "numpy==2.3.5"
+          make test42 test41
+          git diff --exit-code -- expert42 swarm41

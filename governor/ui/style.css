@@ -2096,3 +2096,29 @@
 .p41 #raw41 span{font-family:system-ui,sans-serif;color:#52695e;font-size:13px}
 .p41 #raw41 span::first-letter{text-transform:uppercase}
 .p41 #raw41 b{font-size:13px;color:#183e33}
+.p42 .line41>div{background:rgba(230,255,240,.14);height:7px}
+.p42 .line41 .a,.p42 .legend41 .a{background:#71ebba}
+.p42 .line41 .m,.p42 .legend41 .m{background:#ffd28a}
+.p42 .trial-panel input{display:block;margin:7px 0 12px;background:white;font:inherit;font-size:16px;min-width:0;border:1px solid #a4bdb3;padding:11px;border-radius:8px;width:100%;color:#183e33}
+.p42 .trial-panel button:disabled{opacity:.45;cursor:default}
+.p42 .tag42{display:inline-block;font-size:12px;font-weight:650;padding:4px 7px;border-radius:6px}
+.p42 .pass42{color:#155b41;background:#dff7ec}
+.p42 .fail42{color:#8e361b;background:#ffecdd}
+.p42 .trial-panel h3{overflow-wrap:anywhere}
+.p42 #record42{overflow-wrap:anywhere;word-break:break-all;font-size:13px}
+.p42 #chart42 .line41{margin:16px 0;gap:5px}
+.p42 #review42 .quote39,.p42 #ask42{min-height:4em}
+.p42 .trial-panel table{width:100%}
+.p42 #exit42 td{font-variant-numeric:tabular-nums}
+.p42 .trial-panel label select{max-width:100%;text-overflow:ellipsis;min-width:0}
+@media(max-width:620px){
+ .p42 .trial-panel :is(td,th){padding:9px 4px}
+ .p42 .trial-panel .audit39{font-size:12px;table-layout:auto}
+ .p42 .trial-panel .audit39 :is(td,th){font-size:12px;overflow-wrap:normal}
+ .p42 .trial-panel .audit39 th:first-child{min-width:55px}
+ .p42 #exit42 .audit39 tr>:nth-child(2){display:none}
+ .p42 #exit42 .audit39 :is(td,th){font-size:11px}
+ .p42 .trial-panel .tag42{padding:3px 4px}
+ .p42 .trial-panel table{min-width:0}
+}
+.p42 #verdict42.wrong42{background:#fff1e3;color:#823617}

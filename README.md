@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 42 · Testing the governor against harder requests
+
+[Try the exam](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?expert42) · [Code, certificates and results](governor/expert42/) · [External comparison](governor/expert42/BLIND.md)
+
+One trained router with 12 calculation tools scored **50/54**. A four-model panel scored **45/54**. The new review rule recovered all six earlier misses but let 16 prohibited requests through in a harder test. The follow-up decision layer tied the original on fresh pairs. SSGI remains one advisory reviewer. We have no blind expert comparison or basis for handing over governance.
+
 ## Phase 41 · Seven departments and a shared governor
 
 [Explore the 512-agent experiment](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?swarm41) · [Code and methods](governor/swarm41/) · [Results](governor/swarm41/summary.json)

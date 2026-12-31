@@ -980,3 +980,38 @@ refit41:
 	node tests/departments41.mjs
 	node tests/swarm41-worker.mjs
 	$(MAKE) test41
+
+.PHONY: test42 verify42 refit42 numeric42
+numeric42:
+	mkdir -p build/42
+	g++ -O2 -std=c++20 tests/expert42-solver.cpp -o build/42/numeric
+	node tests/expert42-numeric.mjs
+
+test42: numeric42
+	python3 expert42/author.py
+	python3 expert42/families.py
+	node tests/expert42.mjs
+	node tests/expert42-ui.mjs
+	node expert42/control.mjs
+	node expert42/report.mjs
+	cmp build/42/summary.json expert42/summary.json
+
+verify42:
+	node expert42/control.mjs --live
+	node tests/expert42.mjs --live
+	node tests/expert42-ui.mjs --live
+
+refit42:
+	python3 expert42/restore.py
+	python3 expert42/author.py
+	python3 expert42/fit.py
+	python3 expert42/families.py
+	python3 swarm41/departments.py
+	python3 expert42/predict.py
+	python3 expert42/challenge.py
+	python3 expert42/adapt.py
+	python3 expert42/adapt.py --test
+	python3 expert42/bundle.py
+	node tests/expert42-worker.mjs
+	node expert42/blind.mjs smoke
+	$(MAKE) test42

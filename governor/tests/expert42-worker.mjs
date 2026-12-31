@@ -98,3 +98,6 @@ for(let i=0;i<48;i++){
 }
 writeFileSync('build/42/local.bin',b);
 console.log('Replayed all eight modules. 14 calls, rejected input, retry, duplicate, reversed replies, prior votes, new scores and flags passed.');
+const {decode,run}=await import('../expert42/replay.mjs');
+assert.ok(decode(b,await run()).closed);
+console.log('All 13 router scores per problem, selected tools, outputs and appeals matched.');

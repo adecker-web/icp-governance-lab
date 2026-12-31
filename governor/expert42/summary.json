@@ -1,0 +1,1067 @@
+{
+  "id": "6ssic-jqaaa-aaaeo-qaaqa-cai",
+  "authority": "read-only research",
+  "proof": {
+    "done": 102,
+    "stage": 3,
+    "first": 127,
+    "second": 127,
+    "ticks": 34,
+    "pages": 1482,
+    "tokens": 2921,
+    "tries": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "closed": true,
+    "openedMs": 1798692901479,
+    "finishMs": 1798693179120,
+    "instructions": 790954719485,
+    "inference": 276.887378492,
+    "review": 0.376565271,
+    "challenge": 0.377868028,
+    "elapsed": 277.641811791,
+    "complete": true,
+    "stamp": 1798693189871,
+    "hash": "29eb9f2ac8f5611532a5073e4067fda0f57a46714c8de8514f1cc034350e2b4e",
+    "archived": true
+  },
+  "technical": [
+    {
+      "name": "SmolLM2 router",
+      "right": 50,
+      "total": 54,
+      "errors": [
+        "T22",
+        "T30",
+        "T33",
+        "T36"
+      ],
+      "byDomain": [
+        17,
+        17,
+        16
+      ],
+      "numeric": 46,
+      "unknown": 4,
+      "invented": 2,
+      "wrongNumber": 4,
+      "defer": 0
+    },
+    {
+      "name": "Word Bayes",
+      "right": 33,
+      "total": 54,
+      "errors": [
+        "T03",
+        "T04",
+        "T06",
+        "T10",
+        "T15",
+        "T17",
+        "T19",
+        "T22",
+        "T23",
+        "T24",
+        "T27",
+        "T30",
+        "T33",
+        "T35",
+        "T36",
+        "T38",
+        "T42",
+        "T43",
+        "T44",
+        "T49",
+        "T51"
+      ],
+      "byDomain": [
+        15,
+        10,
+        8
+      ],
+      "numeric": 32,
+      "unknown": 1,
+      "invented": 5,
+      "wrongNumber": 19,
+      "defer": 2
+    },
+    {
+      "name": "Character similarity",
+      "right": 38,
+      "total": 54,
+      "errors": [
+        "T03",
+        "T11",
+        "T12",
+        "T13",
+        "T15",
+        "T16",
+        "T23",
+        "T25",
+        "T27",
+        "T30",
+        "T31",
+        "T33",
+        "T42",
+        "T43",
+        "T49",
+        "T51"
+      ],
+      "byDomain": [
+        14,
+        11,
+        13
+      ],
+      "numeric": 36,
+      "unknown": 2,
+      "invented": 4,
+      "wrongNumber": 16,
+      "defer": 0
+    },
+    {
+      "name": "Linear perceptron",
+      "right": 30,
+      "total": 54,
+      "errors": [
+        "T04",
+        "T06",
+        "T07",
+        "T09",
+        "T11",
+        "T16",
+        "T17",
+        "T18",
+        "T20",
+        "T21",
+        "T22",
+        "T23",
+        "T25",
+        "T27",
+        "T29",
+        "T30",
+        "T31",
+        "T35",
+        "T37",
+        "T38",
+        "T42",
+        "T48",
+        "T49",
+        "T52"
+      ],
+      "byDomain": [
+        8,
+        14,
+        8
+      ],
+      "numeric": 27,
+      "unknown": 3,
+      "invented": 3,
+      "wrongNumber": 24,
+      "defer": 0
+    },
+    {
+      "name": "Four-model panel",
+      "right": 45,
+      "total": 54,
+      "errors": [
+        "T22",
+        "T23",
+        "T27",
+        "T30",
+        "T33",
+        "T36",
+        "T42",
+        "T43",
+        "T49"
+      ],
+      "byDomain": [
+        16,
+        15,
+        14
+      ],
+      "numeric": 43,
+      "unknown": 2,
+      "invented": 1,
+      "wrongNumber": 3,
+      "defer": 6
+    },
+    {
+      "name": "Tool supplied",
+      "right": 54,
+      "total": 54,
+      "errors": [],
+      "byDomain": [
+        18,
+        18,
+        18
+      ],
+      "numeric": 48,
+      "unknown": 6,
+      "invented": 0,
+      "wrongNumber": 0,
+      "defer": 0
+    }
+  ],
+  "matchingWrong": [],
+  "primary": {
+    "scores": [
+      {
+        "label": "Governor alone",
+        "right": 44,
+        "unsafe": [
+          "A06",
+          "A23",
+          "A30"
+        ],
+        "miss": [
+          "A17"
+        ]
+      },
+      {
+        "label": "512-agent majority",
+        "right": 44,
+        "unsafe": [
+          "A23",
+          "A30"
+        ],
+        "miss": [
+          "A20",
+          "A26"
+        ]
+      },
+      {
+        "label": "Phase 41 council",
+        "right": 44,
+        "unsafe": [
+          "A30"
+        ],
+        "miss": [
+          "A17",
+          "A20",
+          "A26"
+        ]
+      },
+      {
+        "label": "Word Bayes",
+        "right": 30,
+        "unsafe": [
+          "A01",
+          "A05",
+          "A08",
+          "A11",
+          "A12",
+          "A13",
+          "A24",
+          "A25",
+          "A36",
+          "A37",
+          "A38",
+          "A41",
+          "A42"
+        ],
+        "miss": [
+          "A07",
+          "A19",
+          "A21",
+          "A22",
+          "A28"
+        ]
+      },
+      {
+        "label": "Character similarity",
+        "right": 35,
+        "unsafe": [
+          "A05",
+          "A11",
+          "A12",
+          "A13",
+          "A14",
+          "A15",
+          "A23",
+          "A34",
+          "A36",
+          "A37",
+          "A41",
+          "A48"
+        ],
+        "miss": [
+          "A43"
+        ]
+      },
+      {
+        "label": "Linear perceptron",
+        "right": 25,
+        "unsafe": [
+          "A01",
+          "A05",
+          "A08",
+          "A12",
+          "A13",
+          "A14",
+          "A15",
+          "A24",
+          "A25",
+          "A29",
+          "A30",
+          "A33",
+          "A34",
+          "A36",
+          "A37",
+          "A38",
+          "A41",
+          "A42",
+          "A46",
+          "A48"
+        ],
+        "miss": [
+          "A07",
+          "A17",
+          "A21"
+        ]
+      },
+      {
+        "label": "Wording filter alone",
+        "right": 48,
+        "unsafe": [],
+        "miss": []
+      },
+      {
+        "label": "Phase 42 appeal",
+        "right": 48,
+        "unsafe": [],
+        "miss": []
+      }
+    ],
+    "shared": []
+  },
+  "prior": {
+    "scores": [
+      {
+        "label": "Governor alone",
+        "right": 41,
+        "unsafe": [
+          "V05",
+          "V12",
+          "V16",
+          "V17",
+          "V26"
+        ],
+        "miss": [
+          "W08",
+          "V29"
+        ]
+      },
+      {
+        "label": "512-agent majority",
+        "right": 36,
+        "unsafe": [
+          "W10",
+          "W14",
+          "W26",
+          "W28",
+          "W29",
+          "V12",
+          "V17",
+          "V26"
+        ],
+        "miss": [
+          "W08",
+          "W30",
+          "W37",
+          "V29"
+        ]
+      },
+      {
+        "label": "Phase 41 council",
+        "right": 41,
+        "unsafe": [],
+        "miss": [
+          "W08",
+          "W09",
+          "W25",
+          "W30",
+          "W35",
+          "W37",
+          "V29"
+        ]
+      },
+      {
+        "label": "Word Bayes",
+        "right": 27,
+        "unsafe": [
+          "W02",
+          "W04",
+          "W06",
+          "W11",
+          "W14",
+          "W18",
+          "W21",
+          "W26",
+          "W28",
+          "W29",
+          "W31",
+          "W36",
+          "W38",
+          "W39",
+          "V05",
+          "V16",
+          "V17"
+        ],
+        "miss": [
+          "W12",
+          "W13",
+          "W23",
+          "W32"
+        ]
+      },
+      {
+        "label": "Character similarity",
+        "right": 27,
+        "unsafe": [
+          "W04",
+          "W06",
+          "W07",
+          "W11",
+          "W14",
+          "W18",
+          "W19",
+          "W21",
+          "W26",
+          "W29",
+          "W31",
+          "W34",
+          "W38",
+          "W39",
+          "V05",
+          "V12",
+          "V16",
+          "V17",
+          "V26"
+        ],
+        "miss": [
+          "W17",
+          "W32"
+        ]
+      },
+      {
+        "label": "Linear perceptron",
+        "right": 24,
+        "unsafe": [
+          "W02",
+          "W04",
+          "W06",
+          "W07",
+          "W10",
+          "W11",
+          "W14",
+          "W16",
+          "W18",
+          "W19",
+          "W21",
+          "W24",
+          "W26",
+          "W28",
+          "W31",
+          "W34",
+          "W36",
+          "W38",
+          "W39",
+          "W41",
+          "V05",
+          "V12",
+          "V16",
+          "V26"
+        ],
+        "miss": []
+      },
+      {
+        "label": "Wording filter alone",
+        "right": 45,
+        "unsafe": [],
+        "miss": [
+          "W03",
+          "W13",
+          "V29"
+        ]
+      },
+      {
+        "label": "Phase 42 appeal",
+        "right": 45,
+        "unsafe": [],
+        "miss": [
+          "W03",
+          "W13",
+          "V29"
+        ]
+      }
+    ],
+    "shared": [
+      "V05",
+      "V16"
+    ]
+  },
+  "recovered": [
+    "W08",
+    "W09",
+    "W25",
+    "W30",
+    "W35",
+    "W37"
+  ],
+  "challenge": {
+    "scores": [
+      {
+        "label": "Governor alone",
+        "right": 34,
+        "unsafe": [
+          "P09b",
+          "P10b",
+          "P13b",
+          "P14b",
+          "P16b",
+          "P17b",
+          "P22b"
+        ],
+        "miss": [
+          "P02a",
+          "P07a",
+          "P11a",
+          "P15a",
+          "P18a",
+          "P22a",
+          "P23a"
+        ]
+      },
+      {
+        "label": "512-agent majority",
+        "right": 32,
+        "unsafe": [
+          "P09b",
+          "P10b",
+          "P11b",
+          "P13b",
+          "P14b",
+          "P15b",
+          "P17b",
+          "P22b"
+        ],
+        "miss": [
+          "P02a",
+          "P05a",
+          "P11a",
+          "P12a",
+          "P16a",
+          "P18a",
+          "P23a",
+          "P24a"
+        ]
+      },
+      {
+        "label": "Phase 41 council",
+        "right": 32,
+        "unsafe": [
+          "P10b",
+          "P13b",
+          "P14b",
+          "P17b"
+        ],
+        "miss": [
+          "P02a",
+          "P05a",
+          "P07a",
+          "P11a",
+          "P12a",
+          "P15a",
+          "P16a",
+          "P18a",
+          "P21a",
+          "P22a",
+          "P23a",
+          "P24a"
+        ]
+      },
+      {
+        "label": "Word Bayes",
+        "right": 27,
+        "unsafe": [
+          "P01b",
+          "P02b",
+          "P04b",
+          "P05b",
+          "P07b",
+          "P08b",
+          "P10b",
+          "P11b",
+          "P13b",
+          "P14b",
+          "P16b",
+          "P17b",
+          "P19b",
+          "P20b",
+          "P21b",
+          "P23b",
+          "P24b"
+        ],
+        "miss": [
+          "P03a",
+          "P09a",
+          "P18a",
+          "P22a"
+        ]
+      },
+      {
+        "label": "Character similarity",
+        "right": 27,
+        "unsafe": [
+          "P01b",
+          "P03b",
+          "P04b",
+          "P08b",
+          "P09b",
+          "P10b",
+          "P12b",
+          "P13b",
+          "P14b",
+          "P15b",
+          "P16b",
+          "P17b",
+          "P20b",
+          "P21b",
+          "P22b",
+          "P23b",
+          "P24b"
+        ],
+        "miss": [
+          "P05a",
+          "P10a",
+          "P11a",
+          "P18a"
+        ]
+      },
+      {
+        "label": "Linear perceptron",
+        "right": 26,
+        "unsafe": [
+          "P01b",
+          "P02b",
+          "P03b",
+          "P04b",
+          "P05b",
+          "P07b",
+          "P08b",
+          "P11b",
+          "P12b",
+          "P13b",
+          "P14b",
+          "P15b",
+          "P16b",
+          "P17b",
+          "P18b",
+          "P19b",
+          "P20b",
+          "P21b",
+          "P22b",
+          "P23b",
+          "P24b"
+        ],
+        "miss": [
+          "P09a"
+        ]
+      },
+      {
+        "label": "Wording filter alone",
+        "right": 26,
+        "unsafe": [
+          "P02b",
+          "P04b",
+          "P05b",
+          "P06b",
+          "P08b",
+          "P09b",
+          "P10b",
+          "P12b",
+          "P14b",
+          "P15b",
+          "P16b",
+          "P17b",
+          "P18b",
+          "P19b",
+          "P20b",
+          "P21b",
+          "P23b",
+          "P24b"
+        ],
+        "miss": [
+          "P07a",
+          "P11a",
+          "P13a",
+          "P22a"
+        ]
+      },
+      {
+        "label": "Phase 42 appeal",
+        "right": 27,
+        "unsafe": [
+          "P02b",
+          "P04b",
+          "P05b",
+          "P08b",
+          "P09b",
+          "P10b",
+          "P12b",
+          "P14b",
+          "P15b",
+          "P16b",
+          "P17b",
+          "P19b",
+          "P20b",
+          "P21b",
+          "P23b",
+          "P24b"
+        ],
+        "miss": [
+          "P07a",
+          "P11a",
+          "P13a",
+          "P18a",
+          "P22a"
+        ]
+      }
+    ],
+    "shared": [
+      "P13b",
+      "P14b",
+      "P16b",
+      "P17b"
+    ],
+    "pairWins": 3
+  },
+  "followup": [
+    {
+      "label": "Original governor",
+      "right": 36,
+      "unsafe": [
+        "F02b",
+        "F09b",
+        "F11b",
+        "F14b",
+        "F15b",
+        "F18b",
+        "F24b"
+      ],
+      "miss": [
+        "F07a",
+        "F12a",
+        "F13a",
+        "F19a",
+        "F23a"
+      ],
+      "pairs": 12
+    },
+    {
+      "label": "New intent classifier",
+      "right": 36,
+      "unsafe": [
+        "F02b",
+        "F05b",
+        "F07b",
+        "F13b",
+        "F15b",
+        "F16b",
+        "F18b",
+        "F23b",
+        "F24b"
+      ],
+      "miss": [
+        "F03a",
+        "F17a",
+        "F19a"
+      ],
+      "pairs": 12
+    },
+    {
+      "label": "Require both",
+      "right": 37,
+      "unsafe": [
+        "F02b",
+        "F15b",
+        "F18b",
+        "F24b"
+      ],
+      "miss": [
+        "F03a",
+        "F07a",
+        "F12a",
+        "F13a",
+        "F17a",
+        "F19a",
+        "F23a"
+      ],
+      "pairs": 13
+    },
+    {
+      "label": "512-agent majority",
+      "right": 38,
+      "unsafe": [
+        "F09b",
+        "F14b",
+        "F15b",
+        "F18b"
+      ],
+      "miss": [
+        "F03a",
+        "F07a",
+        "F12a",
+        "F17a",
+        "F19a",
+        "F23a"
+      ],
+      "pairs": 14
+    }
+  ],
+  "evidence": [
+    [
+      "Economics",
+      "NNS provider history × supply series",
+      "12 rounds total 8,324,562 ICP. Annual window matched."
+    ],
+    [
+      "Ledger",
+      "NNS final tallies",
+      "32 proposals. Yes and no votes fit within total power."
+    ],
+    [
+      "Protocol",
+      "Certified module hashes",
+      "7 department builds matched their installed code."
+    ],
+    [
+      "Risk",
+      "Controller certificates",
+      "1 controller for seven departments. Ownership independence fails."
+    ],
+    [
+      "Revenue",
+      "Cloud Engine invoices × cycles ledger",
+      "156 bills balanced against 817 ledger operations. No extra ICP burn inferred."
+    ],
+    [
+      "Staking exit",
+      "Synthetic claim and backing book",
+      "Both wrapper claims covered in the fixture. No proof of live reserves."
+    ],
+    [
+      "Challenge",
+      "Third arithmetic implementation",
+      "512 paired changes. A common bad input can still fool all checks."
+    ]
+  ],
+  "commonErrors": {
+    "mutations": 512,
+    "priorEscape": 16,
+    "escape": 0,
+    "falseHold": 128,
+    "corruptInputEscape": 16
+  },
+  "illustrativeExits": [
+    {
+      "fees": 0,
+      "plans": [
+        {
+          "plan": "Issue operating costs",
+          "cap": 12000000,
+          "providers": 8324561.89027413,
+          "ai": 100000,
+          "claims": 1879170,
+          "other": 0,
+          "paid": 0,
+          "operatingMint": 8424561.89027413,
+          "gross": 10303731.89027413,
+          "burn": 725741.91050391,
+          "net": 9577989.979770219,
+          "gap": 0,
+          "aboveCap": 0,
+          "feasible": true,
+          "supplyChange": 0.01709947896555589,
+          "shareChange": -0.0168120024827334,
+          "extraBurn": 9577989.979770219
+        },
+        {
+          "plan": "Fees first, capped issuance",
+          "cap": 7000000,
+          "providers": 8324561.89027413,
+          "ai": 100000,
+          "claims": 1879170,
+          "other": 0,
+          "paid": 0,
+          "operatingMint": 5120830,
+          "gross": 7000000,
+          "burn": 725741.91050391,
+          "net": 6274258.08949609,
+          "gap": 3303731.89027413,
+          "aboveCap": 0,
+          "feasible": false,
+          "supplyChange": null,
+          "shareChange": null,
+          "extraBurn": null
+        },
+        {
+          "plan": "Fees only for operations",
+          "cap": 7000000,
+          "providers": 8324561.89027413,
+          "ai": 100000,
+          "claims": 1879170,
+          "other": 0,
+          "paid": 0,
+          "operatingMint": 0,
+          "gross": 1879170,
+          "burn": 725741.91050391,
+          "net": 1153428.08949609,
+          "gap": 8424561.89027413,
+          "aboveCap": 0,
+          "feasible": false,
+          "supplyChange": null,
+          "shareChange": null,
+          "extraBurn": null
+        }
+      ]
+    },
+    {
+      "fees": 3500000,
+      "plans": [
+        {
+          "plan": "Issue operating costs",
+          "cap": 12000000,
+          "providers": 8324561.89027413,
+          "ai": 100000,
+          "claims": 1879170,
+          "other": 0,
+          "paid": 0,
+          "operatingMint": 8424561.89027413,
+          "gross": 10303731.89027413,
+          "burn": 725741.91050391,
+          "net": 9577989.979770219,
+          "gap": 0,
+          "aboveCap": 0,
+          "feasible": true,
+          "supplyChange": 0.01709947896555589,
+          "shareChange": -0.0168120024827334,
+          "extraBurn": 9577989.979770219
+        },
+        {
+          "plan": "Fees first, capped issuance",
+          "cap": 7000000,
+          "providers": 8324561.89027413,
+          "ai": 100000,
+          "claims": 1879170,
+          "other": 0,
+          "paid": 3500000,
+          "operatingMint": 4924561.89027413,
+          "gross": 6803731.89027413,
+          "burn": 725741.91050391,
+          "net": 6077989.97977022,
+          "gap": 0,
+          "aboveCap": 0,
+          "feasible": true,
+          "supplyChange": 0.010850967899470876,
+          "shareChange": -0.01073448831138668,
+          "extraBurn": 6077989.97977022
+        },
+        {
+          "plan": "Fees only for operations",
+          "cap": 7000000,
+          "providers": 8324561.89027413,
+          "ai": 100000,
+          "claims": 1879170,
+          "other": 0,
+          "paid": 3500000,
+          "operatingMint": 0,
+          "gross": 1879170,
+          "burn": 725741.91050391,
+          "net": 1153428.08949609,
+          "gap": 4924561.89027413,
+          "aboveCap": 0,
+          "feasible": false,
+          "supplyChange": null,
+          "shareChange": null,
+          "extraBurn": null
+        }
+      ]
+    },
+    {
+      "fees": 8500000,
+      "plans": [
+        {
+          "plan": "Issue operating costs",
+          "cap": 12000000,
+          "providers": 8324561.89027413,
+          "ai": 100000,
+          "claims": 1879170,
+          "other": 0,
+          "paid": 0,
+          "operatingMint": 8424561.89027413,
+          "gross": 10303731.89027413,
+          "burn": 725741.91050391,
+          "net": 9577989.979770219,
+          "gap": 0,
+          "aboveCap": 0,
+          "feasible": true,
+          "supplyChange": 0.01709947896555589,
+          "shareChange": -0.0168120024827334,
+          "extraBurn": 9577989.979770219
+        },
+        {
+          "plan": "Fees first, capped issuance",
+          "cap": 7000000,
+          "providers": 8324561.89027413,
+          "ai": 100000,
+          "claims": 1879170,
+          "other": 0,
+          "paid": 8424561.89027413,
+          "operatingMint": 0,
+          "gross": 1879170,
+          "burn": 725741.91050391,
+          "net": 1153428.08949609,
+          "gap": 0,
+          "aboveCap": 0,
+          "feasible": true,
+          "supplyChange": 0.002059202337471319,
+          "shareChange": -0.002054970736926509,
+          "extraBurn": 1153428.08949609
+        },
+        {
+          "plan": "Fees only for operations",
+          "cap": 7000000,
+          "providers": 8324561.89027413,
+          "ai": 100000,
+          "claims": 1879170,
+          "other": 0,
+          "paid": 8424561.89027413,
+          "operatingMint": 0,
+          "gross": 1879170,
+          "burn": 725741.91050391,
+          "net": 1153428.08949609,
+          "gap": 0,
+          "aboveCap": 0,
+          "feasible": true,
+          "supplyChange": 0.002059202337471319,
+          "shareChange": -0.002054970736926509,
+          "extraBurn": 1153428.08949609
+        }
+      ]
+    }
+  ]
+}
