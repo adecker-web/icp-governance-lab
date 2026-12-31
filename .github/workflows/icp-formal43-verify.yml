@@ -56,6 +56,8 @@ jobs:
         run: |
           sha256sum formal43/trial.json formal43/formal.json
           node tests/formal43.mjs --refit
+          node formal43/report.mjs
+          cmp build/43/DASHBOARD.md formal43/DASHBOARD.md
       - name: Compare seven deployed SSGI departments
         working-directory: governor
         run: node formal43/live.mjs

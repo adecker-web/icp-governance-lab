@@ -24,7 +24,7 @@ export async function startFormal43(doc,win,_id,_open,load=review){
  <div id="error" role="alert" hidden></div><div id="body43" hidden>
  <section class="hero27"><div><div class="kicker">Governance decisions &nbsp; / &nbsp; 48 cases</div>
  <h2>Rules caught every invalid claim in this test</h2>
- <p id="lead43"></p><p>When the operation is already known, apply its rule directly. The model can help interpret the question and flag uncertainty.</p></div>
+ <p id="lead43"></p><p>When the operation is already known, apply its rule directly. Use the model to interpret the question and flag uncertainty.</p></div>
  <div class="fund36"><div class="kicker">Correct decisions &nbsp; / &nbsp; 48</div><div id="chart43"></div>
  <p class="small36">Each method sees the same 48 cases. The rules alone use the supplied operation type and serve as a consistency check.</p></div></section>
  <div class="metrics27" id="metrics43"></div>
@@ -46,7 +46,7 @@ export async function startFormal43(doc,win,_id,_open,load=review){
  <div><h3 id="pathTitle43"></h3><p class="inset27" id="path43" role="status"></p>
  <p class="small">Each failure comes from one deliberately changed rule. The final example uses the original model and shows a possible settlement path.</p></div></div></section>
  <section class="trial-panel" id="models43"><h2>Where the guarantees stop</h2>
- <div class="pair31"><div><h3>Lean 4 · accounting</h3><p>Seven proofs cover conservation, limits, separate nICP and cICP backing, unused tickets and principal withdrawals without minting. A safe starting book stays safe through any finite sequence in the model.</p>
+ <div class="pair31"><div><h3>Lean 4 · accounting</h3><p>Seven proofs cover conservation, limits, separate nICP and cICP backing, single-use tickets and principal withdrawals without minting. A safe starting book stays safe through any finite sequence in the model.</p>
  <p>New voting rewards and requests to raise limits leave the book unchanged. Old maturity can still convert. Amounts, recipients and ticket identities must be authenticated elsewhere.</p>
  <details><summary>Seven checked theorems</summary><ul id="lean43"></ul></details></div>
  <div><h3>TLA+ · finite state searches</h3><table class="audit39"><thead><tr><th>Model</th><th>States</th><th>Depth</th></tr></thead><tbody id="modelsTable43"></tbody></table>
@@ -54,7 +54,7 @@ export async function startFormal43(doc,win,_id,_open,load=review){
  <p class="small">TLC reports that the SNS PlusCal algorithm changed after translation. The result covers the TLA+ text at the linked revision only.</p></div></div>
  <p class="ceNotice">These checks do not establish deployed Wasm correctness, eventual payment, independent governance or future ICP value.</p></section>
  <section class="trial-panel" id="method43"><h2>Reproduce the run</h2>
- <p>Two new classifiers trained on 64 examples using a frozen SmolLM2-135M-Instruct decoder. The first chooses a subject. The second estimates whether to accept. The verified method requires the chosen subject to match the recorded operation and then checks the corresponding Lean output or bounded ledger evidence.</p>
+ <p>Two new classifiers trained on 64 examples using a frozen SmolLM2-135M-Instruct decoder. The first chooses a subject. The second estimates whether to accept. The checked method sets aside the binary estimate. It requires the chosen subject to match the recorded operation and then checks the corresponding Lean output or bounded ledger evidence.</p>
  <p>The 48 test questions have distinct wording but reuse the same task families. Separately, 512 advisory classifiers in seven SSGI departments returned 24,576 matching votes on the question texts. They share one operator and cannot authorize a payment.</p>
  <p class="small">This page checks the saved evidence and rescores every decision locally. GitHub Actions runs Lean, TLC, training and the read-only ICP replay.</p>
  <div class="trial-links jumps27"><a href="${files}">Source and weights ↗</a><a href="${root}/actions/workflows/icp-formal43-verify.yml">Verification runs ↗</a><a href="${files}/formal.json">Proof record ↗</a><a href="/?expert42">Phase 42 →</a></div></section></div>`;
@@ -66,7 +66,7 @@ export async function startFormal43(doc,win,_id,_open,load=review){
  const {rows,router,raw,checked,typed,positive}=stats;
  const methods=[['Model alone',raw],['Model + evidence',checked],['Recorded operation + rules',typed]];
  text('lead43','The model accepted '+raw.unsafe+' of '+(rows.length-positive)+' invalid claims. With evidence checks it accepted '+checked.unsafe+' and held '+checked.miss+' valid withdrawals for review.');
- put('chart43',methods.map(([label,s],i)=>'<div class="line41"><span>'+label+'</span><b>'+s.right+' / '+rows.length+'</b><div><i class="'+(i?'a':'m')+'" style="width:'+100*s.right/rows.length+'%"></i></div></div>').join(''));
+ put('chart43',methods.map(([label,s],i)=>'<div class="line41"><span>'+label+'</span><b>'+s.right+' / '+rows.length+'</b><progress class="'+(i?'verified43':'model43')+'" aria-label="'+label+'" value="'+s.right+'" max="'+rows.length+'"></progress></div>').join(''));
  put('metrics43',entry('Right rule selected',router+' / '+rows.length)+entry('Lean replay cases',receipt.lean.rows)+entry('Exit states',receipt.exit[0].distinct)+entry('Injected faults found','5 / 5'));
  put('compare43',methods.map(([label,s])=>row(label,s.right,s.unsafe,s.miss)).join(''));
  put('question43',rows.map((q,i)=>option(q.id+' · '+rules[q.request.kind]+(q.bound?'':' · route error'),i)).join(''));
