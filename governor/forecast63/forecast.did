@@ -1,4 +1,12 @@
+type Id = record {id: nat64;};
+type Filing =
+ record {
+   id: opt Id;
+   proposal_timestamp_seconds: nat64;
+   topic: int32;
+ };
 service : {
+  page: (cursor: opt Id) -> (record {proposal_info: vec Filing;});
   snapshot: () ->
    (record {
       clock: nat;

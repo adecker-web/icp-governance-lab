@@ -1,3 +1,5 @@
+import Iter "mo:core/Iter";
+import Principal "mo:core/Principal";
 import Time "mo:core/Time";
 import Timer "mo:core/Timer";
 import Int "mo:core/Int";
@@ -28,6 +30,14 @@ persistent actor Forecast {
   transient var running=false;
   func certify(){CD.set(SHA.fromBlob(#sha256,Text.encodeUtf8(book.wire)))};
   do {certify()};
+  // Isolate a large Candid decode so the timer can record a rejected callback.
+  // Only this actor may trigger a read. This method has no journal access.
+  public shared ({caller}) func page(cursor:?Id):async {proposal_info:[Filing]} {
+    assert caller==Principal.fromActor(Forecast);
+    await (with timeout=25) nns.list_proposals({limit=25;include_status=[];include_reward_status=[];
+      exclude_topic=[1];include_all_manage_neuron_proposals=?false;before_proposal=cursor;
+      omit_large_fields=?true;return_self_describing_action=?true})
+  };
   func run():async () {
     let t=now();
     if (Book.slot(t) >= book.origin+90 and book.items.size()==0) return;
@@ -42,9 +52,7 @@ persistent actor Forecast {
       var anchored=false;var managed=false;
       var pages=0;
       label read while (pages < 8){
-        let response=await (with timeout=25) nns.list_proposals({limit=25;include_status=[];include_reward_status=[];
-          exclude_topic=[1];include_all_manage_neuron_proposals=?false;before_proposal=cursor;
-          omit_large_fields=?true;return_self_describing_action=?false});
+        let response=await Forecast.page(cursor);
         pages+=1;
         if (response.proposal_info.size()==0) break read;
         for (row in response.proposal_info.values()){
@@ -72,7 +80,7 @@ persistent actor Forecast {
         if (attempt==t and Book.scan(book,batch,anchored,t,now())) certify()
       };
       note:=if (book.managed==null) "Awaiting an anchor for both targets" else ""
-    }catch(e){if (attempt==t) note:="NNS scan interrupted. Retrying without backdating. " # debug_show(Error.code(e))};
+    }catch(e){if (attempt==t) note:="NNS scan interrupted. Retrying without backdating. " # debug_show(Error.code(e)) # " " # Text.fromIter(Iter.take(Error.message(e).chars(),360))};
     if (attempt==t) running:=false
   };
   transient let _first=Timer.setTimer<system>(#seconds 2,run);
