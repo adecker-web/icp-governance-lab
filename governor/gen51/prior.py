@@ -3,6 +3,8 @@ from data import *
 rows=json.loads((out/'packets.json').read_bytes())
 assert len(rows)==190
 compile_encoder('original','build/42/model/build/p5/weights.o',True)
+# A clean evaluation runs independently of the optimizer build.
+compile_encoder('encode','build/42/model/build/p5/weights.o')
 # The archive is already replayed by sgm/train.py --native --replay.
 history=json.loads(sp.check_output(['node','sgm/packets.mjs']))
 assert rows[:58]==[dict(text=r['text'],context=r['context']) for r in history]
