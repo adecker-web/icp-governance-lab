@@ -1,0 +1,41 @@
+name: Replay Phase 67 isolated upgrades
+on:
+  push:
+    branches: [main]
+    paths:
+      - governor/rehearse67/execute.mjs
+      - governor/rehearse67/replay.mjs
+      - governor/rehearse67/setup.sh
+      - governor/rehearse67/pins.json
+      - governor/rehearse67/journal.cpp
+      - governor/rehearse67/fixture*
+      - governor/rehearse67/archive.json
+      - governor/differential/runtime.mjs
+      - governor/impact65/Impact.mo
+      - governor/gen51/outputs.json
+      - governor/package-lock.json
+      - .github/workflows/icp-rehearse67-replay.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Run paired upgrades and recovery on pinned DFINITY binaries
+        working-directory: governor
+        run: |
+          set -euo pipefail
+          echo "SOURCE_TREE=$(git rev-parse HEAD^{tree})"
+          npm ci --ignore-scripts --no-fund --no-audit
+          python3 -m pip install ziglang==0.14.1
+          bash rehearse67/setup.sh
+          timeout 25m node rehearse67/replay.mjs
