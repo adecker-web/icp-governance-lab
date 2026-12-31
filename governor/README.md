@@ -6,6 +6,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 41 · Seven departments and a shared governor
+
+[Explore the 512-agent experiment](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?swarm41) · [Code and methods](swarm41/) · [Results](swarm41/summary.json)
+
+Seven department canisters and one shared language model review proposals and challenge evidence. Combined review held all 21 prohibited requests and delayed six of 21 valid requests. A second check caught all six deliberate reporting errors. All eight canisters have a common controller. The handover remains on hold.
+
 ## Phase 40 · 256 advisory agents on one decoder
 
 [Inspect the live experiment](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?swarm40) · [Method and results](swarm40/) · [Certified worker record](swarm40/receipt.json)

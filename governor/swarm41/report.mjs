@@ -1,0 +1,13 @@
+import {writeFileSync as write,mkdirSync} from 'node:fs';
+import {run} from './replay.mjs';
+import {grade,stats,stress,exports41} from './analysis.mjs';
+import {ID,verify} from './receipt.mjs';
+import receipt from './receipt.json' with {type:'json'};
+const study=await run(),proof=await verify(receipt,study,true);
+if(!proof.complete)throw Error('Missing two-round record');
+const g=grade(study),sim=stress(g.primary.rows);
+const compact=({rows,...s})=>s;
+mkdirSync('build/41',{recursive:true});
+write('build/41/summary.json',JSON.stringify({id:ID,authority:'advisory',proof,stats:stats(g),newCases:compact(g.primary),knownCases:compact(g.known),stressCases:sim.length},null,2)+'\n');
+for(const [name,csv] of Object.entries(exports41(study,g,sim)))write('build/41/'+name+'.csv',csv);
+console.log('Reproduced 512 specialist ballots per request and all department challenges',proof.hash);

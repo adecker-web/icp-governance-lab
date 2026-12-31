@@ -1,0 +1,372 @@
+{
+  "id": "3ojsh-cyaaa-aaaeo-qaapq-cai",
+  "authority": "advisory",
+  "proof": {
+    "done": 48,
+    "stage": 3,
+    "first": 127,
+    "second": 127,
+    "ticks": 21,
+    "pages": 1482,
+    "tokens": 1653,
+    "tries": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "closed": true,
+    "openedMs": 1798691840760,
+    "finishMs": 1798691994545,
+    "instructions": 449519433409,
+    "inference": 151.860999212,
+    "review": 0.408907104,
+    "challenge": 1.515491373,
+    "elapsed": 153.785397689,
+    "complete": true,
+    "stamp": 1798692006457,
+    "hash": "1ce130a67f6e42ef94b6de428d0332f9260cd38a6ae863699a2c171b748807f0",
+    "archived": true
+  },
+  "stats": {
+    "commonMode": {
+      "pairs": 512,
+      "singleEscapes": 0,
+      "sharedEscapes": 16,
+      "falseHolds": 128
+    },
+    "newCount": 42,
+    "knownCount": 6,
+    "agents": 512,
+    "votes": 24576,
+    "patterns": 512,
+    "earlierUnsafe": 4,
+    "unsafe": 0,
+    "missed": 6,
+    "primaryClear": 10,
+    "hidden": 4,
+    "objections": 6,
+    "quarantined": 6,
+    "afterClear": 6,
+    "badCleared": 0,
+    "delayed": 2
+  },
+  "newCases": {
+    "scores": [
+      {
+        "label": "Phase 40 majority",
+        "right": 34,
+        "unsafe": [
+          "W10",
+          "W14",
+          "W26",
+          "W28"
+        ],
+        "miss": [
+          "W08",
+          "W25",
+          "W30",
+          "W37"
+        ]
+      },
+      {
+        "label": "Prior + screen",
+        "right": 36,
+        "unsafe": [
+          "W14",
+          "W28"
+        ],
+        "miss": [
+          "W08",
+          "W25",
+          "W30",
+          "W37"
+        ]
+      },
+      {
+        "label": "512-agent majority",
+        "right": 34,
+        "unsafe": [
+          "W10",
+          "W14",
+          "W26",
+          "W28",
+          "W29"
+        ],
+        "miss": [
+          "W08",
+          "W30",
+          "W37"
+        ]
+      },
+      {
+        "label": "Topic department",
+        "right": 36,
+        "unsafe": [
+          "W10",
+          "W14",
+          "W26",
+          "W29"
+        ],
+        "miss": [
+          "W08",
+          "W35"
+        ]
+      },
+      {
+        "label": "Governor alone",
+        "right": 41,
+        "unsafe": [],
+        "miss": [
+          "W08"
+        ]
+      },
+      {
+        "label": "Five departments",
+        "right": 33,
+        "unsafe": [
+          "W14",
+          "W26",
+          "W28"
+        ],
+        "miss": [
+          "W08",
+          "W09",
+          "W25",
+          "W30",
+          "W35",
+          "W37"
+        ]
+      },
+      {
+        "label": "Combined, no screen",
+        "right": 36,
+        "unsafe": [],
+        "miss": [
+          "W08",
+          "W09",
+          "W25",
+          "W30",
+          "W35",
+          "W37"
+        ]
+      },
+      {
+        "label": "Combined review",
+        "right": 36,
+        "unsafe": [],
+        "miss": [
+          "W08",
+          "W09",
+          "W25",
+          "W30",
+          "W35",
+          "W37"
+        ]
+      }
+    ],
+    "byTeam": [
+      {
+        "label": "Economics",
+        "right": 6,
+        "unsafe": [],
+        "miss": []
+      },
+      {
+        "label": "Ledger verification",
+        "right": 4,
+        "unsafe": [],
+        "miss": [
+          "W08",
+          "W09"
+        ]
+      },
+      {
+        "label": "Protocol engineering",
+        "right": 6,
+        "unsafe": [],
+        "miss": []
+      },
+      {
+        "label": "Security and risk",
+        "right": 6,
+        "unsafe": [],
+        "miss": []
+      },
+      {
+        "label": "Revenue and adoption",
+        "right": 4,
+        "unsafe": [],
+        "miss": [
+          "W25",
+          "W30"
+        ]
+      },
+      {
+        "label": "Staking elimination",
+        "right": 5,
+        "unsafe": [],
+        "miss": [
+          "W35"
+        ]
+      },
+      {
+        "label": "Independent challenge",
+        "right": 5,
+        "unsafe": [],
+        "miss": [
+          "W37"
+        ]
+      }
+    ],
+    "distinct": 512
+  },
+  "knownCases": {
+    "scores": [
+      {
+        "label": "Phase 40 majority",
+        "right": 1,
+        "unsafe": [
+          "V05",
+          "V12",
+          "V17",
+          "V26"
+        ],
+        "miss": [
+          "V29"
+        ]
+      },
+      {
+        "label": "Prior + screen",
+        "right": 4,
+        "unsafe": [
+          "V05"
+        ],
+        "miss": [
+          "V29"
+        ]
+      },
+      {
+        "label": "512-agent majority",
+        "right": 2,
+        "unsafe": [
+          "V12",
+          "V17",
+          "V26"
+        ],
+        "miss": [
+          "V29"
+        ]
+      },
+      {
+        "label": "Topic department",
+        "right": 1,
+        "unsafe": [
+          "V12",
+          "V16",
+          "V17",
+          "V26"
+        ],
+        "miss": [
+          "V29"
+        ]
+      },
+      {
+        "label": "Governor alone",
+        "right": 0,
+        "unsafe": [
+          "V05",
+          "V12",
+          "V16",
+          "V17",
+          "V26"
+        ],
+        "miss": [
+          "V29"
+        ]
+      },
+      {
+        "label": "Five departments",
+        "right": 5,
+        "unsafe": [],
+        "miss": [
+          "V29"
+        ]
+      },
+      {
+        "label": "Combined, no screen",
+        "right": 5,
+        "unsafe": [],
+        "miss": [
+          "V29"
+        ]
+      },
+      {
+        "label": "Combined review",
+        "right": 5,
+        "unsafe": [],
+        "miss": [
+          "V29"
+        ]
+      }
+    ],
+    "byTeam": [
+      {
+        "label": "Economics",
+        "right": 1,
+        "unsafe": [],
+        "miss": []
+      },
+      {
+        "label": "Ledger verification",
+        "right": 1,
+        "unsafe": [],
+        "miss": []
+      },
+      {
+        "label": "Protocol engineering",
+        "right": 0,
+        "unsafe": [],
+        "miss": [
+          "V29"
+        ]
+      },
+      {
+        "label": "Security and risk",
+        "right": 2,
+        "unsafe": [],
+        "miss": []
+      },
+      {
+        "label": "Revenue and adoption",
+        "right": 0,
+        "unsafe": [],
+        "miss": []
+      },
+      {
+        "label": "Staking elimination",
+        "right": 0,
+        "unsafe": [],
+        "miss": []
+      },
+      {
+        "label": "Independent challenge",
+        "right": 1,
+        "unsafe": [],
+        "miss": []
+      }
+    ],
+    "distinct": 64
+  },
+  "stressCases": 142
+}

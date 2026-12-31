@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 41 · Seven departments and a shared governor
+
+[Explore the 512-agent experiment](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?swarm41) · [Code and methods](governor/swarm41/) · [Results](governor/swarm41/summary.json)
+
+Seven department canisters and one shared language model review proposals and challenge evidence. Combined review held all 21 prohibited requests and delayed six of 21 valid requests. A second check caught all six deliberate reporting errors. All eight canisters have a common controller. The handover remains on hold.
+
 ## Phase 40 · 256 advisory agents on one decoder
 
 [Inspect the live experiment](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?swarm40) · [Method and results](governor/swarm40/) · [Certified worker record](governor/swarm40/receipt.json)

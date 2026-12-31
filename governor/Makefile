@@ -957,3 +957,26 @@ refit40:
 	python3 swarm40/bundle.py
 	node tests/swarm40-worker.mjs
 	$(MAKE) test40
+
+.PHONY: test41 verify41 refit41
+test41:
+	node tests/swarm41.mjs
+	node tests/swarm41-ui.mjs
+	node swarm41/control.mjs
+	node swarm41/report.mjs
+	cmp build/41/summary.json swarm41/summary.json
+
+verify41:
+	node swarm41/control.mjs --live
+	node tests/swarm41.mjs --live
+	node tests/swarm41-ui.mjs --live
+
+refit41:
+	python3 swarm41/restore.py
+	python3 swarm41/fit.py
+	python3 swarm41/departments.py
+	python3 swarm41/predict.py
+	python3 swarm41/bundle.py
+	node tests/departments41.mjs
+	node tests/swarm41-worker.mjs
+	$(MAKE) test41

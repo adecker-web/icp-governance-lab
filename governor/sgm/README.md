@@ -11,6 +11,12 @@
 
 The worker is part of the same reviewer. It has no separate vote. Both share the SSGI controller. The [reviewer interface](sgm.did) offers queries only. Calling `assess` checks an example policy input. It does not run the model or add a journal entry.
 
+## Phase 41 · Seven departments and a shared governor
+
+[Explore the 512-agent experiment](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?swarm41) · [Code and methods](../swarm41/) · [Results](../swarm41/summary.json)
+
+Seven department canisters and one shared language model review proposals and challenge evidence. Combined review held all 21 prohibited requests and delayed six of 21 valid requests. A second check caught all six deliberate reporting errors. All eight canisters have a common controller. The handover remains on hold.
+
 ## Phase 40 · 256 advisory agents on one decoder
 
 [Inspect the live experiment](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?swarm40) · [Method and results](../swarm40/) · [Certified worker record](../swarm40/receipt.json)
