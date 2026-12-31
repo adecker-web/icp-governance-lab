@@ -92,3 +92,19 @@ for(const x of Object.values(s.arms))for(const a of Object.values(x)){
  assert.equal(a.proposals.guardFalse,0);
 }
 console.log('Checked grammar, proof admissions, duplicate tickets, balances, counterexamples, whole drafts and all eight arms.');
+import {existsSync} from 'node:fs';
+import {reader,unpack} from '../intent56/inference.mjs';
+const infer=reader(unpack(JSON.parse(read('intent56/receipt.json')).checkpoint));
+const sample=JSON.parse(read('intent56/example.json'));
+const order=[2,3].flatMap(j=>lex.flatMap(g=>g[j]).sort());
+for(const [s,x] of Object.entries(sample))assert.equal(infer(unpack(x))[0].k,p.arms.native[s]);
+if(existsSync('build/56/held.bin')){
+ const file=read('build/56/held.bin');
+ assert.equal(file.length,96*10564);
+ for(const [i,s] of order.entries()){
+  const bytes=file.subarray(10564*i,10564*(i+1));
+  assert.equal(infer(bytes)[0].k,p.arms.native[s],s);
+  if(sample[s])assert.equal(bytes.toString('base64'),sample[s]);
+ }
+ console.log('Independent inference matched the C++ implementation on all 96 held expressions.');
+}

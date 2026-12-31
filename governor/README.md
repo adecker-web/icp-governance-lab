@@ -6,6 +6,14 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 56 · Testing the staking handover
+
+[Try the claim simulator](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?intent56) · [Six upgrades and results](intent56/) · [Settlement proof](intent56/Settlement56.lean) · [Certified model](intent56/receipt.json)
+
+The SSGI Training Lab candidate scored **82.8% on related wording and 49.5% on unfamiliar wording**. It made 71 incorrect approvals in 396 synthetic decisions. Requiring agreement with a correct reference rule resolved 247 correctly and deferred 149. The original 90-day reviewer remains unchanged.
+
+An abstract ledger can stay balanced while earned claims go unpaid. Of 256 fully specified policies, 63 stopped new voting rewards and cap increases while blocking at least one required duty. The dashboard lets you change each duty and see a concrete counterexample.
+
 ## Phase 55 · Learning from questions
 
 [Replay active learning](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?active55) · [Study and results](active55/) · [Lean proofs](active55/Evidence55.lean) · [Verification](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-active55-verify.yml)

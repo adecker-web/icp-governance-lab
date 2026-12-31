@@ -4,6 +4,14 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 56 · Testing the staking handover
+
+[Try the claim simulator](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?intent56) · [Six upgrades and results](governor/intent56/) · [Settlement proof](governor/intent56/Settlement56.lean) · [Certified model](governor/intent56/receipt.json)
+
+The SSGI Training Lab candidate scored **82.8% on related wording and 49.5% on unfamiliar wording**. It made 71 incorrect approvals in 396 synthetic decisions. Requiring agreement with a correct reference rule resolved 247 correctly and deferred 149. The original 90-day reviewer remains unchanged.
+
+An abstract ledger can stay balanced while earned claims go unpaid. Of 256 fully specified policies, 63 stopped new voting rewards and cap increases while blocking at least one required duty. The dashboard lets you change each duty and see a concrete counterexample.
+
 ## Phase 55 · Learning from questions
 
 [Replay active learning](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?active55) · [Study and results](governor/active55/) · [Lean proofs](governor/active55/Evidence55.lean) · [Verification](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-active55-verify.yml)
