@@ -9,7 +9,8 @@ import struct
 def compile_native():
     sp.run(['g++','-std=c++20','-O3','-ffp-contract=off',src/'train.cpp','-o',out/'train'],check=True)
 
-from programs import learn,save,source,inputs,prior,src,out
+from programs import learn,save
+from encode import source,inputs,prior,src,out
 from base64 import b64decode
 sys.path.insert(0,'learn45')
 from verify import check_file
