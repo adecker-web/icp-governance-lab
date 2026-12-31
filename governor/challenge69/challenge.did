@@ -1,0 +1,16 @@
+type V = vec nat;
+type Entry =
+ record {
+   features: blob;
+   line: text;
+   mode: nat;
+   rows: vec V;
+   v: V;
+ };
+service : {
+  challenge: (batch: vec Entry) -> (vec vec int) query;
+  checkpoint: () -> (record {
+                       model: text;
+                       proof: opt blob;
+                     }) query;
+}
