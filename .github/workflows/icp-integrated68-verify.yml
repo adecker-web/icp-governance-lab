@@ -1,0 +1,62 @@
+name: Reproduce Phase 68 advisory decisions
+on:
+  push:
+    branches: [main]
+    paths:
+      - governor/integrated68/**
+      - governor/tests/Integrated68.mo
+      - governor/tests/integrated68*
+      - governor/deploy/integrated68/icp.yaml
+      - governor/ui/**
+      - governor/sgm/**
+      - governor/gen51/**
+      - governor/rehearse67/run.mjs
+      - .github/workflows/icp-integrated68-verify.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OBSERVER_ID: r2wfj-uqaaa-aaack-qaaia-cai
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Rebuild the isolated Lab and check safety assumptions
+        working-directory: governor
+        run: |
+          set -euo pipefail
+          echo "SOURCE_TREE=$(git rev-parse HEAD^{tree})"
+          npm ci --ignore-scripts --no-fund --no-audit
+          bash forecast63/deps.sh
+          python3 rapid/deps.py
+          export PATH="$PWD/build/motoko:$PATH" CORE="$PWD/build/motoko/core/src"
+          bash integrated68/build.sh
+          moc --package core "$CORE" -r tests/Integrated68.mo
+          node tests/integrated68.mjs
+          node integrated68/receipt.mjs
+          make dashboard
+          make ui
+          if test -f tests/integrated68-ui.mjs; then node tests/integrated68-ui.mjs; fi
+      - name: Recreate the decoder and blinded prediction file
+        working-directory: governor
+        run: |
+          set -euo pipefail
+          python3 -m pip install numpy==2.3.5
+          python3 expert42/restore.py
+          python3 sgm/train.py --native
+          python3 sgm2/train.py --native
+          python3 sgm3/build.py
+          node integrated68/blind.mjs generate "$(node -p 'require("./integrated68/freeze.json").freeze')"
+          node integrated68/blind.mjs predict build/68/inputs.json
+          cmp build/68/predictions.json integrated68/predictions.json
+          node integrated68/blind.mjs grade build/68/predictions.json build/68/key.json
+          cmp build/68/results.json integrated68/results.json
+          git diff --exit-code -- integrated68 gen51 ui trial

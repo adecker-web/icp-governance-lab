@@ -1,0 +1,68 @@
+name: Record Phase 68 advisory calls
+on:
+  push:
+    branches: [main]
+    paths:
+      - governor/integrated68/runner.mjs
+      - .github/workflows/icp-review68.yml
+  workflow_dispatch:
+  schedule:
+    - cron: '3,13,23,33,43,53 * * 1,2 *'
+    - cron: '3,13,23,33,43,53 * 1-30 3 *'
+permissions:
+  contents: read
+concurrency:
+  group: phase-68-first-calls
+  cancel-in-progress: false
+jobs:
+  record:
+    if: github.repository == 'adecker-web/icp-governance-lab' && github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - id: clock
+        run: |
+          if test "$(date -u +%s)" -lt 1806388800; then echo "active=yes" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        if: steps.clock.outputs.active == 'yes'
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        if: steps.clock.outputs.active == 'yes'
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Find certified open inputs
+        id: scan
+        if: steps.clock.outputs.active == 'yes'
+        working-directory: governor
+        run: |
+          set -euo pipefail
+          npm ci --ignore-scripts --omit=dev --no-fund --no-audit
+          node integrated68/runner.mjs scan
+      - name: Run the frozen decoder and verify against the Lab
+        if: steps.scan.outputs.pending > 0
+        working-directory: governor
+        run: |
+          set -euo pipefail
+          python3 -m pip install numpy==2.3.5
+          python3 expert42/restore.py
+          python3 sgm2/train.py --native
+          python3 sgm3/build.py
+          node integrated68/runner.mjs record
+      - name: Append records without overwriting a competing update
+        if: steps.scan.outputs.pending > 0
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- governor/integrated68/feed.txt; then exit 0; fi
+          git add governor/integrated68/feed.txt governor/integrated68/calls/*.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Append Phase 68 advisory evidence"
+          gh auth setup-git
+          git push origin HEAD:main
