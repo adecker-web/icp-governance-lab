@@ -1,0 +1,8 @@
+{
+  "1": ["is outstripped by", "is shy of", "undercuts", "fails to reach", "is strictly on the low side of", "is outweighed by"],
+  "2": ["ties", "mirrors the value of", "is on a par with", "shows zero deviation from", "is indistinguishable in amount from", "has zero difference from"],
+  "3": ["is capped at", "cannot surpass", "has a ceiling of", "is limited to a maximum of", "does not outstrip", "is permitted to reach but not cross above"],
+  "4": ["outstrips", "tops", "overtakes", "is beyond", "is strictly on the high side of", "outweighs"],
+  "5": ["deviates from", "diverges from", "is off by a nonzero amount from", "shows a discrepancy against", "has a nonzero gap from", "is distinguishable in amount from"],
+  "6": ["has a floor of", "cannot undershoot", "reaches or clears", "is subject to a minimum of", "does not undercut", "is permitted to reach but not cross below"]
+}

@@ -1,0 +1,38 @@
+{
+  "1": [
+    "comes in strictly below", "remains strictly lower than", "is strictly less in value than",
+    "is numerically smaller than", "stays strictly under", "falls strictly below",
+    "is strictly short of", "is strictly inferior in value to", "lies below",
+    "is strictly lower in value than", "is lower in amount than", "is strictly less than the value of"
+  ],
+  "2": [
+    "precisely matches", "exactly equals", "is numerically identical to",
+    "has exactly the same value as", "is exactly the same as", "is equal in value to",
+    "is precisely the same amount as", "is exactly at parity with", "is neither below nor above",
+    "is neither larger nor smaller than", "is neither greater nor less than", "is precisely equal in amount to"
+  ],
+  "3": [
+    "totals at most", "remains at or below", "is no more in value than",
+    "is no higher in amount than", "is no greater in value than", "is never above",
+    "does not exceed the value of", "is not strictly greater than", "is at most equal to",
+    "is less than or exactly equal to", "is equal to or strictly below", "is no more than the value of"
+  ],
+  "4": [
+    "comes in strictly above", "remains strictly higher than", "is strictly greater in value than",
+    "is numerically larger than", "stays strictly over", "rises strictly above",
+    "is strictly in excess of", "is strictly superior in value to", "lies above",
+    "is strictly higher in value than", "is higher in amount than", "is strictly greater than the value of"
+  ],
+  "5": [
+    "is numerically different from", "is not precisely", "is not numerically identical to",
+    "does not have the same value as", "is not exactly the same as", "is unequal in value to",
+    "is not precisely the same amount as", "is not at exact parity with", "is either below or above",
+    "is either larger or smaller than", "is either greater or less than", "is different in amount from"
+  ],
+  "6": [
+    "totals at least", "remains at or above", "is no less in value than",
+    "is no lower in amount than", "is no smaller in value than", "is never below",
+    "does not fall below the value of", "is not strictly less than", "is at least equal to",
+    "is greater than or exactly equal to", "is equal to or strictly above", "is no less than the value of"
+  ]
+}

@@ -1,0 +1,60 @@
+name: Reproduce Phase 54 Training Lab weights
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/icp-semantics54-train.yml
+      - governor/semantics54/train.*
+      - governor/semantics54/build.py
+      - governor/semantics54/features.py
+      - governor/semantics54/reader.cpp
+      - governor/semantics54/training.json
+      - governor/semantics54/manifest.json
+      - governor/semantics54/receipt.*
+      - governor/discovery53/**
+      - governor/reasoning52/**
+      - governor/gen51/**
+      - governor/specialist/**
+      - governor/sgm/**
+      - governor/sgm2/**
+      - governor/sgm3/**
+      - governor/expert42/**
+      - governor/swarm41/**
+      - governor/economics/digest.zig
+      - governor/package*.json
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  train:
+    timeout-minutes: 35
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: governor
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Restore the public checkpoint, prompts and task heads
+        run: |
+          set -euo pipefail
+          npm ci --ignore-scripts --no-fund --no-audit --omit=dev
+          python3 -m pip install numpy==2.3.5 ziglang==0.14.1
+          bash reasoning52/prepare.sh
+      - name: Refit four comparison models on the original 144 expressions
+        run: |
+          set -euo pipefail
+          export PATH="$(python3 -c 'import ziglang,os;print(os.path.dirname(ziglang.__file__))'):$PATH"
+          node reasoning52/receipt.mjs
+          node discovery53/receipt.mjs
+          python3 semantics54/features.py
+          python3 semantics54/build.py
+          node semantics54/receipt.mjs local
+          node semantics54/receipt.mjs --full
+          sha256sum semantics54/manifest.json semantics54/receipt.json deploy/semantics54/train.wasm build/54/native.bin
+          git diff --exit-code -- semantics54 discovery53 reasoning52 gen51 sgm3 specialist
