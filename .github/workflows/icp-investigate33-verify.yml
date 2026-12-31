@@ -4,6 +4,9 @@ on:
     branches: [main]
     paths:
       - governor/investigate33/**
+      - governor/cashflow/**
+      - governor/ui/cashflow.mjs
+      - governor/tests/cashflow.mjs
       - governor/ledger32/**
       - governor/policy31/**
       - governor/revenue/**
@@ -36,4 +39,5 @@ jobs:
           set -eu
           npm ci --ignore-scripts --no-fund --no-audit
           make test33
-          git diff --exit-code -- investigate33
+          make testCashflow
+          git diff --exit-code -- investigate33 cashflow

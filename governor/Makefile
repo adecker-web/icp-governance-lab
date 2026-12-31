@@ -805,3 +805,15 @@ refit33: | build
 	python3 investigate33/bundle.py
 	node tests/investigate33-worker.mjs
 	$(MAKE) test33
+
+.PHONY: testCashflow verifyCashflow
+testCashflow:
+	node tests/cashflow.mjs
+	node cashflow/report.mjs
+	cmp build/ce/summary.json cashflow/summary.json
+
+verifyCashflow:
+	node cashflow/nns.mjs --verify
+	python3 cashflow/capture.py --verify
+	node cashflow/settlements.mjs --verify
+	node cashflow/registry.mjs --verify

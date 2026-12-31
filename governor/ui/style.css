@@ -1761,3 +1761,36 @@
  .investigate33 #stressTable33 th:first-child{width:29%}
  .investigate33 #stressTable33 table :is(td,th){font-size:11px;padding:10px 2px}
 }
+
+/* Phase 33 · Cloud Engine settlements */
+.ceNotice{padding:16px 19px;background:#fff2d9;border:1px solid #eadbb9;color:#68460c;border-radius:12px;margin-top:12px;font-size:14px}
+.ceNotice a{text-decoration:underline;color:inherit;display:inline-block}
+.cashflow .hero27 h2{font-size:clamp(33px,3.4vw,48px);line-height:1.08;letter-spacing:-.045em;margin:12px 0;color:#fff}
+.cashflow .hero27 h3{color:#fff;font-size:clamp(23px,2.1vw,30px);line-height:1.2;letter-spacing:-.04em;margin:10px 0}
+#ceBar{border-radius:6px;overflow:hidden;line-height:0;margin:14px 0}
+#ceKey div{display:grid;grid-template-columns:10px 1fr auto;align-items:center;gap:10px;color:#fff;font-size:14px;margin-top:4px;font-variant-numeric:tabular-nums}
+#ceKey i{height:9px;border-radius:2px;width:9px}
+#ceKey div:nth-child(1) i,#ceBar rect:nth-child(1){background:#99ecc7;fill:#99ecc7}
+#ceKey div:nth-child(2) i,#ceBar rect:nth-child(2){background:#75bce8;fill:#75bce8}
+#ceKey div:nth-child(3) i,#ceBar rect:nth-child(3){background:#ffb485;fill:#ffb485}
+#ceKey div:nth-child(4) i,#ceBar rect:nth-child(4){background:#c3ccd2;fill:#c3ccd2}
+.cashflow .metrics27 strong{font-size:clamp(15px,1.85vw,23px);font-variant-numeric:tabular-nums}
+.cashflow .trial-panel{margin-top:16px}
+.cashflow #ceModel th:first-child{width:43%}
+.cashflow #ceBreakdown th:first-child{width:22%}
+.cashflow .metrics27 div,.cashflow .pair31>div,.cashflow label,.cashflow .hero27>div{min-width:0}
+.cashflow label select{max-width:100%;text-overflow:ellipsis}
+.cashflow .actions27,.cashflow .trial-links{margin-top:16px;gap:10px 22px}
+.cashflow #ceResult{font-weight:600}
+@media(max-width:760px){
+ .cashflow .metrics27 div{padding:13px 10px}
+ .cashflow .metrics27 strong{font-size:16px}
+ .cashflow table :is(td,th){font-size:12px;padding:9px 4px;white-space:normal}
+ .cashflow .wide24 label{width:100%}
+ .cashflow .trial-links{font-size:13px}
+ #ceKey div{font-size:13px;gap:6px}
+}
+@media(max-width:425px){
+ .cashflow #receipts table :is(td,th){font-size:11px;padding:9px 2px;letter-spacing:-.035em}
+ .cashflow .metrics27 strong{font-size:14px}
+}

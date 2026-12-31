@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 33 audit · Mission 70 and Cloud Engine revenue
+
+[Review the correction](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?cashflow) · [Data, source and replay](governor/cashflow/)
+
+The earlier provider estimate missed the NNS exchange-rate floor. With the full provider budget restored and the Mission 70 reward curve, the best tested former-staker outcome is 96.30% of the staking benchmark at year 20. The original signed study remains available for comparison. The audit also checks 817 Cloud Engine settlement entries against the cycles ledger.
+
 ## Phase 33 · From ledger evidence to staking exit proposals
 
 [**Explore the investigations**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?investigate33) · [Training and reproduction](governor/investigate33/) · [Scores](governor/investigate33/summary.json) · [Certified replay](governor/investigate33/receipt.json) · [Direct attempt](governor/investigate33/first-receipt.json)

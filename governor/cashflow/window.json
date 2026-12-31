@@ -1,0 +1,71 @@
+{
+  "sources": {
+    "ledger-api.internetcomputer.org_supply_total_series": "https://ledger-api.internetcomputer.org/supply/total/series?start=1767052800&end=1798675200&step=86400",
+    "ledger-api.internetcomputer.org_icp-burned_series": "https://ledger-api.internetcomputer.org/icp-burned/series?start=1767052800&end=1798675200&step=86400",
+    "v3_metrics_last-reward-event": "https://ic-api.internetcomputer.org/api/v3/metrics/last-reward-event?start=1767225600&end=1798675200&step=86400",
+    "v3_timeseries_reward-node-providers": "https://ic-api.internetcomputer.org/api/v3/timeseries/reward-node-providers?start=1767225600&end=1798675200",
+    "v3_proposals_140888": "https://ic-api.internetcomputer.org/api/v3/proposals/140888",
+    "v3_proposals_141328": "https://ic-api.internetcomputer.org/api/v3/proposals/141328",
+    "v3_proposals_142681": "https://ic-api.internetcomputer.org/api/v3/proposals/142681"
+  },
+  "units": "e8s or e8s-equivalent, UTC, exclusive right boundary",
+  "proposals": [
+    [
+      140888,
+      "Motion",
+      1774326461
+    ],
+    [
+      141328,
+      "ExecuteNnsFunction",
+      1776073025
+    ],
+    [
+      142681,
+      "ManageNetworkEconomics",
+      1783338922
+    ]
+  ],
+  "periods": [
+    {
+      "start": "2026-01-01",
+      "until": "2026-02-01",
+      "days": 31,
+      "open": "54606417054781783",
+      "close": "54764012611603201",
+      "burn": "8281732608377",
+      "nodes": "76179221133607",
+      "rewardSample": "199984951972857"
+    },
+    {
+      "start": "2026-06-01",
+      "until": "2026-12-01",
+      "days": 183,
+      "open": "55303212321501943",
+      "close": "55918889782973077",
+      "burn": "27278228989248",
+      "nodes": "348776572419833",
+      "rewardSample": "702218705672526"
+    },
+    {
+      "start": "2026-12-01",
+      "until": "2026-12-31",
+      "days": 30,
+      "open": "55918889782973077",
+      "close": "56013344026818109",
+      "burn": "5980476431022",
+      "nodes": "63577103515000",
+      "rewardSample": "96465627502817"
+    },
+    {
+      "start": "2026-01-01",
+      "until": "2026-12-31",
+      "days": 364,
+      "open": "54606417054781783",
+      "close": "56013344026818109",
+      "burn": "72574191050391",
+      "nodes": "832456189027413",
+      "rewardSample": null
+    }
+  ]
+}

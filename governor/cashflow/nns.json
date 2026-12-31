@@ -1,0 +1,127 @@
+{
+  "id": "rrkah-fqaaa-aaaaa-aaaaq-cai",
+  "foundation": "bvcsg-3od6r-jnydw-eysln-aql7w-td5zn-ay5m6-sibd2-jzojt-anwag-mqe",
+  "minimumIcpXdrRate": 200,
+  "monthly": [
+    {
+      "timestamp": 1768302541,
+      "recipients": 104,
+      "amountE8s": "76179221133607",
+      "dfinityE8s": "1908523518419",
+      "rateDay": 1768262400,
+      "average": 22476,
+      "floor": 10000
+    },
+    {
+      "timestamp": 1770932341,
+      "recipients": 104,
+      "amountE8s": "74867495994247",
+      "dfinityE8s": "1913109652693",
+      "rateDay": 1770854400,
+      "average": 23092,
+      "floor": 10000
+    },
+    {
+      "timestamp": 1773562141,
+      "recipients": 104,
+      "amountE8s": "102882925238246",
+      "dfinityE8s": "2629352890816",
+      "rateDay": 1773532800,
+      "average": 17521,
+      "floor": 10000
+    },
+    {
+      "timestamp": 1776191941,
+      "recipients": 104,
+      "amountE8s": "98090159756337",
+      "dfinityE8s": "2512217359773",
+      "rateDay": 1776124800,
+      "average": 17650,
+      "floor": 10000
+    },
+    {
+      "timestamp": 1778821741,
+      "recipients": 104,
+      "amountE8s": "68082710970143",
+      "dfinityE8s": "1408436518443",
+      "rateDay": 1778803200,
+      "average": 19790,
+      "floor": 10000
+    },
+    {
+      "timestamp": 1781451541,
+      "recipients": 104,
+      "amountE8s": "69667791635529",
+      "dfinityE8s": "1433654024949",
+      "rateDay": 1781395200,
+      "average": 18758,
+      "floor": 10000
+    },
+    {
+      "timestamp": 1784081341,
+      "recipients": 104,
+      "amountE8s": "66852931445000",
+      "dfinityE8s": "1393647935000",
+      "rateDay": 1784073600,
+      "average": 16379,
+      "floor": 20000
+    },
+    {
+      "timestamp": 1786711142,
+      "recipients": 103,
+      "amountE8s": "54188392905000",
+      "dfinityE8s": "1327131400000",
+      "rateDay": 1786665600,
+      "average": 15683,
+      "floor": 20000
+    },
+    {
+      "timestamp": 1789340942,
+      "recipients": 102,
+      "amountE8s": "52510982760000",
+      "dfinityE8s": "1281511200000",
+      "rateDay": 1789257600,
+      "average": 18119,
+      "floor": 20000
+    },
+    {
+      "timestamp": 1791970742,
+      "recipients": 101,
+      "amountE8s": "47599608899304",
+      "dfinityE8s": "1165078514868",
+      "rateDay": 1791936000,
+      "average": 22732,
+      "floor": 20000
+    },
+    {
+      "timestamp": 1794600542,
+      "recipients": 102,
+      "amountE8s": "57956864775000",
+      "dfinityE8s": "1281511200000",
+      "rateDay": 1794528000,
+      "average": 19497,
+      "floor": 20000
+    },
+    {
+      "timestamp": 1797230342,
+      "recipients": 103,
+      "amountE8s": "63577103515000",
+      "dfinityE8s": "1211639360000",
+      "rateDay": 1797206400,
+      "average": 14018,
+      "floor": 20000
+    }
+  ],
+  "event": {
+    "rounds_since_last_distribution": [
+      "2"
+    ],
+    "day_after_genesis": "2060",
+    "actual_timestamp_seconds": "1798646401",
+    "total_available_e8s_equivalent": "10553095518025",
+    "latest_round_available_e8s_equivalent": [
+      "5276271741156"
+    ],
+    "distributed_e8s_equivalent": "0"
+  }
+}

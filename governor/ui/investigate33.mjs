@@ -34,8 +34,9 @@ export async function startInvestigate33(doc,win,_id,_open,getLab=collect,getLed
  <span class="micro" id="last" role="status">Checking source data</span></div></div>
  <div id="error" role="alert" hidden></div>
  <div id="content33" hidden>
+ <div class="ceNotice"><strong>Provider cost correction</strong> &nbsp; The signed study below omitted the 2 XDR conversion floor when reconstructing the full provider budget. On that budget the best former-staker ratio falls to 96.30%. <a href="/?cashflow#holderCheck">See the revised comparison →</a></div>
  <section class="hero27">
- <div><div class="kicker">Reference scenario · 49,000 agents at $100</div>
+ <div><div class="kicker">Original scenario · 49,000 agents at $100</div>
  <h2 id="headline33"></h2><p id="lead33"></p>
  <div class="caseButtons31"><a href="#plans33">Test a fee →</a><a href="#review33">Trace the model →</a></div></div>
  <div class="summary33"><div class="kicker">36 new cases · Advisory model</div><div id="bars33"></div>

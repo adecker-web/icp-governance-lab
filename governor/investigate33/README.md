@@ -1,5 +1,11 @@
 # Phase 33 · Investigating claims and proposing a staking exit
 
+**Correction for provider costs and Mission 70**
+
+[Review the correction](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?cashflow) · [Data, source and replay](../cashflow/)
+
+The earlier provider estimate missed the NNS exchange-rate floor. With the full provider budget restored and the Mission 70 reward curve, the best tested former-staker outcome is 96.30% of the staking benchmark at year 20. The original signed study remains available for comparison. The audit also checks 817 Cloud Engine settlement entries against the cycles ledger.
+
 [Open the dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?investigate33) · [Frozen protocol](PROTOCOL.md) · [Scores and scenarios](summary.json) · [Certified result](receipt.json) · [Stopped attempt](first-receipt.json)
 
 The SSGI Training Lab tested a narrow assignment for the governance LLM. Identify the quantity in a claim, check it against a specified ledger interval and choose a policy objective only after the premise is confirmed. The trained reviewer has no ballot, wallet, authority over rewards or power to submit an NNS proposal. Its recommendations require independent review.

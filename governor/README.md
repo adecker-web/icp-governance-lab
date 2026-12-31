@@ -6,6 +6,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. Its public interfaces accept only queries. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 33 audit · Mission 70 and Cloud Engine revenue
+
+[Review the correction](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?cashflow) · [Data, source and replay](cashflow/)
+
+The earlier provider estimate missed the NNS exchange-rate floor. With the full provider budget restored and the Mission 70 reward curve, the best tested former-staker outcome is 96.30% of the staking benchmark at year 20. The original signed study remains available for comparison. The audit also checks 817 Cloud Engine settlement entries against the cycles ledger.
+
 ## Phase 33 · From ledger evidence to staking exit proposals
 
 [**Explore the investigations**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?investigate33) · [Training and reproduction](investigate33/) · [Scores](investigate33/summary.json) · [Certified replay](investigate33/receipt.json) · [Direct attempt](investigate33/first-receipt.json)
