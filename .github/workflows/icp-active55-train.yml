@@ -1,0 +1,71 @@
+name: Reproduce Phase 55 active learning weights
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/icp-active55-train.yml
+      - governor/active55/train.*
+      - governor/active55/build.py
+      - governor/active55/extract.py
+      - governor/active55/pool*.json
+      - governor/active55/training.json
+      - governor/active55/manifest.json
+      - governor/active55/SEED
+      - governor/active55/receipt.*
+      - governor/active55/planner.mjs
+      - governor/active55/prepare.mjs
+      - governor/active55/acquire.mjs
+      - governor/active55/authority.mjs
+      - governor/active55/learn.mjs
+      - governor/active55/related.json
+      - governor/active55/distant.json
+      - governor/semantics54/**
+      - governor/discovery53/**
+      - governor/reasoning52/**
+      - governor/gen51/**
+      - governor/specialist/**
+      - governor/sgm/**
+      - governor/sgm2/**
+      - governor/sgm3/**
+      - governor/expert42/**
+      - governor/swarm41/**
+      - governor/economics/digest.zig
+      - governor/package*.json
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  train:
+    timeout-minutes: 35
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: governor
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Restore the public checkpoint, prompts and task heads
+        run: |
+          set -euo pipefail
+          npm ci --ignore-scripts --no-fund --no-audit --omit=dev
+          python3 -m pip install numpy==2.3.5 ziglang==0.14.1
+          bash reasoning52/prepare.sh
+      - name: Rebuild the acquisition pool and fit from binary responses
+        run: |
+          set -euo pipefail
+          export PATH="$(python3 -c 'import ziglang,os;print(os.path.dirname(ziglang.__file__))'):$PATH"
+          node reasoning52/receipt.mjs
+          node discovery53/receipt.mjs
+          node semantics54/receipt.mjs
+          python3 active55/extract.py pool
+          node active55/prepare.mjs
+          python3 active55/build.py
+          node active55/receipt.mjs local
+          node active55/receipt.mjs --full
+          sha256sum active55/manifest.json active55/receipt.json deploy/active55/train.wasm build/55/native.bin
+          git diff --exit-code -- active55 semantics54 discovery53 reasoning52 gen51 sgm3 specialist
