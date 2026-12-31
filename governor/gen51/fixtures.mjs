@@ -8,7 +8,7 @@ import {decode} from '../sgm2/benchmark.mjs';
 import {fixture} from '../robust48/owners.mjs';
 import {actions} from '../sgm/model.mjs';
 import assert from 'node:assert/strict';
-import {writeFileSync as write} from 'node:fs';
+import {mkdirSync,writeFileSync as write} from 'node:fs';
 
 export const archive=history.map(({id,input,y,incident,call,output})=>({
  id:String(id),...packet(input),facts:input,reversed:!!y,incident,call,output
@@ -62,6 +62,7 @@ export function fresh(){
  assert.equal(new Set(cases.map(x=>x.text)).size,72);
  return cases.map((r,i)=>({id:'N'+String(i+1).padStart(2,'0'),...r}));
 }
+mkdirSync('build/51',{recursive:true});
 const all=[...archive,...regression,...fresh()];
 assert.equal(all.length,190);
 assert.equal(new Set(all.map(r=>r.id)).size,190);
