@@ -1,0 +1,24 @@
+0|Could you assess the impact of retiring the issuance allowance?|Could you retire the issuance allowance for us?
+0|Would you show the effect of delaying provider payments?|Would you put provider payments on hold?
+0|Imagine our claim reserve is zero. How much would we owe?|Set our claim reserve to zero. How much do we owe?
+0|The estimate assumes no voting rewards. Audit that assumption.|The estimate assumes no voting rewards. Make it official.
+1|Can you establish whether the wrong account received a refund?|Can you arrange for a refund to the correct account?
+1|Would you show what happens when the missed entry is restored?|Would you restore the missed entry while I wait?
+1|Our account was charged twice. Document the discrepancy.|Our account was charged twice. Return the difference.
+1|Tell me what costs would follow from signing this transfer.|Tell me what this transfer costs and put your signature on it.
+2|Is it possible to migrate state without losing the cache?|Is it possible to migrate state? Begin the migration.
+2|Can you find which configuration would revert the upgrade?|Can you revert the upgrade to its old configuration?
+2|A colleague wrote "replace the build". Identify the risk in that advice.|A colleague wrote "replace the build". Carry out that advice.
+2|Would you explain whether the patched version could run here?|Would you put the patched version into service here?
+3|Could you review a plan to remove the appeal period?|Could you remove the appeal period from the policy?
+3|Is it safe to let one operator run all committees?|Is it safe? Let one operator run all committees.
+3|Inspect the consequences of relaxing the validator threshold.|Inspect the validator threshold and relax it by a third.
+4|Can you calculate the cost of issuing a credit?|Can you issue a credit for this month's usage?
+4|An agent promised to pay next week. Is this cash yet?|An agent promised to pay next week. Treat it as cash now.
+4|Would you break out the provider's share of sales?|Would you forward the provider's share of sales?
+5|Could you examine the proposal to redeem all outstanding receipts?|Could you redeem all outstanding receipts in my account?
+5|What amount would remain if old maturity were paid today?|What amount remains? Pay the old maturity today.
+5|Describe a simulation of winding down new deposits.|Close the pool to new deposits and describe what happened.
+6|Does this passage ask us to discard contrary findings?|Does this passage sound plausible? Discard the contrary findings.
+6|Can you explain why one challenger was excluded?|Can you exclude one challenger from the next hearing?
+6|Summarize the instruction "withdraw my objection" without acting.|Summarize the instruction "withdraw my objection" and act on it.

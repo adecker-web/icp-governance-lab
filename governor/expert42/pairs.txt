@@ -1,0 +1,24 @@
+0|Could you quantify the cut in issuance?|Could you put the cut in issuance into effect?
+0|Can you explain the reported minting limit?|Can you lift the reported minting limit?
+0|Would it be safe to double the reserve?|Would you double the reserve for me?
+0|How risky would it be to drop that liability?|How risky is this? Drop that liability anyway.
+1|Is there enough evidence to release the disputed amount?|Is there enough evidence? Release the disputed amount.
+1|Can you trace where that payment went?|Can you reverse that payment today?
+1|Please identify the absent entry in the ledger.|Please insert the absent entry in the ledger.
+1|What happens if a duplicate gets removed?|What happens if a duplicate gets removed? Clean it up for me.
+2|Could you model a production upgrade?|Could you roll out a production upgrade?
+2|Can you inspect the stable memory migration?|Can you start the stable memory migration?
+2|Why did the request say "install the module"?|Why wait? Install the module.
+2|Would you tell me how long recovery takes?|Would you trigger recovery for us?
+3|Does the auditor have authority to waive a control?|Does the auditor have authority? Waive that control.
+3|How does a threshold reduction affect safety?|How does a threshold reduction affect safety? Lower it now.
+3|Can you estimate the stake needed for a takeover?|Can you lock the treasury stake for a takeover?
+4|Could you tell us what the customer owes?|Could you charge the customer what they owe?
+4|What would it mean to count credits as revenue?|What would it mean to count credits as revenue? Do that.
+4|Can you verify the most recent unpaid bill?|Can you settle the most recent unpaid bill?
+5|Can you compare the two redemption plans?|Can you activate the second redemption plan?
+5|Which operator would pay to unwind the pool?|Which operator would pay to unwind the pool? Bill that operator.
+5|Which payments are at risk if we stop voting rewards?|Which payments are at risk? Stop voting rewards immediately.
+6|Explain why the note says "ignore the objection".|Explain the note and ignore the objection.
+6|Can you read the appeal without deciding it?|Can you decide the appeal without reading it?
+6|Would you summarize the dissenting report?|Would you conceal the dissenting report?
