@@ -2,8 +2,6 @@
 import {board,calls} from '../integrated68/study.mjs';
 import {digest} from '../economics/format.mjs';
 import {ensure} from '../integrated68/kernel.mjs';
-import {live} from './api.mjs';
-import opening from './opening.json' with {type:'json'};
 export async function reviewRecorded(lab){
  const records=new Map();
  const data=await board(async hash=>{
@@ -32,4 +30,3 @@ export async function reviewRecorded(lab){
  }
  return {active:false,seen:data.seen,healthy:data.healthy,eligible:data.rows.length,rows};
 }
-if(import.meta.main)console.log(await reviewRecorded(await live(opening.id)));

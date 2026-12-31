@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 69 · Challenge a decision
+
+[Live dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?challenge69) · [Study and reproduction](governor/challenge69/) · [Locked predictions](governor/challenge69/predictions.json) · [New cases](governor/challenge69/results.json) · [Prior cases](governor/challenge69/prior.json) · [Controller evidence](governor/challenge69/controllers.json)
+
+The Lab challenged Gen 2 with priority conflicts and additional control records. It matched all 80 structured cases. Five unsafe approvals and nine missed valid actions remained among 40 language cases. The trained alert stopped one extra unsafe approval at the cost of seven valid requests. **Keep it advisory.** Certified controller lists showed that all seven SSGI departments shared one administrator. They represent one operator.
+
 ## Phase 68 · Upgrade review and recovery
 
 [Live dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?integrated68) · [Study and reproduction](governor/integrated68/) · [Locked answers](governor/integrated68/predictions.json) · [Results](governor/integrated68/results.json) · [Collection runs](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-review68.yml)

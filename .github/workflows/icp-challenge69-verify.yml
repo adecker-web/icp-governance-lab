@@ -1,0 +1,80 @@
+name: Reproduce Phase 69 challenges and the trained Lab classifier
+on:
+  push:
+    branches: [main]
+    paths:
+      - governor/challenge69/**
+      - governor/deploy/challenge69/icp.yaml
+      - governor/tests/challenge69*
+      - governor/tests/Challenge69.mo
+      - governor/sgm/**
+      - governor/gen51/**
+      - governor/swarm41/**
+      - governor/robust48/owners.mjs
+      - governor/integrated68/*.mjs
+      - governor/integrated68/Safety.mo
+      - governor/ui/**
+      - .github/workflows/icp-challenge69-verify.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      OBSERVER_ID: r2wfj-uqaaa-aaack-qaaia-cai
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Check Lean proofs and build the certified Lab program
+        working-directory: governor
+        run: |
+          set -euo pipefail
+          echo "SOURCE_TREE=$(git rev-parse HEAD^{tree})"
+          (
+            cd "$RUNNER_TEMP"
+            curl --retry 3 -fsSL https://github.com/leanprover/lean4/releases/download/v4.19.0/lean-4.19.0-linux.tar.zst -o lean.tar.zst
+            echo "6fe3ce97a58f44e2b3567d455b994eacec5bfe9ae7774f2a573444480ba813fe  lean.tar.zst" | sha256sum -c -
+            tar --zstd -xf lean.tar.zst
+          )
+          "$RUNNER_TEMP/lean-4.19.0-linux/bin/lean" challenge69/Challenge.lean
+          npm ci --ignore-scripts --no-fund --no-audit
+          bash forecast63/deps.sh
+          python3 rapid/deps.py
+          export PATH="$PWD/build/motoko:$PATH" CORE="$PWD/build/motoko/core/src"
+          bash challenge69/build.sh
+          moc --package core "$CORE" -r tests/Challenge69.mo
+          node tests/challenge69.mjs
+          node challenge69/receipt.mjs audit
+          node tests/challenge69-cross.mjs
+          make dashboard
+          make ui
+          node tests/challenge69-ui.mjs
+      - name: Rebuild features and reproduce predictions before grading
+        working-directory: governor
+        run: |
+          set -euo pipefail
+          python3 -m pip install numpy==2.3.5
+          python3 expert42/restore.py
+          python3 sgm2/train.py --native
+          python3 sgm3/build.py
+          node challenge69/learn.mjs fit
+          cmp build/69/features.json challenge69/features.json
+          node challenge69/study.mjs generate "$(node -p 'require("./challenge69/freeze.json").freeze')"
+          cmp build/69/inputs.json challenge69/inputs.json
+          cmp build/69/key.json challenge69/key.json
+          node challenge69/study.mjs predict build/69/inputs.json
+          cmp build/69/predictions.json challenge69/predictions.json
+          node challenge69/study.mjs grade build/69/predictions.json build/69/key.json
+          cmp build/69/results.json challenge69/results.json
+          node challenge69/study.mjs regression
+          cmp build/69/regression.json challenge69/regression.json
+          node challenge69/study.mjs replay
+          cmp build/69/prior.json challenge69/prior.json
+          git diff --exit-code -- challenge69 integrated68 gen51 ui trial
