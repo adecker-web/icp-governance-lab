@@ -37,7 +37,13 @@ const check=w=>{
  assert.match(text('simulation64'),/155,391/);
  assert.ok(!node('csv64').disabled&&!node('proof64').disabled);
 };
-assert.ok(read('ui/_headers','utf8').includes('connect-src https://icp-api.io '+feed+';'));
+// Keep both GitHub reads path-restricted. Reject extra origins, wildcards
+// and duplicate directives even when the two required URLs are present.
+const headers=read('ui/_headers','utf8');
+const directives=[...headers.matchAll(/\bconnect-src\s+([^;\n]+)/gi)];
+assert.equal(directives.length,1);
+const directory='https://raw.githubusercontent.com/adecker-web/icp-governance-lab/main/governor/integrated68/calls/';
+assert.deepEqual(directives[0][1].trim().split(/\s+/),['https://icp-api.io',feed,directory]);
 const win=page();
 let reads=0;
 await startOutlook64(win.document,win,null,null,async()=>({data,rows}),async(wire,index,x)=>{
