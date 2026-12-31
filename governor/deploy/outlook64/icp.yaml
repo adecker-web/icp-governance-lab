@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-outlook64
+    build:
+      steps:
+        - type: pre-built
+          path: outlook.wasm
