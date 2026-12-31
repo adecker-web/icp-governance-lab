@@ -1,0 +1,8 @@
+{
+ "1":["is eclipsed by","leaves a positive shortfall against","is strictly cheaper than","ranks underneath","is the lesser of the two amounts when compared with","is insufficient to cover"],
+ "2":["is interchangeable in value with","produces a zero balance when subtracted from","is an exact replica in amount of","has an absolute deviation of zero relative to","is numerically indistinguishable from","is precisely as much as"],
+ "3":["may be lower but not higher than","is subject to an inclusive ceiling set by","is prohibited from crossing above","may approach but cannot overrun","is constrained by an inclusive upper endpoint of","is never more expensive than"],
+ "4":["eclipses","leaves a positive overage against","is strictly costlier than","ranks higher than","is the greater of the two amounts when compared with","provides more than enough to cover"],
+ "5":["is incompatible with exact equality to","produces a nonzero balance when subtracted from","is other than","has a positive absolute deviation relative to","is numerically distinguishable from","varies in size from"],
+ "6":["may be higher but not lower than","is subject to an inclusive floor set by","is prohibited from crossing below","does not undershoot","covers the full amount of","is never cheaper than"]
+}

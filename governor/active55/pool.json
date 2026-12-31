@@ -1,0 +1,8 @@
+{
+ "1":["falls beneath","has a value smaller than","stops short of","comes up short of","is on the lower side of","trails","fails to attain","amounts to less than","is outweighed in value by","registers below","is surpassed by","does not reach as high as"],
+ "2":["balances exactly with","comes to the same total as","agrees in value with","has no difference from","is level with","coincides in amount with","sits precisely at","stands even with","is a perfect match for","shows no departure from","is neither in excess of nor short of","amounts to exactly"],
+ "3":["must not top","is kept within an upper bound of","is forbidden to exceed","has a maximum of","can equal but never exceed","cannot go past","stays within a cap of","runs no higher than","is equal to or under","reaches at most","is no bigger than","is not in excess of"],
+ "4":["climbs past","has a value larger than","goes beyond","comes out ahead of","is on the higher side of","surmounts","overshoots","amounts to more than","is higher in monetary value than","registers above","has a positive surplus over","is a positive amount above"],
+ "5":["does not balance with","comes to a different total from","disagrees in value with","has some difference from","is not level with","fails to coincide in amount with","sits anywhere except at","stands apart in value from","is a mismatch for","shows a departure from","is either in excess of or short of","amounts to anything but"],
+ "6":["must not lag behind","is subject to a lower bound equal to","is forbidden to fall below","has a minimum of","can equal but never fall short of","cannot dip under","has an inclusive floor of","runs no lower than","is equal to or over","reaches at least","is no tinier than","is not short of"]
+}
