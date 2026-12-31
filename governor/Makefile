@@ -1144,3 +1144,32 @@ verify48: refit48 test48 dashboard
 	node tests/robust48-ui.mjs --bundle
 	node tests/adapt47-ui.mjs --bundle
 	$(MAKE) ui
+
+.PHONY: test49 refit49 verify49
+test49:
+	node tests/rsi49.mjs
+	node tests/rsi49-ui.mjs
+	python3 tests/rsi49-checks.py
+
+refit49:
+	python3 expert42/restore.py
+	python3 learn45/features.py
+	node learn45/lab.mjs
+	node robust48/lab.mjs --live
+	python3 adapt47/common.py
+	python3 rsi49/audit.py
+	python3 rsi49/encode.py train
+	node rsi49/lab.mjs train
+	python3 rsi49/evolve.py
+	python3 rsi49/audit.py receipts
+	python3 rsi49/encode.py test
+	node rsi49/lab.mjs test
+	python3 rsi49/score.py
+	python3 rsi49/diagnose.py
+	node tests/rsi49.mjs --full
+	python3 tests/rsi49-checks.py --full
+
+verify49: refit49 test49 dashboard
+	node tests/rsi49-ui.mjs --bundle
+	node tests/robust48-ui.mjs --bundle
+	$(MAKE) ui

@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 49 · Learning the order of governance checks
+
+[Replay six generations](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?rsi49) · [Training, results and Lean proofs](governor/rsi49/) · [Verification runs](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-rsi49-verify.yml)
+
+The hybrid learned to catch **1,069 of 1,288 blocked claims** within five reports, up from 937, even with one false report. Training on just the latest batch caught 1,083. The full hybrid detected seven fewer blocked principal withdrawals early than the starting policy. The independent gate preserves the complete decision under modeled assumptions. The learner edits its ranking program and a small output adapter offline. It cannot change governance or move funds.
+
 ## Phase 48 · One false answer and common control
 
 [Replay the challenge](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?robust48) · [Code, proofs and evidence](governor/robust48/) · [Verification runs](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-robust48-verify.yml)
