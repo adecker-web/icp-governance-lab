@@ -1,0 +1,228 @@
+{
+  "goal": 49000,
+  "price": 100,
+  "usd": 1.32517,
+  "margin": 5,
+  "feeMax": 81,
+  "months": 240,
+  "increment": 0.35,
+  "products": [
+    [
+      "Spending policy enforcement",
+      0,
+      0.45298948695,
+      6
+    ],
+    [
+      "Verified job delivery",
+      3,
+      2.3438502298287998,
+      12
+    ],
+    [
+      "Independent quote checks",
+      2,
+      4.5187787074584,
+      18
+    ]
+  ],
+  "routes": [
+    "Keep surplus in reserve",
+    "Retire surplus ICP"
+  ],
+  "dimensions": [
+    "Scenario",
+    "agents",
+    "XDR per ICP factor",
+    "provider factor",
+    "annual AI XDR",
+    "fresh fraction",
+    "legacy speed",
+    "seller overhead USD per month",
+    "collected fraction"
+  ],
+  "cases": [
+    [
+      "Reference",
+      49000,
+      1,
+      1,
+      500000,
+      1,
+      1,
+      8,
+      1
+    ],
+    [
+      "No agents",
+      0,
+      1,
+      1,
+      500000,
+      1,
+      1,
+      8,
+      1
+    ],
+    [
+      "70% retained",
+      34300,
+      1,
+      1,
+      500000,
+      1,
+      1,
+      8,
+      1
+    ],
+    [
+      "Double ICP rate",
+      49000,
+      2,
+      1,
+      500000,
+      1,
+      1,
+      8,
+      1
+    ],
+    [
+      "Half ICP rate",
+      49000,
+      0.5,
+      1,
+      500000,
+      1,
+      1,
+      8,
+      1
+    ],
+    [
+      "Nodes +50%",
+      49000,
+      1,
+      1.5,
+      500000,
+      1,
+      1,
+      8,
+      1
+    ],
+    [
+      "AI at 2M XDR",
+      49000,
+      1,
+      1,
+      2000000,
+      1,
+      1,
+      8,
+      1
+    ],
+    [
+      "75% fresh cycles",
+      49000,
+      1,
+      1,
+      500000,
+      0.75,
+      1,
+      8,
+      1
+    ],
+    [
+      "Faster redemptions",
+      49000,
+      1,
+      1,
+      500000,
+      1,
+      2,
+      8,
+      1
+    ],
+    [
+      "$20 overhead",
+      49000,
+      1,
+      1,
+      500000,
+      1,
+      1,
+      20,
+      1
+    ],
+    [
+      "10% refunds",
+      49000,
+      1,
+      1,
+      500000,
+      1,
+      1,
+      8,
+      0.9
+    ],
+    [
+      "Combined stress",
+      34300,
+      2,
+      1.5,
+      2000000,
+      0.75,
+      2,
+      20,
+      0.9
+    ]
+  ],
+  "fields": [
+    "valid",
+    "gross",
+    "net",
+    "compute",
+    "outside",
+    "overhead",
+    "margin",
+    "captured",
+    "nodeCost",
+    "aiCost",
+    "paidNode",
+    "paidAI",
+    "reserve",
+    "retired",
+    "shortfall",
+    "fresh",
+    "old1",
+    "node1",
+    "ai1",
+    "burn1",
+    "awards1",
+    "redeemed1",
+    "stakeNet1",
+    "exitNet1",
+    "crossover",
+    "worstYear",
+    "yearsDown",
+    "supply20",
+    "stake20",
+    "unpaid20",
+    "old20",
+    "liquid1",
+    "liquid5",
+    "liquid10",
+    "liquid20",
+    "staker20",
+    "currentLiquid20",
+    "currentStaker20",
+    "issuedRatio20"
+  ],
+  "pickFields": [
+    "funded",
+    "descending",
+    "best",
+    "stable",
+    "validCount",
+    "fundedCount",
+    "descendingCount"
+  ]
+}
