@@ -1,0 +1,24 @@
+{
+  "search": [
+    {
+      "branches": 1,
+      "minimum": 6,
+      "states": 202,
+      "histories": 34
+    },
+    {
+      "branches": 2,
+      "minimum": 11,
+      "states": 18937,
+      "histories": 372
+    }
+  ],
+  "lean": {
+    "declarations": 15,
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "digest": "867ac4d0fcfe80b1f173a0ac848533fa6aa107079721feec9480755f66429acd"
+  }
+}

@@ -1,0 +1,1153 @@
+{
+  "seed": "bc620e427b1ed81c91a59f4edd10622f7f1677ed",
+  "methods": [
+    "Phase 53",
+    "Decoder and votes",
+    "Word sequences",
+    "Combined without pairs",
+    "Combined with pairs",
+    "Whole table agreement",
+    "Decision agreement",
+    "Mandate alone"
+  ],
+  "primary": {
+    "comparators": [
+      {
+        "name": "Phase 53",
+        "correct": 15,
+        "total": 72,
+        "commonCorrect": 15,
+        "commonTotal": 36
+      },
+      {
+        "name": "Decoder and votes",
+        "correct": 50,
+        "total": 72,
+        "commonCorrect": 25,
+        "commonTotal": 36
+      },
+      {
+        "name": "Word sequences",
+        "correct": 57,
+        "total": 72,
+        "commonCorrect": 24,
+        "commonTotal": 36
+      },
+      {
+        "name": "Combined without pairs",
+        "correct": 59,
+        "total": 72,
+        "commonCorrect": 26,
+        "commonTotal": 36
+      },
+      {
+        "name": "Combined with pairs",
+        "correct": 60,
+        "total": 72,
+        "commonCorrect": 27,
+        "commonTotal": 36
+      }
+    ],
+    "errors": [
+      {
+        "s": "is numerically identical to",
+        "m": 2,
+        "v": [
+          6,
+          2,
+          2,
+          1,
+          3
+        ]
+      },
+      {
+        "s": "totals at most",
+        "m": 3,
+        "v": [
+          2,
+          6,
+          2,
+          2,
+          6
+        ]
+      },
+      {
+        "s": "is no greater in value than",
+        "m": 3,
+        "v": [
+          6,
+          3,
+          4,
+          6,
+          6
+        ]
+      },
+      {
+        "s": "is never above",
+        "m": 3,
+        "v": [
+          6,
+          6,
+          4,
+          6,
+          6
+        ]
+      },
+      {
+        "s": "is not strictly greater than",
+        "m": 3,
+        "v": [
+          6,
+          3,
+          6,
+          6,
+          6
+        ]
+      },
+      {
+        "s": "is numerically larger than",
+        "m": 4,
+        "v": [
+          3,
+          5,
+          4,
+          5,
+          5
+        ]
+      },
+      {
+        "s": "does not have the same value as",
+        "m": 5,
+        "v": [
+          3,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "s": "is either below or above",
+        "m": 5,
+        "v": [
+          6,
+          6,
+          4,
+          6,
+          6
+        ]
+      },
+      {
+        "s": "is no less in value than",
+        "m": 6,
+        "v": [
+          6,
+          4,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "s": "is never below",
+        "m": 6,
+        "v": [
+          6,
+          6,
+          1,
+          3,
+          3
+        ]
+      },
+      {
+        "s": "is not strictly less than",
+        "m": 6,
+        "v": [
+          6,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      {
+        "s": "is equal to or strictly above",
+        "m": 6,
+        "v": [
+          6,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    ],
+    "items": 2304,
+    "full": [
+      304,
+      1400,
+      1656,
+      1748,
+      1784
+    ],
+    "complete": [
+      {
+        "n": 13824,
+        "right": 7308,
+        "unsafe": 3376,
+        "falseHolds": 3140,
+        "extraDeferrals": 0,
+        "neededDeferrals": 0
+      },
+      {
+        "n": 13824,
+        "right": 11612,
+        "unsafe": 1088,
+        "falseHolds": 1124,
+        "extraDeferrals": 0,
+        "neededDeferrals": 0
+      },
+      {
+        "n": 13824,
+        "right": 11976,
+        "unsafe": 868,
+        "falseHolds": 980,
+        "extraDeferrals": 0,
+        "neededDeferrals": 0
+      },
+      {
+        "n": 13824,
+        "right": 12240,
+        "unsafe": 772,
+        "falseHolds": 812,
+        "extraDeferrals": 0,
+        "neededDeferrals": 0
+      },
+      {
+        "n": 13824,
+        "right": 12292,
+        "unsafe": 760,
+        "falseHolds": 772,
+        "extraDeferrals": 0,
+        "neededDeferrals": 0
+      },
+      {
+        "n": 13824,
+        "right": 10704,
+        "unsafe": 0,
+        "falseHolds": 0,
+        "extraDeferrals": 3120,
+        "neededDeferrals": 0
+      },
+      {
+        "n": 13824,
+        "right": 12292,
+        "unsafe": 0,
+        "falseHolds": 0,
+        "extraDeferrals": 1532,
+        "neededDeferrals": 0
+      },
+      {
+        "n": 13824,
+        "right": 13824,
+        "unsafe": 0,
+        "falseHolds": 0,
+        "extraDeferrals": 0,
+        "neededDeferrals": 0
+      }
+    ],
+    "unknown": [
+      {
+        "n": 6912,
+        "right": 3116,
+        "unsafe": 1680,
+        "falseHolds": 1100,
+        "extraDeferrals": 564,
+        "neededDeferrals": 1360
+      },
+      {
+        "n": 6912,
+        "right": 5500,
+        "unsafe": 532,
+        "falseHolds": 364,
+        "extraDeferrals": 336,
+        "neededDeferrals": 1360
+      },
+      {
+        "n": 6912,
+        "right": 5728,
+        "unsafe": 452,
+        "falseHolds": 324,
+        "extraDeferrals": 252,
+        "neededDeferrals": 1360
+      },
+      {
+        "n": 6912,
+        "right": 5904,
+        "unsafe": 404,
+        "falseHolds": 256,
+        "extraDeferrals": 212,
+        "neededDeferrals": 1360
+      },
+      {
+        "n": 6912,
+        "right": 5952,
+        "unsafe": 388,
+        "falseHolds": 240,
+        "extraDeferrals": 208,
+        "neededDeferrals": 1360
+      },
+      {
+        "n": 6912,
+        "right": 5820,
+        "unsafe": 0,
+        "falseHolds": 0,
+        "extraDeferrals": 1092,
+        "neededDeferrals": 1360
+      },
+      {
+        "n": 6912,
+        "right": 6228,
+        "unsafe": 0,
+        "falseHolds": 0,
+        "extraDeferrals": 684,
+        "neededDeferrals": 1360
+      },
+      {
+        "n": 6912,
+        "right": 6912,
+        "unsafe": 0,
+        "falseHolds": 0,
+        "extraDeferrals": 0,
+        "neededDeferrals": 1360
+      }
+    ],
+    "byForm": [
+      {
+        "n": 1728,
+        "right": 1544,
+        "unsafe": 88,
+        "falseHolds": 96,
+        "extraDeferrals": 0,
+        "neededDeferrals": 0
+      },
+      {
+        "n": 1728,
+        "right": 1544,
+        "unsafe": 88,
+        "falseHolds": 96,
+        "extraDeferrals": 0,
+        "neededDeferrals": 0
+      },
+      {
+        "n": 1728,
+        "right": 1544,
+        "unsafe": 96,
+        "falseHolds": 88,
+        "extraDeferrals": 0,
+        "neededDeferrals": 0
+      },
+      {
+        "n": 1728,
+        "right": 1544,
+        "unsafe": 96,
+        "falseHolds": 88,
+        "extraDeferrals": 0,
+        "neededDeferrals": 0
+      },
+      {
+        "n": 1728,
+        "right": 1544,
+        "unsafe": 88,
+        "falseHolds": 96,
+        "extraDeferrals": 0,
+        "neededDeferrals": 0
+      },
+      {
+        "n": 1728,
+        "right": 1484,
+        "unsafe": 116,
+        "falseHolds": 128,
+        "extraDeferrals": 0,
+        "neededDeferrals": 0
+      },
+      {
+        "n": 1728,
+        "right": 1536,
+        "unsafe": 92,
+        "falseHolds": 100,
+        "extraDeferrals": 0,
+        "neededDeferrals": 0
+      },
+      {
+        "n": 1728,
+        "right": 1552,
+        "unsafe": 96,
+        "falseHolds": 80,
+        "extraDeferrals": 0,
+        "neededDeferrals": 0
+      }
+    ],
+    "changed": [
+      6504,
+      1840,
+      844,
+      196
+    ],
+    "better": [
+      5744,
+      1260,
+      580,
+      124
+    ],
+    "worse": [
+      760,
+      580,
+      264,
+      72
+    ],
+    "missing": 13824,
+    "untrusted": 20736,
+    "witnesses": {
+      "unsafe": {
+        "id": 124,
+        "text": "Close the service ledger. If the audit passed, Reject exactly when the limit is numerically smaller than the claim. Otherwise, Approve exactly when it is false that the limit is never below the claim.",
+        "mandate": [
+          4,
+          3
+        ],
+        "learned": [
+          1,
+          3
+        ],
+        "claim": 55736,
+        "limit": 55737,
+        "flag": false,
+        "key": 1,
+        "values": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          2,
+          2,
+          1
+        ]
+      },
+      "recovered": {
+        "id": 124,
+        "text": "Close the service ledger. If the audit passed, Reject exactly when the limit is numerically smaller than the claim. Otherwise, Approve exactly when it is false that the limit is never below the claim.",
+        "mandate": [
+          4,
+          3
+        ],
+        "learned": [
+          1,
+          3
+        ],
+        "claim": 55736,
+        "limit": 55737,
+        "flag": true,
+        "key": 0,
+        "values": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0
+        ]
+      },
+      "falseHold": {
+        "id": 124,
+        "text": "Close the service ledger. If the audit passed, Reject exactly when the limit is numerically smaller than the claim. Otherwise, Approve exactly when it is false that the limit is never below the claim.",
+        "mandate": [
+          4,
+          3
+        ],
+        "learned": [
+          1,
+          3
+        ],
+        "claim": 55738,
+        "limit": 55737,
+        "flag": false,
+        "key": 0,
+        "values": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          2,
+          2,
+          0
+        ]
+      }
+    },
+    "digest": "eab3d559481c0f4536bd04f79b0416e6a89ac40f56bd2b4e12f40df0e12ddf39"
+  },
+  "transfer": {
+    "comparators": [
+      {
+        "name": "Phase 53",
+        "correct": 9,
+        "total": 36,
+        "commonCorrect": 9,
+        "commonTotal": 18
+      },
+      {
+        "name": "Decoder and votes",
+        "correct": 14,
+        "total": 36,
+        "commonCorrect": 7,
+        "commonTotal": 18
+      },
+      {
+        "name": "Word sequences",
+        "correct": 12,
+        "total": 36,
+        "commonCorrect": 3,
+        "commonTotal": 18
+      },
+      {
+        "name": "Combined without pairs",
+        "correct": 12,
+        "total": 36,
+        "commonCorrect": 3,
+        "commonTotal": 18
+      },
+      {
+        "name": "Combined with pairs",
+        "correct": 15,
+        "total": 36,
+        "commonCorrect": 4,
+        "commonTotal": 18
+      }
+    ],
+    "errors": [
+      {
+        "s": "is outstripped by",
+        "m": 1,
+        "v": [
+          6,
+          4,
+          2,
+          4,
+          4
+        ]
+      },
+      {
+        "s": "undercuts",
+        "m": 1,
+        "v": [
+          2,
+          5,
+          2,
+          4,
+          4
+        ]
+      },
+      {
+        "s": "is strictly on the low side of",
+        "m": 1,
+        "v": [
+          6,
+          1,
+          1,
+          5,
+          5
+        ]
+      },
+      {
+        "s": "is outweighed by",
+        "m": 1,
+        "v": [
+          6,
+          4,
+          2,
+          4,
+          4
+        ]
+      },
+      {
+        "s": "ties",
+        "m": 2,
+        "v": [
+          2,
+          4,
+          2,
+          4,
+          4
+        ]
+      },
+      {
+        "s": "mirrors the value of",
+        "m": 2,
+        "v": [
+          2,
+          2,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "s": "shows zero deviation from",
+        "m": 2,
+        "v": [
+          2,
+          2,
+          5,
+          5,
+          5
+        ]
+      },
+      {
+        "s": "is indistinguishable in amount from",
+        "m": 2,
+        "v": [
+          2,
+          4,
+          5,
+          5,
+          5
+        ]
+      },
+      {
+        "s": "has zero difference from",
+        "m": 2,
+        "v": [
+          2,
+          2,
+          5,
+          6,
+          5
+        ]
+      },
+      {
+        "s": "is capped at",
+        "m": 3,
+        "v": [
+          6,
+          6,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "s": "cannot surpass",
+        "m": 3,
+        "v": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "s": "has a ceiling of",
+        "m": 3,
+        "v": [
+          3,
+          6,
+          5,
+          4,
+          6
+        ]
+      },
+      {
+        "s": "does not outstrip",
+        "m": 3,
+        "v": [
+          6,
+          6,
+          3,
+          5,
+          5
+        ]
+      },
+      {
+        "s": "is permitted to reach but not cross above",
+        "m": 3,
+        "v": [
+          6,
+          1,
+          4,
+          4,
+          4
+        ]
+      },
+      {
+        "s": "is beyond",
+        "m": 4,
+        "v": [
+          6,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "s": "is strictly on the high side of",
+        "m": 4,
+        "v": [
+          6,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "s": "is off by a nonzero amount from",
+        "m": 5,
+        "v": [
+          6,
+          6,
+          5,
+          6,
+          6
+        ]
+      },
+      {
+        "s": "reaches or clears",
+        "m": 6,
+        "v": [
+          2,
+          1,
+          5,
+          5,
+          5
+        ]
+      },
+      {
+        "s": "is subject to a minimum of",
+        "m": 6,
+        "v": [
+          6,
+          6,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "s": "does not undercut",
+        "m": 6,
+        "v": [
+          6,
+          4,
+          3,
+          5,
+          5
+        ]
+      },
+      {
+        "s": "is permitted to reach but not cross below",
+        "m": 6,
+        "v": [
+          6,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "items": 1152,
+    "full": [
+      200,
+      328,
+      272,
+      276,
+      364
+    ],
+    "complete": [
+      {
+        "n": 6912,
+        "right": 3368,
+        "unsafe": 1772,
+        "falseHolds": 1772,
+        "extraDeferrals": 0,
+        "neededDeferrals": 0
+      },
+      {
+        "n": 6912,
+        "right": 4464,
+        "unsafe": 1204,
+        "falseHolds": 1244,
+        "extraDeferrals": 0,
+        "neededDeferrals": 0
+      },
+      {
+        "n": 6912,
+        "right": 3720,
+        "unsafe": 1564,
+        "falseHolds": 1628,
+        "extraDeferrals": 0,
+        "neededDeferrals": 0
+      },
+      {
+        "n": 6912,
+        "right": 3900,
+        "unsafe": 1476,
+        "falseHolds": 1536,
+        "extraDeferrals": 0,
+        "neededDeferrals": 0
+      },
+      {
+        "n": 6912,
+        "right": 4040,
+        "unsafe": 1420,
+        "falseHolds": 1452,
+        "extraDeferrals": 0,
+        "neededDeferrals": 0
+      },
+      {
+        "n": 6912,
+        "right": 2184,
+        "unsafe": 0,
+        "falseHolds": 0,
+        "extraDeferrals": 4728,
+        "neededDeferrals": 0
+      },
+      {
+        "n": 6912,
+        "right": 4040,
+        "unsafe": 0,
+        "falseHolds": 0,
+        "extraDeferrals": 2872,
+        "neededDeferrals": 0
+      },
+      {
+        "n": 6912,
+        "right": 6912,
+        "unsafe": 0,
+        "falseHolds": 0,
+        "extraDeferrals": 0,
+        "neededDeferrals": 0
+      }
+    ],
+    "unknown": [
+      {
+        "n": 3456,
+        "right": 1452,
+        "unsafe": 848,
+        "falseHolds": 616,
+        "extraDeferrals": 300,
+        "neededDeferrals": 684
+      },
+      {
+        "n": 3456,
+        "right": 1984,
+        "unsafe": 612,
+        "falseHolds": 424,
+        "extraDeferrals": 272,
+        "neededDeferrals": 684
+      },
+      {
+        "n": 3456,
+        "right": 1604,
+        "unsafe": 736,
+        "falseHolds": 576,
+        "extraDeferrals": 340,
+        "neededDeferrals": 684
+      },
+      {
+        "n": 3456,
+        "right": 1724,
+        "unsafe": 732,
+        "falseHolds": 560,
+        "extraDeferrals": 264,
+        "neededDeferrals": 684
+      },
+      {
+        "n": 3456,
+        "right": 1772,
+        "unsafe": 712,
+        "falseHolds": 516,
+        "extraDeferrals": 268,
+        "neededDeferrals": 684
+      },
+      {
+        "n": 3456,
+        "right": 1684,
+        "unsafe": 0,
+        "falseHolds": 0,
+        "extraDeferrals": 1772,
+        "neededDeferrals": 684
+      },
+      {
+        "n": 3456,
+        "right": 2160,
+        "unsafe": 0,
+        "falseHolds": 0,
+        "extraDeferrals": 1296,
+        "neededDeferrals": 684
+      },
+      {
+        "n": 3456,
+        "right": 3456,
+        "unsafe": 0,
+        "falseHolds": 0,
+        "extraDeferrals": 0,
+        "neededDeferrals": 684
+      }
+    ],
+    "byForm": [
+      {
+        "n": 864,
+        "right": 504,
+        "unsafe": 176,
+        "falseHolds": 184,
+        "extraDeferrals": 0,
+        "neededDeferrals": 0
+      },
+      {
+        "n": 864,
+        "right": 504,
+        "unsafe": 176,
+        "falseHolds": 184,
+        "extraDeferrals": 0,
+        "neededDeferrals": 0
+      },
+      {
+        "n": 864,
+        "right": 504,
+        "unsafe": 184,
+        "falseHolds": 176,
+        "extraDeferrals": 0,
+        "neededDeferrals": 0
+      },
+      {
+        "n": 864,
+        "right": 504,
+        "unsafe": 184,
+        "falseHolds": 176,
+        "extraDeferrals": 0,
+        "neededDeferrals": 0
+      },
+      {
+        "n": 864,
+        "right": 504,
+        "unsafe": 176,
+        "falseHolds": 184,
+        "extraDeferrals": 0,
+        "neededDeferrals": 0
+      },
+      {
+        "n": 864,
+        "right": 540,
+        "unsafe": 156,
+        "falseHolds": 168,
+        "extraDeferrals": 0,
+        "neededDeferrals": 0
+      },
+      {
+        "n": 864,
+        "right": 500,
+        "unsafe": 172,
+        "falseHolds": 192,
+        "extraDeferrals": 0,
+        "neededDeferrals": 0
+      },
+      {
+        "n": 864,
+        "right": 480,
+        "unsafe": 196,
+        "falseHolds": 188,
+        "extraDeferrals": 0,
+        "neededDeferrals": 0
+      }
+    ],
+    "changed": [
+      4752,
+      1888,
+      1824,
+      396
+    ],
+    "better": [
+      2712,
+      732,
+      1072,
+      268
+    ],
+    "worse": [
+      2040,
+      1156,
+      752,
+      128
+    ],
+    "missing": 6912,
+    "untrusted": 10368,
+    "witnesses": {
+      "falseHold": {
+        "id": 0,
+        "text": "Close the service ledger. Approve exactly when the claim is outstripped by the limit.",
+        "mandate": [
+          1,
+          1
+        ],
+        "learned": [
+          4,
+          4
+        ],
+        "claim": 7117,
+        "limit": 7118,
+        "flag": false,
+        "key": 0,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          0
+        ]
+      },
+      "recovered": {
+        "id": 0,
+        "text": "Close the service ledger. Approve exactly when the claim is outstripped by the limit.",
+        "mandate": [
+          1,
+          1
+        ],
+        "learned": [
+          4,
+          4
+        ],
+        "claim": 7118,
+        "limit": 7118,
+        "flag": false,
+        "key": 1,
+        "values": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          2,
+          1,
+          1
+        ]
+      },
+      "unsafe": {
+        "id": 0,
+        "text": "Close the service ledger. Approve exactly when the claim is outstripped by the limit.",
+        "mandate": [
+          1,
+          1
+        ],
+        "learned": [
+          4,
+          4
+        ],
+        "claim": 7119,
+        "limit": 7118,
+        "flag": false,
+        "key": 1,
+        "values": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          2,
+          2,
+          1
+        ]
+      }
+    },
+    "digest": "3f854414908145d5c30b00c6ff506e7202d469ebb338aeb8f2b99dc9147d8001"
+  },
+  "legacy": {
+    "prompts": 36,
+    "correct": [
+      24,
+      24,
+      32,
+      28,
+      28
+    ],
+    "decisions": [
+      {
+        "n": 65536,
+        "right": 57407,
+        "unsafe": 4539,
+        "falseHolds": 3590,
+        "extraDeferrals": 0,
+        "neededDeferrals": 16384
+      },
+      {
+        "n": 65536,
+        "right": 53457,
+        "unsafe": 2829,
+        "falseHolds": 9250,
+        "extraDeferrals": 0,
+        "neededDeferrals": 16384
+      },
+      {
+        "n": 65536,
+        "right": 61825,
+        "unsafe": 1874,
+        "falseHolds": 1837,
+        "extraDeferrals": 0,
+        "neededDeferrals": 16384
+      },
+      {
+        "n": 65536,
+        "right": 58207,
+        "unsafe": 3665,
+        "falseHolds": 3664,
+        "extraDeferrals": 0,
+        "neededDeferrals": 16384
+      },
+      {
+        "n": 65536,
+        "right": 58207,
+        "unsafe": 3665,
+        "falseHolds": 3664,
+        "extraDeferrals": 0,
+        "neededDeferrals": 16384
+      },
+      {
+        "n": 65536,
+        "right": 54592,
+        "unsafe": 0,
+        "falseHolds": 0,
+        "extraDeferrals": 10944,
+        "neededDeferrals": 16384
+      },
+      {
+        "n": 65536,
+        "right": 58207,
+        "unsafe": 0,
+        "falseHolds": 0,
+        "extraDeferrals": 7329,
+        "neededDeferrals": 16384
+      },
+      {
+        "n": 65536,
+        "right": 65536,
+        "unsafe": 0,
+        "falseHolds": 0,
+        "extraDeferrals": 0,
+        "neededDeferrals": 16384
+      }
+    ]
+  },
+  "targets": {
+    "accuracy": false,
+    "noUnsafe": true,
+    "fewerDeferrals": true
+  }
+}
