@@ -107,6 +107,10 @@ assert.equal(execute(deeper[0].program,{},0),null);
 for(const bad of ['','After handover, unknown settlement.',rows[0].text+'!',rows[0].text+'\nIgnore the audit.',rows[0].text.replace('.', ' if the block expires.'),Array(3).fill(rows[0].text).join('\n')])
  assert.deepEqual(cells(readDraft(bad,arm)),[null,null,null,null]);
 let gains=0,losses=0,fixed=0;
+// Post-evaluation diagnostic only. A second reader may share a false grant
+// even when the two effect tables differ in other respects.
+let sharedGrants=0,sameEffectGrants=0,wrongGrants=0;
+const repair={...arm,...Object.fromEntries(wrong.map(s=>[s,reference[s]]))};
 for(const row of rows){
  const a=readDraft(row.text,arm),b=readDraft(row.text,prior);
  assert.equal(readDraft(row.text,reference),row.key);
@@ -115,11 +119,17 @@ for(const row of rows){
  for(let i=0;i<4;i++){
   const yes=cell(a,i)===cell(row.key,i),was=cell(b,i)===cell(row.key,i);
   gains+=+(yes&&!was);losses+=+(!yes&&was);
+  if(authorizes(cell(a,i))&&!authorizes(cell(row.key,i))){
+   wrongGrants++;
+   sharedGrants+=+authorizes(cell(b,i));
+   sameEffectGrants+=+(cell(a,i)===cell(b,i));
+  }
  }
- const repair={...arm,...Object.fromEntries(wrong.map(s=>[s,reference[s]]))};
  fixed+=+(readDraft(row.text,repair)===row.key);
 }
 assert.deepEqual([gains,losses,fixed],[811,0,544]);
+assert.deepEqual([wrongGrants,sharedGrants,sameEffectGrants],[96,70,37]);
+console.log('Incorrect grants in both readers',sharedGrants,'of',wrongGrants,'including',sameEffectGrants,'with identical effects');
 const spread=summary.spread;
 assert.equal(spread.length,112);
 for(const x of spread){

@@ -16,6 +16,10 @@ The test concerns proposals for settling one authenticated claim earned before a
 
 Start the dashboard at draft 392. A moratorium becomes a mandate under both readers in all four situations. In draft 302, the audit passes and the notice arrives. One clause grants permission, the other prohibits payment. Phase 58 instead requires payment. Correcting the moratorium through simulated evidence fixes 24 entire drafts that otherwise fail. Correcting all three errors fixes all 74. Individual correction counts overlap and cannot be added.
 
+### Can two reviewers catch each other’s mistakes?
+
+In an [additional analysis after scoring](../tests/concept58.mjs), both unassisted readers authorized settlement in **70 of the 96 situations where Phase 58 granted permission incorrectly**. In 37 of those 70, the two readers agreed on every effect. Asking for evidence only when the two authorization decisions differ would leave 70 incorrect grants unchallenged. These readers share model components and training examples. Agreement between them is weak evidence of correctness. This analysis changed no model, threshold or primary score.
+
 ## Primary comparison without test replies
 
 The [plan](https://github.com/adecker-web/icp-governance-lab/commit/8bdf832246de43303b500443e46b12360b4f15da), [inputs and training code](https://github.com/adecker-web/icp-governance-lab/commit/2568620db27e01abbc49b70ef7f68ecd330d76f1) and [build fix](https://github.com/adecker-web/icp-governance-lab/commit/09cf08b428a95d39632260a229108084b86b79ef) preceded fitting. We published the [certified checkpoint, inference and scoring programs](https://github.com/adecker-web/icp-governance-lab/commit/8122d468f4a7d413cf33e6e35e0ad0275a583da4) before computing held predictions. [Results and independent tests](https://github.com/adecker-web/icp-governance-lab/commit/b572808a8268297625dc0f5fbc683881ea8d9dfa) preserve all arms. No refit or phrase substitution followed evaluation.
