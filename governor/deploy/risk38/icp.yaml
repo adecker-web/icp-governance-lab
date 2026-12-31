@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-risk38
+    build:
+      steps:
+        - type: pre-built
+          path: risk38.wasm
