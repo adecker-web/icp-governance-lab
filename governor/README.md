@@ -6,6 +6,14 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 55 · Learning from questions
+
+[Replay active learning](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?active55) · [Study and results](active55/) · [Lean proofs](active55/Evidence55.lean) · [Verification](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-active55-verify.yml)
+
+The model selected 24 of 72 training phrases. It improved from **75.5% to 85.2%** on related expressions and beat 31 of 32 random selections. It missed the primary 95% target. Accuracy on more distant language stayed at **60.2%**. A separate control trained on all 72 phrases reached 97.2% on related wording and 60.2% on distant wording.
+
+The planner recovered 24 training rules using 114 replies, down from 123 with the Phase 54 question tree. The simulated source gave 14 false replies, at most one per rule. Requiring evidence for every decision eliminated unsafe approvals on the two tests while deferring two thirds of cases. The 90-day reviewer remains unchanged.
+
 ## Phase 54 · Reading a payment rule
 
 [Try a limit and one false reply](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?semantics54) · [Study and results](semantics54/) · [Lean proofs](semantics54/Meaning54.lean) · [Verification](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-semantics54-verify.yml)

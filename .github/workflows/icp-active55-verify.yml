@@ -76,6 +76,6 @@ jobs:
         working-directory: governor
         run: |
           set -euo pipefail
-          make -f active55/Makefile evaluate55
+          make -f active55/Makefile verify55
           git diff --exit-code -- active55 semantics54 discovery53 reasoning52 gen51 ui trial
-          sha256sum active55/*.lean active55/*.json active55/SEED
+          sha256sum active55/*.lean active55/*.json active55/SEED deploy/dashboard/site/*
