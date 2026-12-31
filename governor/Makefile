@@ -1099,3 +1099,22 @@ verify46: refit46 test46 dashboard
 	node tests/curriculum46-ui.mjs --bundle
 	node tests/learn45-ui.mjs --bundle
 	$(MAKE) ui
+
+.PHONY: test47 refit47 verify47
+test47:
+	python3 tests/adapt47-checks.py
+	node tests/adapt47.mjs
+	node tests/adapt47-ui.mjs
+
+refit47:
+	python3 expert42/restore.py
+	python3 learn45/features.py
+	node learn45/lab.mjs
+	python3 adapt47/common.py
+	python3 adapt47/experiment.py
+	python3 adapt47/generate.py
+
+verify47: refit47 test47 dashboard
+	node tests/adapt47-ui.mjs --bundle
+	node tests/curriculum46-ui.mjs --bundle
+	$(MAKE) ui

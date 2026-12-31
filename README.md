@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 47 · Detecting and recovering changed panel rules
+
+[Try the ownership test](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?adapt47) · [Results and Lean proofs](governor/adapt47/) · [Run an independent challenge](governor/adapt47/#independent-challenge) · [Verification runs](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-adapt47-verify.yml)
+
+Eight questions distinguish the proposed panel rule from all 17,835 alternatives in the simulation. Recovering any rule from scratch takes at most 15 binary answers. Lean checked both worst-case limits. A pair of panels with identical measurements shows why five yes votes can conceal different numbers of approving owners. These results assume accurate answers within a fixed rule class. No live changes are authorized by the learner.
+
 ## Phase 46 · Autonomous curriculum generation
 
 [Try a panel](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?curriculum46) · [Results and proof index](governor/curriculum46/DASHBOARD.md) · [Reproduce the study](governor/curriculum46/) · [Verification runs](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-curriculum46-verify.yml)
