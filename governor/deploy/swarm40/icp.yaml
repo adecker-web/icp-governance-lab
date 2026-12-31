@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-swarm40
+    build:
+      steps:
+        - type: pre-built
+          path: swarm40.wasm
