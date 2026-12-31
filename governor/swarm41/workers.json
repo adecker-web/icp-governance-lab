@@ -1,0 +1,12 @@
+{
+  "modules": {
+    "economy": "e62c68e8fde91255b2e4abf7b8d25324531d03c7775b15eff998aa80066a0aa3",
+    "ledger": "788e9afbfe2616586502b9449a6c84edf36a57b282f939ebc832ec482e2fff4b",
+    "protocol": "39bcc26b7011a8bf9d05ca8c8f97de5c89e19506feab3557057de37729be1a21",
+    "risk": "5231f00465166c935fff06228d8d99022fbaeb3d77990046ecf72d190509843a",
+    "revenue": "dd51b49dea6dce816245693dce8e1541ca1b5a44a8dd89fdab5652a4571320ac",
+    "exit": "adbb90775010fdfd0fb5eea6ef81af97a9e097e650fcd09c548f7b4bb827d44b",
+    "challenge": "c9ff03b53dbd51cb508f5aff2844e5c77f8e79e55ba35b1d986db3007eb3b823"
+  },
+  "material": "0ed493bc59cbe2d722bed087b68bc77b3f2dcb869f0606c97e48d1fc9be76216"
+}

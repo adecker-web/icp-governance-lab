@@ -1,0 +1,36 @@
+canisters:
+  - name: governance-41-economy
+    build:
+      steps:
+        - type: pre-built
+          path: economy.wasm
+  - name: governance-41-ledger
+    build:
+      steps:
+        - type: pre-built
+          path: ledger.wasm
+  - name: governance-41-protocol
+    build:
+      steps:
+        - type: pre-built
+          path: protocol.wasm
+  - name: governance-41-risk
+    build:
+      steps:
+        - type: pre-built
+          path: risk.wasm
+  - name: governance-41-revenue
+    build:
+      steps:
+        - type: pre-built
+          path: revenue.wasm
+  - name: governance-41-exit
+    build:
+      steps:
+        - type: pre-built
+          path: exit.wasm
+  - name: governance-41-challenge
+    build:
+      steps:
+        - type: pre-built
+          path: challenge.wasm

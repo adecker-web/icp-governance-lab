@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-council41
+    build:
+      steps:
+        - type: pre-built
+          path: council41.wasm

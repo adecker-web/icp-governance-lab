@@ -1,0 +1,4 @@
+service : {
+  review : (blob) -> (blob) query;
+  challenge : (blob) -> (blob) query;
+}
