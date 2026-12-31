@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-compose61
+    build:
+      steps:
+        - type: pre-built
+          path: train.wasm
