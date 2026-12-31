@@ -1,0 +1,93 @@
+name: Measure new Phase 67 candidates
+on:
+  push:
+    branches: [main]
+    paths:
+      - governor/rehearse67/queue.mjs
+      - .github/workflows/icp-rehearse67-pairs.yml
+  workflow_dispatch:
+  schedule:
+    - cron: '9,29,49 * 31 12 *'
+    - cron: '9,29,49 * * 1,2 *'
+    - cron: '9,29,49 * 1-30 3 *'
+permissions:
+  contents: read
+concurrency:
+  group: icp-rehearse67
+  cancel-in-progress: false
+jobs:
+  measure:
+    if: github.repository == 'adecker-web/icp-governance-lab' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    outputs:
+      trace: ${{ steps.test.outputs.trace }}
+    steps:
+      - id: window
+        run: |
+          if [ "$(date -u +%s)" -lt 1806388800 ]; then echo "active=yes" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        if: steps.window.outputs.active == 'yes'
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        if: steps.window.outputs.active == 'yes'
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Read certified candidate revisions
+        if: steps.window.outputs.active == 'yes'
+        id: queue
+        working-directory: governor
+        run: |
+          set -euo pipefail
+          npm ci --ignore-scripts --omit=dev --no-fund --no-audit
+          node rehearse67/queue.mjs --pending
+      - name: Rehearse on a disposable runner with read-only repository permission
+        id: test
+        if: steps.queue.outputs.pending > 0
+        working-directory: governor
+        run: |
+          set -euo pipefail
+          npm ci --ignore-scripts --no-fund --no-audit
+          python3 -m pip install ziglang==0.14.1
+          bash rehearse67/setup.sh
+          timeout 13m node rehearse67/queue.mjs --measure
+  publish:
+    needs: measure
+    if: needs.measure.outputs.trace != ''
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Recheck the transcript, source and published binary digest on a fresh runner
+        id: record
+        working-directory: governor
+        env:
+          REHEARSAL: ${{ needs.measure.outputs.trace }}
+        run: |
+          set -euo pipefail
+          npm ci --ignore-scripts --omit=dev --no-fund --no-audit
+          node rehearse67/queue.mjs --append
+      - name: Publish just this record and its index
+        env:
+          REV: ${{ steps.record.outputs.revision }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          [[ "$REV" =~ ^[a-f0-9]{40}$ ]]
+          git add -- governor/rehearse67/feed.txt "governor/rehearse67/results/$REV.json"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Publish Phase 67 rehearsal for $REV"
+          gh auth setup-git
+          git push origin HEAD:main

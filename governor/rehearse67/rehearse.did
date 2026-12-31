@@ -1,0 +1,22 @@
+type V = vec nat;
+type Stamp =
+ record {
+   count: nat;
+   envelope: blob;
+ };
+service : {
+  assess: (v: V) -> (V) query;
+  recover: (cut: nat, total: nat, redo: nat, mode: nat) -> (V) query;
+  snapshot: () ->
+   (record {
+      clock: nat;
+      issue: text;
+      last: nat;
+      pending: nat;
+      proof: opt blob;
+      scans: nat;
+      stamps: vec Stamp;
+      wire: text;
+    }) query;
+  witness: () -> (blob) query;
+}

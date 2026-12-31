@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-rehearse67
+    build:
+      steps:
+        - type: pre-built
+          path: rehearse.wasm
