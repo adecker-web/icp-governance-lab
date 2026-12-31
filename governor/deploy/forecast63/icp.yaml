@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-forecast63
+    build:
+      steps:
+        - type: pre-built
+          path: forecast.wasm

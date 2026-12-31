@@ -1,0 +1,11 @@
+service : {
+  snapshot: () ->
+   (record {
+      clock: nat;
+      last: nat;
+      note: text;
+      proof: opt blob;
+      scans: nat;
+      wire: text;
+    }) query;
+}
