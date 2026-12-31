@@ -6,6 +6,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 48 · One false answer and common control
+
+[Replay the challenge](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?robust48) · [Code, proofs and evidence](robust48/) · [Verification runs](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-robust48-verify.yml)
+
+The learner recovered each of 17,836 fixed rules with up to one false answer in at most **19 binary answers** when comparisons of two panels were allowed. This took up to 30 panel evaluations. Asking only about one panel at a time took up to 23 answers. The control checker found every recorded shared owner in the complete synthetic cases. A false disclosure that hides every link can still pass. The seven SSGI Training Lab departments share one technical controller.
+
 ## Phase 47 · Detecting and recovering changed panel rules
 
 [Try the ownership test](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?adapt47) · [Results and Lean proofs](adapt47/) · [Run an independent challenge](adapt47/#independent-challenge) · [Verification runs](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-adapt47-verify.yml)

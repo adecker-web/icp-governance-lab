@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 48 · One false answer and common control
+
+[Replay the challenge](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?robust48) · [Code, proofs and evidence](governor/robust48/) · [Verification runs](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-robust48-verify.yml)
+
+The learner recovered each of 17,836 fixed rules with up to one false answer in at most **19 binary answers** when comparisons of two panels were allowed. This took up to 30 panel evaluations. Asking only about one panel at a time took up to 23 answers. The control checker found every recorded shared owner in the complete synthetic cases. A false disclosure that hides every link can still pass. The seven SSGI Training Lab departments share one technical controller.
+
 ## Phase 47 · Detecting and recovering changed panel rules
 
 [Try the ownership test](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?adapt47) · [Results and Lean proofs](governor/adapt47/) · [Run an independent challenge](governor/adapt47/#independent-challenge) · [Verification runs](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-adapt47-verify.yml)
