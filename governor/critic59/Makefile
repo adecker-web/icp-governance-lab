@@ -7,6 +7,8 @@ test59:
 	node critic59/receipt.mjs
 	node critic59/verify.mjs
 	node critic59/score.mjs
+	node critic59/score.mjs --stress
+	node critic59/beyond.mjs
 	node tests/critic59.mjs
 
 refit59:
@@ -26,6 +28,8 @@ evaluate59: refit59
 	python3 critic59/encode.py held
 	python3 critic59/predict.py
 	python3 critic59/examples.py
+	python3 critic59/encode.py stress
+	python3 critic59/predict.py --stress
 	$(MAKE) -f critic59/Makefile test59
 
 verify59: evaluate59

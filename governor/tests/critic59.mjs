@@ -104,3 +104,43 @@ assert.equal(m.verified.bad,0);
 assert.equal(m.absent.held,m.reader.good);
 console.log('Verified certified weights, disjoint examples, malformed sources, two wrong replies and',threats,'counterexamples.');
 console.log(totals);
+const stress=json('stress'),rank=json('stress-predictions');
+assert.equal(new Set(words.concat(stress.flat())).size,768);
+assert.equal(rank.model,models.model);
+const challengeRows=reports(stress,rank.arms),secondary=json('stress-summary');
+let mistakes=0,shared=0,retained=0,paths=0;
+for(const r of challengeRows)for(let w=0;w<4;w++){
+ if(!accepts(r.models.native,w))continue;
+ const q=guide(r,w),truth=pack(r.ref,w),ok=accepts(r.ref,w);
+ const n=r.ref.bits.length;
+ assert.equal(allow(truth),ok);
+ assert.equal(allow(challenge(r.text,rank.arms.native,w).t),false);
+ if(!ok){
+  mistakes++;
+  if(q.every(allow))shared++;
+ }else retained++;
+ const normal=simulate(open,n,truth,q);
+ for(let at=-1;at<normal.used;at++){
+  const z=simulate(open,n,truth,q,at);
+  const live=domain(n).filter(t=>z.steps.filter(([j,b])=>(t>>j&1)!==b).length<=1);
+  assert.ok(live.includes(truth)&&live.every(m=>allow(m)===ok));
+  assert.equal(z.result,ok?'grant':'block');
+  paths++;
+ }
+}
+const sm=secondary.methods;
+assert.deepEqual([mistakes,shared,retained,paths],[sm.reader.bad,sm.unanimous.bad,sm.verified.good,secondary.costs.guided.traces]);
+assert.equal(sm.verified.bad,0);
+const extra=json('beyond');
+assert.equal(extra.errors,mistakes);
+if(extra.first){
+ const {i,w,bits}=extra.first,r=challengeRows[i],actual=pack(r.ref,w);
+ assert.equal(allow(actual),false);
+ const v=open(r.ref.bits.length,guide(r,w));let faults=0;
+ for(const bit of bits){
+  const j=v.status().j;
+  faults+=+(bit!==(actual>>j&1));v.reply(j,bit);
+ }
+ assert.equal(faults,2);assert.equal(v.status().result,'grant');
+}
+console.log('Secondary',mistakes,'wrong grants,',shared,'shared,',paths,'checked paths,',retained,'supported grants retained.');

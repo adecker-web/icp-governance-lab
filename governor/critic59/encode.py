@@ -35,11 +35,20 @@ def corpus():
         assert all(re.fullmatch('[a-z]+( [a-z]+)*',s) and len(s)<=72 for s in rows)
         seen.update(rows)
         result[part]=rows
+    if (src/'stress.json').exists():
+        raw=(src/'stress.json').read_bytes()
+        assert sha(raw)=='9ab0ec19250c472f4f2181c8f8b079cab35d5811203c68ade159081bdc2e5857'
+        groups=json.loads(raw)
+        assert len(groups)==6 and all(len(g)==16 for g in groups)
+        rows={s:y for y,g in enumerate(groups) for s in g}
+        assert len(rows)==96 and seen.isdisjoint(rows)
+        assert all(re.fullmatch('[a-z]+( [a-z]+)*',s) and len(s)<=72 for s in rows)
+        result['stress']=rows
     return result
 
 def instances(split):
     sets=corpus()
-    return [(s,int(y>=4)) for name in (('old','extra') if split=='train' else ('held',)) for s,y in sorted(sets[name].items())]
+    return [(s,int(y>=4)) for name in (('old','extra') if split=='train' else (split,)) for s,y in sorted(sets[name].items())]
 
 def lexical(s,kind):
     # Signed word-position features for the reader. The word critic instead
@@ -70,8 +79,8 @@ def training_critics(sets):
     return b''.join(struct.pack('<i',k)+lexical(s,part) for part in ('words','letters') for s,k in sorted(sets[part].items()))
 
 def extract(split):
-    assert split in ('train','held')
-    if split=='held':assert (src/'receipt.json').exists()
+    assert split in ('train','held','stress')
+    if split!='train':assert (src/'receipt.json').exists()
     sets=corpus()
     seq=instances(split)
     # Preserve the Phase 58 practice center. No centering or fitting on test data.
@@ -107,6 +116,6 @@ def extract(split):
         batch+=b''.join(struct.pack('<i',practice[s]) for s,t in seq)+training_critics(sets)
         assert len(batch)==8597760
     else:
-        save('previous.json',baseline)
+        save(('stress-' if split=='stress' else '')+'previous.json',baseline)
     print(split,len(seq),len(batch),save(split+'.bin',batch),flush=True)
 if __name__=='__main__':extract(sys.argv[1])

@@ -8,7 +8,12 @@ import {cell,clash} from '../scope57/logic.mjs';
 const src='critic59/',out='build/59/';
 const json=p=>JSON.parse(read(p+'.json'));
 const manifest=json(src+'manifest'),language=json(src+'language'),policy=json(src+'plan');
-const preds=json((exists(out+'predictions.json')?out:src)+'predictions');
+const stress=process.argv.includes('--stress'),prefix=stress?'stress-':'';
+if(stress){
+ assert.equal(createHash('sha256').update(read(src+'stress.json')).digest('hex'),'9ab0ec19250c472f4f2181c8f8b079cab35d5811203c68ade159081bdc2e5857');
+ language.held=json(src+'stress');
+}
+const preds=json((exists(out+prefix+'predictions.json')?out:src)+prefix+'predictions');
 for(const s of ['plan','language'])assert.equal(createHash('sha256').update(read(src+s+'.json')).digest('hex'),manifest[s]);
 assert.equal(preds.model,manifest.model);
 const {arms}=preds;
@@ -96,6 +101,6 @@ assert.equal(methods.absent.good+methods.absent.bad,0);
 assert.equal(methods.short.bad,0);
 const summary={scores,entitlement,qualified,methods,costs,challenge:{shared,allWrongSame,edits,conflict},examples};
 const result=JSON.stringify(summary)+'\n';
-if(exists(src+'summary.json'))assert.equal(read(src+'summary.json','utf8'),result);
-write(out+'summary.json',result);
+if(exists(src+prefix+'summary.json'))assert.equal(read(src+prefix+'summary.json','utf8'),result);
+write(out+prefix+'summary.json',result);
 console.log(JSON.stringify({entitlement,qualified,methods,costs,shared,allWrongSame,edits,conflict,examples}));
