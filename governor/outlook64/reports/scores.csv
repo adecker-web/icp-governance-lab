@@ -1,0 +1,8 @@
+kind,target,weeks,events,loss_type,Gen 2 + history,Historical mean,Without language,Prior week,within_p10_p90
+prospective,Upgrade failure,0,0,Brier,,,,,
+prospective,Rollout reversal,0,0,Brier,,,,,
+prospective,Messages per second,0,,MAE,,,,,
+prospective,Million cycles per second,0,,MAE,,,,,
+prospective,ICP burned,0,,MAE,,,,,
+prospective,Gross ICP issued,0,,MAE,,,,,
+prospective,Net supply change,0,,MAE,,,,,

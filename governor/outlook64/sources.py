@@ -53,7 +53,7 @@ def history():
             if g not in (0,1,2,3,4,6):continue
             rows.append([int(r['id']),int(r['filed']),int(r['event']),int(r['failed']),min(g,5),r['old'],r['next'],int(r['bp'] or 0)])
     return rows
-def live_actions(a,b):
+def live_actions(a,b,coverage=None):
     # Require a continuous ID range through the leading and trailing boundaries.
     idx={}
     for offset in range(0,50000,100):
@@ -77,6 +77,9 @@ def live_actions(a,b):
         row=json.loads(Path('forecast63/opening.json').read_bytes())['wire'].splitlines()[1].split(',')
         assert int(row[3])>b and int(row[4])==ids[-1] and int(row[6])==idx[ids[-1]][0]
     assert [idx[i][0] for i in ids]==sorted(x[0] for x in idx.values())
+    if coverage is not None:
+        coverage.update(first=ids[0],last=ids[-1],count=len(ids),oldest=idx[ids[0]][0],latest=idx[ids[-1]][0],
+                        anchor='forecast63/opening.json' if idx[ids[-1]][0]<b else 'index')
     rows=[]
     for i in ids:
         filed,r=idx[i]
@@ -89,8 +92,9 @@ def live_actions(a,b):
         if not t:
             assert r['status'] in ('OPEN','REJECTED','ADOPTED')
             continue
-        if t>=b:continue
+        assert r['status']==('FAILED' if failed else 'EXECUTED')
         assert not (failed and r['executed_timestamp_seconds'])
+        if t>=b:continue
         g=names.index(kind)
         p=r['payload'] if g==3 else None
         info=[p['old_replica_version_id'],p['new_replica_version_id'],round(p['deployment_progress']*10000)] if g==3 else ['', '',0]
@@ -127,8 +131,9 @@ def read_period(a):
     assert a%day==0 and first-10*day<=a<=first+12*week
     assert int(time.time())>=a+week
     days=series(a,a+week)
-    events=live_actions(a,a+week)
-    return dict(days=days,events=events,summary=aggregate(a,days,events))
+    coverage={}
+    events=live_actions(a,a+week,coverage)
+    return dict(days=days,events=events,summary=aggregate(a,days,events),coverage=coverage)
 if __name__=='__main__':
     if len(sys.argv)>1 and sys.argv[1]=='period':
         a=int(sys.argv[2])
