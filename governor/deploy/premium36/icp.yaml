@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-premium36
+    build:
+      steps:
+        - type: pre-built
+          path: premium36.wasm
