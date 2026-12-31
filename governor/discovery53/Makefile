@@ -1,6 +1,6 @@
 # Invoke from governor/. No signing credentials or deployment commands.
 .DEFAULT_GOAL := test53
-.PHONY: test53 refit53 evaluate53
+.PHONY: test53 refit53 evaluate53 verify53
 
 test53:
 	mkdir -p build/53
@@ -24,3 +24,9 @@ evaluate53:
 	cmp build/53/routes.json discovery53/routes.json
 	$(MAKE) -f discovery53/Makefile test53
 	python3 discovery53/audit.py
+
+verify53: evaluate53
+	$(MAKE) dashboard
+	node tests/discovery53-ui.mjs --bundle
+	node tests/reasoning52-ui.mjs --bundle
+	$(MAKE) ui

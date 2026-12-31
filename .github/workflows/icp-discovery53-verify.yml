@@ -72,6 +72,6 @@ jobs:
         working-directory: governor
         run: |
           set -euo pipefail
-          make -f discovery53/Makefile evaluate53
+          make -f discovery53/Makefile verify53
           git diff --exit-code -- discovery53 reasoning52 gen51 ui trial
-          sha256sum discovery53/*.lean discovery53/*.json discovery53/SEED
+          sha256sum discovery53/*.lean discovery53/*.json discovery53/SEED deploy/dashboard/site/*

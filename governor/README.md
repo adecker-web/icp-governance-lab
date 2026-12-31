@@ -6,6 +6,14 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 53 · Learning a ledger rule
+
+[Try two false reports](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?discovery53) · [Study, code and results](discovery53/) · [Lean proofs](discovery53/Reports53.lean) · [Reproduction](https://github.com/adecker-web/icp-governance-lab/actions/runs/52989341956)
+
+The numerical learner recovered **16,384 of 16,384** hidden formulas. The instruction reader misclassified 12 of 36 prompts. Together they got **57,407 of 65,536** simulated decisions right (87.6%), below the 95% target. Verification prevented all 4,539 unsafe approvals in the main test and deferred 16,402 complete submissions. Supplying the trusted comparison directly gave perfect scores with either the learned or exact formula.
+
+For these four-variable integer rules, six reports are optimal for one false answer. Two arranged errors defeated the six-report check. A separate eight-report method fixed all 12,288 targeted examples. Lean verified that eight are optimal for two errors, even allowing adaptive questions. The proof assumes trusted probe identities and bounded unit adjustments. The original 90-day trial continues unchanged.
+
 ## Phase 52 · Decisions under challenge
 
 [Edit a claim and remove one report](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?reasoning52) · [Results, code and proofs](reasoning52/) · [Verification runs](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-reasoning52-verify.yml)

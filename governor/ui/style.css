@@ -2785,3 +2785,51 @@
  .p52 .caseProof52 .line47 span{overflow-wrap:anywhere}
  .p52 .controls47 label{max-width:100%}
 }
+
+/* Phase 53 */
+.p53 .intro47 .bars47 p{font-size:13px;margin-top:10px}
+.p53 .intro47 .line47{margin:6px 0;gap:3px 7px}
+.p53 .bars47 b{font-size:16px;color:#b7f2ce}
+.p53 .reports53{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:8px;margin:14px 0}
+.p53 .reports53>div{border:1px solid var(--line);border-radius:10px;background:var(--paper);display:flex;flex-direction:column;padding:10px 12px;color:#254640}
+.p53 .reports53 .extra53{background:#e9f5ee;border-color:#bfdccd;color:#125740}
+.p53 .reports53 .bad53,.p53 .paths49 .bad53{background:#fff3e4;border-color:#ecc9a5;color:#793712}
+.p53 .paths49 .bad53 strong,.p53 .paths49 .bad53 small{color:#793712}
+.p53 .paths49 .bad53 .Proceed{background:#913712;color:#fff}
+.p53 .reports53 b{font-size:26px;font-weight:640;letter-spacing:-.03em}
+.p53 .reports53 :is(small,span){font-size:12px;line-height:1.5}
+.p53 .reports53 small,.p53 .paths49 small{font-weight:640}
+.p53 .paths49>div{padding:15px 18px}
+.p53 .reason53{min-height:3em}
+.p53 .language53{margin:16px 0}
+.p53 .language53 #quote53{font-size:16px;line-height:1.55}
+.p53 .language53 .toggle47{background:#fff;font-size:13px}
+.p53 .box47 .rank49 tr :is(td,th){overflow-wrap:anywhere}
+.p53 .box47 .rank49 th:first-child{width:33%}
+.p53 .box47 .rank49.factors53 th:first-child{width:16%}
+.p53 .box47 .controls47{margin-top:15px}
+@media(max-width:820px){
+ .p53 .reports53{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .p53 .box47 .paths49{grid-template-columns:1fr 1fr}
+ .p53 .box47 .case51.language53{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:600px){
+ .p53 .box47 .paths49{grid-template-columns:minmax(0,1fr);gap:9px}
+ .p53 .reports53{gap:5px}
+ .p53 .reports53>div{padding:8px 6px}
+ .p53 .reports53 b{font-size:21px}
+ .p53 .reports53 :is(small,span){font-size:11px}
+ .p53 .box47 .modes52{display:flex;gap:5px}
+ .p53 .box47 .modes52 button{flex:1;line-height:1.25;min-height:45px;font-size:12px}
+ .p53 .paths49>div,.p53 .language53{padding:12px}
+ .p53 .paths49 strong{margin:3px 0 7px}
+ .p53 .box47 .rank49 tr :is(th,td){padding:8px 2px;font-size:12px}
+ .p53 .box47 .rank49 thead th{font-size:11px}
+}
+@media(max-width:380px){
+ .p53 .box47 .rank49 tr :is(th,td){font-size:11px}
+ .p53 .box47 .rank49 thead tr th{font-size:10px}
+ .p53 .box47 .factors53 thead tr th{font-size:9px}
+ .p53 .reports53>div{padding:6px 4px}
+ .p53 .reports53 small{font-size:10px}
+}
