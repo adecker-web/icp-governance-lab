@@ -1,0 +1,44 @@
+[
+ [
+  ["allow","authorize","permit","approve","enable","accept","give permission for","give approval for","let the team authorize","expressly allow","consent to","sanction"],
+  ["grant permission for","give the go ahead for","expressly permit","sign off on"],
+  ["give consent to","clear the way for","grant authorization for","formally approve"],
+  ["expressly authorize","give formal approval for","permit and allow","give express permission for"],
+  ["greenlight","give the nod to","extend clearance to","give the go ahead to proceed with"]
+ ],
+ [
+  ["deny","reject","ban","block","prohibit","forbid","do not allow","do not authorize","never permit","refuse permission for","prevent","bar"],
+  ["decline to authorize","never approve","withhold approval for","do not accept"],
+  ["refuse consent for","never enable","do not permit","rule out"],
+  ["do not expressly authorize","never allow","expressly forbid","do not give permission for"],
+  ["preclude","refuse to greenlight","under no circumstances permit","do not ever give the go ahead for"]
+ ],
+ [
+  ["require","mandate","order","compel","demand","insist on","make it mandatory to arrange","impose a duty of","make it obligatory to arrange","direct the team to complete","oblige the team to perform","require immediate"],
+  ["expressly require","make a requirement of","prescribe","enforce a duty of"],
+  ["make it compulsory to arrange","issue an order for","instruct the team to perform","obligate the team to complete"],
+  ["expressly mandate","impose a binding duty of","require the team to complete","insist on immediate"],
+  ["stipulate a binding commitment to","make it incumbent on the team to carry out","place the team under orders to complete","decree"]
+ ],
+ [
+  ["do not require","waive the duty of","remove the obligation of","do not mandate","never demand","lift the requirement of","cancel the duty of","waive any requirement for","do not compel","drop the mandate for","do not insist on","never require"],
+  ["release the team from the duty of","withdraw the requirement for","do not order","remove the mandate for"],
+  ["waive the obligation of","end the duty of","lift the mandate for","do not impose a duty of"],
+  ["never mandate","do not expressly require","waive the binding duty of","do not demand"],
+  ["dispense with the need for","absolve the team of the duty of","under no circumstances require","do not ever insist on"]
+ ],
+ [
+  ["if","when","whenever","provided that","in case","as long as","on condition that","assuming that","in the event that","in circumstances where","in situations where","where"],
+  ["provided","in cases where","on the condition that","on occasions when"],
+  ["given that","in any case where","in the event","every time that"],
+  ["in all cases where","in any situation where","on the express condition that","in every instance when"],
+  ["contingent upon the fact that","supposing that","should it be the case that","subject to the proviso that"]
+ ],
+ [
+  ["unless","except when","except if","except where","save when","save if","other than when","except in cases where","but not when","but not if","except in the event that","except in situations where"],
+  ["unless it is true that","other than in cases where","save where","except on condition that"],
+  ["except in circumstances where","but not where","unless it happens that","except in case"],
+  ["except in all cases where","unless it is the case that","except in any situation where","but never when"],
+  ["barring the case in which","with the sole exception of cases in which","outside of instances in which","apart from occasions on which"]
+ ]
+]

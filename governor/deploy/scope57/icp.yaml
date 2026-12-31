@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-scope57
+    build:
+      steps:
+        - type: pre-built
+          path: train.wasm
