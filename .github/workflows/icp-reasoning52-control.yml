@@ -1,0 +1,52 @@
+name: Replay Phase 52 original decoder
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/icp-reasoning52-control.yml
+      - governor/reasoning52/SEED
+      - governor/reasoning52/evaluate.py
+      - governor/reasoning52/cards.py
+      - governor/reasoning52/prepare.sh
+      - governor/reasoning52/capture.py
+      - governor/gen51/**
+      - governor/reasoning52/manifest.json
+      - governor/reasoning52/receipt.*
+      - governor/specialist/**
+      - governor/sgm/**
+      - governor/sgm2/**
+      - governor/sgm3/**
+      - governor/expert42/**
+      - governor/swarm41/**
+      - governor/economics/digest.zig
+      - governor/package*.json
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  control:
+    timeout-minutes: 35
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: governor
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Restore the public checkpoint, prompts and task heads
+        run: |
+          set -euo pipefail
+          npm ci --ignore-scripts --no-fund --no-audit --omit=dev
+          python3 -m pip install numpy==2.3.5
+          bash reasoning52/prepare.sh
+      - name: Recompute all original Gen 2 predictions and department responses
+        run: |
+          set -euo pipefail
+          python3 -u reasoning52/evaluate.py prior
+          sha256sum reasoning52/SEED build/52/cards.json build/52/prior.json
+          git diff --exit-code -- gen51 reasoning52
