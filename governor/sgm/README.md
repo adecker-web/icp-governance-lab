@@ -11,6 +11,12 @@
 
 The worker is part of the same reviewer. It has no separate vote. Both share the SSGI controller. The [reviewer interface](sgm.did) offers queries only. Calling `assess` checks an example policy input. It does not run the model or add a journal entry.
 
+## Phase 29 · Verifiable services for 49,000 agents
+
+[**Test the six $100 offers**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?verification) · [Study and results](../verification/) · [Paid pilot design](../verification/PILOT.md) · [Training Lab certificate](../verification/receipt.json)
+
+Spending controls show the strongest modeled buyer value. Independent quote checks generate the most compute among qualifying offers. At $58.8M of annualized bills they produce $2.66M of fresh compute purchases under the assumptions. No registered plan met the full exit and holder criteria. The study separates existing compute charges from a hypothetical fee and includes 48 synthetic verification examples.
+
 ## Phase 28 · What would 49,000 AI agents buy for $100 a month?
 
 [**Compare six products**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?products) · [Study and results](../products/) · [Paid pilot design](../products/PILOT.md) · [Training Lab certificate](../products/receipt.json)

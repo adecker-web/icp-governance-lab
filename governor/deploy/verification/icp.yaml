@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-verification
+    build:
+      steps:
+        - type: pre-built
+          path: verification.wasm

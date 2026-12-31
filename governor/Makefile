@@ -686,3 +686,18 @@ test28:
 replay28: products
 	node tests/products-worker.mjs
 	$(MAKE) test28
+
+.PHONY: verification test29 replay29
+verification: | build
+	python3 verification/build.py
+
+test29:
+	node tests/verification.mjs
+	node tests/verification-ui.mjs
+	node verification/archive.mjs --offline
+	node verification/report.mjs
+	cmp build/29/summary.json verification/summary.json
+
+replay29: verification
+	node tests/verification-worker.mjs
+	$(MAKE) test29
