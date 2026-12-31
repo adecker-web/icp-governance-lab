@@ -1,0 +1,2 @@
+checkpoint,as_of_utc,eligible,excluded,scored,reversed,incidents,gen2_brier,history_brier,pooled_brier,risk_hits,risk_misses,risk_false_alarms,source_coverage,source_hits,source_misses,source_false_alarms,healthy
+0,2026-12-31 20:58:52 UTC,0,0,0,0,0,,,,0,0,0,0,0,0,0,1

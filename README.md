@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 65 · Proposal consequences
+
+[Live dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?impact65) · [Model and study](governor/impact65/) · [Replay](governor/impact65/replay.csv) · [Prospective scores](governor/impact65/reports/scores.csv) · [Permanent exit scenarios](governor/impact65/scenarios.csv)
+
+The SSGI Training Lab compares a rollout as filed, a half step and no execution. Across 58 historical stages the source check caught both reversals from a single incident. The new probability model missed both and had higher error than the pooled rate. Live scoring starts with eligible January 2027 filings. The dashboard also tests the supply effects of ending staking immediately across four horizons. The 90-day trial and reviewer authority are unchanged.
+
 ## Phase 64 · Weekly network outlook
 
 [Live dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?outlook64) · [Study and source](governor/outlook64/) · [First forecast](governor/outlook64/opening.csv) · [Public ledger](governor/outlook64/reports/ledger.json) · [Scores](governor/outlook64/reports/scores.csv)

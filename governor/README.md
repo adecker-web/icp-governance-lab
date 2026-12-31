@@ -6,6 +6,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 65 · Proposal consequences
+
+[Live dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?impact65) · [Model and study](impact65/) · [Replay](impact65/replay.csv) · [Prospective scores](impact65/reports/scores.csv) · [Permanent exit scenarios](impact65/scenarios.csv)
+
+The SSGI Training Lab compares a rollout as filed, a half step and no execution. Across 58 historical stages the source check caught both reversals from a single incident. The new probability model missed both and had higher error than the pooled rate. Live scoring starts with eligible January 2027 filings. The dashboard also tests the supply effects of ending staking immediately across four horizons. The 90-day trial and reviewer authority are unchanged.
+
 ## Phase 64 · Weekly network outlook
 
 [Live dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?outlook64) · [Study and source](outlook64/) · [First forecast](outlook64/opening.csv) · [Public ledger](outlook64/reports/ledger.json) · [Scores](outlook64/reports/scores.csv)
