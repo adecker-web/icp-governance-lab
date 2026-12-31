@@ -35,7 +35,7 @@ if(import.meta.main)await subnet(async pic=>{
     await pic.queryCall({canisterId,method:'snapshot',arg:IDL.encode([],[])}))[0];
   await pic.installCode({canisterId,wasm:prior});
   const before=await snapshot();
-  await pic.upgradeCanister({canisterId,wasm:next});
+  await pic.upgradeCanister({canisterId,wasm:next,upgradeModeOptions:{skip_pre_upgrade:[],wasm_memory_persistence:[{keep:null}]}});
   const after=await snapshot();
   assert.equal(after.wire,before.wire);
   assert.equal(after.pending,before.pending);
