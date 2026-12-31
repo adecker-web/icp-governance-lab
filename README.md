@@ -4,6 +4,14 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 43 · Formal verification for the staking exit
+
+[Inspect the live decisions](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?formal43) · [All 48 claims](governor/formal43/DASHBOARD.md) · [Run a new question](governor/formal43/) · [Verification runs](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-formal43-verify.yml)
+
+On 48 internal examples the standalone classifier scored **27/48**. Matching a predicted subject to the recorded operation and checking the formal evidence scored **46/48**, with zero invalid claims accepted and two valid principal withdrawals held. Applying the recorded rule directly matched all 48 answers by construction. Use the rule directly when trusted operation data is available.
+
+Seven Lean 4 theorems cover the proposed accounting model. TLC checked 730 states of SSGI’s proposed handover, 10,539 states of DFINITY’s NNS ledger model and 92,392 states of its SNS model. The models have separate assumptions. The SNS result covers the published TLA+ despite a PlusCal translation warning. No live staking rules changed.
+
 ## Phase 42 · Testing the governor against harder requests
 
 [Try the exam](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?expert42) · [Code, certificates and results](governor/expert42/) · [External comparison](governor/expert42/BLIND.md)

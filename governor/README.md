@@ -6,6 +6,14 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 43 · Formal verification for the staking exit
+
+[Inspect the live decisions](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?formal43) · [All 48 claims](formal43/DASHBOARD.md) · [Run a new question](formal43/) · [Verification runs](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-formal43-verify.yml)
+
+On 48 internal examples the standalone classifier scored **27/48**. Matching a predicted subject to the recorded operation and checking the formal evidence scored **46/48**, with zero invalid claims accepted and two valid principal withdrawals held. Applying the recorded rule directly matched all 48 answers by construction. Use the rule directly when trusted operation data is available.
+
+Seven Lean 4 theorems cover the proposed accounting model. TLC checked 730 states of SSGI’s proposed handover, 10,539 states of DFINITY’s NNS ledger model and 92,392 states of its SNS model. The models have separate assumptions. The SNS result covers the published TLA+ despite a PlusCal translation warning. No live staking rules changed.
+
 ## Phase 42 · Testing the governor against harder requests
 
 [Try the exam](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?expert42) · [Code, certificates and results](expert42/) · [External comparison](expert42/BLIND.md)
