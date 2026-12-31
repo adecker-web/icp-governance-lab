@@ -1,0 +1,59 @@
+name: Reproduce Phase 51 Training Lab weights
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/icp-gen51-train.yml
+      - governor/gen51/train.*
+      - governor/gen51/build.py
+      - governor/gen51/data.py
+      - governor/gen51/encode.cpp
+      - governor/gen51/departments.mjs
+      - governor/gen51/manifest.json
+      - governor/gen51/receipt.*
+      - governor/specialist/**
+      - governor/sgm/**
+      - governor/sgm2/**
+      - governor/sgm3/**
+      - governor/expert42/**
+      - governor/swarm41/**
+      - governor/economics/digest.zig
+      - governor/package*.json
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  train:
+    timeout-minutes: 35
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: governor
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Restore the public checkpoint, prompts and task heads
+        run: |
+          set -euo pipefail
+          npm ci --ignore-scripts --no-fund --no-audit --omit=dev
+          python3 -m pip install numpy==2.3.5 ziglang==0.14.1
+          python3 expert42/restore.py
+          python3 sgm2/train.py --native
+          python3 sgm3/build.py
+          python3 sgm3/lessons.py
+      - name: Recompute all 648 causal decoder states and query seven Lab departments
+        run: python3 gen51/data.py
+      - name: Verify the weights against the certified training canister
+        run: |
+          set -euo pipefail
+          export PATH="$(python3 -c 'import ziglang,os;print(os.path.dirname(ziglang.__file__))'):$PATH"
+          python3 gen51/build.py
+          node gen51/receipt.mjs local
+          node gen51/receipt.mjs --full
+          sha256sum gen51/manifest.json gen51/receipt.json deploy/gen51/train.wasm build/51/native.bin
+          git diff --exit-code -- gen51 sgm2 sgm3 specialist
