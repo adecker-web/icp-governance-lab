@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-valuation35
+    build:
+      steps:
+        - type: pre-built
+          path: valuation35.wasm
