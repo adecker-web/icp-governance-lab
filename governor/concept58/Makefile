@@ -23,6 +23,7 @@ refit58:
 evaluate58: refit58
 	python3 concept58/encode.py held
 	python3 concept58/predict.py
+	python3 concept58/examples.py
 	$(MAKE) -f concept58/Makefile test58
 
 verify58: evaluate58
