@@ -8,6 +8,7 @@ test57:
 	node intent56/receipt.mjs
 	node scope57/score.mjs
 	node tests/scope57.mjs
+	node scope57/verify.mjs
 
 refit57:
 	bash reasoning52/prepare.sh
@@ -23,6 +24,7 @@ refit57:
 evaluate57: refit57
 	python3 scope57/encode.py held
 	python3 scope57/predict.py
+	node scope57/verify.mjs --refit
 	$(MAKE) -f scope57/Makefile test57
 
 verify57: evaluate57
