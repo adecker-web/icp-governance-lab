@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-intent56
+    build:
+      steps:
+        - type: pre-built
+          path: train.wasm

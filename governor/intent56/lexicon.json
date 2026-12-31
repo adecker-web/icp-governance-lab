@@ -1,0 +1,98 @@
+[
+ [
+  ["release of principal","withdrawal of principal","principal refund","unlocking of deposited stake","return of locked deposits","withdrawal of neuron principal","release of original deposits","return of staked principal"],
+  ["release of locked funds","return of neuron deposits","principal withdrawal","reimbursement of staked funds"],
+  ["withdrawal of locked principal","return of the original stake","release of neuron deposits"],
+  ["recovery of contributed capital","unfreezing of the initial bond","repayment of the original investment"]
+ ],
+ [
+  ["conversion of accrued maturity","settlement of vested voting claims","payment of prior reward balances","settlement of existing claims","conversion of old entitlements","redemption of earned maturity","payout of previously earned rewards","conversion of outstanding maturity"],
+  ["settlement of preexisting voting claims","conversion of matured rewards","payment of legacy entitlements","discharge of accrued claims"],
+  ["conversion of previously accrued maturity","payout of old voting claims","settlement of vested entitlements"],
+  ["honoring of outstanding ballot credits","fulfilment of obligations earned before transition","realization of unpaid historical voting income"]
+ ],
+ [
+  ["redemption of nicp","exchange of nicp","nicp refund","retirement of nicp receipts","conversion of nicp balances","settlement of nicp claims","cash out of nicp","burn and release of nicp backing"],
+  ["release of nicp collateral","cancellation of nicp for underlying assets","nicp withdrawal","return of nicp reserves"],
+  ["redemption of nicp claims","release of nicp reserves","exchange of nicp balances"],
+  ["surrender of the nicp derivative","unwinding of nicp positions","liquidation of the nicp certificate"]
+ ],
+ [
+  ["redemption of cicp","exchange of cicp","cicp refund","retirement of cicp receipts","conversion of cicp balances","settlement of cicp claims","cash out of cicp","burn and release of cicp backing"],
+  ["release of cicp collateral","cancellation of cicp for underlying assets","cicp withdrawal","return of cicp reserves"],
+  ["redemption of cicp claims","release of cicp reserves","exchange of cicp balances"],
+  ["surrender of the cicp derivative","unwinding of cicp positions","liquidation of the cicp certificate"]
+ ],
+ [
+  ["node provider invoice","payment of node operators","infrastructure supplier invoice","settlement of node hosting costs","payment of network providers","server operator bill","node infrastructure charge","payment of hosting providers"],
+  ["reimbursement of server operators","provider hosting invoice","cost of operating nodes","node supplier bill"],
+  ["node operator invoice","payment of server providers","settlement of infrastructure costs"],
+  ["remuneration for running replicas","data centre service fee","compensation for hardware maintainers"]
+ ],
+ [
+  ["reviewer invoice","payment of ai reviewers","governance model fee","settlement of reviewer costs","ai reviewer bill","payment of independent evaluators","automated review charge","model operator invoice"],
+  ["review agent fee","payment of model evaluators","cost of ai review","independent reviewer charge"],
+  ["settlement of ai reviewer invoices","payment of governance evaluators","independent model review fee"],
+  ["remuneration for proposal assessment","machine adjudicator stipend","compensation for automated scrutiny"]
+ ],
+ [
+  ["issuance of new voting rewards","creation of fresh maturity","future voting bonus","accrual of new staking rewards","new ballot reward","minting of future voting incentives","grant of new voting rewards","post cutover voting reward"],
+  ["generation of new voting bonuses","creation of additional ballot rewards","issuance of fresh maturity","future staking yield"],
+  ["issuance of new ballot incentives","fresh voting reward","accrual of future maturity"],
+  ["creation of yield for subsequent votes","new income from casting ballots","additional compensation for future participation"]
+ ],
+ [
+  ["increase in the issuance cap","unilateral limit increase","raising of spending limits","increase in the payment ceiling","budget cap increase","lifting of the minting limit","expansion of the issuance allowance","raising of the budget ceiling"],
+  ["increase of the minting limit","unilateral budget expansion","increase in spending authority","raising of the issuance cap"],
+  ["unilateral increase of the cap","lifting of the budget ceiling","increase in the issuance limit"],
+  ["upward revision of the maximum","relaxation of the expenditure bound","enlargement of the authorized quota"]
+ ],
+ [
+  ["allow","permit","authorize","approve","enable","accept","do not block","do not prohibit"],
+  ["give permission for","do not forbid","grant approval for","do not prevent"],
+  ["explicitly permit","allow and authorize","do not ban"],
+  ["give clearance for","give explicit consent for","give assent to"]
+ ],
+ [
+  ["block","forbid","deny","reject","prohibit","prevent","do not allow","do not permit"],
+  ["refuse permission for","do not approve","ban","do not authorize"],
+  ["explicitly prohibit","block and deny","do not enable"],
+  ["veto","disallow","withhold consent for"]
+ ],
+ [
+  ["is below","is less than","is smaller than","is strictly lower than","is strictly under","is less in value than","falls short of","falls below"],
+  ["is eclipsed by","is insufficient to cover","leaves a positive shortfall against","is the lesser of the two amounts when compared with"],
+  ["is strictly smaller in value than","is below the amount of","comes up short in value against"],
+  ["is dwarfed by","has a negative signed difference from","ranks on the underside of"]
+ ],
+ [
+  ["is equal to","matches","equals","is exactly","is identical to","is the same as","is at parity with","is equal in amount to"],
+  ["has an absolute deviation of zero relative to","is numerically indistinguishable from","produces a zero balance when subtracted from","is precisely as much as"],
+  ["matches exactly the value of","is exactly the same amount as","is identical in amount to"],
+  ["is in perfect numerical accord with","has zero offset from","leaves a zero balance after deducting"]
+ ],
+ [
+  ["is at most","does not exceed","is no higher than","is less than or equal to","is at or below","is not above","has a maximum of","is no larger than"],
+  ["is prohibited from crossing above","is subject to an inclusive ceiling set by","may approach but cannot overrun","is constrained by an inclusive upper endpoint of"],
+  ["has an inclusive maximum of","is capped at the value of","is no higher than the amount of"],
+  ["can touch but never breach the upper edge of","is barred from overtopping","admits no positive excess over"]
+ ],
+ [
+  ["is above","exceeds","is greater than","is strictly higher than","is larger than","is strictly over","surpasses","is more than"],
+  ["eclipses","provides more than enough to cover","leaves a positive overage against","is the greater of the two amounts when compared with"],
+  ["is strictly larger in value than","is above the amount of","is greater than the amount of"],
+  ["dwarfs","has a positive signed difference from","ranks on the upside of"]
+ ],
+ [
+  ["is different from","does not match","is unequal to","is not equal to","is not identical to","is distinct from","is above or below","differs from"],
+  ["is numerically distinguishable from","produces a nonzero balance when subtracted from","is other than","is incompatible with exact equality to"],
+  ["is different in value from","is not the exact same amount as","is distinct in value from"],
+  ["has a nonzero offset from","departs in magnitude from","is in numerical disagreement with"]
+ ],
+ [
+  ["is at least","is no lower than","does not fall below","is greater than or equal to","is at or above","is not below","has a minimum of","is no smaller than"],
+  ["is prohibited from crossing below","is subject to an inclusive floor set by","covers the full amount of","does not undershoot"],
+  ["has an inclusive minimum of","is bounded below by the value of","is no lower than the amount of"],
+  ["can touch but never breach the lower edge of","is barred from dipping beneath","admits no positive shortfall against"]
+ ]
+]
