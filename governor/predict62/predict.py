@@ -1,7 +1,7 @@
 """Compare all native margins with an independent JS implementation on the IC bytes."""
-# Resolve the local scorer before the prior extractors extend the module path.
-from build import logits
+import runpy
 from encode import src,out,save,sha,sequence
+logits=runpy.run_path("predict62/build.py")["logits"]
 from base64 import b64decode
 import json,subprocess as sp
 seq=sequence('fresh')
