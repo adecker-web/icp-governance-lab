@@ -12,6 +12,8 @@ import CD "mo:core/CertifiedData";
 import Text "mo:core/Text";
 import SHA "mo:sha2/Sha256";
 import Book "Book";
+import P "../src/Policy";
+import Array "mo:core/Array";
 
 // This actor can only read public filings and expose the certified record.
 // There is no public append, edit, clock, voting or settlement endpoint.
@@ -21,7 +23,7 @@ persistent actor Forecast {
   type Request = {limit:Nat32;include_reward_status:[Int32];include_status:[Int32];exclude_topic:[Int32];
     before_proposal:?Id;include_all_manage_neuron_proposals:?Bool;omit_large_fields:?Bool;return_self_describing_action:?Bool};
   transient let nns : actor {
-    list_proposals : shared query Request -> async {proposal_info:[Filing]}
+    list_proposals : shared query Request -> async {proposal_info:[Filing and {proposal:?P.Proposal}]}
   } = actor("rrkah-fqaaa-aaaaa-aaaaq-cai");
   func now():Nat {Int.abs(Time.now())/1_000_000_000};
   let book=Book.start(now());
@@ -34,9 +36,14 @@ persistent actor Forecast {
   // Only this actor may trigger a read. This method has no journal access.
   public shared ({caller}) func page(cursor:?Id):async {proposal_info:[Filing]} {
     assert caller==Principal.fromActor(Forecast);
-    await (with timeout=25) nns.list_proposals({limit=25;include_status=[];include_reward_status=[];
+    // Decode self-describing proposals using the observer's known wire format.
+    // Discard the entire proposal body before sending the filing to the model.
+    let r=await (with timeout=25) nns.list_proposals({limit=16;include_status=[];include_reward_status=[];
       exclude_topic=[1];include_all_manage_neuron_proposals=?false;before_proposal=cursor;
-      omit_large_fields=?true;return_self_describing_action=?true})
+      omit_large_fields=?true;return_self_describing_action=?true});
+    {proposal_info=Array.map<Filing,Filing>(r.proposal_info,func(x){
+      {id=x.id;topic=x.topic;proposal_timestamp_seconds=x.proposal_timestamp_seconds}
+    })}
   };
   func run():async () {
     let t=now();
@@ -68,7 +75,7 @@ persistent actor Forecast {
         };
         if (anchored and (book.managed!=null or managed)) break read;
         if (floor==0 and managed) break read;
-        if (response.proposal_info.size() < 25) break read
+        if (response.proposal_info.size() < 16) break read
       };
       if (List.size(found)==0 or List.at(found,0).id < floor) throw Error.reject("No current snapshot");
       if (attempt!=t) return;
