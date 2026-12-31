@@ -46,3 +46,9 @@ jobs:
           npm ci --ignore-scripts --no-fund --no-audit
           python3 -m pip install numpy==2.3.5
           python3 expert42/restore.py
+      - name: Fit the two readouts and replay fresh claims
+        working-directory: governor
+        run: python3 formal43/train.py
+      - name: Compare seven deployed SSGI departments
+        working-directory: governor
+        run: node formal43/live.mjs
