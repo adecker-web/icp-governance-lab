@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-integrated68
+    build:
+      steps:
+        - type: pre-built
+          path: integrated.wasm
