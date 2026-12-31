@@ -6,6 +6,14 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 60 · Correcting both decisions
+
+[Replay a decision](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?repair60) · [Methods and limitations](repair60/) · [Results](repair60/summary.json) · [Certified checkpoint](repair60/receipt.json)
+
+The reader recovered all 109 missed approvals and corrected all 233 wrong approvals from Phase 59’s harder test after using it for practice. On new synthetic drafts it matched **100%** of 4,352 situations with closely matched phrases. On 4,352 situations with less familiar wording, accuracy rose from **67.5% to 84.1%**. The candidate still made 122 wrong grants and missed 166 valid ones.
+
+A separate simulated evidence check recovered all valid grants with zero wrong approvals under a limit of two false replies per decision. The check needs up to 12 replies for authorization or 20 for all four effects across two clauses. The new reader remains advisory. The original 90-day reviewer is unchanged.
+
 ## Phase 59 · When all three agree
 
 [Try the evidence check](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?critic59) · [Methods and limitations](critic59/) · [Primary study](critic59/summary.json) · [Harder wording](critic59/stress-summary.json) · [Certified checkpoint](critic59/receipt.json)

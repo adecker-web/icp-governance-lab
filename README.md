@@ -4,6 +4,14 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 60 · Correcting both decisions
+
+[Replay a decision](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?repair60) · [Methods and limitations](governor/repair60/) · [Results](governor/repair60/summary.json) · [Certified checkpoint](governor/repair60/receipt.json)
+
+The reader recovered all 109 missed approvals and corrected all 233 wrong approvals from Phase 59’s harder test after using it for practice. On new synthetic drafts it matched **100%** of 4,352 situations with closely matched phrases. On 4,352 situations with less familiar wording, accuracy rose from **67.5% to 84.1%**. The candidate still made 122 wrong grants and missed 166 valid ones.
+
+A separate simulated evidence check recovered all valid grants with zero wrong approvals under a limit of two false replies per decision. The check needs up to 12 replies for authorization or 20 for all four effects across two clauses. The new reader remains advisory. The original 90-day reviewer is unchanged.
+
 ## Phase 59 · When all three agree
 
 [Try the evidence check](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?critic59) · [Methods and limitations](governor/critic59/) · [Primary study](governor/critic59/summary.json) · [Harder wording](governor/critic59/stress-summary.json) · [Certified checkpoint](governor/critic59/receipt.json)

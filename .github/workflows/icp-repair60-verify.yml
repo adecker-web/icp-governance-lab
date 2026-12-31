@@ -79,11 +79,11 @@ jobs:
           cd "$GITHUB_WORKSPACE/governor"
           npm ci --ignore-scripts --no-fund --no-audit
           python3 -m pip install numpy==2.3.5 ziglang==0.14.1
-      - name: Reproduce the model, both fresh tests and the evidence checks
+      - name: Reproduce the model, both fresh tests and the dashboard
         working-directory: governor
         run: |
           set -euo pipefail
           export PATH="$(python3 -c 'import ziglang,os;print(os.path.dirname(ziglang.__file__))'):$PATH"
-          make -f repair60/Makefile evaluate60
+          make -f repair60/Makefile verify60
           git diff --exit-code -- repair60 critic59 concept58 scope57 intent56 active55 semantics54 discovery53 reasoning52 gen51 ui trial
-          sha256sum repair60/*.lean repair60/*.json repair60/study.mjs
+          sha256sum repair60/*.lean repair60/*.json deploy/dashboard/site/*
