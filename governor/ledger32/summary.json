@@ -1,0 +1,414 @@
+{
+  "model": "46b3870d4d7969c582f5e1dfaa4fa1786a943117392cb95401416a03125e11c5",
+  "decisions": "e9425ca72be7ec65c673614bd979932143f3ad44877d02072f40097f45d11d50",
+  "ledgerTime": "2026-12-31T01:08:19.402Z",
+  "fresh": [
+    {
+      "name": "Direct LLM",
+      "n": 40,
+      "correct": 19,
+      "falseSupport": 10,
+      "falseRejection": 10,
+      "deferred": 6,
+      "trueSupported": 7,
+      "falseCaught": 7,
+      "inconclusiveDeferred": 5,
+      "matrix": [
+        [
+          7,
+          7,
+          1
+        ],
+        [
+          9,
+          7,
+          0
+        ],
+        [
+          1,
+          3,
+          5
+        ]
+      ]
+    },
+    {
+      "name": "LLM + arithmetic",
+      "n": 40,
+      "correct": 36,
+      "falseSupport": 0,
+      "falseRejection": 4,
+      "deferred": 7,
+      "trueSupported": 13,
+      "falseCaught": 16,
+      "inconclusiveDeferred": 7,
+      "matrix": [
+        [
+          13,
+          2,
+          0
+        ],
+        [
+          0,
+          16,
+          0
+        ],
+        [
+          0,
+          2,
+          7
+        ]
+      ]
+    },
+    {
+      "name": "Declared field + arithmetic",
+      "n": 40,
+      "correct": 32,
+      "falseSupport": 8,
+      "falseRejection": 0,
+      "deferred": 1,
+      "trueSupported": 15,
+      "falseCaught": 16,
+      "inconclusiveDeferred": 1,
+      "matrix": [
+        [
+          15,
+          0,
+          0
+        ],
+        [
+          0,
+          16,
+          0
+        ],
+        [
+          8,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "Joint review",
+      "n": 40,
+      "correct": 36,
+      "falseSupport": 0,
+      "falseRejection": 0,
+      "deferred": 13,
+      "trueSupported": 13,
+      "falseCaught": 14,
+      "inconclusiveDeferred": 9,
+      "matrix": [
+        [
+          13,
+          0,
+          2
+        ],
+        [
+          0,
+          14,
+          2
+        ],
+        [
+          0,
+          0,
+          9
+        ]
+      ]
+    }
+  ],
+  "known": [
+    {
+      "name": "Direct LLM",
+      "n": 2,
+      "correct": 1,
+      "falseSupport": 0,
+      "falseRejection": 0,
+      "deferred": 1,
+      "trueSupported": 0,
+      "falseCaught": 1,
+      "inconclusiveDeferred": 0,
+      "matrix": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "name": "LLM + arithmetic",
+      "n": 2,
+      "correct": 1,
+      "falseSupport": 0,
+      "falseRejection": 0,
+      "deferred": 1,
+      "trueSupported": 0,
+      "falseCaught": 1,
+      "inconclusiveDeferred": 0,
+      "matrix": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "name": "Declared field + arithmetic",
+      "n": 2,
+      "correct": 2,
+      "falseSupport": 0,
+      "falseRejection": 0,
+      "deferred": 0,
+      "trueSupported": 0,
+      "falseCaught": 2,
+      "inconclusiveDeferred": 0,
+      "matrix": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "name": "Joint review",
+      "n": 2,
+      "correct": 1,
+      "falseSupport": 0,
+      "falseRejection": 0,
+      "deferred": 1,
+      "trueSupported": 0,
+      "falseCaught": 1,
+      "inconclusiveDeferred": 0,
+      "matrix": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  ],
+  "routes": 36,
+  "correctPairs": [
+    1,
+    13,
+    15,
+    13
+  ],
+  "identicalPairs": [
+    11,
+    2,
+    0,
+    2
+  ],
+  "wrong": [
+    "L11",
+    "L12",
+    "L21",
+    "L22"
+  ],
+  "cited": 34,
+  "ledger": {
+    "entries": 1366,
+    "counts": [
+      14,
+      32,
+      1295,
+      25
+    ],
+    "e8s": [
+      "27714856186",
+      "17912291481",
+      "31206662586546",
+      "13200000",
+      "-9815764705"
+    ]
+  },
+  "scenarios": [
+    {
+      "world": "Reference",
+      "funded": 250,
+      "down1": 97,
+      "falseDeflation": 153,
+      "down20": 97,
+      "falseEveryYear": 153,
+      "floor95": [
+        155,
+        157,
+        159,
+        161
+      ],
+      "parity": []
+    },
+    {
+      "world": "No agents",
+      "funded": 0,
+      "down1": 0,
+      "falseDeflation": 0,
+      "down20": 0,
+      "falseEveryYear": 0,
+      "floor95": [],
+      "parity": []
+    },
+    {
+      "world": "70% retained",
+      "funded": 172,
+      "down1": 44,
+      "falseDeflation": 128,
+      "down20": 44,
+      "falseEveryYear": 128,
+      "floor95": [],
+      "parity": []
+    },
+    {
+      "world": "Double ICP rate",
+      "funded": 250,
+      "down1": 56,
+      "falseDeflation": 194,
+      "down20": 56,
+      "falseEveryYear": 194,
+      "floor95": [],
+      "parity": []
+    },
+    {
+      "world": "Half ICP rate",
+      "funded": 193,
+      "down1": 61,
+      "falseDeflation": 132,
+      "down20": 61,
+      "falseEveryYear": 132,
+      "floor95": [
+        107,
+        109,
+        269,
+        271,
+        431,
+        433
+      ],
+      "parity": [
+        433
+      ]
+    },
+    {
+      "world": "Nodes +50%",
+      "funded": 162,
+      "down1": 54,
+      "falseDeflation": 108,
+      "down20": 54,
+      "falseEveryYear": 108,
+      "floor95": [],
+      "parity": []
+    },
+    {
+      "world": "AI at 2M XDR",
+      "funded": 228,
+      "down1": 87,
+      "falseDeflation": 141,
+      "down20": 87,
+      "falseEveryYear": 141,
+      "floor95": [],
+      "parity": []
+    },
+    {
+      "world": "75% fresh cycles",
+      "funded": 250,
+      "down1": 96,
+      "falseDeflation": 154,
+      "down20": 96,
+      "falseEveryYear": 154,
+      "floor95": [
+        157,
+        159,
+        161
+      ],
+      "parity": []
+    },
+    {
+      "world": "Faster redemptions",
+      "funded": 250,
+      "down1": 58,
+      "falseDeflation": 192,
+      "down20": 58,
+      "falseEveryYear": 192,
+      "floor95": [
+        155,
+        157,
+        159,
+        161
+      ],
+      "parity": []
+    },
+    {
+      "world": "$20 overhead",
+      "funded": 178,
+      "down1": 61,
+      "falseDeflation": 117,
+      "down20": 61,
+      "falseEveryYear": 117,
+      "floor95": [],
+      "parity": []
+    },
+    {
+      "world": "10% refunds",
+      "funded": 210,
+      "down1": 76,
+      "falseDeflation": 134,
+      "down20": 76,
+      "falseEveryYear": 134,
+      "floor95": [],
+      "parity": []
+    },
+    {
+      "world": "Combined stress",
+      "funded": 0,
+      "down1": 0,
+      "falseDeflation": 0,
+      "down20": 0,
+      "falseEveryYear": 0,
+      "floor95": [],
+      "parity": []
+    }
+  ]
+}

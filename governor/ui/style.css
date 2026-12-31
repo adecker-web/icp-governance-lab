@@ -1700,3 +1700,31 @@
  .numbers31{column-gap:12px}
  #headline31{font-size:32px}
 }
+
+/* Phase 32 · ledger evidence and model comparison */
+#headline32{font-size:clamp(32px,4vw,52px);letter-spacing:-.055em;line-height:1.08;margin:13px 0 15px}
+#text32{font-size:clamp(17px,1.7vw,21px);font-weight:570;line-height:1.4;letter-spacing:-.02em;margin:12px 0 19px}
+#key32{font-size:13px;font-weight:600}
+.ledger32 .numbers31{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0}
+.ledger32 .metrics27 strong{font-size:clamp(16px,1.7vw,24px);font-variant-numeric:tabular-nums}
+.ledger32 .metrics27 div,.ledger32 .pair31>div{min-width:0}
+.ledger32 :is(#labProof32,#ledgerProof32){overflow-wrap:anywhere;font-size:13px}
+#evidence32{font-size:14px;line-height:1.55}
+.refs32{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(235px,100%),1fr));gap:10px}
+.refs32 a{display:grid;gap:4px;padding:13px 16px;border:1px solid var(--line);border-radius:12px;color:var(--ink)}
+.refs32 a:hover{background:#f0f6f3}
+.refs32 small,.refs32 span{color:var(--accent);font-size:13px}
+.refs32 strong{font-size:17px;font-variant-numeric:tabular-nums}
+#finance32 th{width:53%}
+#scores32 table th:first-child{width:30%}
+@media(max-width:690px){
+ .ledger32 .numbers31{grid-template-columns:minmax(0,1fr);gap:0}
+ .ledger32 .metrics27 strong{font-size:15px}
+ #balance32 strong{font-size:clamp(12px,3.6vw,16px)}
+ .ledger32 .bar31 div{gap:2px 12px}
+ .ledger32 table :is(td,th){padding:9px 4px;font-size:12px}
+ .ledger32 .d31{font-size:12px;padding:4px 6px}
+ #scores32 table th:first-child{width:27%}
+ .ledger32 table{table-layout:fixed;overflow-wrap:anywhere}
+ .ledger32 #match32{overflow-wrap:anywhere}
+}

@@ -1,0 +1,38 @@
+name: Verify the Phase 32 ledger, trained decisions and staking exits
+on:
+  push:
+    branches: [main]
+    paths:
+      - governor/ledger32/**
+      - governor/policy31/**
+      - governor/revenue/**
+      - governor/ui/ledger32.mjs
+      - governor/tests/ledger32*.mjs
+      - governor/economics/**
+      - governor/optimizer/**
+      - governor/ui/app.mjs
+      - governor/ui/index.html
+      - governor/Makefile
+      - .github/workflows/icp-ledger32-verify.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Recalculate the results and check the dashboard and archived IC proof
+        working-directory: governor
+        run: |
+          set -eu
+          npm ci --ignore-scripts --no-fund --no-audit
+          make test32
+          git diff --exit-code -- ledger32

@@ -6,6 +6,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. Its public interfaces accept only queries. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 32 · Checking economic claims against the ICP ledger
+
+[**Inspect the ledger dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?ledger32) · [Training, source verification and local reviewer](ledger32/) · [Scores](ledger32/summary.json) · [Signed run](ledger32/receipt.json)
+
+On 40 new cases the direct LLM scored 19/40 and falsely supported 10 claims. Joint review combined a trained quantity classifier with the submitted metric and exact arithmetic. It scored 36/40 with zero false approvals and 13 deferrals, four of them avoidable. The review is advisory. Counting operating payments as burns would falsely show first-year deflation for 153 of 250 funded staking exits in the reference scenario.
+
 ## Phase 31 · Can AI verify the staking exit?
 
 [**Inspect decisions and holder outcomes**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?policy31) · [Training and protocol review](policy31/) · [Scores](policy31/summary.json) · [Lab proof](policy31/receipt.json)

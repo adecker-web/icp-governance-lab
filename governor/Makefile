@@ -753,3 +753,26 @@ refit31: | build
 	python3 policy31/bundle.py
 	node tests/policy31-worker.mjs
 	$(MAKE) test31
+
+.PHONY: test32 verify32 refit32
+test32:
+	node tests/ledger32.mjs
+	node tests/ledger32-ui.mjs
+	node ledger32/archive.mjs --offline
+	node ledger32/report.mjs
+	cmp build/32/summary.json ledger32/summary.json
+
+verify32:
+	node ledger32/capture.mjs
+	node ledger32/archive.mjs
+	node tests/ledger32-ui.mjs --live
+
+refit32: | build
+	python3 specialist/pack.py
+	python3 sgm2/train.py
+	python3 sgm3/build.py --native
+	python3 revenue/build.py
+	python3 ledger32/fit.py --fit --test
+	python3 ledger32/bundle.py
+	node tests/ledger32-worker.mjs
+	$(MAKE) test32
