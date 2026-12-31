@@ -80,11 +80,11 @@ jobs:
           cd "$GITHUB_WORKSPACE/governor"
           npm ci --ignore-scripts --no-fund --no-audit
           python3 -m pip install numpy==2.3.5 ziglang==0.14.1
-      - name: Reproduce the reader and all amendment tests
+      - name: Reproduce the reader, amendment tests and dashboard
         working-directory: governor
         run: |
           set -euo pipefail
           export PATH="$(python3 -c 'import ziglang,os;print(os.path.dirname(ziglang.__file__))'):$PATH"
-          make -f compose61/Makefile evaluate61
+          make -f compose61/Makefile verify61
           git diff --exit-code -- compose61 repair60 critic59 concept58 scope57 intent56 active55 semantics54 discovery53 reasoning52 gen51 ui trial
-          sha256sum compose61/*.lean compose61/*.json compose61/reader.mjs
+          sha256sum compose61/*.lean compose61/*.json deploy/dashboard/site/*
