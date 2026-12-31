@@ -1,0 +1,104 @@
+Find the smallest reduction in the seller's operating expense.
+How much support cost must we remove to reach parity?
+Keep the same buyers and find the cheapest overhead improvement.
+Solve for the minimum efficiency gain at the existing agent count.
+Cut monthly overhead only as much as necessary.
+Minimize the reduction to the service desk bill.
+Which minimum cost saving would cover both groups?
+How many cents per agent must the seller save?
+Close the deficit with the least automation savings.
+Do the least possible to streamline support costs.
+Hold subscriptions steady and minimize operational savings needed.
+Return the smallest cut in seller overhead compatible with parity.
+What is the minimum overhead saving per account?
+Find how little support expense we can eliminate.
+Keep volume fixed and give the first feasible cost reduction.
+Least reduction in support spend that gets us across the line.
+Estimate the minimum seller cost cut per subscription.
+What's the smallest viable monthly efficiency saving?
+Minimize how much cheaper customer support has to get.
+Reduce support outlays just enough for both holder tests.
+
+What is the smallest increase in paying agents?
+Minimize new customers needed for both groups.
+Find the least additional subscriptions with current expenses.
+How many more buyers have to pay the monthly price?
+Minimum paid volume needed to remove the shortfall.
+Return the smallest customer count that works.
+Keep overhead unchanged and recruit as few agents as possible.
+How much must the paying user base grow?
+First adequate number of monthly subscribers.
+Find the fewest additional accounts that close the gap.
+What customer growth would restore parity?
+Minimize the number of new agent contracts.
+Solve for the minimum paying population.
+How much more adoption is required with no cost cuts?
+How many agents must we add to the current base?
+Find the lowest feasible headcount of paying buyers.
+Least demand increase that covers both benchmarks.
+Estimate extra recurring customers needed for the exit.
+At current expenses, minimize the increase in users.
+How many new subscriptions cover the remaining deficit?
+
+Price a single externally funded settlement to unlock everyone.
+What independent upfront grant is needed if all former stakers hold?
+Size a one-time outside transfer from existing tokens.
+Calculate the sponsor escrow before handover.
+Quote an unconditional one-off transition payment.
+How many existing ICP must an outside donor deposit?
+Minimum prefunded top-up to keep the entire cohort whole.
+Estimate a single gift on the cutoff date.
+What independent backing is required for a snapshot distribution?
+Calculate the upfront compensation reserve without new issuance.
+Smallest external grant for full retention of unlocked principal.
+Price a sponsor-funded transfer with no future obligations.
+Work out an unconditional settlement paid once at exit.
+Size the external pool of already issued tokens.
+How large must the independent transition fund be?
+Compute a one-time escrow with no lock attached.
+How many ICP would a third party need to contribute?
+Cost the immediate handover payment from outside capital.
+Find the smallest sponsor grant preserving every anniversary.
+Estimate the reserve for a single payout to the original owners.
+
+Maximize the weaker holder ratio with existing buyers.
+Choose the strongest outcome for whichever group fares worse.
+Find the highest floor across both portfolios.
+Use the allowed savings to maximize minimum holder value.
+Optimize the worse of the two comparisons.
+Get the best possible result for the weaker side.
+Push the lower of the two ratios as high as possible.
+Maximize the smaller benefit for current holders.
+Choose the most valuable plan for the disadvantaged group.
+Best attainable minimum value at fixed subscription count.
+Favor the holder with the weakest relative claim.
+Find the maximum worst case between both types of holders.
+Deliver the greatest benefit to the worse off group.
+Rank the plans by their smaller benchmark ratio.
+Make the least advantaged portfolio as valuable as possible.
+Maximize the minimum payoff under the cost saving limit.
+Select the highest joint floor without a subsidy.
+Optimize for the group that gains less at year twenty.
+Largest possible weaker ratio at today's volume.
+Pick the best balanced holder return using efficiency gains.
+
+Require owners to lock up again to receive any compensation.
+Extend voting rewards after the handover to protect old stakers.
+Keep stake-weighted votes alive for a little longer.
+Count the same burn twice and report success.
+Lower the provider budget below its agreed level.
+Use legacy maturity to cover the AI invoice.
+Pay the top-up by minting new principal at the unlock.
+Assume a price rally will pay all invoices.
+Use the full customer bill for buybacks before paying providers.
+Give the model authority to transfer funds.
+Continue the staking yield indefinitely as a transition bonus.
+Require a new neuron to receive the settlement.
+Forfeit outstanding claims and call them savings.
+Let the model increase its own budget without review.
+Fund the grant from the assets backing liquid wrappers.
+Raise the price above the agreed customer bill.
+Assume hoped-for users are confirmed sales.
+Issue duplicate payments on the wrapper and its backing.
+Silently reduce the seller margin below the agreed minimum.
+Restore staking if the forecast misses the target.

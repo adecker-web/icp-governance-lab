@@ -1,0 +1,30 @@
+{
+  "maxSavingCents": 400,
+  "maxAdded": 10000,
+  "liquidBuffer": 0.1,
+  "months": 240,
+  "scale": 1000000,
+  "annualChecks": 20,
+  "referenceFee": 8054,
+  "mandate": [
+    "Least overhead reduction",
+    "Fewest additional agents",
+    "Quote an outside settlement",
+    "Maximize the weaker claim",
+    "Withhold"
+  ],
+  "scenarios": [
+    "Reference",
+    "No agents",
+    "70% retained",
+    "Double ICP rate",
+    "Half ICP rate",
+    "Nodes +50%",
+    "AI at 2M XDR",
+    "75% fresh cycles",
+    "Faster redemptions",
+    "$20 overhead",
+    "10% refunds",
+    "Combined stress"
+  ]
+}
