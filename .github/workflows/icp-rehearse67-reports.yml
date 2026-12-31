@@ -1,0 +1,64 @@
+name: Publish Phase 67 runtime observations
+on:
+  push:
+    branches: [main]
+    paths:
+      - governor/trial/request.json
+      - .github/workflows/icp-rehearse67-reports.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: icp-rehearse67-reports
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.repository == 'adecker-web/icp-governance-lab' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Check original receipts and save eligible snapshots
+        working-directory: governor
+        run: |
+          set -euo pipefail
+          npm ci --ignore-scripts --omit=dev --no-fund --no-audit
+          mkdir -p build/67
+          node rehearse67/receipt.mjs
+          node rehearse67/prepare.mjs
+          for attempt in 1 2 3 4 5; do
+            if node rehearse67/publish.mjs --publish; then break; fi
+            if [ "$attempt" = 5 ]; then exit 1; fi
+            sleep 65
+          done
+          node rehearse67/publish.mjs --check
+      - name: Commit only the public Phase 67 reports
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git add -- governor/rehearse67/reports/snapshot-*.json governor/rehearse67/reports/{records.csv,rollouts.csv,scores.csv}
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Record Phase 67 runtime observations through $(date -u +%F)"
+          gh auth setup-git
+          for attempt in 1 2 3 4; do
+            git fetch origin main
+            git diff --quiet HEAD^ FETCH_HEAD -- governor/rehearse67 governor/preflight66 governor/impact65 governor/predict governor/rollback governor/package.json governor/package-lock.json
+            git rebase FETCH_HEAD
+            (cd governor && node rehearse67/publish.mjs --check)
+            if git push origin HEAD:main; then exit 0; fi
+            sleep 15
+          done
+          exit 1

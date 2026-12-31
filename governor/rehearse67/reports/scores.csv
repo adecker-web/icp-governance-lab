@@ -1,0 +1,2 @@
+checkpoint,as_of_utc,tests,certified,awaiting_test,elections,before_election,eligible_rollouts,early,early_warnings,mature,uncovered_mature,uncovered_reversals,paired,incidents,runtime_hits,runtime_misses,runtime_false_alarms,source_hits,source_misses,source_false_alarms
+0,2026-12-31 21:58:33 UTC,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0

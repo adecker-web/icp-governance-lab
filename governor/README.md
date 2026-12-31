@@ -6,6 +6,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 67 · Upgrade rehearsals
+
+[Live dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?rehearse67) · [Study and source](rehearse67/) · [Runtime pairs](rehearse67/pairs.csv) · [IC receipt](rehearse67/opening.json) · [Prospective scores](rehearse67/reports/scores.csv)
+
+The Training Lab checks isolated PocketIC measurements and simulates recovery of 190 public review records. The November release rejected a 2,048-export application twice. The opening candidate accepted it. Returning the latest application state or replaying 62 later writes after restoring a checkpoint recovered all records. The known historical case earns no advance credit. The original experiment and reviewer remain unchanged.
+
 ## Phase 66 · Before the vote
 
 [Live dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?preflight66) · [Study and source](preflight66/) · [Certified opening](preflight66/opening.json) · [Source records](preflight66/reports/records.csv) · [Advance coverage](preflight66/reports/scores.csv)

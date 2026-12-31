@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 67 · Upgrade rehearsals
+
+[Live dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?rehearse67) · [Study and source](governor/rehearse67/) · [Runtime pairs](governor/rehearse67/pairs.csv) · [IC receipt](governor/rehearse67/opening.json) · [Prospective scores](governor/rehearse67/reports/scores.csv)
+
+The Training Lab checks isolated PocketIC measurements and simulates recovery of 190 public review records. The November release rejected a 2,048-export application twice. The opening candidate accepted it. Returning the latest application state or replaying 62 later writes after restoring a checkpoint recovered all records. The known historical case earns no advance credit. The original experiment and reviewer remain unchanged.
+
 ## Phase 66 · Before the vote
 
 [Live dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?preflight66) · [Study and source](governor/preflight66/) · [Certified opening](governor/preflight66/opening.json) · [Source records](governor/preflight66/reports/records.csv) · [Advance coverage](governor/preflight66/reports/scores.csv)

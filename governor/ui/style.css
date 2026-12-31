@@ -3394,3 +3394,53 @@
  .p66 #case66>table tr small{display:inline;margin-left:6px}
  .p66 #case66>table tr :is(th,td):not(:first-child),.p66 #timing66 table tr :is(th,td):not(:first-child){text-align:left}
 }
+
+/* Phase 67 · Paired upgrade and recovery */
+.p67 #lead67{grid-template-columns:1fr 1fr 1.1fr;gap:22px}
+.p67 #lead67 h2{font-size:clamp(34px,3.4vw,51px)}
+.p67 #lead67 .kicker{letter-spacing:.09em}
+.p67 #toolbar67{padding:0 0 20px;margin-bottom:22px;border-bottom:1px solid var(--line)}
+.p67 #toolbar67 label{margin-right:auto}
+.p67 :is(#refresh67,#lab67){color:white;background:#155f49;border-color:#155f49}
+.p67 .banner67{display:grid;grid-template-columns:minmax(175px,1fr) 2.7fr;align-items:center;gap:22px;padding:20px 23px;margin:19px 0;background:var(--calm);color:#103f33;border-radius:12px}
+.p67 .banner67 b{font-size:clamp(26px,2.6vw,36px);letter-spacing:-.04em;font-weight:650}
+.p67 .banner67 p{margin:5px 0 0;font-size:14px;line-height:1.5}
+.p67 .banner67 strong{font-size:16px;line-height:1.45}
+.p67 :is(h2,code,td,th,.micro){overflow-wrap:anywhere}
+.p67 table{font-variant-numeric:tabular-nums}
+.p67 .bad67{color:#9b410a}
+.p67 .bars67{padding:17px 20px;margin:20px 0;background:#f3f7f5;border:1px solid var(--line);border-radius:12px}
+.p67 .bars67 label{display:grid;align-items:center;grid-template-columns:135px minmax(60px,1fr) 46px;gap:14px;margin:9px 0;font-size:14px;font-weight:550}
+.p67 .bars67 label b{text-align:right;font-variant-numeric:tabular-nums}
+.p67 .bars67 progress{width:100%;height:14px;appearance:none;border:none;border-radius:5px;background:#dce7e1;accent-color:#177459}
+.p67 progress::-webkit-progress-bar{background:#dce7e1;border-radius:5px}
+.p67 progress::-webkit-progress-value{background:#177459;border-radius:5px}
+.p67 .bars67 label:nth-child(2) progress::-webkit-progress-value{background:#738e82}
+.p67 #simulation67 .controls47{justify-content:flex-start;align-items:end}
+.p67 #simulation67 input[type=range]{accent-color:#177459;cursor:pointer;height:36px;margin:0;min-width:130px;width:100%}
+.p67 #simulation67 .controls47 label:first-child{flex:1;display:block}
+.p67 .answer67{padding:17px 20px;background:var(--calm);color:#113f33;font-weight:640;font-size:16px;border-radius:11px;margin:18px 0}
+.p67 .warning67{background:#fff3df;color:#723c10}
+.p67 .links47{margin-top:18px}
+@media(max-width:820px){
+ .p67 #lead67{gap:14px}
+ .p67 #lead67 .kicker{font-size:10px;letter-spacing:.035em}
+ .p67 #lead67 p{font-size:12px}
+ .p67 .banner67{grid-template-columns:1fr;gap:8px;padding:15px}
+ .p67 .box47 table :is(th,td){padding:9px 4px;font-size:13px}
+ .p67 #simulation67 .controls47 label:first-child{flex-basis:100%}
+}
+@media(max-width:650px){
+ .p67 #lead67{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));padding:15px}
+ .p67 #lead67>div:last-child{grid-column:1/-1;border-top:1px solid #406d5e;padding-top:12px}
+ .p67 #lead67 h2{font-size:29px;margin:4px 0}
+ .p67 .controls47 :is(label,select){width:100%;min-width:0}
+ .p67 .controls47 button{padding:6px;font-size:12px;flex:1 1 41%}
+ .p67 .hero h1{font-size:clamp(26px,7vw,38px)}
+ .p67 .bars67{padding:11px 10px}
+ .p67 .bars67 label{grid-template-columns:80px minmax(32px,1fr) 32px;font-size:12px;gap:6px}
+ .p67 .box47 table{table-layout:fixed}
+ .p67 .box47 table :is(th,td){font-size:11px;padding:8px 3px}
+ .p67 .box47 table :is(th,td):first-child{width:39%}
+ .p67 .box47 .banner67 strong{font-size:14px}
+}
