@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 104 · Joint deployment forecasts
+
+[Explore the three outcomes](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?joint104) · [Method, proofs and results](governor/joint104/) · [Read-only comparison](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)
+
+Phase 104 estimates deployment within 24 hours, later by day 21 or absent by the deadline. On 23 historical releases joint Brier loss fell 16.3% against Phase 103. Initial false alarms fell from two to one with no missed deployments. September and one connected group got worse, so the model remains in comparison only. The dashboard lets you vary the rollout evidence and test why a smaller adjustment could not fix September.
+
 ## Phase 103 · When to adjust a forecast
 
 [Explore the forecasts and sensitivity tests](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?direction103) · [Method and results](governor/direction103/) · [Read-only comparison](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)
