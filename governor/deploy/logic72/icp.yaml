@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-logic72
+    build:
+      steps:
+        - type: pre-built
+          path: logic.wasm
