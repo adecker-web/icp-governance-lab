@@ -1,0 +1,18 @@
+type V = vec nat;
+type Request =
+ record {
+   examples: V;
+   facts: V;
+   id: nat;
+   proof: vec V;
+   stop: nat;
+   "text": text;
+ };
+service : {
+  checkpoint: () -> (record {
+                       model: text;
+                       proof: opt blob;
+                     }) query;
+  classify: (batch: vec V) -> (V) query;
+  replay: (batch: vec Request) -> (vec V) query;
+}

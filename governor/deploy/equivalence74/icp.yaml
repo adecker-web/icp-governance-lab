@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-equivalence74
+    build:
+      steps:
+        - type: pre-built
+          path: equivalence.wasm
