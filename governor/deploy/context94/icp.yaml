@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-context94
+    build:
+      steps:
+        - type: pre-built
+          path: context94.wasm
