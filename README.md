@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 77 · What changed on the network?
+
+[Replay the cases](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?transitions77) · [Study and code](governor/transitions77/) · [Locked forecasts](governor/transitions77/predictions.json) · [Lean proofs](governor/transitions77/Gate.lean)
+
+The SSGI Training Lab simulated three registry operations. Of 211 scored requests, 209 matched a field change near execution and 160 matched the state 48 hours after filing. Five additional requests failed membership checks. Both execution misses came from a single three-stage subnet resize. The Lab beat all five registered probability comparisons, but a simpler rule selected after grading did better. The new model remains advisory and the original 90-day trial continues unchanged.
+
 ## Phase 76 · From proposal title to code
 
 [Trace the predictions](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?grounded76) · [Study and code](governor/grounded76/) · [Safety proofs](governor/grounded76/Gate.lean) · [Locked predictions](governor/grounded76/predictions.json) · [Source audit](governor/grounded76/validation.json)

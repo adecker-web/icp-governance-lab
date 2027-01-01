@@ -3827,3 +3827,37 @@ main.p72{max-width:1260px;padding-bottom:48px}
 @media(max-width:650px){.p76 .split76 :is(th,td){font-size:12px}}
 .p76 .samples72{margin-bottom:10px}
 .p76 #explain76{font-size:15px;padding:13px 16px;margin:0 0 18px}
+
+/* Phase 77 · Registry replay */
+.p77 .intro47 .bars47 h3{margin-bottom:9px}
+.p77 .intro47 .bars47 meter{margin-bottom:6px}
+.p77 .samples72{margin-bottom:10px}
+.p77 #title77{font-size:clamp(18px,1.65vw,23px);line-height:1.25;letter-spacing:-.02em;overflow-wrap:anywhere}
+.p77 #source77{margin:5px 0 18px}
+.p77 #fields77>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr) 76px;align-items:center;gap:8px;padding:13px 0;border-bottom:1px solid #dde8e2;font-size:14px}
+.p77 #fields77 strong{overflow-wrap:anywhere;font-variant-numeric:tabular-nums;color:#163d33}
+.p77 #fields77 b{font-size:12px;border-radius:100px;padding:5px 8px;text-align:center}
+.p77 .hit77{color:#16593e;background:#e3f4e9}
+.p77 .change77{color:#795710;background:#faf0dc}
+.p77 #key77{margin:9px 0}
+.p77 #explain77{padding:14px 16px;font-size:15px;margin:15px 0}
+.p77 #risk77{font-size:clamp(21px,1.9vw,28px);margin:5px 0;letter-spacing:-.03em}
+.p77 #why77{margin:4px 0 15px}
+.p77 #out77{font-weight:650;color:#103f35;margin:11px 0 3px}
+.p77 #check77{color:white;background:#115c49;padding:9px 17px;margin-top:6px}
+.p77 #reply77:empty{display:none}
+.p77 #receipt77{margin:18px 0 0}
+.p77 .box47 table :is(th,td):not(:first-child){text-align:right;font-variant-numeric:tabular-nums}
+.p77 #scores77 tbody tr:first-child{background:#e9f6ed}
+.p77 #subset77{margin-left:8px;max-width:100%}
+@media(max-width:650px){
+ .p77 .box47 #subset77{display:block;margin:5px 0;width:100%;min-width:0}
+ .p77 .box47 .pick75 label{width:100%;min-width:0}
+ .p77 .box47 .pick75 select{display:block;width:100%;min-width:0}
+ .p77 .box47 .pick75 a{margin-left:0}
+ .p77 .box47 #fields77>div{grid-template-columns:minmax(0,1fr) auto;gap:4px;padding:8px 0}
+ .p77 #fields77 span{grid-column:1/-1;color:#47635a;font-size:12px}
+ .p77 .box47 .verdict72{padding:14px}
+ .p77 .box47 .verdict72 select{min-width:0;font-size:13px}
+ .p77 #family77 :is(th,td){font-size:12px}
+}
