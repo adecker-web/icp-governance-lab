@@ -6,6 +6,14 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 90 · Which expert should forecast a rollout?
+
+[Explore the 525 daily forecasts](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?experts90) · [Methods and certified results](experts90/) · [Public forecast records](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)
+
+Four models competed to forecast the next deployment. Against Phase 89 on the 19-release replay, the adaptive model lowered error by 27.27% on inactive releases but increased it by 6.10% on active ones. **The candidate failed both historical tests.** The release-age expert had the lowest overall error on both panels.
+
+The isolated Lab reproduced all 525 daily forecasts. The same 20-release comparison now includes Phases 88, 89 and 90. The 90-day observer and voting permissions are unchanged.
+
 ## Phase 89 · Will a stalled rollout restart?
 
 [Inspect 38 stalls](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?stall89) · [Methods and test results](stall89/) · [Public forecast records](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)
