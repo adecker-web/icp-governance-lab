@@ -4023,3 +4023,68 @@ main.p72{max-width:1260px;padding-bottom:48px}
  .p80 #timeline80 :is(span,small){font-size:9px}
  .p80 #timeline80 strong{font-size:12px}
 }
+
+/* Phase 81 – review at different times */
+.p81 .choose81{display:grid;grid-template-columns:minmax(0,2.6fr) minmax(175px,.9fr) minmax(185px,1fr);gap:12px;margin:16px 0 12px}
+.p81 .choose81 label{min-width:0;display:grid;gap:5px}
+.p81 .choose81 select{width:100%;min-width:0;text-overflow:ellipsis}
+.p81 .box47 :is(#topics81,#track81){display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.p81 #topics81 button{text-align:center;border-radius:24px;min-height:36px;font-size:13px}
+.p81 #topics81 [aria-pressed=true],.p81 #track81 [aria-pressed=true],.p81 #verify81:not(:disabled){background:#14513f;color:white;border-color:#14513f}
+.p81 .box47 #track81{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.p81 #track81 button{text-align:center;min-height:37px;padding:7px 3px;font-variant-numeric:tabular-nums}
+.p81 .states81,.p81 #live81{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:14px 0 12px;font-variant-numeric:tabular-nums}
+.p81 .states81>div,.p81 #live81>div{background:#f2f6f4;padding:14px;border-radius:10px}
+.p81 .states81>div:nth-child(3){background:#e2f3e9}
+.p81 .states81>div:last-child{background:#143f35;color:white}
+.p81 :is(.states81,#live81) span{display:block;font-size:13px;margin-bottom:6px;opacity:.9}
+.p81 :is(.states81,#live81) b{font-size:clamp(16px,1.65vw,21px);line-height:1.24;letter-spacing:-.022em;overflow-wrap:anywhere}
+.p81 .reason81{padding:15px 18px;border-left:4px solid #419576;border-radius:4px 10px 10px 4px;background:#e9f6ef;color:#16513d}
+.p81 .reason81 p{margin:5px 0 0;line-height:1.5;color:inherit}
+.p81 .reason81 h3{font-size:18px;color:inherit}
+.p81 .reason81.warn81{background:#fff4df;color:#774109;border-color:#d79940}
+.p81 #decision81{font-size:13px;padding:4px 12px;border:1px solid currentColor;border-radius:22px}
+.p81 #values81{font-size:13px;overflow-wrap:anywhere}
+.p81 .verify81{margin-top:18px;border-top:1px solid var(--line);padding-top:16px}
+.p81 #reply81{color:#18573f;font-size:14px;font-weight:620}
+.p81 .box47 table{width:100%;min-width:0;margin:14px 0;font-variant-numeric:tabular-nums}
+.p81 .box47 :is(td,th){padding:10px 8px;white-space:normal;text-align:right}
+.p81 .box47 th:first-child{text-align:left}
+.p81 #schedule81 tr:first-child,.p81 #schedule81 tr:first-child th,.p81 .box47 .best81{background:#e6f4ed;color:#16543e;font-weight:700}
+.p81 .links81{display:flex;gap:10px 22px;flex-wrap:wrap;margin-top:12px}
+.p81 .intro47 .bars47 meter::-webkit-meter-optimum-value{background:#efc681}
+@media(max-width:930px){
+ .p81 .choose81{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .p81 .choose81 label:first-child{grid-column:1/-1}
+ .p81 :is(.states81,#live81)>div{padding:10px}
+}
+@media(max-width:750px){
+ .p81 .states81,.p81 #live81{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+ .p81 .box47 #topics81{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+ .p81 #topics81 button{font-size:12px;padding:6px 3px}
+ .p81 .choose81{gap:7px}
+ .p81 .choose81 select{font-size:13px;padding:7px 4px}
+ .p81 .box47 #track81{gap:4px;grid-template-columns:repeat(6,minmax(0,1fr))}
+ .p81 #track81 button:first-child{grid-column:1/-1}
+ .p81 #track81 button{font-size:12px;padding:6px 1px}
+ .p81 .box47 h2{font-size:22px}
+ .p81 .reason81{padding:12px}
+ .p81 .reason81 h3{font-size:16px}
+ .p81 .reason81 p{font-size:14px}
+ .p81 :is(.states81,#live81) span{font-size:12px}
+ .p81 .intro47 .kicker{letter-spacing:.02em}
+ .p81 .box47 :is(th,td){font-size:12px;padding:9px 3px}
+ .p81 .box47 td{white-space:nowrap}
+}
+@media(max-width:400px){
+ .p81 .choose81 select{font-size:12px}
+ .p81 .box47 :is(th,td){font-size:11px;padding:8px 2px}
+ .p81 :is(.states81,#live81) b{font-size:14px}
+ .p81 .box47 #topics81 button,.p81 .box47 #track81 button{font-size:11px}
+}
+.p81 #demo81{background:#f4f8f6;border-radius:12px;padding:14px 16px;margin-top:18px;border:1px solid var(--line)}
+.p81 #demo81 summary{font-weight:650;color:#17563f}
+.p81 #demo81 label{display:block;max-width:100%}
+.p81 #demo81 select{display:block;width:100%;max-width:440px;margin-top:6px;text-overflow:ellipsis;min-width:0}
+.p81 #demoResult81{font-weight:620}
+.p81 #demo81 button{margin-right:10px}

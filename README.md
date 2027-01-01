@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 81 · Is the proposal still current?
+
+[Recheck a plan](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?adaptive81) · [Results and limitations](governor/adaptive81/) · [Forecasts](governor/adaptive81/predictions.json) · [Lean proofs](governor/adaptive81/Rules.lean)
+
+Across 487 historical cases a simulated one-day delay introduced 28 rollout reversals. A separate request already called for a rollback. The planner withheld all 29 decreases for review. The deployed Lab matched 4,879 plans across the primary and replay groups. Its open-proposal observer has no voting authority. The original trial and the prospective ledger remain separate.
+
 ## Phase 80 · What would a different decision change?
 
 [Compare four decisions](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?paths80) · [Evidence and limitations](governor/paths80/) · [Locked predictions](governor/paths80/predictions.json) · [Lean proofs](governor/paths80/Contrasts.lean)
