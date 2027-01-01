@@ -24,7 +24,7 @@ function conforms(r,s,t){
  if(r.kind==='engine')return equal(t,[a.old_replica_version_id,a.new_replica_version_id,a.deployment_progress]);
  return equal(sorted(a.node_ids_add),t.filter(n=>!s.includes(n)))&&equal(sorted(a.node_ids_remove),s.filter(n=>!t.includes(n)));
 }
-function encoder(kind,prior,target,changes=[]){
+export function encoder(kind,prior,target,changes=[]){
  const keys=v=>kind==='guest'?[v]:kind==='engine'?v.slice(0,2):v;
  const dict=sorted(new Set([prior,target,...changes.map(x=>x[1])].flatMap(keys)));
  const id=s=>{const n=dict.indexOf(s);assert.ok(n>=0);return n+1};
@@ -43,7 +43,7 @@ function encoder(kind,prior,target,changes=[]){
  for(const [j,v] of changes){edits.push([j,...op(last,v)]);last=v}
  return {dict,initial,f,goal,edits,field};
 }
-function match(status){
+export function match(status){
  const requests=[],excluded={},claims=new Map(),index=new Map(status.map(([id,...v])=>[id,v]));
  const omit=k=>{excluded[k]=(excluded[k]??0)+1};
  for(const r of rows){
