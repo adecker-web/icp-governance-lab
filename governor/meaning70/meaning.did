@@ -1,0 +1,14 @@
+type V = vec nat;
+type Input =
+ record {
+   events: vec V;
+   queryRef: V;
+   v: V;
+ };
+service : {
+  checkpoint: () -> (record {
+                       model: text;
+                       proof: opt blob;
+                     }) query;
+  review: (batch: vec Input) -> (vec vec nat) query;
+}
