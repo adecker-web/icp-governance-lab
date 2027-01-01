@@ -1,6 +1,6 @@
 import training from './training.json' with {type:'json'};
 import learned from './model.json' with {type:'json'};
-import {rank,unique,masks,meanings,require72} from './learn.mjs';
+import {rank,unique,corrections,masks,meanings,require72} from './learn.mjs';
 import {evaluate,join} from '../integrated68/kernel.mjs';
 
 export const all=[0,1,2,3,4,5,6,7], letters=['A','B','C'];
@@ -16,14 +16,22 @@ terms.sort((a,b)=>b[0].length-a[0].length);
 const phrases=[['proceed if and only if ',0],['proceed exactly when ',0],['proceed only if ',1],
  ['do not proceed unless ',1],['proceed if ',2],['do not proceed if ',3]];
 const w=learned.history.at(-1).w;
+// A failed classification is repaired by testing the remaining candidates.
+export const attempts=training.features.map((x,i)=>{
+ const first=rank(w,x),failed=corrections(training.rows[i].replies);
+ const order=[first,...masks.map((_,h)=>h).filter(h=>h!==first)];
+ const end=order.findIndex(h=>failed[h]===-1);
+ require72(end!==-1);
+ return order.slice(0,end+1).map(h=>({h,failedAt:failed[h]}));
+});
 export const dictionaries={
  fixed:training.rows.map((_,i)=>i<3?i:-1),
  guess:training.features.map(s=>rank(w,s)),
  eliminate:training.rows.map(r=>unique(r.replies)),
- full:learned.dictionary
+ full:attempts.map(a=>a.at(-1).h)
 };
 // A learned proposal must survive all examples even with a high score.
-require72(dictionaries.full.every((h,i)=>h===dictionaries.eliminate[i]));
+require72(dictionaries.full.every((h,i)=>h===dictionaries.eliminate[i]&&h===learned.dictionary[i]));
 function tokens(rest){
  const out=[];
  while(rest){
