@@ -30,6 +30,8 @@ node world85/bench.mjs lock "$(node -p "require('./world85/report.json').code")"
 cmp world85/lock.json build/85/lock.json
 node world85/bench.mjs grade "$(node -p "require('./world85/report.json').revision")"
 cmp world85/report.json build/85/report.json
+node world85/diagnostics.mjs
+cmp world85/diagnostics.json build/85/diagnostics.json
 node world85/receipt.mjs saved
 node world85/validate.mjs --offline
 if [[ "${1:-}" == "--offline" ]];then exit 0;fi
