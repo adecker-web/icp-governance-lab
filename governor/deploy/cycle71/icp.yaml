@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-cycle71
+    build:
+      steps:
+        - type: pre-built
+          path: cycle.wasm
