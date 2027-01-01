@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-trust91
+    build:
+      steps:
+        - type: pre-built
+          path: trust91.wasm
