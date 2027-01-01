@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 107 · When will a release deploy?
+
+[Explore 48-hour forecasts](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?timing107) · [Method and results](governor/timing107/) · [Mathematical tests and smaller adapter](governor/timing107/EXPERIMENTS.md) · [Read-only ledger](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)
+
+In 46 historical checks on 23 releases, next-day Brier loss fell 3.24%. The same seven false alarms remained. Grouping competing switches delayed one day-21 correction by 31 minutes. Phase 107 stays in the read-only comparison. Separately, a compact governance adapter used 20% fewer coefficients and matched all 173 offline examples. The live language reviewer remains unchanged.
+
 ## Phase 106 · When a competing release deploys
 
 [Replay four subnet switches](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?event106) · [Method, proof and results](governor/event106/) · [Read-only comparison](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)
