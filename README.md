@@ -4,6 +4,24 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 81 · Is the proposal still current?
+
+[Recheck a plan](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?adaptive81) · [Results and limitations](governor/adaptive81/) · [Forecasts](governor/adaptive81/predictions.json) · [Lean proofs](governor/adaptive81/Rules.lean)
+
+Across 487 historical cases a simulated one-day delay introduced 28 rollout reversals. A separate request already called for a rollback. The planner withheld all 29 decreases for review. The deployed Lab matched 4,879 plans across the primary and replay groups. Its open-proposal observer has no voting authority. The original trial and the prospective ledger remain separate.
+
+## Phase 80 · What would a different decision change?
+
+[Compare four decisions](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?paths80) · [Evidence and limitations](governor/paths80/) · [Locked predictions](governor/paths80/predictions.json) · [Lean proofs](governor/paths80/Contrasts.lean)
+
+The Training Lab compared approval, rejection, delay and replacement on 210 historical cases. Whether approval still differed from omission after seven days depended on how later updates responded in 87 cases. Twelve simulated one-day delays would have reduced rollout progress under local checks. The study supports rechecking current state before acting. It grants no authority to vote or execute changes.
+
+## Phase 79 · Forecasts before NNS decisions
+
+[Open the live forecast ledger](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?forward79) · [Study and code](governor/forward79/) · [Opening evidence](governor/forward79/opening.json) · [Lean timing proofs](governor/forward79/Timing.lean)
+
+The Training Lab published four standing estimates before the next filing. An independent observer now records execution probabilities and 48-hour registry forecasts on eligible open proposals. Only a verified forecast timestamped before the decision can earn advance credit. The study opened with no eligible individual forecasts. The original trial continues unchanged.
+
 ## Phase 78 · Which proposal goes first?
 
 [Try the order simulator](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?interactions78) · [Study and code](governor/interactions78/) · [Locked predictions](governor/interactions78/predictions.json) · [Lean proofs](governor/interactions78/Order.lean)
