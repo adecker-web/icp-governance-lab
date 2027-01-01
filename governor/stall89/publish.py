@@ -83,7 +83,57 @@ def attach_intent(envelope,file):
     envelope['proof']['intentDigest']=digest(payload)
     envelope['phase92']=item
 
-def prepare(source,run,attempt,now,with_experts=False,with_trust=False,with_intent=False):
+def attach_adoption(envelope,file):
+    # Check the new table against the frozen estimates before changing any earlier record.
+    try:
+        path=AREA.parent/'93'/'out'/file.name
+        require(path.is_file() and path.stat().st_size<20000)
+        item=load(path)
+        prior=envelope['phase92']
+        family=envelope['forecast']['phase89']['family']
+        require(item['id']==int(file.stem) and item['phase92']==envelope['proof']['intentDigest'])
+        require(item['lock']==digest(Path('adoption93/lock.json').read_bytes()))
+        require(item['columns']==['equalAdoption','recentAdoption','timing','equalDaily','recentDaily','unsupported'])
+        require(item['at']==prior['at'] and len(item['daily'])==21)
+        model=load(Path('adoption93/model.json'))
+        def rate(indices):
+            p=5000
+            for j,k in zip(indices,(2,4,6,6,4)):
+                yes,total=model[j]
+                p=(yes*10000+k*p)//(total+k)
+            return p
+        def adopt(t,peer=None):
+            out=[]
+            for b in [13*t,13*(t+23)]:
+                ix=[b,b+1+family]
+                if peer is not None:
+                    ix.append(b+4+3*family+peer)
+                out.append(rate(ix))
+            return out
+        require(item['issue']==adopt(21) and all(type(v) is int for v in item['issue']))
+        for d,day in enumerate(item['daily']):
+            require(len(day)==18)
+            for i,values in enumerate(day):
+                peer,repeat,request=prior['codes'][i]
+                a,b=adopt(22 if d==item['at'] else d,peer)
+                base=prior['daily'][d][i][1]
+                offset=598+85*(d if d<5 else 5 if d<=6 else 6)
+                h=3*family+peer
+                u=2*h+repeat
+                active=rate([offset,offset+1+family,offset+4+h,offset+13+u,offset+31+3*u+request])
+                cold=int(model[13*d][0]==0)
+                timing=base if cold else (active+min(10000,10000*base//max(1,a)))//2
+                require(values==[a,b,timing,a*timing//10000,b*timing//10000,cold])
+                require(all(type(v) is int and 0<=v<=10000 for v in values))
+        payload=(json.dumps(item,separators=(',',':'))+'\n').encode()
+        require(payload==path.read_bytes())
+    except (IndexError,KeyError,TypeError,ValueError,OSError,RecursionError):
+        print('::warning::No valid Phase 93 comparison for '+file.name+'. Earlier forecasts are preserved.')
+        return
+    envelope['proof']['adoptionDigest']=digest(payload)
+    envelope['phase93']=item
+
+def prepare(source,run,attempt,now,with_experts=False,with_trust=False,with_intent=False,with_adoption=False):
     require(re.fullmatch('[0-9a-f]{40}',source) and run.isdecimal() and attempt.isdecimal())
     limits=load(Path('stall89/lock.json'))['prospective']
     banner={'phase':89,'scope':limits,'readOnly':True}
@@ -126,6 +176,8 @@ def prepare(source,run,attempt,now,with_experts=False,with_trust=False,with_inte
                 attach_trust(envelope,file)
                 if with_intent:
                     attach_intent(envelope,file)
+                    if with_adoption:
+                        attach_adoption(envelope,file)
         with target.open('x') as f:
             f.write(json.dumps(envelope,separators=(',',':'))+'\n')
         records.append(target)
@@ -138,11 +190,12 @@ def main():
         setup()
         return
     require(sys.argv[1:] in (['publish'],['publish','--experts90'],['publish','--experts90','--trust91'],
-                             ['publish','--experts90','--trust91','--intent92']))
+                             ['publish','--experts90','--trust91','--intent92'],
+                             ['publish','--experts90','--trust91','--intent92','--adoption93']))
     require(git('remote','get-url','origin')==REMOTE and git('branch','--show-current')==BRANCH)
     files=prepare(os.environ['GITHUB_SHA'],os.environ['GITHUB_RUN_ID'],os.environ['GITHUB_RUN_ATTEMPT'],
                   int(time.time()),with_experts='--experts90' in sys.argv[2:],with_trust='--trust91' in sys.argv[2:],
-                  with_intent='--intent92' in sys.argv[2:])
+                  with_intent='--intent92' in sys.argv[2:],with_adoption='--adoption93' in sys.argv[2:])
     if not files:
         print('No new eligible forecast.')
         return

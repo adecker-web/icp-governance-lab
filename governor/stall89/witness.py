@@ -38,6 +38,8 @@ def witness(raw,filename,commit,job,log):
         result.update(trust=raw.get('phase91'),trustDigest=proof.get('trustDigest'))
     if 'phase92' in raw or 'intentDigest' in proof:
         result.update(intent=raw.get('phase92'),intentDigest=proof.get('intentDigest'))
+    if 'phase93' in raw or 'adoptionDigest' in proof:
+        result.update(adoption=raw.get('phase93'),adoptionDigest=proof.get('adoptionDigest'))
     return result
 
 def collect():
