@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-bounded100
+    build:
+      steps:
+        - type: pre-built
+          path: bounded100.wasm
