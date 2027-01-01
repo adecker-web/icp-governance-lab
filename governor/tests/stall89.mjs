@@ -1,0 +1,70 @@
+import assert from 'node:assert/strict';
+import {methods} from '../select88/model.mjs';
+import {first,close} from '../select88/panel.mjs';
+import {DAY,ns,family,stage,periods} from '../stall89/data.mjs';
+import {forecast,query,examples,fit} from '../stall89/model.mjs';
+import {check,scoreOne,select,preset,seenSinceSnapshot} from '../stall89/forward.mjs';
+import {grade,metrics,gate} from '../stall89/grade.mjs';
+import {lock} from '../stall89/lock.mjs';
+import {probes} from '../stall89/controls.mjs';
+import model from '../stall89/model.json' with {type:'json'};
+import input from '../stall89/input.json' with {type:'json'};
+import keys from '../stall89/keys.json' with {type:'json'};
+import report from '../stall89/report.json' with {type:'json'};
+import fixed from '../stall89/lock.json' with {type:'json'};
+assert.deepEqual(fit(examples(input.fit),examples(input.cal)),model);
+assert.deepEqual(lock(),fixed);assert.deepEqual(grade(),report);
+assert.ok(!report.gate.promote&&!report.gate.voting&&report.gate.status==='reject');
+assert.deepEqual(gate({}).failed,['fresh.coverage','replay.coverage']);
+assert.equal(metrics([[[0],0],[[10000],1]],['a']).results.a.ece,0);
+assert.equal(metrics([[[10000],0],[[0],1]],['a']).results.a.ece,1);
+assert.equal(metrics([[[2000],1]],['a']).results.a.bins[1][0],1);
+assert.equal(metrics([],['a']),null);
+const changed=structuredClone(report.groups);
+delete changed.fresh.adopt.results.calibrated;
+assert.ok(gate(changed).failed.includes('fresh.adopt'));
+for(const p of [...probes.slice(0,11),[1,10000,0,1,1,-1],null])assert.deepEqual(forecast(model,p),[[0]]);
+for(const r of Object.values(input).flat()){
+ const calls=[0,0];
+ for(const d of r.days){
+  const [day,,s,ask]=d,p=forecast(model,query(r,d));
+  assert.equal(p.length,ask?6:4);
+  if(ask){
+   assert.ok(day<=14&&(s===1||s===4));calls[Number(s===4)]++;
+   assert.ok(p[4].every((x,k)=>x<=p[5][k]));
+  }
+  assert.ok(p.flat().every(q=>Number.isInteger(q)&&q>=0&&q<=10000));
+ }
+ assert.ok(calls.every(n=>n<=1));
+}
+const filed=1798866060,origin=first(filed),end=close(filed);
+assert.equal(stage(filed,filed+2*DAY-1,[]),0);assert.equal(stage(filed,filed+2*DAY,[]),1);
+assert.equal(stage(filed,origin+2*DAY,[ns(origin)]),4);
+assert.equal(stage(filed,origin+DAY,[ns(origin)]),2);
+assert.equal(stage(filed,origin+DAY,[ns(origin)-1n]),3);
+assert.equal(stage(filed,origin,[ns(origin)]),0);
+assert.deepEqual(periods(filed,[]).map(r=>r[3]).reduce((x,y)=>x+y),1);
+assert.equal(family({kind:2,text:'GuestOS extra changes. fix elsewhere'}),2);
+assert.equal(family({kind:2,text:'GuestOS hotfix changes. extras'}),1);
+const raw=Array.from({length:22},(_,i)=>[145779+i,filed+i,'elect','Title','','',{replica_version_to_elect:(10+i).toString(16).padStart(40,'0')}]);
+raw[1][6]=raw[0][6];
+const files={lo:145779,hi:145800,rows:raw},all=select(files,filed+100,()=>false);
+assert.equal(all.due.length,20);assert.equal(all.due[1].id,145781);
+assert.equal(select(files,origin,()=>false).missed.length,20);
+assert.equal(select(files,origin,()=>true).missed.length,0);
+const doc=all.due[0],values=[7192,7117,7150],item=preset(doc,values);
+const events=[ns(origin+4*DAY)];
+const rows=check(doc,values,item,filed+2,events);
+assert.equal(rows.length,21);assert.equal(item.phase88.adoption.length,methods.length);
+assert.ok(rows.filter(x=>x.length===3).length===2);
+assert.throws(()=>check(doc,values,item,origin,events));
+assert.throws(()=>check(doc,values,item,filed+2,[ns(filed+2)+1n]));
+assert.throws(()=>check(doc,values,{...item,phase89:{}},filed+2,events));
+assert.equal(scoreOne(doc,values,item,filed+2,events,ns(end),end+100).status,'pending');
+const ready=scoreOne(doc,values,item,filed+2,events,ns(end)+1n,end+100);
+assert.equal(ready.status,'mature');assert.equal(ready.adopt[1],1);
+assert.equal(ready.days[2][1][1],1);assert.equal(ready.days[6][1][1],0);
+const api={latest:async()=>68003,page:async()=>({last:68003,writes:[{key:keys[1],state:{revision:'arrived'}}]})};
+assert.ok((await seenSinceSnapshot(api,keys)).has('arrived'));
+await assert.rejects(seenSinceSnapshot({...api,page:async()=>({last:68002})},keys));
+console.log('Phase 89 models, clock boundaries, calibration bins, two stall types and forward coverage passed.');

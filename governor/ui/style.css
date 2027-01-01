@@ -4493,3 +4493,25 @@ main.p72{max-width:1260px;padding-bottom:48px}
  .p88 .fact88 strong{font-size:18px}
  .p88 .box47 p{font-size:14px}
 }
+
+/* Phase 89 – recovery forecasts */
+.p89 .intro47 .bars47 p{line-height:1.55}
+.p89 .intro47 .bars47 h3{color:#ffd8ab}
+.p89 #stalls89 table,.p89 #bins89 table{width:100%;min-width:0;table-layout:fixed;margin:16px 0;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.p89 #stalls89 :is(td,th),.p89 #bins89 :is(td,th){width:auto;text-align:right;padding:10px 7px;border-bottom:1px solid var(--line);color:#203c35;font-size:15px;letter-spacing:0;text-transform:none;background:transparent;white-space:normal}
+.p89 #stalls89 th:first-child,.p89 #bins89 th:first-child{text-align:left}
+.p89 #stalls89 tr:first-child th,.p89 #bins89 tr:first-child th{font-weight:550;color:var(--muted);font-size:13px}
+.p89 #stalls89 .original88{background:#e4f6ec;font-weight:650}
+.p89 #table88 th:first-child{width:32%}
+.p89 #table88 th:last-child{width:24%}
+.p89 .pick88{margin-top:20px}
+.p89 #message89:empty{margin:0}
+.p89 #check88:disabled{opacity:.62;cursor:default}
+.p89 .pick88 label{max-width:100%;min-width:0}
+@media(max-width:560px){
+ .p89 #stalls89 :is(td,th),.p89 #bins89 :is(td,th),.p89 #stalls89 tr:first-child th,.p89 #bins89 tr:first-child th{font-size:clamp(10px,3.1vw,13px);padding:8px 2px}
+ .p89 #table88 th:first-child{width:29%}
+ .p89 #table88 th:last-child{width:28%}
+ .p89 .pick88 label{width:100%;display:block}
+ .p89 .pick88 select{margin-top:5px}
+}
