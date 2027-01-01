@@ -52,13 +52,19 @@ jobs:
           python3 stall89/native.py restore
           node stall89/forward.mjs smoke
           node stall89/forward.mjs prepare
+      - name: Bind Phase 90 to the same releases
+        if: steps.check.outputs.due != '0' || github.event_name != 'schedule'
+        run: |
+          set -euo pipefail
+          node experts90/forward.mjs smoke
+          node experts90/forward.mjs prepare
       - name: Append new forecasts on the data branch
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           gh auth setup-git
-          python3 stall89/publish.py publish
+          python3 stall89/publish.py publish --experts90
       - name: Confirm publication window
         run: date -u +%FT%TZ
 

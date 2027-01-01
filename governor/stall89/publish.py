@@ -27,7 +27,20 @@ def setup():
         require(code==0)
         sp.run(['git','clone','--single-branch','--depth','1','--branch',BRANCH,REMOTE,str(LEDGER)],check=True)
         require((LEDGER/'experiment.json').is_file())
-def prepare(source,run,attempt,now):
+def validate_expert(item,proof,identifier):
+    require(item['id']==identifier and item['pair']==proof['content'])
+    require(item['lock']==digest(Path('experts90/lock.json').read_bytes()))
+    require(item['methods']==load(Path('experts90/lock.json'))['names'][2:])
+    states=[[0,0,0],[1,0,0]]
+    for depth in range(1,6):
+        states.extend([2,depth,v] for v in range(1,depth+1))
+        states.extend([[3,depth,0],[4,depth,0]])
+    require(item['states']==states and len(item['paths'])==21)
+    require(all(len(paths)==27 and all(len(row)==7 and all(
+        type(v) is int and 0<=v<=10000 for v in row) for row in paths) for paths in item['paths']))
+    require(digest((json.dumps(item,separators=(',',':'))+'\n').encode())==proof['expertDigest'])
+
+def prepare(source,run,attempt,now,with_experts=False):
     require(re.fullmatch('[0-9a-f]{40}',source) and run.isdecimal() and attempt.isdecimal())
     limits=load(Path('stall89/lock.json'))['prospective']
     banner={'phase':89,'scope':limits,'readOnly':True}
@@ -59,8 +72,15 @@ def prepare(source,run,attempt,now):
         require(len(records)<20)
         proof=dict(source=source,run=run,attempt=attempt,url=f'https://github.com/{REPO}/actions/runs/{run}/attempts/{attempt}',
                    content=digest(file.read_bytes()))
+        envelope={'proof':proof,'forecast':body}
+        if with_experts:
+            extra=AREA.parent/'90'/'out'/file.name
+            require(extra.is_file() and extra.stat().st_size<50000)
+            proof['expertDigest']=digest(extra.read_bytes())
+            envelope['phase90']=load(extra)
+            validate_expert(envelope['phase90'],proof,a['id'])
         with target.open('x') as f:
-            f.write(json.dumps({'proof':proof,'forecast':body},separators=(',',':'))+'\n')
+            f.write(json.dumps(envelope,separators=(',',':'))+'\n')
         records.append(target)
         staged.append(file.name)
     return staged
@@ -70,9 +90,10 @@ def main():
     if sys.argv[1:]==['setup']:
         setup()
         return
-    require(sys.argv[1:]==['publish'])
+    require(sys.argv[1:] in (['publish'],['publish','--experts90']))
     require(git('remote','get-url','origin')==REMOTE and git('branch','--show-current')==BRANCH)
-    files=prepare(os.environ['GITHUB_SHA'],os.environ['GITHUB_RUN_ID'],os.environ['GITHUB_RUN_ATTEMPT'],int(time.time()))
+    files=prepare(os.environ['GITHUB_SHA'],os.environ['GITHUB_RUN_ID'],os.environ['GITHUB_RUN_ATTEMPT'],
+                  int(time.time()),with_experts='--experts90' in sys.argv[2:])
     if not files:
         print('No new eligible forecast.')
         return

@@ -6,7 +6,7 @@ Store evidence promptly, while the original run logs remain available.
 import datetime as dt
 import json,re,subprocess as sp,tempfile
 from pathlib import Path
-from publish import digest,require,REPO,BRANCH,REMOTE,AREA
+from publish import digest,require,REPO,BRANCH,REMOTE,AREA,validate_expert
 
 def canonical(obj):
     return (json.dumps(obj,separators=(',',':'))+'\n').encode()
@@ -27,7 +27,12 @@ def witness(raw,filename,commit,job,log):
     require(len(entries)==1 and entries[0]['conclusion']=='success')
     time=int(dt.datetime.fromisoformat(entries[0]['completed_at']).timestamp())
     require(any('Verified public data commit '+commit+' [' in row and repr(filename) in row for row in log.splitlines()))
-    return dict(time=time,url=url,commit=commit,record=record,job=job['id'],digest=proof['content'])
+    result=dict(time=time,url=url,commit=commit,record=record,job=job['id'],digest=proof['content'])
+    require(('phase90' in raw)==('expertDigest' in proof))
+    if 'phase90' in raw:
+        validate_expert(raw['phase90'],proof,record['phase88']['id'])
+        result.update(expert=raw['phase90'],expertDigest=proof['expertDigest'])
+    return result
 
 def collect():
     records={}
