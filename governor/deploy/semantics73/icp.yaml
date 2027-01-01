@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-semantics73
+    build:
+      steps:
+        - type: pre-built
+          path: semantics.wasm

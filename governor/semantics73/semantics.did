@@ -1,0 +1,17 @@
+type V = vec nat;
+type Query =
+ record {
+   facts: V;
+   forms: vec vec V;
+   observations: V;
+   v: V;
+ };
+service : {
+  checkpoint: () -> (record {
+                       model: text;
+                       proof: opt blob;
+                     }) query;
+  classify: (batch: vec V) -> (vec nat) query;
+  identify: (batch: vec V) -> (vec nat) query;
+  verify: (batch: vec Query) -> (vec vec nat) query;
+}
