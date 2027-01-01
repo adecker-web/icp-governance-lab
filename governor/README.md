@@ -6,6 +6,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 73 · When equivalent rules get different decisions
+
+[Explore the cases](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?semantics73) · [Study and code](semantics73/) · [Lean proofs](semantics73/Checked.lean) · [Locked predictions](semantics73/predictions.json) · [Scores](semantics73/results.json)
+
+The SSGI Training Lab learned 108 of 108 held-out term meanings, tying a deterministic rule. The interpreter identified 109 required approvals in simulation. **Existing checks deferred all 109.** A separate reader matched complete instructions to payloads for 162 of 200 historical NNS proposals and left 38 unresolved. The original reviewer and 90-day experiment continue unchanged.
+
 ## Phase 72 · English to logic
 
 [Try the rule explorer](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?logic72) · [Study and code](logic72/) · [Lean proofs](logic72/Checked.lean) · [Locked predictions](logic72/predictions.json) · [Scores](logic72/results.json)

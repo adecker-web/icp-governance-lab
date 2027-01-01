@@ -1,0 +1,94 @@
+name: Reproduce Phase 73 semantic transfer and whole NNS instructions
+on:
+  push:
+    branches: [main]
+    paths:
+      - governor/semantics73/**
+      - governor/logic72/**
+      - governor/cycle71/**
+      - governor/deploy/semantics73/icp.yaml
+      - governor/tests/semantics73*
+      - governor/tests/Semantics73.mo
+      - governor/challenge69/control.mjs
+      - governor/meaning70/**
+      - governor/sgm/**
+      - governor/gen51/**
+      - governor/swarm41/**
+      - governor/robust48/owners.mjs
+      - governor/integrated68/*.mjs
+      - governor/integrated68/Safety.mo
+      - governor/ui/**
+      - .github/workflows/icp-semantics73-verify.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      OBSERVER_ID: r2wfj-uqaaa-aaack-qaaia-cai
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Check Lean proofs and build the certified Lab program
+        working-directory: governor
+        run: |
+          set -euo pipefail
+          echo "SOURCE_TREE=$(git rev-parse HEAD^{tree})"
+          (
+            cd "$RUNNER_TEMP"
+            curl --retry 3 -fsSL https://github.com/leanprover/lean4/releases/download/v4.19.0/lean-4.19.0-linux.tar.zst -o lean.tar.zst
+            echo "6fe3ce97a58f44e2b3567d455b994eacec5bfe9ae7774f2a573444480ba813fe  lean.tar.zst" | sha256sum -c -
+            tar --zstd -xf lean.tar.zst
+          )
+          export PATH="$RUNNER_TEMP/lean-4.19.0-linux/bin:$PATH"
+          npm ci --ignore-scripts --no-fund --no-audit
+          bash forecast63/deps.sh
+          python3 rapid/deps.py
+          export PATH="$PWD/build/motoko:$PATH" CORE="$PWD/build/motoko/core/src"
+          bash semantics73/build.sh
+          bash tests/semantics73-wasi.sh
+          node tests/semantics73.mjs
+          node semantics73/receipt.mjs live
+          make dashboard
+          make ui
+          node tests/semantics73-ui.mjs
+          echo "LEAN_PATH73=$RUNNER_TEMP/lean-4.19.0-linux/bin" >> "$GITHUB_ENV"
+      - name: Rebuild decoder features and fetch the registered public NNS window
+        working-directory: governor
+        run: |
+          set -euo pipefail
+          python3 -m pip install numpy==2.3.5
+          python3 expert42/restore.py
+          python3 sgm2/train.py --native
+          python3 sgm3/build.py
+          node semantics73/features.mjs
+          cmp build/73/training.json semantics73/training.json
+          node semantics73/diagnose.mjs
+          cmp build/73/diagnosis.json semantics73/diagnosis.json
+          node semantics73/study.mjs draw "$(node -p 'require("./semantics73/freeze.json").freeze')"
+          for f in inputs oracle; do cmp "build/73/$f.json" "semantics73/$f.json"; done
+          python3 semantics73/fetch.py
+          cmp build/73/payloads.json semantics73/payloads.json
+      - name: Compare locked predictions, check generated proofs and score every method
+        working-directory: governor
+        run: |
+          set -euo pipefail
+          node semantics73/study.mjs predict
+          cmp build/73/predictions.json semantics73/predictions.json
+          node semantics73/study.mjs verify
+          cmp build/73/catalog.json semantics73/catalog.json
+          cmp build/73/readings.json semantics73/readings.json
+          node semantics73/proof.mjs study
+          cmp build/73/Checked.lean semantics73/Checked.lean
+          "$LEAN_PATH73/lean" build/73/Checked.lean
+          node semantics73/study.mjs grade
+          cmp build/73/results.json semantics73/results.json
+          git diff --exit-code -- semantics73 logic72 cycle71 integrated68 gen51 ui trial
+          sha256sum deploy/dashboard/site/*

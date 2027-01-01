@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 73 · When equivalent rules get different decisions
+
+[Explore the cases](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?semantics73) · [Study and code](governor/semantics73/) · [Lean proofs](governor/semantics73/Checked.lean) · [Locked predictions](governor/semantics73/predictions.json) · [Scores](governor/semantics73/results.json)
+
+The SSGI Training Lab learned 108 of 108 held-out term meanings, tying a deterministic rule. The interpreter identified 109 required approvals in simulation. **Existing checks deferred all 109.** A separate reader matched complete instructions to payloads for 162 of 200 historical NNS proposals and left 38 unresolved. The original reviewer and 90-day experiment continue unchanged.
+
 ## Phase 72 · English to logic
 
 [Try the rule explorer](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?logic72) · [Study and code](governor/logic72/) · [Lean proofs](governor/logic72/Checked.lean) · [Locked predictions](governor/logic72/predictions.json) · [Scores](governor/logic72/results.json)
