@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 93 · Will a release deploy, and when?
+
+[Explore individual forecasts](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?adoption93) · [Study and certified results](governor/adoption93/) · [Public records](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)
+
+The governor now estimates deployment by day 21 separately from daily timing. Compared with Phase 92, daily forecast error fell about 20% on inactive releases and rose about 4.5% on active releases. The small overall improvement in both historical groups can reverse when one release is omitted. **Phase 93 remains advisory** in the same 20-release test. The original forecasts, 90-day trial and voting permissions are unchanged.
+
 ## Phase 92 · Will a delayed rollout start?
 
 [Inspect the forecasts](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?intent92) · [Study and certified results](governor/intent92/) · [Public records](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)
