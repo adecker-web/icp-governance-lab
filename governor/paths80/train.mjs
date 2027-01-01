@@ -1,0 +1,11 @@
+import {match} from './match.mjs';
+import {fit} from './model.mjs';
+import {older} from './inputs.mjs';
+import {save,hash} from './io.mjs';
+const {data:raw,...meta}=match(older);
+const cases=raw.filter(z=>!z.reason);
+const data=cases.map(z=>[...z.r.x,...z.y]),m=fit(data);
+const audit=raw.map(z=>z.reason?[z.id,z.reason]:[z.id,z.version,...z.y]);
+console.log(meta,cases.length,'training',m.slice(0,15));
+save('training',{...meta,audit:hash(JSON.stringify(audit)),data});
+save('model',m);

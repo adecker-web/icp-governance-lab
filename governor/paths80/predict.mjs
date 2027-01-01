@@ -1,0 +1,10 @@
+import {predict} from './inputs.mjs';
+import {fit} from './model.mjs';
+import {save} from './io.mjs';
+import assert from 'node:assert/strict';
+import training from './training.json' with {type:'json'};
+import model from './model.json' with {type:'json'};
+assert.deepEqual(fit(training.data),model);
+const p=predict(model);
+console.log('Later filings',p.length,'forecasts',p.filter(x=>x.p).length);
+save('predictions',p);
