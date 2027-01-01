@@ -133,7 +133,38 @@ def attach_adoption(envelope,file):
     envelope['proof']['adoptionDigest']=digest(payload)
     envelope['phase93']=item
 
-def prepare(source,run,attempt,now,with_experts=False,with_trust=False,with_intent=False,with_adoption=False):
+def attach_context(envelope,file):
+    # Verify every optional path independently, preserving qualified earlier forecasts.
+    try:
+        import importlib.util
+        spec=importlib.util.spec_from_file_location('phase94',Path('context94/replicate.py'))
+        checker=importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(checker)
+        path=AREA.parent/'94'/'out'/file.name
+        require(path.is_file() and path.stat().st_size<35000)
+        item=load(path)
+        require(item['id']==int(file.stem) and item['phase93']==envelope['proof']['adoptionDigest'])
+        require(item['lock']==digest(Path('context94/lock.json').read_bytes()))
+        sample=item['sample']
+        require(sample['id']==item['id'] and sample['version']==envelope['forecast']['phase88']['version'])
+        require(not sample['base'] or re.fullmatch('[0-9a-f]{40}',sample['base']))
+        require(len(sample['files'])==5 and all(len(row)==2 and all(
+            v is None or re.fullmatch('[0-9a-f]{64}',v) for v in row) for row in sample['files']))
+        features=item['features']
+        require(len(features)==4 and all(type(n) is int and 0<=n<=k for n,k in zip(features,[2,16,3,1])))
+        require(features[0]==envelope['forecast']['phase89']['family'])
+        require(features[1:3]==checker.source_flags(sample))
+        estimates=list(checker.paths(checker.read('context94/input')['train'],features,envelope['phase93']))
+        require(item['options']==estimates and all(type(n) is int for row in item['options'] for n in row))
+        payload=(json.dumps(item,separators=(',',':'))+'\n').encode()
+        require(payload==path.read_bytes())
+    except (IndexError,KeyError,TypeError,ValueError,OSError,RecursionError,ImportError,AttributeError):
+        print('::warning::No valid Phase 94 comparison for '+file.name+'. Earlier forecasts are preserved.')
+        return
+    envelope['proof']['contextDigest']=digest(payload)
+    envelope['phase94']=item
+
+def prepare(source,run,attempt,now,with_experts=False,with_trust=False,with_intent=False,with_adoption=False,with_context=False):
     require(re.fullmatch('[0-9a-f]{40}',source) and run.isdecimal() and attempt.isdecimal())
     limits=load(Path('stall89/lock.json'))['prospective']
     banner={'phase':89,'scope':limits,'readOnly':True}
@@ -178,6 +209,8 @@ def prepare(source,run,attempt,now,with_experts=False,with_trust=False,with_inte
                     attach_intent(envelope,file)
                     if with_adoption:
                         attach_adoption(envelope,file)
+                        if with_context:
+                            attach_context(envelope,file)
         with target.open('x') as f:
             f.write(json.dumps(envelope,separators=(',',':'))+'\n')
         records.append(target)
@@ -191,11 +224,13 @@ def main():
         return
     require(sys.argv[1:] in (['publish'],['publish','--experts90'],['publish','--experts90','--trust91'],
                              ['publish','--experts90','--trust91','--intent92'],
-                             ['publish','--experts90','--trust91','--intent92','--adoption93']))
+                             ['publish','--experts90','--trust91','--intent92','--adoption93'],
+                             ['publish','--experts90','--trust91','--intent92','--adoption93','--context94']))
     require(git('remote','get-url','origin')==REMOTE and git('branch','--show-current')==BRANCH)
     files=prepare(os.environ['GITHUB_SHA'],os.environ['GITHUB_RUN_ID'],os.environ['GITHUB_RUN_ATTEMPT'],
                   int(time.time()),with_experts='--experts90' in sys.argv[2:],with_trust='--trust91' in sys.argv[2:],
-                  with_intent='--intent92' in sys.argv[2:],with_adoption='--adoption93' in sys.argv[2:])
+                  with_intent='--intent92' in sys.argv[2:],with_adoption='--adoption93' in sys.argv[2:],
+                  with_context='--context94' in sys.argv[2:])
     if not files:
         print('No new eligible forecast.')
         return

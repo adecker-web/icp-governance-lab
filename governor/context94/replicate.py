@@ -28,13 +28,16 @@ def score(train,x):
 def fixed(doc,sample,family):
     if [doc['id'],doc['version'],doc['base']]!=[sample['id'],sample['version'],sample['base']]:
         raise ValueError('Source mismatch')
+    return [family,*source_flags(sample),int(doc['commits']>=5)]
+
+def source_flags(sample):
     files=sample['files']
     mask=sum(2**j for j,(before,after) in enumerate(files[:4]) if before!=after)
     if not all(all(pair) for pair in files[:4]):
         mask=16
     packages=sample['packages']
     dep=3 if packages is None else 1 if sum(packages) else 2 if files[4][0]!=files[4][1] else 0
-    return [family,mask,dep,int(doc['commits']>=5)]
+    return [mask,dep]
 
 def paths(train,features,earlier):
     checks=earlier['daily'][earlier['at']]
