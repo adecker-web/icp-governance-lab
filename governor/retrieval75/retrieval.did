@@ -1,0 +1,12 @@
+type V = vec nat;
+service : {
+  checkpoint: () -> (record {
+                       model: text;
+                       proof: opt blob;
+                     }) query;
+  gate: (batch: vec record {
+                      V;
+                      bool;
+                    }) -> (V) query;
+  rank: (rows: vec V) -> (vec V) query;
+}

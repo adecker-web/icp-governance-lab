@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-transitions77
+    build:
+      steps:
+        - type: pre-built
+          path: transitions77.wasm

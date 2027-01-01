@@ -1,0 +1,34 @@
+import Debug "mo:core/Debug";
+import Char "mo:core/Char";
+import P "../paths80/Paths";
+import D "../build/80/Data";
+let m=P.fit(D.rows);
+let d=P.day;let week=P.week;
+let change=[1,2];let edit=[d/4,1,3];
+let lax=P.run([[24,0],[1],change,[1,4],edit]);
+let strict=P.run([[24,1],[1],change,[1,4],edit]);
+assert lax[0]==[1,0,0,d/4,d/4,1,3,3];
+assert lax[1]==[0,0,0,0,0,1,3,3];
+assert lax[2]==[1,0,1,6*d,6*d,1,2,2];
+assert strict[0]==[1,0,0,d/4,week,1,3,3];
+assert strict[1]==[0,1,0,0,0,1,1,1];
+assert strict[2]==[1,1,0,6*d,6*d,1,2,2];
+assert strict[3]==[1,1,0,0,week,1,4,4];
+assert P.run([[24,1],[1],change,[],[2*d,1,3],[week,1,4]])[0]==[1,0,0,2*d,week,1,3,4];
+assert P.run([[24,1],[1],change,[]])[3]==[];
+assert P.run([[24,0],[1],change,[],[d,1,3],[d,1,5]])[2][6]==2;
+assert P.run([[24,0],[1],[1,1],[]])==[];
+assert P.run([[24,0],[1],change,[],[week+1,1,3]])==[];
+assert P.run([[24,1],[1,2,5000],[0,2,3,0],[]])==[];
+assert P.run([[24,1],[1,2],[2,1,1,3,1],[2,1,0,3],[d,2,1,1,5,3]])[1][1]==1;
+assert P.forecast(m,[4,0,0])==[];
+assert P.forecast(m,[0,0,0]).size()==10;
+assert P.supply([1,90,2500,2500,250000,100000,1000000])==[9891790,12279906,12279906,10741790,2638116,0,6956472];
+assert P.supply([2,90,2500,2500,250000,100000,1000000])==[];
+assert P.guard([1])==1 and P.guard([])==2 and P.guard([0,0,0,0,0,0,0,0,0,0])==2;
+var chunk="";
+for(c in P.serialize(D.tag,m).chars()){
+ if(c=='\n')chunk#="|" else chunk#=Char.toText(c);
+ if(chunk.size()>=240){Debug.print(chunk);chunk:=""}
+};
+Debug.print(chunk);

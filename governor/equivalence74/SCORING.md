@@ -1,0 +1,11 @@
+# Phase 74 scoring freeze
+
+[Protocol](PROTOCOL.md) · [Training split](training.json) · [Method order](controls.mjs) · [Prediction](predict.mjs) · [Scoring](grade.mjs)
+
+Use the first occurrence by ascending public proposal ID for each nonempty normalized title absent from training. This is the primary comparison. Also score every public title, titles seen in training, subsequent copies of novel titles, and missing or empty normalized titles. The latter get seven abstentions. Retain unseen actions and abstentions as misses, including when both occur together. Report titles with inconsistent targets. The unit is a normalized title, with related templates potentially remaining.
+
+The Lab and the retrained comparison without eight decoder features use identical initial weights and schedules. Development uses the first example of each normalized title, except for majority frequency which uses the full public development set. Exact lookup abstains on unfamiliar titles. Nearest uses word-set Jaccard similarity and the earliest training example on ties. Keyword rules run in order with Motion as fallback. Multinomial naive Bayes uses distinct words and adjacent word pairs, Laplace smoothing and development vocabulary. Index ties go to the first class. A paired win means the neural method alone was correct in that pair. A tie in total correct predictions fails the strict lead criterion.
+
+Publish the ID, raw title hash, normalized title index, group, normalized title hash, feature indices, and seven predictions before opening the targets. Index -1 means no title or abstention. Target names follow the API mapping in fetch.py. That downloader mechanically separates titles and targets in one pass over the public records. No training or scoring code reads held-out targets during prediction. Historical public data do not constitute a secret test.
+
+For the decision replay use every original signal and the Phase 73 reference results. Only a proved, required decision with complete evidence and no independent stop can newly proceed. Count newly allowed decisions outside that set as unsafe. Display outcomes for all complete cases separately from the partial-fact and challenge tests. Treat a mismatch with the Lab as an error. Do not use any classification in the policy decision.

@@ -4,6 +4,54 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 81 · Is the proposal still current?
+
+[Recheck a plan](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?adaptive81) · [Results and limitations](governor/adaptive81/) · [Forecasts](governor/adaptive81/predictions.json) · [Lean proofs](governor/adaptive81/Rules.lean)
+
+Across 487 historical cases a simulated one-day delay introduced 28 rollout reversals. A separate request already called for a rollback. The planner withheld all 29 decreases for review. The deployed Lab matched 4,879 plans across the primary and replay groups. Its open-proposal observer has no voting authority. The original trial and the prospective ledger remain separate.
+
+## Phase 80 · What would a different decision change?
+
+[Compare four decisions](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?paths80) · [Evidence and limitations](governor/paths80/) · [Locked predictions](governor/paths80/predictions.json) · [Lean proofs](governor/paths80/Contrasts.lean)
+
+The Training Lab compared approval, rejection, delay and replacement on 210 historical cases. Whether approval still differed from omission after seven days depended on how later updates responded in 87 cases. Twelve simulated one-day delays would have reduced rollout progress under local checks. The study supports rechecking current state before acting. It grants no authority to vote or execute changes.
+
+## Phase 79 · Forecasts before NNS decisions
+
+[Open the live forecast ledger](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?forward79) · [Study and code](governor/forward79/) · [Opening evidence](governor/forward79/opening.json) · [Lean timing proofs](governor/forward79/Timing.lean)
+
+The Training Lab published four standing estimates before the next filing. An independent observer now records execution probabilities and 48-hour registry forecasts on eligible open proposals. Only a verified forecast timestamped before the decision can earn advance credit. The study opened with no eligible individual forecasts. The original trial continues unchanged.
+
+## Phase 78 · Which proposal goes first?
+
+[Try the order simulator](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?interactions78) · [Study and code](governor/interactions78/) · [Locked predictions](governor/interactions78/predictions.json) · [Lean proofs](governor/interactions78/Order.lean)
+
+The SSGI Training Lab can compare every order and omission for up to four requests. In the only qualifying overlap, the sequence simulation corrected one mistaken node identity on the Swiss subnet. One case limits the conclusion. Simple historical rates gave better 48-hour forecasts than the fitted model. The reviewer remains advisory and the original trial continues unchanged.
+
+## Phase 77 · What changed on the network?
+
+[Replay the cases](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?transitions77) · [Study and code](governor/transitions77/) · [Locked forecasts](governor/transitions77/predictions.json) · [Lean proofs](governor/transitions77/Gate.lean)
+
+The SSGI Training Lab simulated three registry operations. Of 211 scored requests, 209 matched a field change near execution and 160 matched the state 48 hours after filing. Five additional requests failed membership checks. Both execution misses came from a single three-stage subnet resize. The Lab beat all five registered probability comparisons, but a simpler rule selected after grading did better. The new model remains advisory and the original 90-day trial continues unchanged.
+
+## Phase 76 · From proposal title to code
+
+[Trace the predictions](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?grounded76) · [Study and code](governor/grounded76/) · [Safety proofs](governor/grounded76/Gate.lean) · [Locked predictions](governor/grounded76/predictions.json) · [Source audit](governor/grounded76/validation.json)
+
+The combined reviewer identified **49 of 81** unfamiliar title families. Phase 75 got 46 and keyword rules got 50 on the same cases. Removing DFINITY implementation evidence reduced the score to 45. All 81 primary cases triggered requests for evidence. The study remains advisory. The original 90-day experiment continues unchanged.
+
+## Phase 75 · Learning from unfamiliar proposals
+
+[Explore 116 examples](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?retrieval75) · [Study and code](governor/retrieval75/) · [Safety proofs](governor/retrieval75/Gate.lean) · [Locked predictions](governor/retrieval75/predictions.json) · [Source audit](governor/retrieval75/validation.json)
+
+The SSGI Training Lab’s new ranking model identified **19 of 116** unfamiliar titles, up from 15 for Phase 74. Keyword rules led with 31. The model requested evidence on 108 titles, including 96 of its 97 misses. All 225 safety holds survived the simulation. The model remains advisory and the original 90-day trial continues unchanged.
+
+## Phase 74 · Same rule, different words
+
+[Try the proof check](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?equivalence74) · [Study and code](governor/equivalence74/) · [Lean proofs](governor/equivalence74/Checked.lean) · [Locked predictions](governor/equivalence74/predictions.json) · [Title scores](governor/equivalence74/language.json)
+
+The proof check cleared **105 of 109** valid requests deferred in Phase 73. All 225 holds remained in force. The replay found no unsafe approvals across 864 simulations. On 30 unfamiliar public NNS titles the separate neural model got 14 right and nearest-word matching got 18. The SSGI Training Lab study is advisory. The original reviewer and 90-day experiment continue unchanged.
+
 ## Phase 73 · When equivalent rules get different decisions
 
 [Explore the cases](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?semantics73) · [Study and code](governor/semantics73/) · [Lean proofs](governor/semantics73/Checked.lean) · [Locked predictions](governor/semantics73/predictions.json) · [Scores](governor/semantics73/results.json)

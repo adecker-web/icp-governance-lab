@@ -1,0 +1,10 @@
+type V = vec nat;
+type Packet = vec V;
+service : {
+  forecast: (rows: vec V) -> (vec V) query;
+  review: (rows: vec Packet) -> (vec Packet) query;
+  snapshot: () -> (record {
+                     proof: opt blob;
+                     wire: text;
+                   }) query;
+}
