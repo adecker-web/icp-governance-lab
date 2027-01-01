@@ -185,7 +185,35 @@ def attach_calibration(envelope,file):
     envelope['proof']['calibrationDigest']=digest(payload)
     envelope['phase95']=expected
 
-def prepare(source,run,attempt,now,with_experts=False,with_trust=False,with_intent=False,with_adoption=False,with_context=False,with_calibration=False):
+def attach_revision(envelope,file):
+    # Re-extract the text from the issue-time filing, then independently rebuild every option.
+    try:
+        import importlib.util
+        spec=importlib.util.spec_from_file_location('phase96',Path('revise96/replicate.py'))
+        checker=importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(checker)
+        path=AREA.parent/'96'/'out'/file.name
+        require(path.is_file() and path.stat().st_size<40000)
+        original=envelope['forecast']['phase88']
+        rows=load(AREA.parent/'88'/'new-files.json')['rows']
+        row,=[r for r in rows if r[0]==int(file.stem)]
+        doc=checker.extract(row)
+        require(doc['hash']==original['source'] and doc['filed']==original['filed'] and doc['version']==original['version'])
+        expected=dict(id=doc['id'],lock=digest(Path('revise96/lock.json').read_bytes()),source=doc['hash'],
+                      phase95=envelope['proof']['calibrationDigest'],cue=checker.cue(doc))
+        model=checker.fit(checker.read('revise96/input')['train'])
+        options=list(checker.paths(model,expected['cue'],envelope['phase94']))
+        require(len(options)==432 and all(answer[0][0]==1 for answer in options))
+        expected['options']=options
+        payload=(json.dumps(expected,separators=(',',':'))+'\n').encode()
+        require(payload==path.read_bytes())
+    except (IndexError,KeyError,TypeError,ValueError,OSError,RecursionError,ImportError,AttributeError,OverflowError):
+        print('::warning::No valid Phase 96 comparison for '+file.name+'. Earlier forecasts are preserved.')
+        return
+    envelope['proof']['revisionDigest']=digest(payload)
+    envelope['phase96']=expected
+
+def prepare(source,run,attempt,now,with_experts=False,with_trust=False,with_intent=False,with_adoption=False,with_context=False,with_calibration=False,with_revision=False):
     require(re.fullmatch('[0-9a-f]{40}',source) and run.isdecimal() and attempt.isdecimal())
     limits=load(Path('stall89/lock.json'))['prospective']
     banner={'phase':89,'scope':limits,'readOnly':True}
@@ -234,6 +262,8 @@ def prepare(source,run,attempt,now,with_experts=False,with_trust=False,with_inte
                             attach_context(envelope,file)
                             if with_calibration:
                                 attach_calibration(envelope,file)
+                                if with_revision:
+                                    attach_revision(envelope,file)
         with target.open('x') as f:
             f.write(json.dumps(envelope,separators=(',',':'))+'\n')
         records.append(target)
@@ -249,12 +279,14 @@ def main():
                              ['publish','--experts90','--trust91','--intent92'],
                              ['publish','--experts90','--trust91','--intent92','--adoption93'],
                              ['publish','--experts90','--trust91','--intent92','--adoption93','--context94'],
-                             ['publish','--experts90','--trust91','--intent92','--adoption93','--context94','--calibrate95']))
+                             ['publish','--experts90','--trust91','--intent92','--adoption93','--context94','--calibrate95'],
+                             ['publish','--experts90','--trust91','--intent92','--adoption93','--context94','--calibrate95','--revise96']))
     require(git('remote','get-url','origin')==REMOTE and git('branch','--show-current')==BRANCH)
     files=prepare(os.environ['GITHUB_SHA'],os.environ['GITHUB_RUN_ID'],os.environ['GITHUB_RUN_ATTEMPT'],
                   int(time.time()),with_experts='--experts90' in sys.argv[2:],with_trust='--trust91' in sys.argv[2:],
                   with_intent='--intent92' in sys.argv[2:],with_adoption='--adoption93' in sys.argv[2:],
-                  with_context='--context94' in sys.argv[2:],with_calibration='--calibrate95' in sys.argv[2:])
+                  with_context='--context94' in sys.argv[2:],with_calibration='--calibrate95' in sys.argv[2:],
+                  with_revision='--revise96' in sys.argv[2:])
     if not files:
         print('No new eligible forecast.')
         return

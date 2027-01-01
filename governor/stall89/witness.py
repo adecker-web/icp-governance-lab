@@ -44,6 +44,8 @@ def witness(raw,filename,commit,job,log):
         result.update(context=raw.get('phase94'),contextDigest=proof.get('contextDigest'))
     if 'phase95' in raw or 'calibrationDigest' in proof:
         result.update(calibration=raw.get('phase95'),calibrationDigest=proof.get('calibrationDigest'))
+    if 'phase96' in raw or 'revisionDigest' in proof:
+        result.update(revision=raw.get('phase96'),revisionDigest=proof.get('revisionDigest'))
     return result
 
 def collect():
