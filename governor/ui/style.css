@@ -4515,3 +4515,24 @@ main.p72{max-width:1260px;padding-bottom:48px}
  .p89 .pick88 label{width:100%;display:block}
  .p89 .pick88 select{margin-top:5px}
 }
+
+/* Phase 90 */
+.p90 #weights90>div{display:grid;grid-template-columns:85px minmax(60px,1fr) 105px 120px;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px;font-variant-numeric:tabular-nums}
+.p90 #weights90 meter{width:100%;height:14px;background:#e0eee7;margin:0;border:0}
+.p90 #weights90 meter::-webkit-meter-bar{background:#e0eee7;border:0}
+.p90 #signal.ok{background:#218665}
+.p90 #weights90 meter::-webkit-meter-optimum-value{background:#23815f}
+.p90 #weights90 meter::-moz-meter-bar{background:#23815f}
+.p90 #weights90 span,.p90 #weights90 strong{text-align:right}
+.p90 #message90:empty{margin:0}
+.p90 #table88 th:first-child{width:31%}
+.p90 #table88 th:last-child{width:23%}
+.p90 .top88 label{min-width:0;max-width:100%}
+.p90 .top88 select{min-width:0}
+@media(max-width:560px){
+ .p90 #weights90>div{grid-template-columns:1fr auto auto;gap:3px 6px;font-size:12px}
+ .p90 #weights90 meter{grid-column:1/-1;grid-row:2}
+ .p90 .top88 select,.p90 .pick88 select{font-size:13px}
+ .p90 #table88 th:first-child{width:30%}
+ .p90 .hero h1{font-size:clamp(28px,8vw,42px)}
+}
