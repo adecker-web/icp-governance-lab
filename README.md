@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 98 · When will a release reach its first subnet?
+
+[Replay hourly estimates](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?survival98) · [Study and evidence](governor/survival98/) · [Public forecasts](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)
+
+Across 23 delayed releases, Phase 98 had the lowest overall probability error for rollout by day 21. Its timing windows covered all 13 arrivals and averaged 28.5 hours wide. Median timing error was 3.98 hours versus 1.95 hours for a simpler clock. The release-type model did better on the next 24 hours. **Phase 98 remains advisory** in the same read-only 20-release comparison. Earlier forecasts, the 90-day trial and voting permissions are unchanged.
+
 ## Phase 97 · Can competing releases explain delayed rollouts?
 
 [Trace a competing release](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?compete97) · [Study and evidence](governor/compete97/) · [Public forecasts](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)
