@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 103 · When to adjust a forecast
+
+[Explore the forecasts and sensitivity tests](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?direction103) · [Method and results](governor/direction103/) · [Read-only comparison](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)
+
+The new rule learned to adjust variants and retain the Phase 101 forecast for parents. Across 23 historical releases, deadline Brier loss fell 14.4% against Phase 101 and 24.9% against Phase 102. It tied the simpler variant-only control. At 12 hours it correctly classified the 14 remaining releases, with two false alarms still present at the first check. One reversed outcome could erase the gain. The rule remains advisory pending the 20-release comparison.
+
 ## Phase 102 · Base and variant rollouts
 
 [Inspect paired forecasts](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?paired102) · [Study and limitations](governor/paired102/) · [Public comparison](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)

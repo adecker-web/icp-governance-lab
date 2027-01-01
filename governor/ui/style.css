@@ -4733,3 +4733,10 @@ main.p72{max-width:1260px;padding-bottom:48px}
 .p102 #paths102 meter::-webkit-meter-optimum-value{background:#658d80}
 .p102 #paths102 .actual102 meter::-webkit-meter-optimum-value{background:#075a44}
 .p102 #message102:empty,.p102 #rule102:empty,.p102 #actual102:empty{display:none}
+
+.p103 #plot103{display:block;width:100%;height:auto;fill:#41564e;font:14px system-ui}
+.p103 #scenario103{max-width:100%;width:100%}
+.p103 #effect103,.p103 #loss103,.p103 #oldloss103{font-variant-numeric:tabular-nums}
+.p103 #loss103,.p103 #oldloss103{font-size:clamp(17px,5vw,32px)}
+.p103 #limit103:empty,.p103 #message103:empty,.p103 #rule103:empty{display:none}
+@media(max-width:560px){.p103 #plot103{font-size:16px}}

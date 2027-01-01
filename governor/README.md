@@ -6,6 +6,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 103 · When to adjust a forecast
+
+[Explore the forecasts and sensitivity tests](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?direction103) · [Method and results](direction103/) · [Read-only comparison](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)
+
+The new rule learned to adjust variants and retain the Phase 101 forecast for parents. Across 23 historical releases, deadline Brier loss fell 14.4% against Phase 101 and 24.9% against Phase 102. It tied the simpler variant-only control. At 12 hours it correctly classified the 14 remaining releases, with two false alarms still present at the first check. One reversed outcome could erase the gain. The rule remains advisory pending the 20-release comparison.
+
 ## Phase 102 · Base and variant rollouts
 
 [Inspect paired forecasts](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?paired102) · [Study and limitations](paired102/) · [Public comparison](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)
