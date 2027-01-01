@@ -21,7 +21,7 @@ jobs:
     permissions:
       contents: write
     outputs:
-      finished: ${{ steps.check.outputs.finished }}
+      finished: ${{ steps.check.outputs.finished == 'true' && steps.monitor.outputs.closed == 'true' }}
     defaults:
       run:
         working-directory: governor
@@ -178,15 +178,37 @@ jobs:
           set -euo pipefail
           if [ "${{ steps.check.outputs.due }}" = '0' ]; then node transfer105/forward.mjs smoke; fi
           node transfer105/forward.mjs prepare
+      - name: Prepare the read-only Phase 106 comparison
+        if: steps.check.outputs.due != '0' || github.event_name != 'schedule'
+        continue-on-error: true
+        timeout-minutes: 1
+        run: |
+          set -euo pipefail
+          if [ "${{ steps.check.outputs.due }}" = '0' ]; then node event106/forward.mjs smoke; fi
+          node event106/forward.mjs prepare
       - name: Append new forecasts on the data branch
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           gh auth setup-git
-          python3 stall89/publish.py publish --experts90 --trust91 --intent92 --adoption93 --context94 --calibrate95 --revise96 --compete97 --survival98 --adaptive99 --bounded100 --evidence101 --paired102 --direction103 --joint104 --transfer105
+          python3 stall89/publish.py publish --experts90 --trust91 --intent92 --adoption93 --context94 --calibrate95 --revise96 --compete97 --survival98 --adaptive99 --bounded100 --evidence101 --paired102 --direction103 --joint104 --transfer105 --event106
       - name: Confirm publication window
         run: date -u +%FT%TZ
+      - name: Watch Phase 106 competing deployments
+        id: monitor
+        continue-on-error: true
+        timeout-minutes: 3
+        run: |
+          set -euo pipefail
+          closed=$(node event106/watch.mjs closed)
+          echo "closed=$closed" >> "$GITHUB_OUTPUT"
+          if node event106/watch.mjs due; then
+            python3 -S intent92/fetch.py
+            node event106/watch.mjs sample
+          else
+            test "$?" = 3
+          fi
 
   finish:
     needs: forecast

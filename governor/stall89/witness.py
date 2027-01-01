@@ -64,6 +64,8 @@ def witness(raw,filename,commit,job,log):
         result.update(joint=raw.get('phase104'),jointDigest=proof.get('jointDigest'))
     if 'phase105' in raw or 'transferDigest' in proof:
         result.update(transfer=raw.get('phase105'),transferDigest=proof.get('transferDigest'))
+    if 'phase106' in raw or 'eventDigest' in proof:
+        result.update(event=raw.get('phase106'),eventDigest=proof.get('eventDigest'))
     return result
 
 def collect():
