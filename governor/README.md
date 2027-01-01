@@ -6,6 +6,14 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 87 · When will a rollout pause or restart?
+
+[Explore 19 releases](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?forecast87) · [Training and limits](forecast87/) · [Forecast lock](forecast87/lock.json) · [Scores](forecast87/report.json) · [Feedback analysis](forecast87/diagnostics.json) · [Lab verification](forecast87/validation.json)
+
+Before a feedback update, the new model beat the calendar baseline by **8.23%** on daily Brier loss. Learning from recent mistakes helped 11 of 12 releases with a deployment and hurt all seven without one. The registered model after feedback lost to the calendar by 2.05%. It deferred all ten observed restarts.
+
+The weekly model lost to the best simple rate by 12.62% and deferred all 273 historical cases. All 39 new forward estimates were published separately before the January 1–8 window opened. Neither research model has voting or execution authority. The original 90-day trial continues unchanged.
+
 ## Phase 86 · Predicting the next seven days
 
 [Explore 39 forward forecasts](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?predictive86) · [Study and limits](predictive86/) · [Locked forecasts](predictive86/lock.json) · [Scores](predictive86/report.json) · [Lab verification](predictive86/validation.json) · [Lean checks](predictive86/Rules.lean)
