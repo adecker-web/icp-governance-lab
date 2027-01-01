@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-timing107
+    build:
+      steps:
+        - type: pre-built
+          path: timing107.wasm
