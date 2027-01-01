@@ -6,6 +6,14 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 86 · Predicting the next seven days
+
+[Explore 39 forward forecasts](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?predictive86) · [Study and limits](predictive86/) · [Locked forecasts](predictive86/lock.json) · [Scores](predictive86/report.json) · [Lab verification](predictive86/validation.json) · [Lean checks](predictive86/Rules.lean)
+
+After a subnet edit, the new ensemble cut historical Brier loss by **8.1% across 357 cases** against the best simple baseline. Its weekly loss was 6.4% higher across 273 cases. It missed a slowdown from 39 changing subnets to one. Removing the Gen 2 title features left all 630 primary forecasts unchanged.
+
+Prediction sets targeted 90% coverage and reached 80.4% after edits and 69.6% for weekly calls. The SSGI Training Lab published the first forward batch before the January 1–8, 2027 window opened. It remains advisory. The original 90-day study continues separately.
+
 ## Phase 85 · Planning across linked proposals
 
 [Explore four-week plans](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?world85) · [Study and limitations](world85/) · [Locked plans](world85/lock.json) · [Scores](world85/report.json) · [Lab verification](world85/validation.json) · [Lean proofs](world85/Rules.lean)
