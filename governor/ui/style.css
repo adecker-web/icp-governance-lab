@@ -3790,3 +3790,40 @@ main.p72{max-width:1260px;padding-bottom:48px}
 .p75 #title75{font-size:clamp(18px,1.65vw,23px);line-height:1.25;letter-spacing:-.02em;overflow-wrap:anywhere}
 .p75 #source75{margin:5px 0 18px}
 .p75 .work72{align-items:start}
+.p76 #work76[hidden],.p76 #open76[hidden],.p76 .work72 a[hidden]{display:none}
+.p76 #title76{font-size:clamp(18px,1.7vw,23px);line-height:1.27;letter-spacing:-.025em;overflow-wrap:anywhere}
+.p76 #source76{margin:5px 0 20px}
+.p76 #choices76{display:grid;grid-template-columns:auto 1fr;gap:0 18px;margin:10px 0 16px;font-size:15px;line-height:1.4}
+.p76 #choices76>*{padding:8px 0;border-bottom:1px solid var(--line);margin:0}
+.p76 #choices76 dt{color:var(--muted)}
+.p76 #choices76 dd{overflow-wrap:anywhere;font-weight:600}
+.p76 #choices76 dd:nth-child(2){color:#126449}
+.p76 #choices76 dd:nth-child(n+6){font-weight:400}
+.p76 .evidence75{border-radius:12px;background:#f2f6f5;padding:17px}
+.p76 #symbol76{font:600 15px/1.4 ui-monospace,monospace;color:#103f35}
+.p76 #basis76{font-size:14px;color:#47635a;margin:1px 0 0}
+.p76 #ask76{font-size:clamp(21px,1.9vw,27px);margin:4px 0 9px;letter-spacing:-.03em}
+.p76 #out76{font-weight:650;color:#103f35;margin:11px 0 3px}
+.p76 .verdict72 #check76{color:white;background:#115c49;padding:9px 17px;margin-top:6px}
+.p76 #receipt76{margin:18px 0 0}
+.p76 #reply76:empty{display:none}
+.p76 #scores76 :is(th,td):not(:first-child){text-align:right}
+.p76 #scores76 tbody tr:first-child{background:#e9f6ed}
+.p76 #scores76 tbody tr:nth-child(6)>*{border-top:2px solid #a5bcaf}
+.p76 #subset76{margin-left:8px;max-width:100%}
+.p76 .intro47 .bars47 h3{margin-bottom:7px}
+.p76 .intro47 .bars47 meter{margin-bottom:6px}
+@media(max-width:650px){
+ .p76 .box47 #subset76{display:block;margin:5px 0;width:100%;min-width:0;font-size:14px}
+ .p76 #choices76{font-size:14px;gap:0 11px}
+ .p76 #symbol76{font-size:13px}
+ .p76 #scores76 th:first-child{width:35%}
+ .p76 #scores76 :is(th,td){font-size:12px}
+ .p76 .box47 .pick75 #next76{align-self:end}
+ .p76 .intro47 .kicker{font-size:10px}
+}
+.p76 .split76{margin:10px 0 3px}
+.p76 .split76 :is(th,td):not(:first-child){text-align:right}
+@media(max-width:650px){.p76 .split76 :is(th,td){font-size:12px}}
+.p76 .samples72{margin-bottom:10px}
+.p76 #explain76{font-size:15px;padding:13px 16px;margin:0 0 18px}
