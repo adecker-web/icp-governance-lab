@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-adoption93
+    build:
+      steps:
+        - type: pre-built
+          path: adoption93.wasm
