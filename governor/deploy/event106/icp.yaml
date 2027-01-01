@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-event106
+    build:
+      steps:
+        - type: pre-built
+          path: event106.wasm
