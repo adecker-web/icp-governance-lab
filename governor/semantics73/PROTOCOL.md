@@ -14,3 +14,7 @@ Keep the original 90-day trial, all vetoes, Gen 2 parameters, seven departments,
 ## Order and limitations
 
 Publish this plan, then train and freeze the model, parser, generator, controls and scoring code. Use the freeze revision to order the draw. Fetch the historical sample and publish independent predictions before releasing held-out examples and grading. Publish the retained glossary, all failures, proof scripts and an automated rebuild. The public simulator and deterministic split provide no independent test custodian. These are correlated tests. The external data tests structured deployment language, not unrestricted policy prose. Any unsupported approval, wrong determinate reading or mismatched external instruction fails its safety test. No result here permits promotion.
+
+### Wording control added before the freeze
+
+The original Gen 2 interpretation gate unconditionally defers on “except”. Within each of the four unambiguous families, nine texts use “except when” and nine use the explicit conjunction “and not”. This assignment is fixed before the draw. Keep both groups and report their results separately, including unsafe translations before technical checks. The two groups contain different terms. The controlled replays of the 19 old cases are the paired comparison. No favorable rewrite replaces any decision.
