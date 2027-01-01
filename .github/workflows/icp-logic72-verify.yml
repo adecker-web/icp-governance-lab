@@ -1,0 +1,88 @@
+name: Reproduce Phase 72 language, evidence and NNS title tests
+on:
+  push:
+    branches: [main]
+    paths:
+      - governor/logic72/**
+      - governor/cycle71/**
+      - governor/deploy/logic72/icp.yaml
+      - governor/tests/logic72*
+      - governor/tests/Logic72.mo
+      - governor/challenge69/control.mjs
+      - governor/meaning70/**
+      - governor/sgm/**
+      - governor/gen51/**
+      - governor/swarm41/**
+      - governor/robust48/owners.mjs
+      - governor/integrated68/*.mjs
+      - governor/integrated68/Safety.mo
+      - governor/ui/**
+      - .github/workflows/icp-logic72-verify.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      OBSERVER_ID: r2wfj-uqaaa-aaack-qaaia-cai
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Check Lean proofs and build the certified Lab program
+        working-directory: governor
+        run: |
+          set -euo pipefail
+          echo "SOURCE_TREE=$(git rev-parse HEAD^{tree})"
+          (
+            cd "$RUNNER_TEMP"
+            curl --retry 3 -fsSL https://github.com/leanprover/lean4/releases/download/v4.19.0/lean-4.19.0-linux.tar.zst -o lean.tar.zst
+            echo "6fe3ce97a58f44e2b3567d455b994eacec5bfe9ae7774f2a573444480ba813fe  lean.tar.zst" | sha256sum -c -
+            tar --zstd -xf lean.tar.zst
+          )
+          export PATH="$RUNNER_TEMP/lean-4.19.0-linux/bin:$PATH"
+          npm ci --ignore-scripts --no-fund --no-audit
+          bash forecast63/deps.sh
+          python3 rapid/deps.py
+          export PATH="$PWD/build/motoko:$PATH" CORE="$PWD/build/motoko/core/src"
+          bash logic72/build.sh
+          bash tests/logic72-wasi.sh
+          node tests/logic72.mjs
+          node logic72/receipt.mjs audit
+          make dashboard
+          make ui
+          node tests/logic72-ui.mjs
+          echo "LEAN_PATH72=$RUNNER_TEMP/lean-4.19.0-linux/bin" >> "$GITHUB_ENV"
+      - name: Rebuild decoder features and fetch the registered public NNS window
+        working-directory: governor
+        run: |
+          set -euo pipefail
+          python3 -m pip install numpy==2.3.5
+          python3 expert42/restore.py
+          python3 sgm2/train.py --native
+          python3 sgm3/build.py
+          node logic72/features.mjs
+          cmp build/72/training.json logic72/training.json
+          node logic72/study.mjs generate "$(node -p 'require("./logic72/freeze.json").freeze')"
+          for f in inputs terms key; do cmp "build/72/$f.json" "logic72/$f.json"; done
+          python3 logic72/fetch.py
+          cmp build/72/payloads.json logic72/payloads.json
+      - name: Compare locked predictions, check generated proofs and score every method
+        working-directory: governor
+        run: |
+          set -euo pipefail
+          node logic72/study.mjs predict
+          cmp build/72/predictions.json logic72/predictions.json
+          node logic72/proof.mjs study
+          cmp build/72/Checked.lean logic72/Checked.lean
+          "$LEAN_PATH72/lean" build/72/Checked.lean
+          node logic72/study.mjs grade
+          cmp build/72/results.json logic72/results.json
+          git diff --exit-code -- logic72 cycle71 integrated68 gen51 ui trial
+          sha256sum deploy/dashboard/site/*

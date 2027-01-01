@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 72 · English to logic
+
+[Try the rule explorer](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?logic72) · [Study and code](governor/logic72/) · [Lean proofs](governor/logic72/Checked.lean) · [Locked predictions](governor/logic72/predictions.json) · [Scores](governor/logic72/results.json)
+
+The SSGI Training Lab recovered 78 supported rules, flagged 18 exceptions and made zero unsafe approvals in 768 complete simulations. The original Gen 2 checks deferred 19 valid requests. Checking the examples alone matched the combined interpreter. A separate reader matched 81 public NNS titles to structured fields and left 13 unresolved. **All work remains advisory.** The original 90-day trial continues unchanged.
+
 ## Phase 71 · Learning which evidence to request
 
 [Live dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?cycle71) · [Study and code](governor/cycle71/) · [Predictions](governor/cycle71/predictions.json) · [Results](governor/cycle71/results.json) · [Lean proof](governor/cycle71/Discovered.lean)
