@@ -1,0 +1,1 @@
+{"vectors":59049,"tests":472392,"counts":[1,464200,8191],"altered":1360,"malformed":30,"earlier":{"vectors":59049,"withRequest":[0,58025,1024],"withoutRequest":[1,58025,1023],"malformed":24,"prior":{"cases":864,"partial":2052,"unsafe":0,"holds":225,"recovered":105,"challenges":3767}},"live":864}

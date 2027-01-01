@@ -1,0 +1,16 @@
+{
+  "revision": "a6ee4ba03e550b6aed63906ee095395bf2d998fc",
+  "files": {
+    "rs/registry/transport/proto/ic_registry_transport/pb/v1/transport.proto": "e1a0771f9b02ca7a1f8ef85442aa089c4ca5afbc",
+    "rs/protobuf/def/registry/standard_engine_replica_version/v1/standard_engine_replica_version.proto": "a79aa6802401aae3dd4430efdd5c395605468ef0",
+    "rs/protobuf/def/registry/subnet/v1/subnet.proto": "ef573d157333b4d9cad5c4d82de562bf02adb0ac",
+    "rs/registry/canister/src/registry.rs": "76164b0e659b3efd861c58746d7fd2219bec5e0e",
+    "rs/registry/keys/src/lib.rs": "d142e3c0e3d5d4f89c246e8e7b7a858bcf53d727",
+    "rs/registry/canister/src/mutations/do_change_subnet_membership.rs": "d1b6f7147e2faf489dd3d6978a86fefbcbbc8e17",
+    "rs/registry/canister/src/mutations/do_deploy_guestos_to_all_subnet_nodes.rs": "e47eda3ec0065ed01de3624f33c0881f3c5d0c34",
+    "rs/registry/canister/src/mutations/do_update_standard_engine_replica_version.rs": "5e95107f68866078085efb83b311a34206855589",
+    "rs/nns/governance/src/proposals/execute_nns_function.rs": "c30b93cb6fddab384939385718ad25dfb9673f1f",
+    "rs/nns/governance/src/governance.rs": "3c4050fa42420c96c0bb23416d9a0d7b0d229317",
+    "rs/nns/governance/proto/ic_nns_governance/pb/v1/governance.proto": "fea066dfed6509869e02f2bb68df8b902ddf2716"
+  }
+}

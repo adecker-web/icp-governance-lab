@@ -1,0 +1,12 @@
+import {match} from '../paths80/match.mjs';
+import {older,later,read} from '../paths80/inputs.mjs';
+import {day,week} from '../paths80/model.mjs';
+import {fit} from './model.mjs';
+import {save,hash} from './io.mjs';
+const cutoff=Math.min(...read(later,'requests').map(x=>x.filed));
+const {data:raw,...meta}=match(older);
+const good=raw.filter(z=>!z.reason),mature=good.filter(z=>BigInt(z.start)+BigInt(week)<BigInt(cutoff)*1000000000n);
+const data=mature.map(z=>[...z.r.x,Number(z.changes.some(c=>c.elapsed<=day))]),m=fit(data);
+console.log('cutoff',cutoff,meta.excluded,'not mature',good.length-data.length,'training',data.length,m.slice(0,10));
+save('training',{...meta,cutoff,late:good.length-data.length,ids:hash(JSON.stringify(mature.map(z=>z.id))),data});
+save('model',m);
