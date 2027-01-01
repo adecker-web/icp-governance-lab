@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 94 · What changes a delayed rollout forecast?
+
+[Inspect the 23 decisions](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?context94) · [Methods and certified evidence](governor/context94/) · [Public records](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)
+
+The governor uses selected Rust changes, Cargo dependencies, related releases and subnet history at the first eligible 48-hour check. Historical probability error at that check fell 14.36% in September and 4.52% in October–December relative to Phase 93. The fallback retained all ten false starts at the 50% threshold. **Phase 94 remains advisory** in the same 20-release comparison. The 90-day trial, prior forecasts and voting permissions remain unchanged.
+
 ## Phase 93 · Will a release deploy, and when?
 
 [Explore individual forecasts](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?adoption93) · [Study and certified results](governor/adoption93/) · [Public records](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)

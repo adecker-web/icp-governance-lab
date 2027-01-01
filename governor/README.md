@@ -6,6 +6,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 94 · What changes a delayed rollout forecast?
+
+[Inspect the 23 decisions](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?context94) · [Methods and certified evidence](context94/) · [Public records](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)
+
+The governor uses selected Rust changes, Cargo dependencies, related releases and subnet history at the first eligible 48-hour check. Historical probability error at that check fell 14.36% in September and 4.52% in October–December relative to Phase 93. The fallback retained all ten false starts at the 50% threshold. **Phase 94 remains advisory** in the same 20-release comparison. The 90-day trial, prior forecasts and voting permissions remain unchanged.
+
 ## Phase 93 · Will a release deploy, and when?
 
 [Explore individual forecasts](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?adoption93) · [Study and certified results](adoption93/) · [Public records](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)
