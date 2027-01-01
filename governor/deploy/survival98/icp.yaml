@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-survival98
+    build:
+      steps:
+        - type: pre-built
+          path: survival98.wasm
