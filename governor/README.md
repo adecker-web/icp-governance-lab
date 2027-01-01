@@ -6,6 +6,14 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 91 · When should the governor trust a specialist?
+
+[Inspect daily decisions](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?trust91) · [Study and certified results](trust91/) · [Public records](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)
+
+The governor learned when to combine two forecasts using 1,029 predictions from seven earlier periods. It beat every individual expert on the 19-release replay and reduced error by 3.85% versus Phase 90. Error increased 1.20% on the separate September replay. **The candidate failed the promotion requirements.**
+
+The isolated Training Lab reproduced 525 forecasts. Phase 91 joins the same 20 releases as a separate read-only comparison. Earlier forecasts, the 90-day observer and voting permissions remain unchanged.
+
 ## Phase 90 · Which expert should forecast a rollout?
 
 [Explore the 525 daily forecasts](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?experts90) · [Methods and certified results](experts90/) · [Public forecast records](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)

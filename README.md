@@ -4,6 +4,14 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 91 · When should the governor trust a specialist?
+
+[Inspect daily decisions](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?trust91) · [Study and certified results](governor/trust91/) · [Public records](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)
+
+The governor learned when to combine two forecasts using 1,029 predictions from seven earlier periods. It beat every individual expert on the 19-release replay and reduced error by 3.85% versus Phase 90. Error increased 1.20% on the separate September replay. **The candidate failed the promotion requirements.**
+
+The isolated Training Lab reproduced 525 forecasts. Phase 91 joins the same 20 releases as a separate read-only comparison. Earlier forecasts, the 90-day observer and voting permissions remain unchanged.
+
 ## Phase 90 · Which expert should forecast a rollout?
 
 [Explore the 525 daily forecasts](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?experts90) · [Methods and certified results](governor/experts90/) · [Public forecast records](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)
