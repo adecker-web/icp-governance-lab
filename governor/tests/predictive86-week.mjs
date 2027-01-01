@@ -1,0 +1,22 @@
+import assert from 'node:assert/strict';
+import {follow,resolve} from '../predictive86/settle.mjs';
+import fixed from '../predictive86/lock.json' with {type:'json'};
+const window={asOf:2,start:4,finish:8};
+const event=(t,revision='A',members=[1,2,3,4])=>({key:'a',ns:String(t*1e9),v:t,state:{revision,members}});
+const seed=event(1);
+assert.equal(resolve(seed,[],window),0);
+assert.equal(resolve(seed,[event(3,'B'),event(4),event(9,'B')],window),0);
+assert.equal(resolve(seed,[event(5,'B'),event(6)],window),1);
+assert.equal(resolve(seed,[event(4,'B'),event(8,'B',[1,2,3,5])],window),2);
+assert.equal(resolve(seed,[event(8,'B',[1,2,3,5])],window),3);
+assert.equal(resolve(seed,[event(5,'A',[])],window),null);
+assert.throws(()=>resolve(seed,[event(6),event(5)],window));
+assert.equal((await follow(fixed.finish,()=>assert.fail())).status,'pending');
+const stub=async()=>({latest:async()=>68005,page:async()=>({last:68005,writes:[event(fixed.finish)]})});
+assert.equal((await follow(fixed.finish+100,stub)).status,'pending');
+const api=async()=>({latest:async()=>68005,page:async()=>({last:68005,writes:[{...event(fixed.finish+1),v:68005}]}),
+ get:async key=>({...seed,key,v:fixed.forward.find(f=>key.endsWith(f.subnet)).version})});
+const full=await follow(fixed.finish+100,api);
+assert.equal(full.status,'complete');assert.equal(full.metrics.n,39);
+assert.equal(full.labels.every(y=>y===0),true);
+console.log('Week boundary, evidence cutoff, reversal and missing data tests passed');
