@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-paired102
+    build:
+      steps:
+        - type: pre-built
+          path: paired102.wasm
