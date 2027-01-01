@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 70 · When permission changes
+
+[Live dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?meaning70) · [Study and code](governor/meaning70/) · [Predictions](governor/meaning70/predictions.json) · [Results](governor/meaning70/results.json) · [Phase 69](governor/challenge69/) · [Phase 68](governor/integrated68/)
+
+On 128 synthetic presentations, Phase 70 made zero unsafe approvals and deferred six valid requests. Changing the heading altered none of 48 paired recommendations. All 12 errors involved unfamiliar expressions. Gen 2 added no correct decisions over the new checks alone on this test. **The reviewer stays advisory.** The original 90-day experiment continues unchanged.
+
 ## Phase 69 · Challenge a decision
 
 [Live dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?challenge69) · [Study and reproduction](governor/challenge69/) · [Locked predictions](governor/challenge69/predictions.json) · [New cases](governor/challenge69/results.json) · [Prior cases](governor/challenge69/prior.json) · [Controller evidence](governor/challenge69/controllers.json)

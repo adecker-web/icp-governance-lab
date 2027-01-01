@@ -37,13 +37,14 @@ const check=w=>{
  assert.match(text('simulation64'),/155,391/);
  assert.ok(!node('csv64').disabled&&!node('proof64').disabled);
 };
-// Keep both GitHub reads path-restricted. Reject extra origins, wildcards
-// and duplicate directives even when the two required URLs are present.
+// Keep all GitHub reads path-restricted. Reject extra origins, wildcards
+// and duplicate directives even when the required URLs are present.
 const headers=read('ui/_headers','utf8');
 const directives=[...headers.matchAll(/\bconnect-src\s+([^;\n]+)/gi)];
 assert.equal(directives.length,1);
+const docket='https://raw.githubusercontent.com/adecker-web/icp-governance-lab/b5a03bdb4e89e9b9aaa870f2ae734a117a844820/governor/meaning70/register.json';
 const directory='https://raw.githubusercontent.com/adecker-web/icp-governance-lab/main/governor/integrated68/calls/';
-assert.deepEqual(directives[0][1].trim().split(/\s+/),['https://icp-api.io',feed,directory]);
+assert.deepEqual(directives[0][1].trim().split(/\s+/),['https://icp-api.io',feed,docket,directory]);
 const win=page();
 let reads=0;
 await startOutlook64(win.document,win,null,null,async()=>({data,rows}),async(wire,index,x)=>{

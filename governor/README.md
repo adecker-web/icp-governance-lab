@@ -6,6 +6,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 70 · When permission changes
+
+[Live dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?meaning70) · [Study and code](meaning70/) · [Predictions](meaning70/predictions.json) · [Results](meaning70/results.json) · [Phase 69](challenge69/) · [Phase 68](integrated68/)
+
+On 128 synthetic presentations, Phase 70 made zero unsafe approvals and deferred six valid requests. Changing the heading altered none of 48 paired recommendations. All 12 errors involved unfamiliar expressions. Gen 2 added no correct decisions over the new checks alone on this test. **The reviewer stays advisory.** The original 90-day experiment continues unchanged.
+
 ## Phase 67 · Upgrade rehearsals
 
 [Live dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?rehearse67) · [Study and source](rehearse67/) · [Runtime pairs](rehearse67/pairs.csv) · [IC receipt](rehearse67/opening.json) · [Prospective scores](rehearse67/reports/scores.csv)

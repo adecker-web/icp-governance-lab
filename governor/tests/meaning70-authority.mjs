@@ -1,0 +1,17 @@
+import {readFileSync as read,writeFileSync as write} from 'node:fs';
+import assert from 'node:assert/strict';
+import {observe,compareControllers} from '../meaning70/authority.mjs';
+import {readControls} from '../challenge69/control.mjs';
+import prior from '../challenge69/controllers.json' with {type:'json'};
+const collect=process.argv[2]==='collect';
+const current=collect?undefined:JSON.parse(read('meaning70/controllers.json'));
+const {comparison:c,proofs}=await observe(current);
+console.log('Controller observations',c.previous,c.seen,c.rows.length,'departments',c.changed,'different controller lists. Peak shared',c.common);
+if(collect)write('build/70/controllers.json',JSON.stringify(proofs)+'\n');
+const a=await readControls(prior),b=await readControls(proofs);
+assert.throws(()=>compareControllers(b,a));
+assert.throws(()=>compareControllers(a,{...b,rows:b.rows.slice(1)}));
+const test=structuredClone(b);test.rows[0].controllers=['fixture'];
+assert.equal(compareControllers(a,test).changed,1);
+await assert.rejects(readControls({...proofs,economy:proofs.ledger}));
+console.log('Stale, missing, reassigned and wrong-canister controls checked.');

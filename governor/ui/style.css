@@ -3519,3 +3519,42 @@
  .p69 .units69 a{font-size:13px;padding:10px 3px}
  .p69 #proof69{display:block;margin-top:10px}
 }
+
+/* Phase 70 */
+.p70 .reader70,.p70 .calls70{display:grid;gap:15px;padding:18px 20px;border-radius:12px;background:#eef6f1;margin:18px 0}
+.p70 .reader70{grid-template-columns:minmax(0,1fr) minmax(158px,auto);align-items:center}
+.p70 .reader70>div+div{border-left:1px solid #b9d4c7;padding-left:20px}
+.p70 .reader70 p,.p70 .box47 #text70{color:#0c392d;font-size:18px;margin:4px 0 9px;font-weight:580}
+.p70 .reader70 strong{font-size:29px;color:#135a43;letter-spacing:-.03em}
+.p70 .reader70 strong[data-decision="1"]{color:#9a3b20}
+.p70 .reader70 strong[data-decision="2"]{color:#865700}
+.p70 .box47 #meaning70,.p70 .feedback70{font-size:14px;color:#385c51}
+.p70 .feedback70{padding-left:12px}
+.p70 .choices70 label{flex:1 1 135px}
+.p70 .choices70 label:last-child{flex:1.4 1 180px}
+.p70 .choices70 select{width:100%}
+.p70 .calls70{grid-template-columns:repeat(4,minmax(0,1fr))}
+.p70 .calls70 span{display:block;font-size:13px;color:#455f56}
+.p70 .box47 tbody tr:last-child{background:#edf6ef}
+.p70 .box47 tbody tr:last-child :is(th,td){font-weight:650;color:#123e32}
+.p70 .box47 label{min-width:0;max-width:100%}
+.p70 .box47 :is(#run70,#check70){background:#15503e;color:white}
+.p70 .box47 #scores70 tr :is(td,th):not(:first-child){text-align:right;font-variant-numeric:tabular-nums}
+.p70 .box47 #scores70 td{white-space:nowrap}
+.p70 .box47 #scores70 th{overflow-wrap:anywhere}
+@media(max-width:800px){
+ .p70 .intro47{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .p70 .intro47 .bars47{grid-column:1/-1;padding:12px 0 0;border-left:0;border-top:1px solid #527a6f}
+ .p70 .reader70{grid-template-columns:1fr;padding:14px}
+ .p70 .reader70>div+div{border-top:1px solid #b9d4c7;border-left:0;padding:10px 0 0}
+ .p70 .feedback70{display:block;padding:9px 0 0}
+ .p70 .box47 #scores70 :is(th,td){padding:9px 3px;font-size:12px}
+ .p70 .calls70{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .p70 .choices70 label{flex-basis:45%}
+ .p70 .choices70 label:last-child{flex-basis:100%}
+}
+@media(max-width:400px){
+ .p70 .box47 #scores70 :is(th,td){font-size:11px;padding-inline:2px}
+ .p70 .box47 #scores70 th:first-child{max-width:90px}
+ .p70 .box47 #scores70 th:last-child{max-width:52px}
+}

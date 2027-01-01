@@ -1,0 +1,81 @@
+name: Reproduce Phase 70 wording tests and source records
+on:
+  push:
+    branches: [main]
+    paths:
+      - governor/meaning70/**
+      - governor/deploy/meaning70/icp.yaml
+      - governor/tests/meaning70*
+      - governor/tests/Meaning70.mo
+      - governor/challenge69/**
+      - governor/sgm/**
+      - governor/gen51/**
+      - governor/swarm41/**
+      - governor/robust48/owners.mjs
+      - governor/integrated68/*.mjs
+      - governor/integrated68/Safety.mo
+      - governor/ui/**
+      - .github/workflows/icp-meaning70-verify.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      OBSERVER_ID: r2wfj-uqaaa-aaack-qaaia-cai
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Check Lean proofs and build the certified Lab program
+        working-directory: governor
+        run: |
+          set -euo pipefail
+          echo "SOURCE_TREE=$(git rev-parse HEAD^{tree})"
+          (
+            cd "$RUNNER_TEMP"
+            curl --retry 3 -fsSL https://github.com/leanprover/lean4/releases/download/v4.19.0/lean-4.19.0-linux.tar.zst -o lean.tar.zst
+            echo "6fe3ce97a58f44e2b3567d455b994eacec5bfe9ae7774f2a573444480ba813fe  lean.tar.zst" | sha256sum -c -
+            tar --zstd -xf lean.tar.zst
+          )
+          "$RUNNER_TEMP/lean-4.19.0-linux/bin/lean" meaning70/Meaning.lean
+          npm ci --ignore-scripts --no-fund --no-audit
+          bash forecast63/deps.sh
+          python3 rapid/deps.py
+          export PATH="$PWD/build/motoko:$PATH" CORE="$PWD/build/motoko/core/src"
+          bash meaning70/build.sh
+          moc --package core "$CORE" -r tests/Meaning70.mo
+          node tests/meaning70.mjs
+          node meaning70/receipt.mjs audit
+          node tests/meaning70-cross.mjs
+          node tests/meaning70-authority.mjs
+          make dashboard
+          make ui
+          node tests/meaning70-ui.mjs
+      - name: Rebuild Gen 2 and reproduce the committed predictions and scores
+        working-directory: governor
+        run: |
+          set -euo pipefail
+          python3 -m pip install numpy==2.3.5
+          python3 expert42/restore.py
+          python3 sgm2/train.py --native
+          python3 sgm3/build.py
+          node meaning70/study.mjs generate "$(node -p 'require("./meaning70/freeze.json").freeze')"
+          cmp build/70/inputs.json meaning70/inputs.json
+          cmp build/70/key.json meaning70/key.json
+          node meaning70/study.mjs predict build/70/inputs.json
+          cmp build/70/predictions.json meaning70/predictions.json
+          node meaning70/study.mjs regression
+          cmp build/70/regression.json meaning70/regression.json
+          cmp build/70/repeated.json meaning70/repeated.json
+          node meaning70/study.mjs grade build/70/predictions.json build/70/inputs.json build/70/key.json
+          cmp build/70/results.json meaning70/results.json
+          node meaning70/study.mjs replay
+          cmp build/70/prior.json meaning70/prior.json
+          git diff --exit-code -- meaning70 challenge69 integrated68 gen51 ui trial
