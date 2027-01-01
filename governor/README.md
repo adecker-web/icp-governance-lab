@@ -6,6 +6,14 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 84 · How long does a change matter?
+
+[Explore 2,022 proposals](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?causal84) · [Study and limitations](causal84/) · [Locked forecasts](causal84/lock.json) · [Scores](causal84/report.json) · [Lab verification](causal84/validation.json) · [Lean proofs](causal84/Rules.lean)
+
+The SSGI Training Lab now forecasts exact registry values at 7, 30, 90 and 180 days. **Eight of 1,007 changes** with complete 90-day follow-up retained the requested value. A later upgrade can replace a useful change. In a separate simulation, omitting the initial write changed the final field under every modeled response in 31 cases. In 966, the answer depended on later choices. Nine always reached the same field and one exceeded the simulation limit.
+
+Simple action frequencies predicted the 90-day result more accurately than Gen 2. These are historical results. A separate advisory canister records new forecasts while the original 90-day experiment continues unchanged. No voting or execution authority was added.
+
 ## Phase 83 · What if the network changes?
 
 [Try adaptive planning](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?replan83) · [Study and limitations](replan83/) · [Locked predictions](replan83/lock.json) · [Lab verification](replan83/validation.json) · [Lean proofs](replan83/Rules.lean)

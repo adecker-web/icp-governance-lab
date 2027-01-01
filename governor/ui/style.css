@@ -4158,3 +4158,37 @@ main.p72{max-width:1260px;padding-bottom:48px}
  .p83 :is(#track83,#projection83,#ledger83)>div{padding:11px}
  .p83 #track83>div:last-child:nth-child(odd){grid-column:1/-1}
 }
+
+/* Phase 84 · Historical forecasts and alternative outcomes */
+.p84 #bars84 .line47{margin:6px 0;line-height:1.35}
+.p84 #bars84 .line47 b{color:#c5f0d6}
+.p84 #topics84{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 16px}
+.p84 #topics84 button{border-radius:24px;font-size:13px;min-height:36px}
+.p84 .box47 [aria-pressed=true],.p84 #verify84:not(:disabled){background:#15503f;color:#fff;border-color:#15503f}
+.p84 .choose82,.p84 .controls84{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}
+.p84 .choose82 label:first-child{grid-column:auto}
+.p84 .controls84{grid-template-columns:1fr 1.35fr 1.65fr}
+.p84 .controls84 label{display:grid;gap:5px;min-width:0}
+.p84 .controls84 select{min-width:0;text-overflow:ellipsis}
+.p84 :is(#track84,#ledger84){display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:14px 0}
+.p84 :is(#track84 button,#ledger84>div){display:grid;min-width:0;border-radius:11px;padding:13px 16px;background:#f0f5f2;text-align:left;line-height:1.4}
+.p84 #track84 button:is([aria-pressed=true],:hover){background:#143f35;color:white;border-color:#143f35}
+.p84 :is(#track84,#ledger84) span{font-size:13px;font-weight:500}
+.p84 :is(#track84,#ledger84) b{font-size:clamp(21px,2.2vw,28px);letter-spacing:-.03em;overflow-wrap:anywhere}
+.p84 #track84 meter{width:100%;height:12px;margin:2px 0 5px;border:none;background:transparent}
+.p84 #track84 meter::-webkit-meter-bar{background:#dae8e0;border:none}
+.p84 #track84 meter::-webkit-meter-optimum-value{background:#378665}
+.p84 #track84 :is([aria-pressed=true],button:hover) meter::-webkit-meter-optimum-value{background:#8be9ae}
+.p84 #day84{font-size:13px;padding:4px 12px;border-radius:20px;border:1px solid currentColor}
+.p84 #values84{overflow-wrap:anywhere}
+.p84 .box47 #effect84{font-size:14px;font-weight:580;white-space:pre-wrap}
+.p84 :is(#metrics84,#details84){background:#f5f8f6;border-radius:10px;padding:14px 16px;margin-top:14px}
+.p84 #reply84{font-size:14px;font-weight:620;color:#18573f}
+.p84 .box47 :is(th,td){font-variant-numeric:tabular-nums}
+@media(max-width:740px){
+ .p84 .choose82,.p84 .controls84{grid-template-columns:minmax(0,1fr);gap:9px}
+ .p84 :is(#track84,#ledger84){grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+ .p84 :is(#track84 button,#ledger84>div){padding:10px}
+ .p84 .box47 :is(th,td){padding:8px 3px;font-size:12px}
+ .p84 :is(#metrics84,#details84){padding:11px}
+}

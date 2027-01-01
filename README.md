@@ -4,6 +4,14 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 84 · How long does a change matter?
+
+[Explore 2,022 proposals](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?causal84) · [Study and limitations](governor/causal84/) · [Locked forecasts](governor/causal84/lock.json) · [Scores](governor/causal84/report.json) · [Lab verification](governor/causal84/validation.json) · [Lean proofs](governor/causal84/Rules.lean)
+
+The SSGI Training Lab now forecasts exact registry values at 7, 30, 90 and 180 days. **Eight of 1,007 changes** with complete 90-day follow-up retained the requested value. A later upgrade can replace a useful change. In a separate simulation, omitting the initial write changed the final field under every modeled response in 31 cases. In 966, the answer depended on later choices. Nine always reached the same field and one exceeded the simulation limit.
+
+Simple action frequencies predicted the 90-day result more accurately than Gen 2. These are historical results. A separate advisory canister records new forecasts while the original 90-day experiment continues unchanged. No voting or execution authority was added.
+
 ## Phase 83 · What if the network changes?
 
 [Try adaptive planning](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?replan83) · [Study and limitations](governor/replan83/) · [Locked predictions](governor/replan83/lock.json) · [Lab verification](governor/replan83/validation.json) · [Lean proofs](governor/replan83/Rules.lean)
