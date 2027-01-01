@@ -236,7 +236,29 @@ def attach_competition(envelope,file):
     envelope['proof']['competitionDigest']=digest(payload)
     envelope['phase97']=expected
 
-def prepare(source,run,attempt,now,with_experts=False,with_trust=False,with_intent=False,with_adoption=False,with_context=False,with_calibration=False,with_revision=False,with_competition=False):
+def attach_survival(envelope,file):
+    # Commit every possible link state. The inputs are already checked by Phases 93, 96 and 97.
+    try:
+        import importlib.util
+        spec=importlib.util.spec_from_file_location('phase98',Path('survival98/replicate.py'))
+        checker=importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(checker)
+        path=AREA.parent/'98'/'out'/file.name
+        require(path.is_file() and path.stat().st_size<150000)
+        expected=dict(id=int(file.stem),lock=digest(Path('survival98/lock.json').read_bytes()),
+                      source=envelope['forecast']['phase88']['source'],phase97=envelope['proof']['competitionDigest'],
+                      cue=envelope['phase96']['cue'],d=envelope['phase93']['at'])
+        train=load(Path('survival98/input.json'))['train']
+        expected['options']=checker.options(train,envelope['phase97'],expected['cue'],expected['d'])
+        payload=(json.dumps(expected,separators=(',',':'))+'\n').encode()
+        require(expected['options'] and path.read_bytes()==payload)
+    except (IndexError,KeyError,TypeError,ValueError,OSError,RecursionError,ImportError,AttributeError,ArithmeticError):
+        print('::warning::No valid Phase 98 comparison for '+file.name+'. Earlier forecasts are preserved.')
+        return
+    envelope['proof']['survivalDigest']=digest(payload)
+    envelope['phase98']=expected
+
+def prepare(source,run,attempt,now,with_experts=False,with_trust=False,with_intent=False,with_adoption=False,with_context=False,with_calibration=False,with_revision=False,with_competition=False,with_survival=False):
     require(re.fullmatch('[0-9a-f]{40}',source) and run.isdecimal() and attempt.isdecimal())
     limits=load(Path('stall89/lock.json'))['prospective']
     banner={'phase':89,'scope':limits,'readOnly':True}
@@ -289,6 +311,8 @@ def prepare(source,run,attempt,now,with_experts=False,with_trust=False,with_inte
                                     attach_revision(envelope,file)
                                     if with_competition:
                                         attach_competition(envelope,file)
+                                        if with_survival:
+                                            attach_survival(envelope,file)
         with target.open('x') as f:
             f.write(json.dumps(envelope,separators=(',',':'))+'\n')
         records.append(target)
@@ -306,13 +330,15 @@ def main():
                              ['publish','--experts90','--trust91','--intent92','--adoption93','--context94'],
                              ['publish','--experts90','--trust91','--intent92','--adoption93','--context94','--calibrate95'],
                              ['publish','--experts90','--trust91','--intent92','--adoption93','--context94','--calibrate95','--revise96'],
-                             ['publish','--experts90','--trust91','--intent92','--adoption93','--context94','--calibrate95','--revise96','--compete97']))
+                             ['publish','--experts90','--trust91','--intent92','--adoption93','--context94','--calibrate95','--revise96','--compete97'],
+                             ['publish','--experts90','--trust91','--intent92','--adoption93','--context94','--calibrate95','--revise96','--compete97','--survival98']))
     require(git('remote','get-url','origin')==REMOTE and git('branch','--show-current')==BRANCH)
     files=prepare(os.environ['GITHUB_SHA'],os.environ['GITHUB_RUN_ID'],os.environ['GITHUB_RUN_ATTEMPT'],
                   int(time.time()),with_experts='--experts90' in sys.argv[2:],with_trust='--trust91' in sys.argv[2:],
                   with_intent='--intent92' in sys.argv[2:],with_adoption='--adoption93' in sys.argv[2:],
                   with_context='--context94' in sys.argv[2:],with_calibration='--calibrate95' in sys.argv[2:],
-                  with_revision='--revise96' in sys.argv[2:],with_competition='--compete97' in sys.argv[2:])
+                  with_revision='--revise96' in sys.argv[2:],with_competition='--compete97' in sys.argv[2:],
+                  with_survival='--survival98' in sys.argv[2:])
     if not files:
         print('No new eligible forecast.')
         return

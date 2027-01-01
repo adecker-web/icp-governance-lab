@@ -48,6 +48,8 @@ def witness(raw,filename,commit,job,log):
         result.update(revision=raw.get('phase96'),revisionDigest=proof.get('revisionDigest'))
     if 'phase97' in raw or 'competitionDigest' in proof:
         result.update(competition=raw.get('phase97'),competitionDigest=proof.get('competitionDigest'))
+    if 'phase98' in raw or 'survivalDigest' in proof:
+        result.update(survival=raw.get('phase98'),survivalDigest=proof.get('survivalDigest'))
     return result
 
 def collect():
