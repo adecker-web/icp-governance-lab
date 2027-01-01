@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 105 · When should timing history count?
+
+[Explore the timing choices](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?transfer105) · [Method, proof and results](governor/transfer105/) · [Read-only comparison](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)
+
+Phase 105 checks whether an adjustment still helps after removing a filing month or a related family. On 23 historical releases, joint Brier loss fell 2.7% against Phase 104. All three September scores improved. One early false alarm remained. The model failed a group check against Phase 103, and full timing did better in a separate earlier replay. Phase 105 remains advisory.
+
 ## Phase 104 · Joint deployment forecasts
 
 [Explore the three outcomes](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?joint104) · [Method, proofs and results](governor/joint104/) · [Read-only comparison](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)

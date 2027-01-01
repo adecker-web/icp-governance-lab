@@ -6,6 +6,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 105 · When should timing history count?
+
+[Explore the timing choices](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?transfer105) · [Method, proof and results](transfer105/) · [Read-only comparison](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)
+
+Phase 105 checks whether an adjustment still helps after removing a filing month or a related family. On 23 historical releases, joint Brier loss fell 2.7% against Phase 104. All three September scores improved. One early false alarm remained. The model failed a group check against Phase 103, and full timing did better in a separate earlier replay. Phase 105 remains advisory.
+
 ## Phase 104 · Joint deployment forecasts
 
 [Explore the three outcomes](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?joint104) · [Method, proofs and results](joint104/) · [Read-only comparison](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)
