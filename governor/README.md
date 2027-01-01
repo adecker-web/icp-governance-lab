@@ -6,6 +6,14 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 85 · Planning across linked proposals
+
+[Explore four-week plans](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?world85) · [Study and limitations](world85/) · [Locked plans](world85/lock.json) · [Scores](world85/report.json) · [Lab verification](world85/validation.json) · [Lean proofs](world85/Rules.lean)
+
+The SSGI Training Lab compares four-week schedules for membership changes, GuestOS upgrades, backup service and workload activation. In **624 simulations based on 156 historical proposal pairs**, adaptive planning reduced mean loss by 1.75% against fixed schedules and 23.42% against one-week decisions. The fixed schedule won six times. The two methods tied 544 times.
+
+A simpler statistical model forecast both seven-day outcomes slightly better. In a separate follow-up, removing language features changed one plan. The capacity, disruption and ICP assumptions are illustrative. The planner has no voting or execution authority. The original 90-day trial continues unchanged.
+
 ## Phase 84 · How long does a change matter?
 
 [Explore 2,022 proposals](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?causal84) · [Study and limitations](causal84/) · [Locked forecasts](causal84/lock.json) · [Scores](causal84/report.json) · [Lab verification](causal84/validation.json) · [Lean proofs](causal84/Rules.lean)

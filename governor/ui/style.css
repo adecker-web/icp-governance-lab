@@ -4192,3 +4192,93 @@ main.p72{max-width:1260px;padding-bottom:48px}
  .p84 .box47 :is(th,td){padding:8px 3px;font-size:12px}
  .p84 :is(#metrics84,#details84){padding:11px}
 }
+
+/* Phase 85 · two possible futures after one shared step */
+.p85 .intro47 h2{font-size:clamp(34px,4vw,56px)}
+.p85 .examples85,.p85 .switch85,.p85 .verify85{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:12px 0}
+.p85 .inputs85,.p85 .gate85{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:12px;margin:18px 0 10px}
+.p85 .inputs85.pair85{grid-template-columns:1fr 1fr}
+.p85 label{display:grid;gap:4px;min-width:0}
+.p85 select{width:100%;min-width:0}
+.p85 #origin85 a{font-size:13px}
+.p85 .branch85{display:grid;grid-template-columns:minmax(145px,1fr) 2fr 2fr;gap:12px;margin:18px 0}
+.p85 #first85,.p85 .branch85 button{display:grid;align-content:center;gap:5px;border-radius:12px;padding:15px;line-height:1.4;min-width:0}
+.p85 #first85{background:#123e35;color:white}
+.p85 #first85 b{font-size:17px}
+.p85 #first85 .kicker,.p85 #first85 small{color:#cae9d8}
+.p85 .branch85 button{grid-template-columns:repeat(3,minmax(0,1fr));color:#253f38;background:#f9fbfa;border:1px solid #cbd9d0;font-weight:540}
+.p85 .branch85 button[aria-pressed=true],.p85 .branch85 button:not(:disabled):hover{background:#e0f4e8;color:#104c3c;border-color:#227759;box-shadow:inset 0 0 0 1px #227759;text-decoration:none}
+.p85 .branch85 button small{display:block;font:600 11px/1.5 ui-monospace,monospace;letter-spacing:.05em;text-transform:uppercase;margin-bottom:3px}
+.p85 .branch85 button strong{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:4px 12px;flex-wrap:wrap;padding-bottom:9px;margin-bottom:3px;border-bottom:1px solid #bfd6ca;font-size:16px}
+.p85 .branch85 strong small{background:#fff1cc;color:#75420c;border-radius:4px;padding:3px 6px;margin:0}
+.p85 .switch85 button[aria-pressed=true],.p85 #verify85:enabled{color:#fff;background:#155944;border-color:#155944}
+.p85 #weeks85{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:12px 0}
+.p85 #weeks85>div{border-radius:10px;padding:16px;background:#f3f7f4;color:#294b3f}
+.p85 #weeks85 .offline85{background:#fff4e4;color:#683c0c}
+.p85 #weeks85 .offline85 .kicker{color:#81480b}
+.p85 #weeks85 h3{font-size:16px;margin:4px 0}
+.p85 #weeks85 small{display:block;font-size:13px}
+.p85 #weeks85 b{font-weight:650}
+.p85 #weeks85>div>div{display:flex;justify-content:space-between;font-size:13px;gap:4px;margin-top:5px}
+.p85 #weeks85>div>div:first-of-type{margin-top:12px}
+.p85 #weeks85 meter,.p85 #scores85 meter{height:9px;margin:11px 0 5px;background:#d8e4dd}
+.p85 meter::-webkit-meter-bar{background:#d8e4dd}
+.p85 meter::-webkit-meter-optimum-value{background:#298464}
+.p85 meter::-moz-meter-bar{background:#298464}
+.p85 .offline85 meter::-webkit-meter-optimum-value{background:#c47827}
+.p85 .offline85 meter::-moz-meter-bar{background:#c47827}
+.p85 .gate85{align-items:end;grid-template-columns:minmax(185px,1fr) 2fr}
+.p85 #guard85{font-size:14px}
+.p85 #reply85{font-size:14px;font-weight:550}
+.p85 details{margin:16px 0}
+.p85 #scores85>div{display:grid;grid-template-columns:170px 1fr 75px;gap:16px;align-items:center;font-size:14px;line-height:1.3;margin:14px 0}
+.p85 #scores85 b,.p85 table :is(td,th):not(:first-child){text-align:right}
+.p85 #scores85 meter{margin:0}
+.p85 #scores85 div:first-child{font-weight:680;color:#0d6549}
+.p85 #scores85 div:not(:first-child) meter::-webkit-meter-optimum-value{background:#7c978d}
+.p85 #scores85 div:not(:first-child) meter::-moz-meter-bar{background:#7c978d}
+.p85 .box47>h3{margin-top:25px}
+@media(max-width:980px){
+ .p85 .branch85{grid-template-columns:1fr 1fr}
+ .p85 #first85{grid-column:1/-1;grid-template-columns:auto auto 1fr;align-items:center;gap:13px}
+ .p85 #first85 small{text-align:right}
+}
+@media(max-width:760px){
+ .p85 .inputs85{grid-template-columns:1fr 1fr}
+ .p85 .inputs85:not(.pair85) label:first-child{grid-column:1/-1}
+ .p85 #weeks85{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .p85 .branch85 button{grid-template-columns:1fr;padding:11px}
+ .p85 .branch85 button span{display:flex;gap:8px;align-items:baseline}
+ .p85 .gate85{grid-template-columns:1fr}
+ .p85 .branch85 button strong{display:grid;justify-items:start}
+}
+@media(max-width:560px){
+ .p85 .hero{align-items:start;flex-direction:column;padding:20px 0}
+ .p85 .hero .monitor{text-align:left}
+ .p85 .hero .monitorline{justify-content:flex-start}
+ .p85 .intro47 .bars47{padding-top:11px}
+ .p85 .intro47 .bars47 h3{margin-bottom:6px}
+ .p85 .box47 .examples85 button,.p85 .box47 .switch85 button{font-size:12px;padding:6px 8px;flex:1 1 75px;line-height:1.3;text-align:center}
+ .p85 .inputs85,.p85 .inputs85.pair85{grid-template-columns:1fr;gap:7px;margin-top:10px}
+ .p85 .branch85{gap:7px;margin:10px 0}
+ .p85 .branch85 button{padding:10px 8px;font-size:13px;align-content:start}
+ .p85 .branch85 button strong{font-size:14px;min-height:59px;align-content:start}
+ .p85 #first85{grid-template-columns:auto 1fr;padding:10px 12px}
+ .p85 #first85 small{display:none}
+ .p85 #weeks85{gap:6px}
+ .p85 #weeks85>div{padding:10px}
+ .p85 #weeks85 h3{font-size:14px}
+ .p85 #weeks85 :is(small,div>div>div){font-size:12px}
+ .p85 #weeks85 b{font-size:13px}
+ .p85 #scores85>div{grid-template-columns:108px 1fr 57px;gap:6px;font-size:13px}
+ .p85 .summary47{padding:10px 12px;font-size:14px}
+ .p85 .scope47{margin-bottom:13px}
+ .p85 .box47 p{font-size:14px}
+}
+@media(max-width:380px){
+ .p85 .intro47 h2{font-size:29px}
+ .p85 .branch85 button span{display:block}
+ .p85 .branch85 button span small{display:inline;margin-right:4px}
+ .p85 #weeks85 h3{min-height:39px}
+ .p85 .branch85 button strong{font-size:13px}
+}

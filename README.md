@@ -4,6 +4,14 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 85 · Planning across linked proposals
+
+[Explore four-week plans](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?world85) · [Study and limitations](governor/world85/) · [Locked plans](governor/world85/lock.json) · [Scores](governor/world85/report.json) · [Lab verification](governor/world85/validation.json) · [Lean proofs](governor/world85/Rules.lean)
+
+The SSGI Training Lab compares four-week schedules for membership changes, GuestOS upgrades, backup service and workload activation. In **624 simulations based on 156 historical proposal pairs**, adaptive planning reduced mean loss by 1.75% against fixed schedules and 23.42% against one-week decisions. The fixed schedule won six times. The two methods tied 544 times.
+
+A simpler statistical model forecast both seven-day outcomes slightly better. In a separate follow-up, removing language features changed one plan. The capacity, disruption and ICP assumptions are illustrative. The planner has no voting or execution authority. The original 90-day trial continues unchanged.
+
 ## Phase 84 · How long does a change matter?
 
 [Explore 2,022 proposals](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?causal84) · [Study and limitations](governor/causal84/) · [Locked forecasts](governor/causal84/lock.json) · [Scores](governor/causal84/report.json) · [Lab verification](governor/causal84/validation.json) · [Lean proofs](governor/causal84/Rules.lean)
