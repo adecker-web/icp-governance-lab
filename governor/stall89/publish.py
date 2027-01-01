@@ -213,7 +213,30 @@ def attach_revision(envelope,file):
     envelope['proof']['revisionDigest']=digest(payload)
     envelope['phase96']=expected
 
-def prepare(source,run,attempt,now,with_experts=False,with_trust=False,with_intent=False,with_adoption=False,with_context=False,with_calibration=False,with_revision=False):
+def attach_competition(envelope,file):
+    # Rebuild both clocks with the accepted Phase 96 table and no future events.
+    try:
+        import importlib.util
+        spec=importlib.util.spec_from_file_location('phase97',Path('compete97/replicate.py'))
+        checker=importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(checker)
+        path=AREA.parent/'97'/'out'/file.name
+        require(path.is_file() and path.stat().st_size<70000)
+        expected=dict(id=int(file.stem),lock=digest(Path('compete97/lock.json').read_bytes()),
+                      source=envelope['forecast']['phase88']['source'],phase96=envelope['proof']['revisionDigest'])
+        train=load(Path('compete97/input.json'))['train']
+        routes,options=checker.paths(train,envelope['phase94'],envelope['phase96'])
+        require(len(options)==432 and all(len(row)==len(routes) for row in options))
+        expected.update(routes=routes,options=options)
+        payload=(json.dumps(expected,separators=(',',':'))+'\n').encode()
+        require(payload==path.read_bytes())
+    except (IndexError,KeyError,TypeError,ValueError,OSError,RecursionError,ImportError,AttributeError,OverflowError):
+        print('::warning::No valid Phase 97 comparison for '+file.name+'. Earlier forecasts are preserved.')
+        return
+    envelope['proof']['competitionDigest']=digest(payload)
+    envelope['phase97']=expected
+
+def prepare(source,run,attempt,now,with_experts=False,with_trust=False,with_intent=False,with_adoption=False,with_context=False,with_calibration=False,with_revision=False,with_competition=False):
     require(re.fullmatch('[0-9a-f]{40}',source) and run.isdecimal() and attempt.isdecimal())
     limits=load(Path('stall89/lock.json'))['prospective']
     banner={'phase':89,'scope':limits,'readOnly':True}
@@ -264,6 +287,8 @@ def prepare(source,run,attempt,now,with_experts=False,with_trust=False,with_inte
                                 attach_calibration(envelope,file)
                                 if with_revision:
                                     attach_revision(envelope,file)
+                                    if with_competition:
+                                        attach_competition(envelope,file)
         with target.open('x') as f:
             f.write(json.dumps(envelope,separators=(',',':'))+'\n')
         records.append(target)
@@ -280,13 +305,14 @@ def main():
                              ['publish','--experts90','--trust91','--intent92','--adoption93'],
                              ['publish','--experts90','--trust91','--intent92','--adoption93','--context94'],
                              ['publish','--experts90','--trust91','--intent92','--adoption93','--context94','--calibrate95'],
-                             ['publish','--experts90','--trust91','--intent92','--adoption93','--context94','--calibrate95','--revise96']))
+                             ['publish','--experts90','--trust91','--intent92','--adoption93','--context94','--calibrate95','--revise96'],
+                             ['publish','--experts90','--trust91','--intent92','--adoption93','--context94','--calibrate95','--revise96','--compete97']))
     require(git('remote','get-url','origin')==REMOTE and git('branch','--show-current')==BRANCH)
     files=prepare(os.environ['GITHUB_SHA'],os.environ['GITHUB_RUN_ID'],os.environ['GITHUB_RUN_ATTEMPT'],
                   int(time.time()),with_experts='--experts90' in sys.argv[2:],with_trust='--trust91' in sys.argv[2:],
                   with_intent='--intent92' in sys.argv[2:],with_adoption='--adoption93' in sys.argv[2:],
                   with_context='--context94' in sys.argv[2:],with_calibration='--calibrate95' in sys.argv[2:],
-                  with_revision='--revise96' in sys.argv[2:])
+                  with_revision='--revise96' in sys.argv[2:],with_competition='--compete97' in sys.argv[2:])
     if not files:
         print('No new eligible forecast.')
         return

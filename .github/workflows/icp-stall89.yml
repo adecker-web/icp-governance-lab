@@ -106,13 +106,21 @@ jobs:
           set -euo pipefail
           if [ "${{ steps.check.outputs.due }}" = '0' ]; then node revise96/forward.mjs smoke; fi
           node revise96/forward.mjs prepare
+      - name: Prepare the read-only Phase 97 comparison
+        if: steps.check.outputs.due != '0' || github.event_name != 'schedule'
+        continue-on-error: true
+        timeout-minutes: 1
+        run: |
+          set -euo pipefail
+          if [ "${{ steps.check.outputs.due }}" = '0' ]; then node compete97/forward.mjs smoke; fi
+          node compete97/forward.mjs prepare
       - name: Append new forecasts on the data branch
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           gh auth setup-git
-          python3 stall89/publish.py publish --experts90 --trust91 --intent92 --adoption93 --context94 --calibrate95 --revise96
+          python3 stall89/publish.py publish --experts90 --trust91 --intent92 --adoption93 --context94 --calibrate95 --revise96 --compete97
       - name: Confirm publication window
         run: date -u +%FT%TZ
 
