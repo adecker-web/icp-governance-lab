@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-revise96
+    build:
+      steps:
+        - type: pre-built
+          path: revise96.wasm
