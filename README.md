@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 71 · Learning which evidence to request
+
+[Live dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?cycle71) · [Study and code](governor/cycle71/) · [Predictions](governor/cycle71/predictions.json) · [Results](governor/cycle71/results.json) · [Lean proof](governor/cycle71/Discovered.lean)
+
+The SSGI Training Lab trained a new ranking head on the frozen Gen 2 model. On 576 synthetic decisions, the three-question reviewer got 301 right with zero unsafe approvals. It cleared 18 fewer valid requests than the same search without the trained ranking. Raising the limit to five questions yielded 413 correct decisions. **The promotion target was missed.** The reviewer remains advisory and the original 90-day trial continues unchanged.
+
 ## Phase 70 · When permission changes
 
 [Live dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?meaning70) · [Study and code](governor/meaning70/) · [Predictions](governor/meaning70/predictions.json) · [Results](governor/meaning70/results.json) · [Phase 69](governor/challenge69/) · [Phase 68](governor/integrated68/)

@@ -1,0 +1,76 @@
+name: Reproduce Phase 71 policy training, verified search and coverage bound
+on:
+  push:
+    branches: [main]
+    paths:
+      - governor/cycle71/**
+      - governor/deploy/cycle71/icp.yaml
+      - governor/tests/cycle71*
+      - governor/tests/Cycle71.mo
+      - governor/challenge69/control.mjs
+      - governor/meaning70/**
+      - governor/sgm/**
+      - governor/gen51/**
+      - governor/swarm41/**
+      - governor/robust48/owners.mjs
+      - governor/integrated68/*.mjs
+      - governor/integrated68/Safety.mo
+      - governor/ui/**
+      - .github/workflows/icp-cycle71-verify.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      OBSERVER_ID: r2wfj-uqaaa-aaack-qaaia-cai
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Check Lean proofs and build the certified Lab program
+        working-directory: governor
+        run: |
+          set -euo pipefail
+          echo "SOURCE_TREE=$(git rev-parse HEAD^{tree})"
+          (
+            cd "$RUNNER_TEMP"
+            curl --retry 3 -fsSL https://github.com/leanprover/lean4/releases/download/v4.19.0/lean-4.19.0-linux.tar.zst -o lean.tar.zst
+            echo "6fe3ce97a58f44e2b3567d455b994eacec5bfe9ae7774f2a573444480ba813fe  lean.tar.zst" | sha256sum -c -
+            tar --zstd -xf lean.tar.zst
+          )
+          export PATH="$RUNNER_TEMP/lean-4.19.0-linux/bin:$PATH"
+          npm ci --ignore-scripts --no-fund --no-audit
+          bash forecast63/deps.sh
+          python3 rapid/deps.py
+          export PATH="$PWD/build/motoko:$PATH" CORE="$PWD/build/motoko/core/src"
+          bash cycle71/build.sh
+          bash tests/cycle71-wasi.sh
+          node tests/cycle71.mjs
+          node cycle71/receipt.mjs audit
+          make dashboard
+          make ui
+          node tests/cycle71-ui.mjs
+      - name: Rebuild hidden features and reproduce every decision before scoring
+        working-directory: governor
+        run: |
+          set -euo pipefail
+          python3 -m pip install numpy==2.3.5
+          python3 expert42/restore.py
+          python3 sgm2/train.py --native
+          python3 sgm3/build.py
+          node cycle71/encoder.mjs
+          cmp build/71/features.json cycle71/features.json
+          node cycle71/study.mjs generate "$(node -p 'require("./cycle71/freeze.json").freeze')"
+          for f in inputs source key; do cmp "build/71/$f.json" "cycle71/$f.json"; done
+          node cycle71/study.mjs predict build/71/inputs.json build/71/source.json
+          cmp build/71/predictions.json cycle71/predictions.json
+          node cycle71/study.mjs grade build/71/predictions.json build/71/key.json
+          cmp build/71/results.json cycle71/results.json
+          git diff --exit-code -- cycle71 meaning70 integrated68 gen51 ui trial
