@@ -32,6 +32,10 @@ def witness(raw,filename,commit,job,log):
     if 'phase90' in raw:
         validate_expert(raw['phase90'],proof,record['phase88']['id'])
         result.update(expert=raw['phase90'],expertDigest=proof['expertDigest'])
+    # The Phase 91 scorer validates this optional field separately. A missing
+    # or invalid new prediction cannot disqualify the original comparison.
+    if 'phase91' in raw or 'trustDigest' in proof:
+        result.update(trust=raw.get('phase91'),trustDigest=proof.get('trustDigest'))
     return result
 
 def collect():

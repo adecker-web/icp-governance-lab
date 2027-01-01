@@ -40,7 +40,27 @@ def validate_expert(item,proof,identifier):
         type(v) is int and 0<=v<=10000 for v in row) for row in paths) for paths in item['paths']))
     require(digest((json.dumps(item,separators=(',',':'))+'\n').encode())==proof['expertDigest'])
 
-def prepare(source,run,attempt,now,with_experts=False):
+def attach_trust(envelope,file):
+    # Preserve the original experiment even if the separate comparison fails.
+    try:
+        path=AREA.parent/'91'/'out'/file.name
+        require(path.is_file() and path.stat().st_size<30000)
+        item=load(path)
+        require(item['id']==int(file.stem) and item['phase90']==envelope['proof']['expertDigest'])
+        require(item['lock']==digest(Path('trust91/lock.json').read_bytes()))
+        require(item['methods']==['fallback','unguarded','guarded'])
+        require(len(item['paths'])==21 and all(len(paths)==27 and all(
+            len(row)==3 and all(type(v) is int and 0<=v<=10000 for v in row)
+            for row in paths) for paths in item['paths']))
+        payload=(json.dumps(item,separators=(',',':'))+'\n').encode()
+        require(payload==path.read_bytes())
+    except (KeyError,TypeError,ValueError,OSError):
+        print('::warning::No valid Phase 91 attachment for '+file.name+'. Preserve the original forecasts.')
+        return
+    envelope['proof']['trustDigest']=digest(payload)
+    envelope['phase91']=item
+
+def prepare(source,run,attempt,now,with_experts=False,with_trust=False):
     require(re.fullmatch('[0-9a-f]{40}',source) and run.isdecimal() and attempt.isdecimal())
     limits=load(Path('stall89/lock.json'))['prospective']
     banner={'phase':89,'scope':limits,'readOnly':True}
@@ -79,6 +99,8 @@ def prepare(source,run,attempt,now,with_experts=False):
             proof['expertDigest']=digest(extra.read_bytes())
             envelope['phase90']=load(extra)
             validate_expert(envelope['phase90'],proof,a['id'])
+            if with_trust:
+                attach_trust(envelope,file)
         with target.open('x') as f:
             f.write(json.dumps(envelope,separators=(',',':'))+'\n')
         records.append(target)
@@ -90,10 +112,10 @@ def main():
     if sys.argv[1:]==['setup']:
         setup()
         return
-    require(sys.argv[1:] in (['publish'],['publish','--experts90']))
+    require(sys.argv[1:] in (['publish'],['publish','--experts90'],['publish','--experts90','--trust91']))
     require(git('remote','get-url','origin')==REMOTE and git('branch','--show-current')==BRANCH)
     files=prepare(os.environ['GITHUB_SHA'],os.environ['GITHUB_RUN_ID'],os.environ['GITHUB_RUN_ATTEMPT'],
-                  int(time.time()),with_experts='--experts90' in sys.argv[2:])
+                  int(time.time()),with_experts='--experts90' in sys.argv[2:],with_trust='--trust91' in sys.argv[2:])
     if not files:
         print('No new eligible forecast.')
         return
