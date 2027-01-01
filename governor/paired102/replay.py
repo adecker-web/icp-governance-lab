@@ -217,3 +217,28 @@ result=dict(records=len(records),subjects=len(rows),memory=len(model),checkpoint
 Path('build/102').mkdir(parents=True,exist_ok=True)
 Path('build/102/independent.json').write_text(json.dumps(result,separators=(',',':'))+'\n')
 print(result)
+
+# Separate exploratory comparison. Check all direction and timing choices,
+# including the ones that lost, using the reconstructed per-check predictions.
+diagnostic=get('paired102/diagnostic')
+assert diagnostic['postHoc'] and not diagnostic['eligibleForSelection']
+for key,methods in diagnostic['results'].items():
+    selected=rows
+    if key in data:
+        selected=[r for r in rows if r['id'] in {q['id'] for q in data[key]}]
+    elif key!='all':
+        omitted=report['families'][int(key[-1])-1]['ids']
+        selected=[r for r in rows if r['id'] not in omitted]
+    for k,method in enumerate(('early','waiting','paired'),2):
+        for mask_id,scope in enumerate(('neither','parent','variant','both')):
+            scores=methods[method][scope]
+            def index(r):
+                return k if roles[r['id']] & mask_id else 1
+            same(mean(loss(r,index(r)) for r in selected),scores['by'])
+            for j,label in [(0,'first'),(2,'hour12')]:
+                waiting=[r for r in selected if j<len(r['tests'])]
+                assert len(waiting)==scores[label]['n']
+                for y,field in enumerate(('falseAlarms','misses')):
+                    assert [r['id'] for r in waiting if r['y']==y and
+                            (r['tests'][j]['by'][index(r)]>=5000)!=y]==scores[label][field]
+print('Exploratory comparisons verified separately.')

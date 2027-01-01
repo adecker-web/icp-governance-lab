@@ -4724,3 +4724,12 @@ main.p72{max-width:1260px;padding-bottom:48px}
 .p101 #message101:empty{display:none}
 .p101 .readout100,.p101 .layout100>*{min-width:0}
 @media(max-width:560px){.p101 #plot101{font-size:16px}.p101 #table88 th:first-child{width:26%}}
+
+.p102 #paths102>div{display:grid;grid-template-columns:92px minmax(0,1fr) 62px;gap:10px;align-items:center;padding:8px 0;font-size:14px;color:#41564e;font-variant-numeric:tabular-nums}
+.p102 #paths102 strong{text-align:right}
+.p102 #paths102 .actual102{color:#085641;font-weight:700}
+.p102 #paths102 meter{width:100%;min-width:0;height:22px;background:transparent;margin:0}
+.p102 #paths102 meter::-webkit-meter-bar{background:#e1e9e4;border:0}
+.p102 #paths102 meter::-webkit-meter-optimum-value{background:#658d80}
+.p102 #paths102 .actual102 meter::-webkit-meter-optimum-value{background:#075a44}
+.p102 #message102:empty,.p102 #rule102:empty,.p102 #actual102:empty{display:none}
