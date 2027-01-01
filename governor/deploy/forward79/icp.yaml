@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-forward79
+    build:
+      steps:
+        - type: pre-built
+          path: forward79.wasm

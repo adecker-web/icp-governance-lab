@@ -1,0 +1,26 @@
+// Additional development case inspection, performed after grading the held-out window.
+import assert from 'node:assert/strict';
+import {load,save} from './io.mjs';
+import {history} from './history.mjs';
+import {keyOf,ns,project} from '../transitions77/history.mjs';
+import {registry} from '../transitions77/registry.mjs';
+import {pack} from './packets.mjs';
+import {analyze,explore} from './schedule.mjs';
+import {index,before} from './grade.mjs';
+import data from './diagnosis.json' with {type:'json'};
+const {ids}=data.groups.find(g=>g.training);
+const [first,second]=ids.map(n=>index.get(n));
+const statuses=load('status').filter(r=>ids.includes(r[0]));
+const [[id,executed],[other,,failed]]=statuses;
+assert.deepEqual([id,other],ids);assert.ok(failed>executed&&executed>second.filed);
+assert.deepEqual(first.args,second.args);
+const b=before.get(other),{bundle,decode}=pack(b.value,[first,second]);
+const result=analyze(bundle,explore(bundle));assert.ok(result.conflict);
+const entries=history().stream(second).filter(w=>BigInt(w.ns)>=ns(executed-10)&&BigInt(w.ns)<ns(failed+11));
+assert.equal(entries.length,1);
+const write=project('members',entries[0]),api=await registry();
+assert.deepEqual(write,project('members',await api.get(keyOf(second),write.v)));
+assert.deepEqual(write.value,decode(result.alone));
+const add=first.args.node_ids_add,remove=first.args.node_ids_remove;
+assert.ok(remove.every(x=>!write.value.includes(x))&&add.every(x=>write.value.includes(x)));
+save('development',{statuses,versionBefore:b.v,write,elapsed:failed-executed,add,remove});
