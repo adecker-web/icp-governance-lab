@@ -57,6 +57,10 @@ The endpoint compares the isolated requested field with the record at the deadli
 
 Pending features changed zero probabilities. The only overlapping development filing fell inside the 48-hour cutoff, so the fit had no mature examples of overlap. The title features changed 31 probabilities and slightly worsened aggregate error. In the two unobserved rollout groups the learned estimate was 0.5. The simple table used the prespecified hard rule for these empty groups. The hard rule that had no errors in the Phase 77 follow-up made 73 mistakes here. See [scores by action and input source](results.json). No learned lead was demonstrated. A future evaluation should record live overlap cases before their outcomes, include omitted or rejected operations and use the simpler estimator as a baseline.
 
+## One duplicate request in development
+
+[Proposal 140987](https://dashboard.internetcomputer.org/proposal/140987) and [proposal 140988](https://dashboard.internetcomputer.org/proposal/140988) requested identical swaps. The first executed. The archive recorded failure of the second 96 seconds later. A separate [read at registry version 57539](development.json) confirms the replacement. After the first swap the second would remove an absent node. The timestamps alone cannot establish why the second failed. This follow-up was performed after scoring. It contributes no test win.
+
 ## Controlled checks and safety
 
 * The query-only [Lab program](Learner.mo) fits the [count model](model.mjs) from four groups, frozen Gen 2 features and pending indicators. It retains the original neural weights. It enumerates ordered subsets of one to four requests, including the empty path. More than four, unsupported fields and malformed inputs defer. Overlapping requests, same-second ambiguity and cross-subnet shared-node flags also defer. These local checks do not establish global node eligibility or every election, cross-field constraint or network consequence.

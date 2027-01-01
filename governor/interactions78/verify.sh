@@ -45,3 +45,5 @@ node interactions78/diagnose.mjs
 compare diagnosis
 node interactions78/recheck.mjs
 compare recheck
+node interactions78/development.mjs
+compare development

@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 78 · Which proposal goes first?
+
+[Try the order simulator](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?interactions78) · [Study and code](governor/interactions78/) · [Locked predictions](governor/interactions78/predictions.json) · [Lean proofs](governor/interactions78/Order.lean)
+
+The SSGI Training Lab can compare every order and omission for up to four requests. In the only qualifying overlap, the sequence simulation corrected one mistaken node identity on the Swiss subnet. One case limits the conclusion. Simple historical rates gave better 48-hour forecasts than the fitted model. The reviewer remains advisory and the original trial continues unchanged.
+
 ## Phase 77 · What changed on the network?
 
 [Replay the cases](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?transitions77) · [Study and code](governor/transitions77/) · [Locked forecasts](governor/transitions77/predictions.json) · [Lean proofs](governor/transitions77/Gate.lean)
