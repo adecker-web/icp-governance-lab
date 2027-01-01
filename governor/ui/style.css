@@ -4536,3 +4536,23 @@ main.p72{max-width:1260px;padding-bottom:48px}
  .p90 #table88 th:first-child{width:30%}
  .p90 .hero h1{font-size:clamp(28px,8vw,42px)}
 }
+
+/* Phase 91 */
+.p91 .decision91{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center;padding:18px 0 8px}
+.p91 .decision91 h3{margin:6px 0;font-size:21px;line-height:1.2;letter-spacing:-.02em}
+.p91 #votes91>div{padding:9px 12px;display:grid;grid-template-columns:1fr auto 95px;gap:12px;text-align:right;color:#536761;font-size:14px;font-variant-numeric:tabular-nums}
+.p91 #votes91 span:first-child{text-align:left}
+.p91 #votes91 .selected91{background:#dff4e9;color:#143f35;border-radius:8px;font-weight:600}
+.p91 .metric91{display:flex;flex-direction:column;gap:3px;color:#506b61;font-size:13px;flex:1 1 210px}
+.p91 .metric91 b{font-size:27px;line-height:1.1;color:#163e36;letter-spacing:-.025em}
+.p91 #message91:empty{margin:0}
+@media(max-width:820px){
+ .p91 .decision91{grid-template-columns:1fr;gap:4px}
+ .p91 .metric91{flex:1 1 130px}
+}
+@media(max-width:560px){
+ .p91 #votes91>div{padding:9px 6px;grid-template-columns:1fr auto 79px;gap:3px;font-size:12px}
+ .p91 .intro47 h2{font-size:clamp(21px,6.1vw,30px)}
+ .p91 .intro47 h2 span{font-size:14px}
+ .p91 .decision91 h3{font-size:18px}
+}
