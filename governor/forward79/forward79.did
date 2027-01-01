@@ -1,0 +1,20 @@
+service : {
+  snapshot: () ->
+   (record {
+      clock: nat;
+      high: nat;
+      last: nat;
+      missed: nat;
+      note: text;
+      probe: text;
+      proof: opt blob;
+      scans: nat;
+      stored: nat;
+      wire: text;
+    }) query;
+  stamps: (offset: nat) -> (vec record {
+                                  nat;
+                                  blob;
+                                }) query;
+  witness: () -> (blob) query;
+}
