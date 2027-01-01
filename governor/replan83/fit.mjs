@@ -1,0 +1,11 @@
+import {fit} from './head.mjs';
+import {save} from './io.mjs';
+import training from './training.json' with {type:'json'};
+import input from './features.json' with {type:'json'};
+import {prompts} from './prompts.mjs';
+import assert from 'node:assert/strict';
+assert.deepEqual(input.prompts,prompts);
+const fitted=fit(input.features,training.rows);
+assert.deepEqual(fitted[0],fit(input.features,training.rows.slice(0,1))[0]);
+save('model',fitted);
+console.log(fitted.map(t=>t.at(-1)));
