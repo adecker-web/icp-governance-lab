@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 82 · One change or several?
+
+[Compare proposal drafts](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?drafts82) · [Results and limits](governor/drafts82/) · [Replay data](governor/drafts82/report.json) · [Lab verification](governor/drafts82/validation.json) · [Lean proofs](governor/drafts82/Bounds.lean)
+
+The Training Lab drafted changes for **486 of 487** historical requests and referred one rollback for separate review. All 486 could fit in one step under the study limits. The planner split 55 in half for an extra review. Later changes would have interrupted **5 of those 55** with an hour between steps and **17** with six hours. The simulation shows why a staged proposal needs a fresh check before each edit. The Lab cannot submit proposals, vote or execute changes.
+
 ## Phase 81 · Is the proposal still current?
 
 [Recheck a plan](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?adaptive81) · [Results and limitations](governor/adaptive81/) · [Forecasts](governor/adaptive81/predictions.json) · [Lean proofs](governor/adaptive81/Rules.lean)

@@ -6,6 +6,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 82 · One change or several?
+
+[Compare proposal drafts](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?drafts82) · [Results and limits](drafts82/) · [Replay data](drafts82/report.json) · [Lab verification](drafts82/validation.json) · [Lean proofs](drafts82/Bounds.lean)
+
+The Training Lab drafted changes for **486 of 487** historical requests and referred one rollback for separate review. All 486 could fit in one step under the study limits. The planner split 55 in half for an extra review. Later changes would have interrupted **5 of those 55** with an hour between steps and **17** with six hours. The simulation shows why a staged proposal needs a fresh check before each edit. The Lab cannot submit proposals, vote or execute changes.
+
 ## Phase 81 · Is the proposal still current?
 
 [Recheck a plan](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?adaptive81) · [Results and limitations](adaptive81/) · [Forecasts](adaptive81/predictions.json) · [Lean proofs](adaptive81/Rules.lean)
