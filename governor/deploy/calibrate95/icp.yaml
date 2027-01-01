@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-calibrate95
+    build:
+      steps:
+        - type: pre-built
+          path: calibrate95.wasm
