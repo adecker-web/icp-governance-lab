@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 96 · When should the governor reverse a rollout forecast?
+
+[Inspect a decision](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?revise96) · [Study and evidence](governor/revise96/) · [Public forecasts](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)
+
+On 23 delayed releases, Phase 96 cut historical false alarms from ten to two and kept all 13 later deployments above 50%. All eight corrections came from three repeated release labels. **The candidate remains advisory** because September's calibration gap increased from 15.29% to 22.93%. The same read-only 20-release comparison will test new forecasts. Earlier records, the 90-day trial and voting permissions are unchanged.
+
 ## Phase 95 · Can context correct a false alarm?
 
 [Inspect the 23 forecasts](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?calibrate95) · [Study and evidence](governor/calibrate95/) · [Public forecasts](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)
