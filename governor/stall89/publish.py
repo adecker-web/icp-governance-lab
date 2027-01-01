@@ -469,7 +469,33 @@ def attach_event(envelope,file):
     envelope['proof']['eventDigest']=digest(payload)
     envelope['phase106']=expected
 
-def prepare(source,run,attempt,now,with_experts=False,with_trust=False,with_intent=False,with_adoption=False,with_context=False,with_calibration=False,with_revision=False,with_competition=False,with_survival=False,with_adaptive=False,with_bounded=False,with_verified=False,with_paired=False,with_directional=False,with_joint=False,with_transfer=False,with_event=False):
+def attach_timing(envelope,file):
+    # An unavailable comparison must never prevent the original publication.
+    try:
+        path=AREA.parent/'107'/'out'/file.name
+        require(path.is_file() and path.stat().st_size<2000)
+        lock=Path('timing107/lock.json')
+        fixed=load(lock)
+        for name,expected_hash in fixed['source'].items():
+            require(digest(Path(name).read_bytes())==expected_hash)
+        pins=load(Path('timing107/manifest.json'))
+        cert=load(Path('timing107/opening.json'))
+        require(pins['rule']==fixed['rule'] and digest(cert['wire'].encode())==pins['checkpoint'])
+        doc=envelope['forecast']['phase88']
+        prev=envelope['phase106']
+        require(prev['source']==doc['source'] and prev['version']==doc['version'] and prev['rule']==fixed['phase106'])
+        expected=dict(id=int(file.stem),source=doc['source'],version=doc['version'],lock=digest(lock.read_bytes()),
+                      rule=fixed['rule'],phase106=envelope['proof']['eventDigest'],memory=fixed['memory'],
+                      lab=cert['id'],module=pins['wasm'],checkpoint=pins['checkpoint'])
+        payload=(json.dumps(expected,separators=(',',':'))+'\n').encode()
+        require(path.read_bytes()==payload)
+    except (IndexError,KeyError,TypeError,ValueError,OSError,RecursionError,AttributeError,ArithmeticError):
+        print('::warning::No valid Phase 107 record for '+file.name+'. Earlier forecasts are preserved.')
+        return
+    envelope['proof']['timingDigest']=digest(payload)
+    envelope['phase107']=expected
+
+def prepare(source,run,attempt,now,with_experts=False,with_trust=False,with_intent=False,with_adoption=False,with_context=False,with_calibration=False,with_revision=False,with_competition=False,with_survival=False,with_adaptive=False,with_bounded=False,with_verified=False,with_paired=False,with_directional=False,with_joint=False,with_transfer=False,with_event=False,with_timing=False):
     require(re.fullmatch('[0-9a-f]{40}',source) and run.isdecimal() and attempt.isdecimal())
     limits=load(Path('stall89/lock.json'))['prospective']
     banner={'phase':89,'scope':limits,'readOnly':True}
@@ -540,6 +566,8 @@ def prepare(source,run,attempt,now,with_experts=False,with_trust=False,with_inte
                                                                         attach_transfer(envelope,file)
                                                                         if with_event and 'phase105' in envelope:
                                                                             attach_event(envelope,file)
+                                                                            if with_timing and 'phase106' in envelope:
+                                                                                attach_timing(envelope,file)
         with target.open('x') as f:
             f.write(json.dumps(envelope,separators=(',',':'))+'\n')
         records.append(target)
@@ -566,7 +594,8 @@ def main():
                              ['publish','--experts90','--trust91','--intent92','--adoption93','--context94','--calibrate95','--revise96','--compete97','--survival98','--adaptive99','--bounded100','--evidence101','--paired102','--direction103'],
                              ['publish','--experts90','--trust91','--intent92','--adoption93','--context94','--calibrate95','--revise96','--compete97','--survival98','--adaptive99','--bounded100','--evidence101','--paired102','--direction103','--joint104'],
                              ['publish','--experts90','--trust91','--intent92','--adoption93','--context94','--calibrate95','--revise96','--compete97','--survival98','--adaptive99','--bounded100','--evidence101','--paired102','--direction103','--joint104','--transfer105'],
-                             ['publish','--experts90','--trust91','--intent92','--adoption93','--context94','--calibrate95','--revise96','--compete97','--survival98','--adaptive99','--bounded100','--evidence101','--paired102','--direction103','--joint104','--transfer105','--event106']))
+                             ['publish','--experts90','--trust91','--intent92','--adoption93','--context94','--calibrate95','--revise96','--compete97','--survival98','--adaptive99','--bounded100','--evidence101','--paired102','--direction103','--joint104','--transfer105','--event106'],
+                             ['publish','--experts90','--trust91','--intent92','--adoption93','--context94','--calibrate95','--revise96','--compete97','--survival98','--adaptive99','--bounded100','--evidence101','--paired102','--direction103','--joint104','--transfer105','--event106','--timing107']))
     require(git('remote','get-url','origin')==REMOTE and git('branch','--show-current')==BRANCH)
     files=prepare(os.environ['GITHUB_SHA'],os.environ['GITHUB_RUN_ID'],os.environ['GITHUB_RUN_ATTEMPT'],
                   int(time.time()),with_experts='--experts90' in sys.argv[2:],with_trust='--trust91' in sys.argv[2:],
@@ -579,7 +608,8 @@ def main():
                   with_directional='--direction103' in sys.argv[2:],
                   with_joint='--joint104' in sys.argv[2:],
                   with_transfer='--transfer105' in sys.argv[2:],
-                  with_event='--event106' in sys.argv[2:])
+                  with_event='--event106' in sys.argv[2:],
+                  with_timing='--timing107' in sys.argv[2:])
     if not files:
         print('No new eligible forecast.')
         return

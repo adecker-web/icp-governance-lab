@@ -18,7 +18,7 @@ import fixed from './lock.json' with {type:'json'};
 import opening from './opening.json' with {type:'json'};
 const registered=train();
 
-export function compare(files,archive,source,now,past,infer,fetch){
+export function compare(files,archive,source,now,past,infer,fetch,onScheduled){
  assert.deepEqual(registered,fixed);
  const prior=previous(files,archive,source,now,past,infer,fetch);
  const {scores,rows,records:upstream,all:priorScores,groups,families,failed,frames:earlier,phase104,weights,reasons,limits,flips,...base}=prior;
@@ -39,6 +39,7 @@ export function compare(files,archive,source,now,past,infer,fetch){
  const arrivals=new Map(past.arrivals);
  for(const [version,entries] of source.arrivals)arrivals.set(version,[...(arrivals.get(version)??[]),...entries]);
  const {stream}=moves(past.seeds,past.writes.concat(source.evidence.changes));
+ onScheduled?.(upstream);
  const frames=earlier.map(a=>{
   const day=21-((a.h-a.t)/3600-7)/24;
   assert.ok(day===1||day===2);

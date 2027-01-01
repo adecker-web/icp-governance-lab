@@ -49,7 +49,7 @@ export function window(doc,now){
  const t=origin(doc);
  return t<=now&&now<t+43200;
 }
-export function monitor(files,pool,read,now){
+export function monitor(files,pool,read,now,onFrame){
  const index=new Map(pool.docs.map(d=>[d.id,d]));
  const {stream}=moves(pool.seeds,pool.writes),arrivals=new Map();
  for(const [time,,,version] of stream){
@@ -88,8 +88,10 @@ export function monitor(files,pool,read,now){
   const fleet=target(f103,index)?snapshot(pool.seeds,pool.writes,base.t):undefined;
   const f104=joint(index,f103,p103(l103,f103),base,fleet);
   const f105=transfer(d105.train,f104,p104(l104,f104));
-  const row=frame(index,base,stream,p105(l105,f105),now);
-  const record=infer(fixed,row).at(-1);
+  const scheduled=p105(l105,f105);
+  const row=frame(index,base,stream,scheduled,now);
+  const issued=infer(fixed,row),record=issued.at(-1);
+  onFrame?.(index,row,issued,scheduled,now);
   result.push({record,decisionAt:row.checks.at(-1).asOf,variants:row.e.children.map(v=>v[0])});
  }
  return result;
@@ -121,7 +123,7 @@ export async function recent(api){
  }
  return {end,writes:writes.sort((a,b)=>a.v-b.v)};
 }
-export async function sample(files,api,read){
+export async function sample(files,api,read,onFrame){
  const raw=readFileSync('event106/history.json');
  assert.equal(hash(raw),'696e90dd4e19aa6834654aa090a1cd0218fd83cfcce9e5675dfaf0ec60e4247f');
  const {seeds,writes}=expand(JSON.parse(raw));
@@ -133,7 +135,7 @@ export async function sample(files,api,read){
  const known=new Set([...notes.values()].map(d=>d.version));
  const docs=[...notes.values(),...elections(files.rows).filter(d=>!known.has(d.version))];
  const pool={seeds,writes:writes.concat(latest.writes.filter(w=>BigInt(w.ns)<ns(now))),docs,files:files.rows,index:requests(files.rows)};
- const fresh=monitor(files,pool,read,now);
+ const fresh=monitor(files,pool,read,now,onFrame);
  const lab=await live(opening.id);
  if(fresh.length)await lab.predict(fresh.map(v=>v.record.x));
  const rows=fresh.map(({record:r,decisionAt,variants})=>({id:r.id,decisionAt,variants,scheduledBP:r.x[0],
