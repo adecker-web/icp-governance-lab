@@ -1,0 +1,22 @@
+# Phase 72 · English to executable requirements
+
+## Registered question
+
+Can a reviewer recover what the text requires, permits and forbids without silently turning a necessary condition into permission? Evaluate a bounded policy language and separately test extraction on public proposal titles. Neither path can authorize an operation. Keep Gen 2, the seven departments, earlier tests, the 90-day trial, the journal and all voting permissions unchanged. Only the new read-only Lab module and existing public dashboard may be deployed.
+
+## Model and checks
+
+A denotes signed authorization, B a cleared restriction and C a completed audit. Use all eight valuations, including the two uniform states. A rule defines a relation on those facts and the possible decision P. Record lower and upper sets for P. Sufficient conditions can force P, necessary conditions bound where P is possible. Outside a one-way implication the decision can be undetermined. An inconsistent policy, a scope dispute or vocabulary outside the approved glossary requires clarification. Missing evidence may be bypassed only when every consistent completion gives the same determinate answer. Keep the existing Gen 2 vetoes on every final simulation.
+
+Use frozen Gen 2 features and all seven departments. Fit a new signed-literal classifier in the isolated SSGI Training Lab from examples of failed and successful statements about individual terms. For each term, reject proposed meanings with a concrete counterexample and require a unique consistent interpretation. Report what the classifier gets right before correction separately from what a deterministic glossary can recover. Keep unsupported phrases outside the permission path. Generate Lean 4 checks for the logical encoding and explicit witnesses. Distinguish the assumptions about English from the proofs.
+
+## Fixed sequence
+
+1. Publish this protocol. Train on 36 expressions with three observations per expression. Record failed hypotheses, corrections and checkpoints. Freeze the programs, rules, grading, vocabulary, training and new module before drawing the policy test or retrieving the external sample.
+2. Draw 96 internal policy texts using the first eight hexadecimal digits of the freeze commit. The first 48 cover the twelve Phase 71 rules with four new compositions per rule. Compare frozen Phase 71's unaided first choice against Phase 72 translation on those same 48 only. Use the remaining 48 for implication direction, negation, ordering of operators, inconsistent requirements and unknown terms. Score relation recovery separately from action agreement on complete facts. Check all 27 partial assignments per text. Compare fixed vocabulary, direct learned guesses, deterministic elimination and both combined. Test the learned classifier on twelve held-out expressions without granting them authority.
+3. After the freeze, fetch the public IC Dashboard API window of proposal IDs 139601 through 139700. Exclude private neuron management. Retain all other cases in the denominator, including abstentions. Use only the English title for extraction and separate structured action fields for grading. Require a matching action and every claimed argument, including version and target prefixes where stated. Mark abbreviated claims explicitly. The denominator includes repeated titles. Report distinct titles too. Do not use voting results or publish voter data. Development examples for the syntax came from a different window around 141778. This is an external text test of action extraction only. It cannot validate a whole proposal or establish independence of authors, templates or reviewers.
+4. Publish predictions on both tests before releasing the keys and grading. Fix no benchmark error by retraining on this draw. Publish losses and abstentions. Rebuild on GitHub and verify the live checkpoint and dashboard.
+
+## Decision rule
+
+For a successful internal comparison require more exact rules on the shared 48 than the Phase 71 first choice, no unsupported rule accepted, no unsafe final approval and no erroneous determinate evidence decision. Claim a neural contribution to translation only with a gain over deterministic elimination at the same safety level. Report missed valid requests and distinguish them from correct abstentions. Any incorrect public title claim fails the external comparison. Even a successful result needs independent free-form proposal annotations and prospective testing before any consideration of promotion.
