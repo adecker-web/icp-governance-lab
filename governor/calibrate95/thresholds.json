@@ -1,0 +1,89 @@
+{
+  "postHoc": true,
+  "units": "basis points",
+  "initialShares": [
+    0,
+    9999
+  ],
+  "tested": 60000,
+  "cases": [
+    {
+      "id": 143907,
+      "active": 0,
+      "prior": 7478,
+      "context": 4807,
+      "weight": 3433,
+      "maxWeight": 7405,
+      "neededBeforeCorrection": 9278,
+      "minBlend": 5500,
+      "minFinal": 5760,
+      "maxFinal": 7603,
+      "belowCutoff": 0
+    },
+    {
+      "id": 144028,
+      "active": 0,
+      "prior": 7478,
+      "context": 4591,
+      "weight": 3398,
+      "maxWeight": 7382,
+      "neededBeforeCorrection": 8584,
+      "minBlend": 5346,
+      "minFinal": 5787,
+      "maxFinal": 7781,
+      "belowCutoff": 0
+    },
+    {
+      "id": 144740,
+      "active": 1,
+      "prior": 7478,
+      "context": 4954,
+      "weight": 3384,
+      "maxWeight": 7395,
+      "neededBeforeCorrection": 9818,
+      "minBlend": 5611,
+      "minFinal": 5731,
+      "maxFinal": 7491,
+      "belowCutoff": 0
+    },
+    {
+      "id": 144741,
+      "active": 0,
+      "prior": 7478,
+      "context": 4591,
+      "weight": 3398,
+      "maxWeight": 7382,
+      "neededBeforeCorrection": 8584,
+      "minBlend": 5346,
+      "minFinal": 5787,
+      "maxFinal": 7781,
+      "belowCutoff": 0
+    },
+    {
+      "id": 144831,
+      "active": 0,
+      "prior": 7478,
+      "context": 4591,
+      "weight": 3398,
+      "maxWeight": 7382,
+      "neededBeforeCorrection": 8584,
+      "minBlend": 5346,
+      "minFinal": 5787,
+      "maxFinal": 7781,
+      "belowCutoff": 0
+    },
+    {
+      "id": 144949,
+      "active": 0,
+      "prior": 7478,
+      "context": 4591,
+      "weight": 3398,
+      "maxWeight": 7382,
+      "neededBeforeCorrection": 8584,
+      "minBlend": 5346,
+      "minFinal": 5787,
+      "maxFinal": 7781,
+      "belowCutoff": 0
+    }
+  ]
+}

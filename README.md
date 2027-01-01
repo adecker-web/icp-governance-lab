@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 95 · Can context correct a false alarm?
+
+[Inspect the 23 forecasts](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?calibrate95) · [Study and evidence](governor/calibrate95/) · [Public forecasts](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)
+
+Phase 95 used context on all eight releases where Phase 94 deferred. At the 50% cutoff it still predicted all ten inactive releases would deploy. It missed none of the 13 delayed releases that did deploy. Compared with Phase 94, 48-hour Brier loss rose 11.61% in September and fell 2.40% in October–December. **The candidate failed promotion** and remains in the same read-only 20-release comparison. The 90-day trial, earlier forecasts and voting permissions are unchanged.
+
 ## Phase 94 · What changes a delayed rollout forecast?
 
 [Inspect the 23 decisions](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?context94) · [Methods and certified evidence](governor/context94/) · [Public records](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)

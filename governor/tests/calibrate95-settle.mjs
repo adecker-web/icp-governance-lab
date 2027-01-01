@@ -22,14 +22,15 @@ const docs=cohort(files);
 assert.equal(docs.length,20);assert.equal(docs.at(-1).id,145798);
 const probability=[6000,7300,6800],infer=rows=>rows.map(()=>probability);
 const samples=docs=>docs.map(d=>({id:d.id,version:d.version,base:d.base,entry:[null,null],files:Array.from({length:5},()=>[null,null]),packages:null}));
-const archive=Object.fromEntries(docs.map(d=>{
+function makeArchive(docs,samples){return Object.fromEntries(docs.map(d=>{
  const record=preset(d,probability),expert=extension(d,record),trust=sidecar(expert),intent=table(record,expert,trust);
  const adoption=predict(record,expert,trust,intent);
  const context=assemble(d,samples([d])[0],record,expert,trust,intent,adoption);
  const calibration=calibrate(context,adoption);
  return [d.id,{calibration,calibrationDigest:fingerprint(calibration),context,contextDigest:fingerprint(context),adoption,adoptionDigest:fingerprint(adoption),time:d.filed+1,url:'https://example.invalid/'+d.id,record,expert,
   digest:fingerprint(record),expertDigest:fingerprint(expert),trust,trustDigest:fingerprint(trust),intent,intentDigest:fingerprint(intent)}];
-}));
+}))}
+const archive=makeArchive(docs,samples);
 const start=first(docs[0].filed),now=close(docs.at(-1).filed)+DAY;
 const source={evidence:{changes:[]},arrivals:new Map(docs.slice(0,12).map(d=>[d.version,[ns(start+4*DAY)]])),end:68012,tail:ns(now)};
 const past={files:[],arrivals:new Map(),seeds:keys.map(key=>({key,ns:'1',state:null})),writes:[]};
@@ -84,4 +85,22 @@ assert.equal(done.scores.delay.positive,12);assert.equal(done.scores.active.n,25
 assert.equal(done.promote,false);assert.equal(done.voting,false);
 const quiet=run(archive,full,{...source,arrivals:new Map()});
 assert.deepEqual(quiet.failed,['coverage']);
+// Mix one early arrival with delayed deployments, complete source data and a known predecessor.
+const base='b'.repeat(40),history=structuredClone(full);
+for(const row of history.rows)if(row[2]==='elect')row[4]+=' since '+base;
+const selected=cohort(history);
+const complete=docs=>docs.map(d=>({id:d.id,version:d.version,base:d.base,packages:[0,0],
+ entry:['rs/replica/src/main.rs','rs/replica/src/main.rs'],
+ files:Array.from({length:5},()=>['e'.repeat(64),'e'.repeat(64)])}));
+const batch=makeArchive(selected,complete),arrivals=new Map(source.arrivals);
+const early=ns(start+DAY/2);
+arrivals.set(target,[early]);
+const seeds=keys.map(key=>({key,ns:'1',state:{revision:base,members:['test']}}));
+const changes=[{key:keys[0],ns:early.toString(),state:{revision:target,members:['test']}}];
+const mixed=compare(history,batch,{...source,arrivals,evidence:{changes}},now,{...past,seeds},infer,complete);
+assert.equal(mixed.scores.daily.n,420);
+assert.equal(mixed.rows[0].d,-1);assert.equal(mixed.scores.delay.n,19);
+assert.equal(mixed.scores.used.n,19);
+assert.ok(mixed.scores.changed>0);
+assert.equal(mixed.scores.active.n,252);
 console.log('Phase 95 checked complete 420-window scoring, gaps, timestamps, invalid tables and independent earlier evidence.');

@@ -6,6 +6,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 95 · Can context correct a false alarm?
+
+[Inspect the 23 forecasts](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?calibrate95) · [Study and evidence](calibrate95/) · [Public forecasts](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)
+
+Phase 95 used context on all eight releases where Phase 94 deferred. At the 50% cutoff it still predicted all ten inactive releases would deploy. It missed none of the 13 delayed releases that did deploy. Compared with Phase 94, 48-hour Brier loss rose 11.61% in September and fell 2.40% in October–December. **The candidate failed promotion** and remains in the same read-only 20-release comparison. The 90-day trial, earlier forecasts and voting permissions are unchanged.
+
 ## Phase 94 · What changes a delayed rollout forecast?
 
 [Inspect the 23 decisions](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?context94) · [Methods and certified evidence](context94/) · [Public records](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)
