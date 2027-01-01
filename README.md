@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 74 · Same rule, different words
+
+[Try the proof check](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?equivalence74) · [Study and code](governor/equivalence74/) · [Lean proofs](governor/equivalence74/Checked.lean) · [Locked predictions](governor/equivalence74/predictions.json) · [Title scores](governor/equivalence74/language.json)
+
+The proof check cleared **105 of 109** valid requests deferred in Phase 73. All 225 holds remained in force. The replay found no unsafe approvals across 864 simulations. On 30 unfamiliar public NNS titles the separate neural model got 14 right and nearest-word matching got 18. The SSGI Training Lab study is advisory. The original reviewer and 90-day experiment continue unchanged.
+
 ## Phase 73 · When equivalent rules get different decisions
 
 [Explore the cases](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?semantics73) · [Study and code](governor/semantics73/) · [Lean proofs](governor/semantics73/Checked.lean) · [Locked predictions](governor/semantics73/predictions.json) · [Scores](governor/semantics73/results.json)
