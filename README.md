@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 102 · Base and variant rollouts
+
+[Inspect paired forecasts](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?paired102) · [Study and limitations](governor/paired102/) · [Public comparison](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)
+
+Keep Phase 101 as the reference. Across 23 historical releases, Phase 102 increased deadline Brier loss by 14.0%. At 12 hours it caught #144948 and missed #144021. On a separate task, using the variant description reduced four-outcome loss by 27.4% against pooled counts in 18 linked cases. The isolated Lab joins the read-only comparison. The original 90-day trial, earlier forecasts and voting permissions remain unchanged.
+
 ## Phase 101 · Verified release forecasts
 
 [Inspect individual records](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?evidence101) · [Study and limitations](governor/evidence101/) · [Public comparison](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)
