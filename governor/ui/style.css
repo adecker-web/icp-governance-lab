@@ -3959,3 +3959,67 @@ main.p72{max-width:1260px;padding-bottom:48px}
  .p79 .intro47 .kicker{font-size:10px;letter-spacing:.035em}
  .p79 .box47 h2{font-size:22px}
 }
+
+/* Phase 80 – decision comparisons */
+.p80 .picker80{display:grid;grid-template-columns:minmax(0,2.6fr) minmax(110px,.55fr) minmax(176px,1fr);gap:12px;margin:16px 0 12px}
+.p80 .picker80 label{min-width:0;display:flex;flex-direction:column;gap:5px}
+.p80 .picker80 select{width:100%;min-width:0;text-overflow:ellipsis}
+.p80 .picker80.budgets80{grid-template-columns:minmax(100px,1fr) minmax(0,2fr);max-width:530px}
+.p80 #topics80{display:flex;flex-wrap:wrap;gap:8px}
+.p80 #topics80 button{border-radius:22px;min-height:34px;font-size:13px}
+.p80 #topics80 [aria-pressed=true],.p80 #verify80:not(:disabled),.p80 #checkBudget80:not(:disabled){background:#135441;color:#fff;border-color:#135441}
+.p80 #topics80 #latest80{margin-left:auto}
+.p80 .traceHead80{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 12px;margin:22px 0 9px}
+.p80 #timeline80,.p80 #paths80{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(138px,1fr));font-variant-numeric:tabular-nums}
+.p80 #timeline80>div{padding:10px 14px;border-top:3px solid #b1c6bf;background:#f3f6f4;border-radius:3px 3px 9px 9px}
+.p80 #timeline80>div:nth-child(2){background:#e3f3eb;border-color:#248160}
+.p80 #timeline80>div:last-child{background:#173f37;color:#fff;border-color:#173f37}
+.p80 #timeline80 strong{display:block;font-size:clamp(14px,1.6vw,20px);margin:4px 0;line-height:1.25}
+.p80 #timeline80 :is(span,small){font-size:12px;opacity:.87}
+.p80 .note80{margin:16px 0;padding:13px 16px;border-left:4px solid #399377;border-radius:4px 10px 10px 4px;background:#e8f5ee;color:#154f3c;line-height:1.5;font-weight:550}
+.p80 #paths80{grid-template-columns:repeat(4,minmax(0,1fr))}
+.p80 #paths80>div{padding:13px;border:1px solid var(--line);border-radius:12px}
+.p80 #paths80 h3{margin-bottom:10px}
+.p80 #paths80>div>div{display:flex;justify-content:space-between;gap:5px;align-items:baseline;font-size:13px;line-height:1.65}
+.p80 #paths80 b{text-align:right;overflow-wrap:anywhere}
+.p80 #paths80 span{font-size:12px;color:#516861}
+.p80 #paths80 .warn80,.p80 .warn80{color:#794308;border-color:#d2a059;background:#fff5e2}
+.p80 #values80{font-size:13px;overflow-wrap:anywhere}
+.p80 .verify80{margin:18px 0 3px;border-top:1px solid var(--line);padding-top:16px}
+.p80 .verify80 label{display:inline-flex;align-items:center;gap:6px;font-size:14px}
+.p80 .verify80 input{width:17px;height:17px;accent-color:#175b49}
+.p80 #decision80{display:inline-block;font-size:13px;padding:6px 11px;border-radius:25px;color:#704318;background:#fff0d4;margin-right:5px}
+.p80 .box47 [role=status]:empty{display:none}
+.p80 #body80 tr.best80,.p80 #body80 tr.best80 th{color:#18563e;background:#e6f4ed;font-weight:700}
+.p80 .box47 table{width:100%;min-width:0;margin:12px 0;font-variant-numeric:tabular-nums}
+.p80 .box47 :is(td,th){padding:10px 9px;white-space:normal;text-align:right}
+.p80 .box47 th:first-child{text-align:left}
+.p80 .box47 .links{display:flex;flex-wrap:wrap;gap:10px 20px;margin-top:12px}
+@media(max-width:970px){
+ .p80 .picker80{grid-template-columns:minmax(100px,1fr) minmax(0,1.6fr)}
+ .p80 .picker80:not(.budgets80) label:first-child{grid-column:1/-1}
+ .p80 #paths80{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:620px){
+ .p80 .box47 h2{font-size:22px}
+ .p80 #topics80{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+ .p80 #topics80 button,.p80 #topics80 #latest80{padding:6px 4px;margin:0;font-size:12px}
+ .p80 .picker80,.p80 #timeline80,.p80 #paths80{gap:7px}
+ .p80 .picker80 select{padding:7px 4px;font-size:13px}
+ .p80 #timeline80{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .p80 #timeline80>div{padding:8px 5px}
+ .p80 #timeline80 :is(span,small){font-size:10px;line-height:1.3;display:block}
+ .p80 #timeline80 strong{font-size:13px;overflow-wrap:anywhere}
+ .p80 #paths80>div{padding:10px}
+ .p80 #paths80>div>div{display:block;margin:5px 0;line-height:1.35}
+ .p80 #paths80 b{display:block;text-align:left}
+ .p80 .box47 :is(td,th){font-size:12px;padding:8px 3px}
+ .p80 .box47 td{white-space:nowrap}
+ .p80 .note80{padding:11px 12px;font-size:14px}
+ .p80 .intro47 .kicker{letter-spacing:.02em}
+}
+@media(max-width:400px){
+ .p80 .box47 :is(td,th){font-size:11px;padding:8px 2px}
+ .p80 #timeline80 :is(span,small){font-size:9px}
+ .p80 #timeline80 strong{font-size:12px}
+}

@@ -6,6 +6,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 80 · What would a different decision change?
+
+[Compare four decisions](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?paths80) · [Evidence and limitations](paths80/) · [Locked predictions](paths80/predictions.json) · [Lean proofs](paths80/Contrasts.lean)
+
+The Training Lab compared approval, rejection, delay and replacement on 210 historical cases. Whether approval still differed from omission after seven days depended on how later updates responded in 87 cases. Twelve simulated one-day delays would have reduced rollout progress under local checks. The study supports rechecking current state before acting. It grants no authority to vote or execute changes.
+
 ## Phase 79 · Forecasts before NNS decisions
 
 [Open the live forecast ledger](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?forward79) · [Study and code](forward79/) · [Opening evidence](forward79/opening.json) · [Lean timing proofs](forward79/Timing.lean)

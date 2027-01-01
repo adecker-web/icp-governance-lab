@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 80 · What would a different decision change?
+
+[Compare four decisions](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?paths80) · [Evidence and limitations](governor/paths80/) · [Locked predictions](governor/paths80/predictions.json) · [Lean proofs](governor/paths80/Contrasts.lean)
+
+The Training Lab compared approval, rejection, delay and replacement on 210 historical cases. Whether approval still differed from omission after seven days depended on how later updates responded in 87 cases. Twelve simulated one-day delays would have reduced rollout progress under local checks. The study supports rechecking current state before acting. It grants no authority to vote or execute changes.
+
 ## Phase 79 · Forecasts before NNS decisions
 
 [Open the live forecast ledger](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?forward79) · [Study and code](governor/forward79/) · [Opening evidence](governor/forward79/opening.json) · [Lean timing proofs](governor/forward79/Timing.lean)
