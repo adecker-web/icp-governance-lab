@@ -14,6 +14,8 @@ if [[ "${1:-}" == "--full" ]]; then
   for n in panel basis decoder retention; do cmp "build/88/$n.json" "select88/$n.json"; done
 fi
 node tests/select88.mjs
+node tests/select88-forward.mjs
+python3 select88/audit.py
 lean select88/Rules.lean
 bash select88/build.sh
 bash tests/select88-wasi.sh

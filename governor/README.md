@@ -6,6 +6,14 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 88 · Did fine-tuning improve rollout forecasts?
+
+[Inspect 25 historical releases](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?select88) · [Evidence and limitations](select88/) · [Reproduce the scores](select88/audit.py)
+
+**Both decoder updates were rejected.** With the original Gen 2 weights, separating adoption from timing lowered daily Brier loss by 25.22% versus the stronger Phase 87 model on 399 previously studied days. Error rose 38.22% on the seven inactive releases. A release-type baseline narrowly led a separate six-release test.
+
+The isolated SSGI Training Lab matched all 525 historical daily forecasts. The original 90-day trial and January 1–8 forecasts are unchanged. A separate prospective evaluation requires 20 new releases, timely public forecasts and independent review. No model has voting authority.
+
 ## Phase 87 · When will a rollout pause or restart?
 
 [Explore 19 releases](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?forecast87) · [Training and limits](forecast87/) · [Forecast lock](forecast87/lock.json) · [Scores](forecast87/report.json) · [Feedback analysis](forecast87/diagnostics.json) · [Lab verification](forecast87/validation.json)

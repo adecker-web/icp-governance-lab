@@ -4,6 +4,14 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 88 · Did fine-tuning improve rollout forecasts?
+
+[Inspect 25 historical releases](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?select88) · [Evidence and limitations](governor/select88/) · [Reproduce the scores](governor/select88/audit.py)
+
+**Both decoder updates were rejected.** With the original Gen 2 weights, separating adoption from timing lowered daily Brier loss by 25.22% versus the stronger Phase 87 model on 399 previously studied days. Error rose 38.22% on the seven inactive releases. A release-type baseline narrowly led a separate six-release test.
+
+The isolated SSGI Training Lab matched all 525 historical daily forecasts. The original 90-day trial and January 1–8 forecasts are unchanged. A separate prospective evaluation requires 20 new releases, timely public forecasts and independent review. No model has voting authority.
+
 ## Phase 87 · When will a rollout pause or restart?
 
 [Explore 19 releases](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?forecast87) · [Training and limits](governor/forecast87/) · [Forecast lock](governor/forecast87/lock.json) · [Scores](governor/forecast87/report.json) · [Feedback analysis](governor/forecast87/diagnostics.json) · [Lab verification](governor/forecast87/validation.json)
