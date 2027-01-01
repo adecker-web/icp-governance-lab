@@ -6,6 +6,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 79 · Forecasts before NNS decisions
+
+[Open the live forecast ledger](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?forward79) · [Study and code](forward79/) · [Opening evidence](forward79/opening.json) · [Lean timing proofs](forward79/Timing.lean)
+
+The Training Lab published four standing estimates before the next filing. An independent observer now records execution probabilities and 48-hour registry forecasts on eligible open proposals. Only a verified forecast timestamped before the decision can earn advance credit. The study opened with no eligible individual forecasts. The original trial continues unchanged.
+
 ## Phase 78 · Which proposal goes first?
 
 [Try the order simulator](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?interactions78) · [Study and code](interactions78/) · [Locked predictions](interactions78/predictions.json) · [Lean proofs](interactions78/Order.lean)

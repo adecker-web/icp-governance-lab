@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 79 · Forecasts before NNS decisions
+
+[Open the live forecast ledger](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?forward79) · [Study and code](governor/forward79/) · [Opening evidence](governor/forward79/opening.json) · [Lean timing proofs](governor/forward79/Timing.lean)
+
+The Training Lab published four standing estimates before the next filing. An independent observer now records execution probabilities and 48-hour registry forecasts on eligible open proposals. Only a verified forecast timestamped before the decision can earn advance credit. The study opened with no eligible individual forecasts. The original trial continues unchanged.
+
 ## Phase 78 · Which proposal goes first?
 
 [Try the order simulator](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?interactions78) · [Study and code](governor/interactions78/) · [Locked predictions](governor/interactions78/predictions.json) · [Lean proofs](governor/interactions78/Order.lean)
