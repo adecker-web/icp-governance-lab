@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 101 · Verified release forecasts
+
+[Inspect individual records](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?evidence101) · [Study and limitations](governor/evidence101/) · [Public comparison](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)
+
+The isolated SSGI Lab certifies 94 historical forecasts. Deadline Brier loss fell 3.86% against Phase 100, with all four changes concentrated in two related releases. September failed the equal-weight comparison. The model stays advisory. The original decoder, prior forecasts and 90-day trial remain unchanged.
+
 ## Phase 100 · Learning from delayed results
 
 [Inspect the forecasts](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?bounded100) · [Study and evidence](governor/bounded100/) · [Training experiments](governor/bounded100/RESEARCH.md) · [Public comparison](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)
