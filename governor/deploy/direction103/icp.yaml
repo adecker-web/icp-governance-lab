@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-direction103
+    build:
+      steps:
+        - type: pre-built
+          path: direction103.wasm
