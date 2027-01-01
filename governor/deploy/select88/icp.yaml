@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-select88
+    build:
+      steps:
+        - type: pre-built
+          path: select88.wasm
