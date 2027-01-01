@@ -1,0 +1,75 @@
+name: Publish Phase 89 release forecasts
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/icp-stall89.yml
+  schedule:
+    - cron: '13,43 * * * *'
+  workflow_dispatch:
+
+permissions: {}
+concurrency:
+  group: phase89-forecast-publication
+  cancel-in-progress: false
+
+jobs:
+  forecast:
+    if: github.repository == 'adecker-web/icp-governance-lab' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    outputs:
+      finished: ${{ steps.check.outputs.finished }}
+    defaults:
+      run:
+        working-directory: governor
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - id: check
+        name: Identify eligible first filings
+        run: |
+          set -euo pipefail
+          mkdir -p build/88 build/89
+          python3 stall89/publish.py setup
+          python3 select88/next.py fetch
+          npm ci --ignore-scripts --no-fund --no-audit --omit=dev
+          node stall89/forward.mjs plan
+          node -e 'let p=require("./build/89/plan.json");console.log("due="+p.due);console.log("finished="+p.complete)' >> "$GITHUB_OUTPUT"
+      - name: Rebuild frozen and experimental checkpoints
+        if: steps.check.outputs.due != '0' || github.event_name != 'schedule'
+        run: |
+          set -euo pipefail
+          python3 -m pip install numpy==2.3.5
+          python3 specialist/pack.py
+          python3 stall89/native.py restore
+          node stall89/forward.mjs smoke
+          node stall89/forward.mjs prepare
+      - name: Append new forecasts on the data branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh auth setup-git
+          python3 stall89/publish.py publish
+      - name: Confirm publication window
+        run: date -u +%FT%TZ
+
+  finish:
+    needs: forecast
+    if: needs.forecast.outputs.finished == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - name: Stop this schedule after the cohort closes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method PUT repos/adecker-web/icp-governance-lab/actions/workflows/icp-stall89.yml/disable
