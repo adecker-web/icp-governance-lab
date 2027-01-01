@@ -4788,3 +4788,25 @@ main.p72{max-width:1260px;padding-bottom:48px}
 .p105 .explain105 h3 a{color:#164f40;text-decoration:underline;text-underline-offset:4px}
 .p105 .explain105 p{font-size:15px}
 @media(max-width:650px){.p105 .explain105{grid-template-columns:1fr}.p105 .range104>div{font-size:12px}.p105 #reset105{padding:6px 9px;font-size:12px}}
+.p106 #plot106 svg{width:100%;display:block;max-height:270px;margin:14px 0}
+.p106 #ticks106,.p106 #legend106{display:flex;gap:7px;flex-wrap:wrap;align-items:center}
+.p106 #legend106{color:#375548;font-size:13px;gap:16px}
+.p106 #legend106 span:before{content:"";display:inline-block;width:23px;border-bottom:3px solid #075640;vertical-align:middle;margin-right:6px}
+.p106 #legend106 span+span:before{border-bottom:3px dashed #be671f}
+.p106 #ticks106 button,.p106 #reset106{background:#edf4f0;color:#184e3b;font-size:13px;font-weight:600;border:none;border-radius:24px;padding:10px 12px;cursor:pointer}
+.p106 #ticks106 button[aria-pressed=true]{background:#0b5845;color:white}
+.p106 #ticks106 button:focus-visible{outline:2px solid #ad6019;outline-offset:2px}
+.p106 #message106:empty{display:none}
+.p106 #seen106{font:14px/1.8 ui-monospace,monospace;padding-left:18px;overflow-wrap:anywhere}
+.p106 #table88 td,.p106 #table88 th{white-space:normal}
+.p106 #effect106{background:#edf4f0;border-radius:14px;padding:16px;color:#174938}
+@media(max-width:540px){
+ .p106 #table88 th,.p106 #table88 td{font-size:12px;padding:10px 4px}
+ .p106 #table88 tr>*:first-child{width:26%}
+ .p106 #table88 tr>*:nth-child(3){width:25%}
+ .p106 #ticks106 button{padding:10px;font-size:12px}
+ .p106 #legend106{font-size:12px;gap:10px}
+ .p106 #legend106 span:before{width:16px}
+ .p106 #seen106{font-size:12px}
+ .p106 .pick88 label{flex:1 1 100%}
+}

@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 106 · When a competing release deploys
+
+[Replay four subnet switches](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?event106) · [Method, proof and results](governor/event106/) · [Read-only comparison](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)
+
+Phase 106 tracks competing variants during the first 12 hours of a delayed forecast. In a replay of 23 releases, the second switch corrected one false alarm 4 hours 31 minutes early. Time-weighted Brier loss fell 22.4%. The other 22 releases were unchanged. The rule remains advisory while the monitor checks new evidence twice an hour.
+
 ## Phase 105 · When should timing history count?
 
 [Explore the timing choices](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?transfer105) · [Method, proof and results](governor/transfer105/) · [Read-only comparison](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)
