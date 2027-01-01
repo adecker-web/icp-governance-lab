@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-grounded76
+    build:
+      steps:
+        - type: pre-built
+          path: grounded.wasm

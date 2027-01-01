@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-interactions78
+    build:
+      steps:
+        - type: pre-built
+          path: interactions78.wasm

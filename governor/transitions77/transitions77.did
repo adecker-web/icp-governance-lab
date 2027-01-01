@@ -1,0 +1,16 @@
+type V = vec nat;
+type Probe =
+ record {
+   V;
+   bool;
+   V;
+ };
+service : {
+  checkpoint: () -> (record {
+                       model: text;
+                       proof: opt blob;
+                     }) query;
+  forecast: (rows: vec V) -> (vec V) query;
+  gate: (batch: vec Probe) -> (V) query;
+  simulate: (rows: vec V) -> (vec V) query;
+}

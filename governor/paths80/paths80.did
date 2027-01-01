@@ -1,0 +1,12 @@
+type V = vec nat;
+type Packet = vec V;
+service : {
+  checkpoint: () -> (record {
+                       model: text;
+                       proof: opt blob;
+                     }) query;
+  compare: (rows: vec Packet) -> (vec Packet) query;
+  forecast: (rows: vec V) -> (vec V) query;
+  guard: (rows: vec V) -> (V) query;
+  supply: (rows: vec V) -> (vec V) query;
+}
