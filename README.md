@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 97 · Can competing releases explain delayed rollouts?
+
+[Trace a competing release](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?compete97) · [Study and evidence](governor/compete97/) · [Public forecasts](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)
+
+Historical probability error fell 25.16% at the first check, with the same 21 correct decisions out of 23. The two false alarms were corrected 48 hours later. Waiting alone produced the same corrections, and September's daily error rose on active releases. **Phase 97 remains advisory** in the same read-only 20-release comparison. The 90-day trial, earlier forecasts and voting permissions are unchanged.
+
 ## Phase 96 · When should the governor reverse a rollout forecast?
 
 [Inspect a decision](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?revise96) · [Study and evidence](governor/revise96/) · [Public forecasts](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)
