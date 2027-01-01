@@ -4556,3 +4556,20 @@ main.p72{max-width:1260px;padding-bottom:48px}
  .p91 .intro47 h2 span{font-size:14px}
  .p91 .decision91 h3{font-size:18px}
 }
+
+/* Phase 92 */
+.p92 #evidence92{margin:0}
+.p92 #evidence92>div{display:grid;grid-template-columns:1fr 1fr;gap:10px;border-bottom:1px solid var(--line);padding:10px 0;align-items:center}
+.p92 #evidence92 dt{font-size:13px;color:#506b61}
+.p92 #evidence92 dd{margin:0;font-size:14px;line-height:1.4;color:#134d3e;text-align:right;font-weight:600}
+.p92 .delay92{padding:16px 19px;background:#faf3e6;border-radius:12px;margin:12px 0 18px}
+.p92 .delay92 h3{margin:0;color:#684512;font-size:17px}
+.p92 .delay92 p{margin:8px 0 0}
+.p92 #jump92{background:transparent;color:#684512;border:1px solid #b99b6f;border-radius:7px;padding:6px 10px;font:600 13px/1.4 system-ui;cursor:pointer}
+.p92 #message92:empty{margin:0}
+@media(max-width:560px){
+ .p92 #evidence92 dd,.p92 #evidence92 dt{font-size:12px}
+ .p92 .delay92{padding:14px}
+ .p92 .delay92 h3{font-size:15px}
+ .p92 #jump92{font-size:12px}
+}
