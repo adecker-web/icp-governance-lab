@@ -1,0 +1,60 @@
+"""Reconstruct publication from public Git history and a matching Actions job.
+
+Use from governor/. Reading job logs requires read-only access to GitHub Actions.
+Store evidence promptly, while the original run logs remain available.
+"""
+import datetime as dt
+import json,re,subprocess as sp,tempfile
+from pathlib import Path
+from publish import digest,require,REPO,BRANCH,REMOTE,AREA
+
+def canonical(obj):
+    return (json.dumps(obj,separators=(',',':'))+'\n').encode()
+
+def witness(raw,filename,commit,job,log):
+    record=raw['forecast']
+    proof=raw['proof']
+    run=str(int(proof['run']))
+    attempt=str(int(proof['attempt']))
+    url=f'https://github.com/{REPO}/actions/runs/{run}/attempts/{attempt}'
+    require(re.fullmatch('[0-9a-f]{40}',commit))
+    require(filename==str(record['phase88']['id'])+'.json')
+    require(proof['url']==url and proof['content']==digest(canonical(record)))
+    require(job['name']=='forecast' and job['conclusion']=='success' and job['head_branch']=='main')
+    require(job['workflow_name']=='Publish Phase 89 release forecasts')
+    require(job['head_sha']==proof['source'] and str(job['run_id'])==run and str(job['run_attempt'])==attempt)
+    entries=[s for s in job['steps'] if s['name']=='Confirm publication window']
+    require(len(entries)==1 and entries[0]['conclusion']=='success')
+    time=int(dt.datetime.fromisoformat(entries[0]['completed_at']).timestamp())
+    require(any('Verified public data commit '+commit+' [' in row and repr(filename) in row for row in log.splitlines()))
+    return dict(time=time,url=url,commit=commit,record=record,job=job['id'],digest=proof['content'])
+
+def collect():
+    records={}
+    with tempfile.TemporaryDirectory() as tmp:
+        sp.run(['git','clone','--quiet','--bare','--single-branch','--branch',BRANCH,REMOTE,tmp],check=True)
+        def git(*args):
+            return sp.check_output(['git','-C',tmp,*args],text=True).strip()
+        paths=git('ls-tree','-r','--name-only','HEAD').splitlines()
+        require('experiment.json' in paths and len(paths)<=21)
+        for filename in paths:
+            if filename=='experiment.json':
+                continue
+            require(re.fullmatch(r'[0-9]+\.json',filename))
+            commits=git('log','--format=%H','--',filename).splitlines()
+            require(len(commits)==1)
+            raw=json.loads(git('show','HEAD:'+filename))
+            run=int(raw['proof']['run'])
+            attempt=int(raw['proof']['attempt'])
+            def api(path):
+                return sp.check_output(['gh','api',f'repos/{REPO}/actions/'+path],text=True)
+            jobs=json.loads(api(f'runs/{run}/attempts/{attempt}/jobs'))['jobs']
+            job,=[j for j in jobs if j['name']=='forecast']
+            log=api('jobs/'+str(int(job['id']))+'/logs')
+            records[filename[:-5]]=witness(raw,filename,commits[0],job,log)
+        print('Verified ledger',git('rev-parse','HEAD'),'receipts',len(records))
+    AREA.mkdir(parents=True,exist_ok=True)
+    (AREA/'witnesses.json').write_bytes(canonical(records))
+
+if __name__=='__main__':
+    collect()
