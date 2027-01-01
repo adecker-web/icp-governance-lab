@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-compete97
+    build:
+      steps:
+        - type: pre-built
+          path: compete97.wasm
