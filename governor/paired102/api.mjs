@@ -16,7 +16,7 @@ const service=()=>IDL.Service({checkpoint:Func([],[Record({wire:Text,proof:Opt(b
  predict:Func([P],[P],['query'])});
 const hash=s=>digest(new TextEncoder().encode(s)),model=fixed.model,state=serial(fixed,records);
 const same=(x,y)=>JSON.stringify(x)===JSON.stringify(y);
-const decide=x=>predict(model.w,x);
+const decide=x=>predict(model,x);
 export async function checkRecord(record,wire){
  const {key,id,j,x,answer}=record;
  const row=[...data.fresh,...data.replay].find(v=>v.id===id);
