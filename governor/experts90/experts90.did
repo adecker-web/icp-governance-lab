@@ -1,0 +1,9 @@
+type V = vec nat;
+type Matrix = vec V;
+service : {
+  checkpoint: () -> (record {
+                       proof: opt blob;
+                       wire: text;
+                     }) query;
+  predict: (rows: Matrix) -> (vec Matrix) query;
+}
