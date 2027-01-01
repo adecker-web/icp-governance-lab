@@ -6,6 +6,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 100 · Learning from delayed results
+
+[Inspect the forecasts](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?bounded100) · [Study and evidence](bounded100/) · [Training experiments](bounded100/RESEARCH.md) · [Public comparison](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)
+
+Across 23 historical releases, Phase 100 reduced deadline and next-day probability loss by 2.21% and 1.78% relative to Phase 99. Equal weights remained slightly better for the deadline. The model kept both initial false alarms. The new Lab joins the same read-only 20-release comparison. The 90-day trial and voting permissions are unchanged.
+
 ## Phase 99 · Which forecast should we trust?
 
 [Inspect the four weights](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?adaptive99) · [Study and evidence](adaptive99/) · [Separate experiment](adaptive99/#separate-experiment) · [Public forecasts](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)

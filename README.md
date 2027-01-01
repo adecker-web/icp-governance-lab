@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 100 · Learning from delayed results
+
+[Inspect the forecasts](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?bounded100) · [Study and evidence](governor/bounded100/) · [Training experiments](governor/bounded100/RESEARCH.md) · [Public comparison](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)
+
+Across 23 historical releases, Phase 100 reduced deadline and next-day probability loss by 2.21% and 1.78% relative to Phase 99. Equal weights remained slightly better for the deadline. The model kept both initial false alarms. The new Lab joins the same read-only 20-release comparison. The 90-day trial and voting permissions are unchanged.
+
 ## Phase 99 · Which forecast should we trust?
 
 [Inspect the four weights](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?adaptive99) · [Study and evidence](governor/adaptive99/) · [Separate experiment](governor/adaptive99/#separate-experiment) · [Public forecasts](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)
