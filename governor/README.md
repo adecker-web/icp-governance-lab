@@ -6,6 +6,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 75 · Learning from unfamiliar proposals
+
+[Explore 116 examples](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?retrieval75) · [Study and code](retrieval75/) · [Safety proofs](retrieval75/Gate.lean) · [Locked predictions](retrieval75/predictions.json) · [Source audit](retrieval75/validation.json)
+
+The SSGI Training Lab’s new ranking model identified **19 of 116** unfamiliar titles, up from 15 for Phase 74. Keyword rules led with 31. The model requested evidence on 108 titles, including 96 of its 97 misses. All 225 safety holds survived the simulation. The model remains advisory and the original 90-day trial continues unchanged.
+
 ## Phase 74 · Same rule, different words
 
 [Try the proof check](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?equivalence74) · [Study and code](equivalence74/) · [Lean proofs](equivalence74/Checked.lean) · [Locked predictions](equivalence74/predictions.json) · [Title scores](equivalence74/language.json)

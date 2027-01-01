@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 75 · Learning from unfamiliar proposals
+
+[Explore 116 examples](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?retrieval75) · [Study and code](governor/retrieval75/) · [Safety proofs](governor/retrieval75/Gate.lean) · [Locked predictions](governor/retrieval75/predictions.json) · [Source audit](governor/retrieval75/validation.json)
+
+The SSGI Training Lab’s new ranking model identified **19 of 116** unfamiliar titles, up from 15 for Phase 74. Keyword rules led with 31. The model requested evidence on 108 titles, including 96 of its 97 misses. All 225 safety holds survived the simulation. The model remains advisory and the original 90-day trial continues unchanged.
+
 ## Phase 74 · Same rule, different words
 
 [Try the proof check](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?equivalence74) · [Study and code](governor/equivalence74/) · [Lean proofs](governor/equivalence74/Checked.lean) · [Locked predictions](governor/equivalence74/predictions.json) · [Title scores](governor/equivalence74/language.json)
