@@ -4677,3 +4677,40 @@ main.p72{max-width:1260px;padding-bottom:48px}
  .p99 #weights99>div{font-size:11px}
  .p99 #weights99>div:first-child{font-size:10px}
 }
+.p100 .hero h1{max-width:35ch}
+.p100 .pick88 label{flex:1 1 172px}
+.p100 .pick88 label:nth-child(2){flex:1.4 1 200px}
+.p100 .pick88 select{width:100%;min-width:0;max-width:100%}
+.p100 .fact88 small{display:block;font-size:13px;color:#466359;font-variant-numeric:tabular-nums}
+.p100 #evidence100{color:#355749;margin:12px 0 20px}
+.p100 .layout100{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(225px,1fr);align-items:center;gap:22px;margin:20px 0}
+.p100 #plot100{display:block;width:100%;font-size:15px;fill:#476458;margin-top:9px;font-variant-numeric:tabular-nums}
+.p100 #legend100{display:flex;flex-wrap:wrap;gap:5px 16px;font-size:12px;color:#36564b}
+.p100 #legend100 span::before{content:"";display:inline-block;vertical-align:middle;width:15px;height:3px;background:#0c6850;margin-right:6px}
+.p100 #legend100 span:nth-child(2)::before{background:#deeee7;height:10px}
+.p100 #legend100 span:last-child::before{background:transparent;border-top:2px dashed #b55720}
+.p100 .readout100{padding:23px;background:#fbf5e9;border-radius:14px}
+.p100 .readout100 h3{color:#6b4210}
+.p100 .readout100 p{font-size:14px;margin:11px 0 0}
+.p100 details{border-block:1px solid var(--line);padding:15px 0;margin:22px 0 15px}
+.p100 summary{color:#166047;font-weight:650}
+.p100 #message100:empty{display:none}
+.p100 .switch100{display:flex;gap:4px;flex-wrap:wrap;margin-top:18px}
+.p100 #compare100 button{border-radius:16px;font-size:13px;padding:6px 14px;min-height:36px;background:#eff5f2}
+.p100 #compare100 button[aria-pressed=true]{background:#0b5845;color:white}
+.p100 #table88 .best100{color:#0b513d;background:#e5f7ed;font-weight:700}
+.p100 #table88 th:first-child{width:27%}
+.p100 #table88 th:last-child{width:24%}
+@media(max-width:800px){
+ .p100 .layout100{grid-template-columns:minmax(0,1fr);gap:12px}
+ .p100 .readout100{padding:16px}
+}
+@media(max-width:550px){
+ .p100 .fact88{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;padding:12px}
+ .p100 .fact88 small,.p100 .fact88 span{font-size:11px}
+ .p100 #plot100{font-size:19px}
+ .p100 #table88 :is(th,td){font-size:clamp(10px,3.1vw,13px);padding:9px 2px}
+ .p100 #table88 tr:first-child th{font-size:11px}
+ .p100 #table88 th:first-child{width:22%}
+ .p100 #compare100 button{padding:7px 10px;font-size:12px}
+}
