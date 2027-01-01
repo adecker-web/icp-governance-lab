@@ -1,0 +1,63 @@
+import assert from 'node:assert/strict';
+import {compare} from '../intent92/settle.mjs';
+import {prepare,table} from '../intent92/forward.mjs';
+import keys from '../stall89/keys.json' with {type:'json'};
+import {compare as original} from '../trust91/settle.mjs';
+import {sidecar} from '../trust91/forward.mjs';
+import {extension,fingerprint} from '../experts90/forward.mjs';
+import {ns,DAY} from '../stall89/data.mjs';
+import {first,close} from '../select88/panel.mjs';
+import {cohort} from '../select88/forward.mjs';
+import {preset} from '../stall89/forward.mjs';
+import {tmpdir} from 'node:os';
+import {mkdirSync,mkdtempSync,writeFileSync,readFileSync,rmSync} from 'node:fs';
+import {join} from 'node:path';
+const filings=Array.from({length:22},(_,i)=>[145779+i,1798866060+i,'elect','GuestOS','release-2027-01-02_11-42-base','',
+ {replica_version_to_elect:i.toString(16).padStart(40,'7')}]);
+const files={lo:145779,hi:145800,rows:filings};
+const docs=cohort(files);
+assert.equal(docs.length,20);assert.equal(docs.at(-1).id,145798);
+const probability=[6000,7300,6800],infer=rows=>rows.map(()=>probability);
+const archive=Object.fromEntries(docs.map(d=>{
+ const record=preset(d,probability),expert=extension(d,record),trust=sidecar(expert),intent=table(record,expert,trust);
+ return [d.id,{time:d.filed+1,url:'https://example.invalid/'+d.id,record,expert,
+  digest:fingerprint(record),expertDigest:fingerprint(expert),trust,trustDigest:fingerprint(trust),intent,intentDigest:fingerprint(intent)}];
+}));
+const start=first(docs[0].filed),now=close(docs.at(-1).filed)+DAY;
+const source={arrivals:new Map(docs.slice(0,12).map(d=>[d.version,[ns(start+4*DAY)]])),end:68012,tail:ns(now)};
+const past={files:[],arrivals:new Map()};
+const target=docs[0].version;
+const dep=[145801,start,'deploy','','','',{subnet_id:keys[0].slice(14),replica_version_id:target}];
+const full={lo:files.lo,hi:145802,rows:[...filings,dep],tail:now,times:[...filings.map(r=>r[1]),start,now]};
+const run=(a=archive,f=full,s=source)=>compare(f,a,s,now,past,infer);
+const root=mkdtempSync(join(tmpdir(),'phase92-')),r=archive[145779];
+try{
+ for(const [n,item] of [[89,r.record],[90,r.expert],[91,r.trust]]){
+  mkdirSync(root+'/'+n+'/out',{recursive:true});
+  writeFileSync(root+'/'+n+'/out/145779.json',JSON.stringify(item)+'\n');
+ }
+ assert.equal(prepare(root),1);
+ assert.deepEqual(JSON.parse(readFileSync(root+'/92/out/145779.json')),r.intent);
+}finally{rmSync(root,{recursive:true,force:true})}
+assert.equal(run({},{lo:145779,hi:145778,rows:[],times:[],tail:now}).status,'pending');
+assert.throws(()=>run(archive,{...full,times:full.times.slice(1)}));
+const incomplete={...full,times:[...full.times.slice(0,-1),start],tail:start};
+assert.equal(run(archive,incomplete).status,'pending');
+assert.equal(run(archive,full,{...source,tail:ns(start)}).status,'pending');
+const gap=structuredClone(archive);delete gap[145779].intent;
+assert.deepEqual(run(gap).missing,[145779]);assert.ok(!run(gap).scores);
+assert.equal(original(docs,gap,source,now,infer).scores.daily.n,420);
+delete gap[145779];assert.equal(run(gap).missed,1);
+for(const mutate of [p=>p.time=start,p=>p.intentDigest='0',p=>p.intent.daily[2][1][0]++,
+ p=>{p.intent.delay[7][1]++;p.intentDigest=fingerprint(p.intent)},
+ p=>{p.intent.phase91='bad';p.intentDigest=fingerprint(p.intent)}]){
+ const bad=structuredClone(archive);mutate(bad[145779]);assert.throws(()=>run(bad));
+}
+const done=run();
+assert.equal(done.rows[0].inputs[0][5],0);assert.equal(done.rows[0].inputs[1][5],2);
+assert.equal(done.scores.daily.n,420);assert.equal(done.scores.delay.n,20);
+assert.equal(done.scores.delay.positive,12);assert.equal(done.scores.active.n,252);
+assert.equal(done.promote,false);assert.equal(done.voting,false);
+const quiet=run(archive,full,{...source,arrivals:new Map()});
+assert.deepEqual(quiet.failed,['coverage']);
+console.log('Checked complete 420-day scoring, gaps, timestamps, invalid tables and independent earlier evidence.');

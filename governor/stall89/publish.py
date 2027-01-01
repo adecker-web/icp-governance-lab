@@ -60,7 +60,30 @@ def attach_trust(envelope,file):
     envelope['proof']['trustDigest']=digest(payload)
     envelope['phase91']=item
 
-def prepare(source,run,attempt,now,with_experts=False,with_trust=False):
+def attach_intent(envelope,file):
+    # This optional table cannot block the original three-way or Phase 91 issue.
+    try:
+        path=AREA.parent/'92'/'out'/file.name
+        require(path.is_file() and path.stat().st_size<18000)
+        item=load(path)
+        require(item['id']==int(file.stem) and item['phase91']==envelope['proof']['trustDigest'])
+        require(item['lock']==digest(Path('intent92/lock.json').read_bytes()))
+        require(item['methods']==['family','intent'])
+        require(item['codes']==[[i//6,(i//3)%2,i%3] for i in range(18)])
+        a=envelope['forecast']['phase88']
+        require(item['at']==(1 if a['origin']-a['filed']==86400 else 2))
+        require(len(item['daily'])==21 and all(len(day)==18 and all(
+            len(row)==2 and all(type(v) is int and 0<=v<=10000 for v in row)
+            for row in day) for day in item['daily']+[item['delay']]))
+        payload=(json.dumps(item,separators=(',',':'))+'\n').encode()
+        require(payload==path.read_bytes())
+    except (KeyError,TypeError,ValueError,OSError):
+        print('::warning::No valid Phase 92 comparison for '+file.name+'. Earlier forecasts are preserved.')
+        return
+    envelope['proof']['intentDigest']=digest(payload)
+    envelope['phase92']=item
+
+def prepare(source,run,attempt,now,with_experts=False,with_trust=False,with_intent=False):
     require(re.fullmatch('[0-9a-f]{40}',source) and run.isdecimal() and attempt.isdecimal())
     limits=load(Path('stall89/lock.json'))['prospective']
     banner={'phase':89,'scope':limits,'readOnly':True}
@@ -101,6 +124,8 @@ def prepare(source,run,attempt,now,with_experts=False,with_trust=False):
             validate_expert(envelope['phase90'],proof,a['id'])
             if with_trust:
                 attach_trust(envelope,file)
+                if with_intent:
+                    attach_intent(envelope,file)
         with target.open('x') as f:
             f.write(json.dumps(envelope,separators=(',',':'))+'\n')
         records.append(target)
@@ -112,10 +137,12 @@ def main():
     if sys.argv[1:]==['setup']:
         setup()
         return
-    require(sys.argv[1:] in (['publish'],['publish','--experts90'],['publish','--experts90','--trust91']))
+    require(sys.argv[1:] in (['publish'],['publish','--experts90'],['publish','--experts90','--trust91'],
+                             ['publish','--experts90','--trust91','--intent92']))
     require(git('remote','get-url','origin')==REMOTE and git('branch','--show-current')==BRANCH)
     files=prepare(os.environ['GITHUB_SHA'],os.environ['GITHUB_RUN_ID'],os.environ['GITHUB_RUN_ATTEMPT'],
-                  int(time.time()),with_experts='--experts90' in sys.argv[2:],with_trust='--trust91' in sys.argv[2:])
+                  int(time.time()),with_experts='--experts90' in sys.argv[2:],with_trust='--trust91' in sys.argv[2:],
+                  with_intent='--intent92' in sys.argv[2:])
     if not files:
         print('No new eligible forecast.')
         return

@@ -36,6 +36,8 @@ def witness(raw,filename,commit,job,log):
     # or invalid new prediction cannot disqualify the original comparison.
     if 'phase91' in raw or 'trustDigest' in proof:
         result.update(trust=raw.get('phase91'),trustDigest=proof.get('trustDigest'))
+    if 'phase92' in raw or 'intentDigest' in proof:
+        result.update(intent=raw.get('phase92'),intentDigest=proof.get('intentDigest'))
     return result
 
 def collect():
