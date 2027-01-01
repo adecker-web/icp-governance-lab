@@ -258,7 +258,37 @@ def attach_survival(envelope,file):
     envelope['proof']['survivalDigest']=digest(payload)
     envelope['phase98']=expected
 
-def prepare(source,run,attempt,now,with_experts=False,with_trust=False,with_intent=False,with_adoption=False,with_context=False,with_calibration=False,with_revision=False,with_competition=False,with_survival=False):
+def attach_adaptive(envelope,file):
+    # Recover the label from the same verified filing and independently replay all conditional forecasts.
+    try:
+        import importlib.util
+        def module(name,path):
+            spec=importlib.util.spec_from_file_location(name,Path(path))
+            checker=importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(checker)
+            return checker
+        checker=module('phase99','adaptive99/replicate.py')
+        archive=module('text96','revise96/replicate.py')
+        path=AREA.parent/'99'/'out'/file.name
+        require(path.is_file() and path.stat().st_size<150000)
+        rows=load(AREA.parent/'88'/'new-files.json')['rows']
+        row,=[r for r in rows if r[0]==int(file.stem)]
+        doc=archive.extract(row)
+        require(doc['hash']==envelope['forecast']['phase88']['source'])
+        training=load(Path('adaptive99/input.json'))['training']
+        novel=int(doc['text'].partition(' changes.')[0] not in training['labels'])
+        expected=dict(id=doc['id'],lock=digest(Path('adaptive99/lock.json').read_bytes()),source=doc['hash'],
+                      phase98=envelope['proof']['survivalDigest'],novel=novel)
+        expected['options']=checker.options(training,envelope['phase98'],novel)
+        payload=(json.dumps(expected,separators=(',',':'))+'\n').encode()
+        require(expected['options'] and path.read_bytes()==payload)
+    except (IndexError,KeyError,TypeError,ValueError,OSError,RecursionError,ImportError,AttributeError,ArithmeticError):
+        print('::warning::No valid Phase 99 comparison for '+file.name+'. Earlier forecasts are preserved.')
+        return
+    envelope['proof']['adaptiveDigest']=digest(payload)
+    envelope['phase99']=expected
+
+def prepare(source,run,attempt,now,with_experts=False,with_trust=False,with_intent=False,with_adoption=False,with_context=False,with_calibration=False,with_revision=False,with_competition=False,with_survival=False,with_adaptive=False):
     require(re.fullmatch('[0-9a-f]{40}',source) and run.isdecimal() and attempt.isdecimal())
     limits=load(Path('stall89/lock.json'))['prospective']
     banner={'phase':89,'scope':limits,'readOnly':True}
@@ -313,6 +343,8 @@ def prepare(source,run,attempt,now,with_experts=False,with_trust=False,with_inte
                                         attach_competition(envelope,file)
                                         if with_survival:
                                             attach_survival(envelope,file)
+                                            if with_adaptive:
+                                                attach_adaptive(envelope,file)
         with target.open('x') as f:
             f.write(json.dumps(envelope,separators=(',',':'))+'\n')
         records.append(target)
@@ -331,14 +363,15 @@ def main():
                              ['publish','--experts90','--trust91','--intent92','--adoption93','--context94','--calibrate95'],
                              ['publish','--experts90','--trust91','--intent92','--adoption93','--context94','--calibrate95','--revise96'],
                              ['publish','--experts90','--trust91','--intent92','--adoption93','--context94','--calibrate95','--revise96','--compete97'],
-                             ['publish','--experts90','--trust91','--intent92','--adoption93','--context94','--calibrate95','--revise96','--compete97','--survival98']))
+                             ['publish','--experts90','--trust91','--intent92','--adoption93','--context94','--calibrate95','--revise96','--compete97','--survival98'],
+                             ['publish','--experts90','--trust91','--intent92','--adoption93','--context94','--calibrate95','--revise96','--compete97','--survival98','--adaptive99']))
     require(git('remote','get-url','origin')==REMOTE and git('branch','--show-current')==BRANCH)
     files=prepare(os.environ['GITHUB_SHA'],os.environ['GITHUB_RUN_ID'],os.environ['GITHUB_RUN_ATTEMPT'],
                   int(time.time()),with_experts='--experts90' in sys.argv[2:],with_trust='--trust91' in sys.argv[2:],
                   with_intent='--intent92' in sys.argv[2:],with_adoption='--adoption93' in sys.argv[2:],
                   with_context='--context94' in sys.argv[2:],with_calibration='--calibrate95' in sys.argv[2:],
                   with_revision='--revise96' in sys.argv[2:],with_competition='--compete97' in sys.argv[2:],
-                  with_survival='--survival98' in sys.argv[2:])
+                  with_survival='--survival98' in sys.argv[2:],with_adaptive='--adaptive99' in sys.argv[2:])
     if not files:
         print('No new eligible forecast.')
         return
