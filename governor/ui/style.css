@@ -4714,3 +4714,13 @@ main.p72{max-width:1260px;padding-bottom:48px}
  .p100 #table88 th:first-child{width:22%}
  .p100 #compare100 button{padding:7px 10px;font-size:12px}
 }
+.p101 #plot101{display:block;width:100%;height:auto;fill:#41564e;font:14px system-ui}
+.p101 .key101,.p101 .refs101{display:flex;flex-wrap:wrap;gap:6px 17px;font-size:13px}
+.p101 .key101 span:before{content:"";display:inline-block;vertical-align:middle;margin-right:6px;width:16px;border-top:3px solid #bd6126}
+.p101 .key101 span:nth-child(2):before{border-color:#0b604b}
+.p101 .key101 span:last-child:before{border-top:2px dashed #926234}
+.p101 .refs101 a{color:#0b5845;text-decoration:underline;text-underline-offset:3px}
+.p101 details code{display:block;overflow-wrap:anywhere;font:12px/1.5 monospace;color:#31554a}
+.p101 #message101:empty{display:none}
+.p101 .readout100,.p101 .layout100>*{min-width:0}
+@media(max-width:560px){.p101 #plot101{font-size:16px}.p101 #table88 th:first-child{width:26%}}
