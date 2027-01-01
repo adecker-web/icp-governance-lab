@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-predictive86
+    build:
+      steps:
+        - type: pre-built
+          path: predictive86.wasm
