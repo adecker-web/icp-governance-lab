@@ -4129,3 +4129,32 @@ main.p72{max-width:1260px;padding-bottom:48px}
  .p82 #track82>div{display:flex;gap:5px;align-items:center;justify-content:space-between}
  .p82 #track82 span{margin:0}
 }
+/* Phase 83 · Adaptive planning */
+.p83 #bars83 meter:nth-of-type(2)::-webkit-meter-optimum-value{background:#a1f1c6}
+.p83 #bars83 meter:nth-of-type(3)::-webkit-meter-optimum-value{background:#b6d6ee}
+.p83 #bars83 meter:last-child{margin-bottom:0}
+.p83 #topics83{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 16px}
+.p83 #topics83 button{border-radius:24px;font-size:13px;min-height:36px}
+.p83 #topics83 [aria-pressed=true],.p83 #verify83:not(:disabled){background:#15503f;color:#fff;border-color:#15503f}
+.p83 .choose82,.p83 .controls83{display:grid;grid-template-columns:1fr 1.35fr 1.6fr;gap:12px;margin:14px 0}
+.p83 .controls83 label{display:grid;gap:5px;min-width:0}
+.p83 .controls83 select{min-width:0;text-overflow:ellipsis}
+.p83 :is(#track83,#projection83,#ledger83){display:grid;grid-template-columns:repeat(auto-fit,minmax(143px,1fr));gap:10px;margin:15px 0}
+.p83 #projection83:empty{display:none}
+.p83 :is(#track83,#projection83,#ledger83)>div{min-width:0;border-radius:10px;padding:14px 16px;background:#f0f5f2}
+.p83 :is(#track83,#projection83,#ledger83) span{display:block;font-size:13px;opacity:.9;margin-bottom:6px}
+.p83 :is(#track83,#projection83,#ledger83) b{font-size:clamp(17px,1.7vw,22px);line-height:1.23;letter-spacing:-.025em;overflow-wrap:anywhere}
+.p83 #track83 .selected83{background:#143f35;color:white}
+.p83 #track83 .caution83{background:#fff1da;color:#6c4009}
+.p83 #decision83{font-size:13px;padding:4px 12px;border-radius:20px;border:1px solid currentColor}
+.p83 #values83{overflow-wrap:anywhere}
+.p83 #values83 p{font-size:13px}
+.p83 :is(#metrics83,#details83){background:#f5f8f6;border-radius:10px;padding:14px 16px;margin-top:14px}
+.p83 #reply83{font-size:14px;font-weight:620;color:#18573f}
+.p83 .box47 :is(th,td){font-variant-numeric:tabular-nums}
+@media(max-width:740px){
+ .p83 .choose82,.p83 .controls83{grid-template-columns:minmax(0,1fr);gap:9px}
+ .p83 :is(#track83,#projection83,#ledger83){grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+ .p83 :is(#track83,#projection83,#ledger83)>div{padding:11px}
+ .p83 #track83>div:last-child:nth-child(odd){grid-column:1/-1}
+}

@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 83 · What if the network changes?
+
+[Try adaptive planning](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?replan83) · [Study and limitations](governor/replan83/) · [Locked predictions](governor/replan83/lock.json) · [Lab verification](governor/replan83/validation.json) · [Lean proofs](governor/replan83/Rules.lean)
+
+The Training Lab fitted a new forecasting layer on frozen Gen 2 features. On **1,024 new synthetic cases** evaluated at two review intervals, adaptive plans reduced scheduled interruptions from 413 to 264 compared with Phase 82. The shortest plans had 245. The adaptive policy had the lowest mean cost under the registered scoring rule. A simple action-rate model predicted changes slightly better at both horizons. Live forecasts are tracked separately. The governor remains advisory and the 90-day trial continues unchanged.
+
 ## Phase 82 · One change or several?
 
 [Compare proposal drafts](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?drafts82) · [Results and limits](governor/drafts82/) · [Replay data](governor/drafts82/report.json) · [Lab verification](governor/drafts82/validation.json) · [Lean proofs](governor/drafts82/Bounds.lean)

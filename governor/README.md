@@ -6,6 +6,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 83 · What if the network changes?
+
+[Try adaptive planning](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?replan83) · [Study and limitations](replan83/) · [Locked predictions](replan83/lock.json) · [Lab verification](replan83/validation.json) · [Lean proofs](replan83/Rules.lean)
+
+The Training Lab fitted a new forecasting layer on frozen Gen 2 features. On **1,024 new synthetic cases** evaluated at two review intervals, adaptive plans reduced scheduled interruptions from 413 to 264 compared with Phase 82. The shortest plans had 245. The adaptive policy had the lowest mean cost under the registered scoring rule. A simple action-rate model predicted changes slightly better at both horizons. Live forecasts are tracked separately. The governor remains advisory and the 90-day trial continues unchanged.
+
 ## Phase 82 · One change or several?
 
 [Compare proposal drafts](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?drafts82) · [Results and limits](drafts82/) · [Replay data](drafts82/report.json) · [Lab verification](drafts82/validation.json) · [Lean proofs](drafts82/Bounds.lean)
