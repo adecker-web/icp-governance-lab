@@ -1,0 +1,12 @@
+import assert from 'node:assert/strict';
+import {compare} from '../forecast87/settle.mjs';
+import fixed from '../forecast87/lock.json' with {type:'json'};
+const mock={status:'complete',finish:fixed.finish,lock:fixed.prior,missing:0,labels:fixed.forward.map((_,i)=>i%4)};
+for(const status of ['pending','incomplete'])assert.equal(compare({...mock,status}).weekly,undefined);
+assert.throws(()=>compare({...mock,lock:'unrelated'}));
+assert.throws(()=>compare({...mock,labels:[1]}));
+assert.throws(()=>compare({...mock,missing:1}));
+assert.throws(()=>compare({...mock,labels:mock.labels.map(()=>null)}));
+const a=compare(mock).weekly;
+assert.equal(a.n,39);assert.equal(a.groups.length,1);assert.equal(a.scores.length,10);
+console.log('Prospective lock, completion, exclusion and shared-week checks passed');
