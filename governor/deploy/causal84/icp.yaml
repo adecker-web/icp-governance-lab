@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-causal84
+    build:
+      steps:
+        - type: pre-built
+          path: causal84.wasm

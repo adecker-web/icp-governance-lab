@@ -1,0 +1,11 @@
+type V = vec nat;
+type Packet = vec V;
+service : {
+  checkpoint: () -> (record {
+                       proof: opt blob;
+                       wire: text;
+                     }) query;
+  effects: (rows: vec Packet) -> (vec Packet) query;
+  predict: (tokens: V) -> (vec Packet) query;
+  review: (rows: vec Packet) -> (vec Packet) query;
+}

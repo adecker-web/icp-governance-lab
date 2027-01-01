@@ -82,7 +82,7 @@ function trace(x,through){
   assert.ok(dt>=0n);
   const k=days.findIndex(d=>dt<=BigInt(d)*day);if(k<0||k>=h)break;
   const v=value(r,w);
-  if(!v){h=k;reason='deleted';break}
+  if(!v){h=k;reason=w.state?'missing':'deleted';break}
   if(equal(prev,v))continue;
   if(changes.length===maxEvents){h=k;reason='eventLimit';break}
   changes.push([k,v]);prev=v;
