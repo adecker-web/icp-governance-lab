@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-joint104
+    build:
+      steps:
+        - type: pre-built
+          path: joint104.wasm
