@@ -1,7 +1,7 @@
 """Collect first-filing evidence or run the three exact decoder binaries on a new note."""
 import json,sys,hashlib
 from pathlib import Path
-from decoder import read, probability, run, names, dest, src
+dest=Path("build/88")
 sys.path.insert(0,str(Path('equivalence74').resolve()))
 import fetch
 if sys.argv[1:]==['fetch']:
@@ -21,6 +21,7 @@ if sys.argv[1:]==['fetch']:
     fetch.out=dest
     fetch.save('new-files',dict(lo=lo,hi=hi,rows=rows))
 elif sys.argv[1:]==['predict']:
+    from decoder import read, probability, run, names, src
     checks=[read(src/'basis.json')['root']]+[x['checkpoint'] for x in read(src/'decoder.json')['weights']]
     result=[]
     line=sys.stdin.read()

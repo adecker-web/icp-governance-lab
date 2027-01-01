@@ -39,7 +39,7 @@ jobs:
           set -euo pipefail
           mkdir -p build/88 build/89
           python3 stall89/publish.py setup
-          python3 select88/next.py fetch
+          python3 -S select88/next.py fetch
           npm ci --ignore-scripts --no-fund --no-audit --omit=dev
           node stall89/forward.mjs plan
           node -e 'let p=require("./build/89/plan.json");console.log("due="+p.due);console.log("finished="+p.complete)' >> "$GITHUB_OUTPUT"
