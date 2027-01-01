@@ -1,0 +1,21 @@
+# Phase 85 · Planning across linked changes
+
+Register before fitting or scoring. Use the existing SSGI Gen 2 representations in a separate advisory Training Lab. Keep all existing reviewers, the 90-day trial and prospective ledgers running unchanged. No network action, message, funds, deployment instruction, vote or approval may be emitted by a plan.
+
+## Grounding and prediction
+
+From the public Phase 84 matched GuestOS and subnet membership writes, reconstruct both fields jointly. Require complete predecessors and a full week of follow-up. Predict any change to either field in the next seven days and a change to the other field. Train the replay model only on earlier filings with follow-up closed before May 1, 2026 UTC. Evaluate later filings. Use Gen 2 similarities, membership size and recent activity. Report Brier losses against an otherwise equivalent model without language, simple action rates and the pooled rate. Report both targets including failures to improve. Fit a second checkpoint from all completed examples for new scenarios only. These are associations from previously studied data.
+
+Pair adjacent later matched changes on the same subnet, one of each kind, with no other field transition between them. Require both targets to be recoverable from the payloads, exact agreement with the observed joint state and a valid local reordering. Report exclusions, repeated subnets and shared requests. These are reconstructed combinations of public operations. At the first decision assume both requests are available. Never claim the operator actually saw a future request.
+
+## Four weekly decisions
+
+Compare orders of two registry changes, workload activation after both, and either reserving independent fallback service or leaving a window idle. Use a common typed world with an assumed fault margin, outage and maintenance exposure, fixed processing capacity, extra demand, operating costs and illustrative ICP burn and issuance. Node count alone does not measure throughput. Hold the same external inputs fixed across interventions. Report the effect of removing fallback and the effect of switching the order of the two edits. Keep the modeled economic balance separate from penalties for missed service.
+
+Plan over the full four weeks. The first action must be identical before learning whether a disruption will start in week two. Allow a different feasible continuation in each state. Use the independently measured seven-day forecasts to price a bounded review cost on each change. Use the matched writes' observed indicators as fixed replay inputs to the realized cost. Check updated evidence before returning any continuation. Stop on a prior hold or deferral, expired evidence, competing work, unsupported changes or a changed prefix. A returned draft always defers. State assumptions and cost units in the code and report.
+
+## Evaluation
+
+Freeze the code, scenario generator, input archive and both fitted models on main. Use that public commit to generate four stress and demand settings per historical pair. Publish all first actions and branch commitments before deriving the disruption outcomes from the prediction commit. No rerolls. All policies face the same disruptions and review indicators. Compare adaptive planning, a fixed full-horizon schedule, a one-step greedy choice with feasibility checks, observed registry order followed by activation without fallback, and an adaptive action-rate baseline. Include a hindsight lower bound. Require equal coverage, zero guard violations and strictly lower mean realized loss than both greedy and fixed planning for the primary win. Report cost and service components, ties, losses, a zero-disruption comparison and half and double service penalties without changing decisions. Separate improvements from planning and from language features.
+
+Cross-check simulated transitions, prefix consistency and minima with an independent enumerator. Verify abstract guard, optimization and accounting properties in Lean. Compare the deployed Motoko Lab with local predictions and both branches. A successful stress test cannot establish field safety, actual ICP revenue or a causal effect on real service. No automatic promotion.
