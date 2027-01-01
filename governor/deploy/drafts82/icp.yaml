@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-drafts82
+    build:
+      steps:
+        - type: pre-built
+          path: drafts82.wasm
