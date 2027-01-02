@@ -1,0 +1,66 @@
+# Costs and value
+Calculate the present value of recurring server bills after the conversion.
+Issuing new tokens to finance the extra rewards increases the circulating stock.
+Burn and mint figures are needed to measure net supply.
+Price the extra support hours in the same units as the savings.
+How much of each fee ends up in the treasury?
+Estimate the future purchasing power lost through inflation.
+Discount the projected cash flows to account for the cost of capital.
+More demand for cycles may help cover operating expenditures.
+A transfer between wallets contributes no new economic surplus by itself.
+The grant pays for maintenance for the first three months only.
+# Practical feasibility
+Confirm that old clients accept the proposed message format.
+Measure memory use during the snapshot restore operation.
+A test deployment should include rollback and recovery.
+The binary failed its compatibility test after the schema change.
+The release process depends on a working replica build.
+Verify peak latency when both versions run concurrently.
+Rerun the load test with real block sizes.
+The backup cannot be recovered without the previous configuration.
+A hardware limit prevents the extra process from running.
+Validators need a migration plan for existing records.
+# Conflicts and distribution
+The funding committee and the contractor have a common owner.
+One group can vote on a payment to a company it controls.
+The new terms could disadvantage first-time applicants.
+An award to an affiliate creates a conflict even if the fee is small.
+The operator has a financial stake in the scoring service.
+Larger delegations could shut out smaller participants.
+Disclose any links between the evaluator and the applicant.
+Preferential access favors the sponsor of the event.
+One parent company holds all three provider identities.
+Who bears the burden of the proposed service change?
+# Regulatory uncertainty
+Country-specific restrictions need a written opinion.
+The filing leaves the applicable privacy statute unresolved.
+The terms may require permission from the supervisory authority.
+Ask counsel whether residents can receive these distributions.
+The charter may prohibit this kind of solicitation.
+A jurisdictional review should precede any public offer.
+Check whether the activity requires a permit.
+Approval of a network change says nothing about compliance with local law.
+The license may cover only one category of operator.
+Check the contractual obligation before shortening the notice period.
+# Alternatives and opportunity cost
+The committee could fund another tool with the same resources.
+A reversible trial is an alternative to a permanent switch.
+Consider keeping the old agreement as a fallback.
+Which other application would wait while this is delivered?
+Two competing uses of the capacity deserve comparison.
+A narrower option would affect only new accounts.
+Compare a referral system against doing nothing.
+What do we give up by choosing the faster schedule?
+Instead of terminating the service, offer an opt-in version.
+Investigate other ways to provide the same protection.
+# Benefit to the Internet Computer
+Traceable decisions make it easier for citizens to hold governance accountable.
+Resilience improves when clients can switch between independent entry points.
+Shared standards promote access across the application ecosystem.
+Timely risk notices protect people from avoidable mistakes.
+Public documentation makes oversight easier for the community.
+Explain the changes so people can decide whether to participate.
+Transparent rules can reduce confusion and reinforce trust.
+A reliable baseline service protects continuity during an outage.
+Open infrastructure can strengthen decentralization.
+The objective is to keep useful applications available to everyone.

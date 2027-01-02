@@ -6,6 +6,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 114 · When does the economic case hold?
+
+[Challenge staking and policy scenarios](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?policy114) · [Method and results](policy114/) · [Read-only Training Lab](https://dashboard.internetcomputer.org/canister/qq7az-zqaaa-aaaeo-qabqa-cai)
+
+The new reader correctly classified 46 of 60 sentences on the final authored check, up from 32 for Phase 113. Each comparison of two proposals with no additional action tests 432 combinations of assumptions. In the archived Phase 24 simulation, stopping new rewards immediately and preserving accrued maturity gave the lowest modeled supply across all eight scenarios from year six through year twenty. Supply alone cannot determine price, safety or readiness to change governance. The reviewer remains advisory.
+
 ## Phase 113 · Which motions deserve support?
 
 [Review eight motions](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?policy113) · [Method and test results](policy113/) · [Read-only Training Lab](https://dashboard.internetcomputer.org/canister/vme24-syaaa-aaaeo-qabpq-cai)

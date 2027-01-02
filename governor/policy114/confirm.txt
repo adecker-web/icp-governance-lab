@@ -1,0 +1,66 @@
+# Costs and value
+The chain would issue additional units each month to finance the archive.
+Can a recurring service charge support the help desk for three years?
+A fall in usage leaves a gap between income and salaries.
+Quantify the change in net issuance from switching off these awards.
+Determine the loss if participants exit before the lock expires.
+The value of maintaining the bridge depends on how often it is used.
+Paying all contributors up front increases the first year's cash requirements.
+The saved maintenance hours must be worth more than the audit.
+A cut to transaction charges may generate more volume but less revenue.
+Calculate what these future receipts would be worth today.
+# Practical feasibility
+The archive fails to rebuild once the index exceeds a terabyte.
+Which software component would have to change to support a recurring charge?
+Can the help desk handle that many simultaneous requests?
+The switch cannot be applied until every replica accepts the new schema.
+An expired lock can still prevent an account from being restored.
+Test the bridge under conditions of heavy congestion.
+The current ledger rejects batches of more than one thousand recipients.
+Before launch, reproduce the audit result from the same source revision.
+The deployment requires synchronized clocks across the subnet.
+Check the receipt format on each supported device.
+# Conflicts and distribution
+The archive operator also sits on the panel awarding the contract.
+Applicants with the smallest budgets would shoulder the highest relative charge.
+The winning bidder employed the person who ran the selection process.
+Rewarding only existing operators raises a barrier to new providers.
+The early exit option is available exclusively to the founders.
+The two bridge operators share one controlling organization.
+The coordinator can direct funds to its own subsidiaries.
+The auditor should step aside because a close relative runs the supplier.
+A volume discount would subsidize heavy users at everyone else's expense.
+The majority controls both the payout formula and the appeals panel.
+# Regulatory uncertainty
+The archive may retain records longer than the law permits.
+Is the recurring charge subject to a local tax reporting rule?
+The employer needs guidance on the applicable data protection regime.
+Would the regulator accept the amended terms?
+The enforceability of the exit clause varies across jurisdictions.
+Does operating the bridge require registration as a financial intermediary?
+Recipients must confirm whether the distribution is permitted where they live.
+The audit omits any analysis of the licensing requirement.
+Customers abroad could be covered by different consumer protection laws.
+A legal review should clarify the terms of the existing agreement.
+# Alternatives and opportunity cost
+A searchable mirror could meet the same need as a full archive.
+Consider a one-time contribution in place of a recurring charge.
+Could volunteers handle the work if the help desk closes?
+Weigh suspension of rewards against a gradual reduction.
+A shorter lock is a middle ground between two competing plans.
+What feature would be delayed to keep the bridge running?
+The team could stagger the payments or settle them at once.
+A second audit would displace work on the recovery plan.
+Try voluntary limits before requiring everyone to migrate.
+Which competing application should receive this capacity?
+# Benefit to the Internet Computer
+A permanent record helps communities learn from past decisions.
+Plain terms make participation easier for people without technical training.
+Timely assistance can give new users confidence in the network.
+Distributing operations across continents protects service continuity.
+The ability to leave voluntarily makes governance more credible.
+An additional independent connection reduces reliance on a single gateway.
+A public list of recipients makes the process easier to scrutinize.
+Open audit reports help community members assess reliability.
+The goal is to preserve fair access to common infrastructure.
+A consistent experience across applications improves usability for everyone.

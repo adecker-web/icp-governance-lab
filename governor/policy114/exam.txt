@@ -1,0 +1,78 @@
+# Costs and value
+How many additional ICP must be created to cover the new operator payments?
+Estimate the revenue lost if a wallet provider stops using this service.
+Would the lower tariff cover the fixed outlay at half the expected volume?
+Shipments of hardware rise in price by a fifth next year.
+A payment between two accounts leaves the aggregate token supply unchanged.
+How much can the project afford after its existing obligations come due?
+A reserve earns nothing while it remains idle for a decade.
+Count the recurring cost of compliance when computing net savings.
+An early maturity payout shifts the timing of new issuance.
+At what usage level does the gateway begin to pay for itself?
+Double the number of paying customers and recompute annual receipts.
+What is the discounted loss from one more year of development?
+# Practical feasibility
+How many transactions can the replacement handle in one second?
+Does the new wallet version sign messages in a format the ledger accepts?
+The existing storage engine falls behind under sustained peak load.
+Measure how much bandwidth the hardware can deliver during recovery.
+Try the supply report against a ledger replica with missing archive data.
+The screen cannot display the full confirmation on smaller devices.
+Show that a restart can recover a partially written balance.
+Can this release enforce the required country filter without a client update?
+Maturity payouts fail when the queue reaches its configured limit.
+Check the time needed for each gateway to reconnect after a failure.
+Double the number of sessions and test throughput.
+The previous executable must be available if deployment goes wrong.
+# Conflicts and distribution
+The person certifying operator invoices owns shares in that operator.
+The wallet provider may choose its own compensation.
+A minimum volume requirement could lock new entrants out of the market.
+All hardware suppliers report to the same controlling shareholder.
+Only those who wrote the change will receive the bonus.
+Applicants cannot challenge a decision made by their direct rival.
+The wallet administrator is also a beneficiary of the grant.
+A single auditor reviews its parent company's compliance.
+Early maturity payouts would favor the largest participants.
+The gateway sponsor has an undisclosed interest in the winning bid.
+Existing customers receive twice the service for the same price as newcomers.
+Who bears most of the disruption while the upgrade is delayed?
+# Regulatory uncertainty
+Would the regulator treat operator payments as taxable income?
+Residents of some jurisdictions may be ineligible for the wallet program.
+A higher volume could cross the statutory reporting threshold.
+Check export restrictions before shipping hardware overseas.
+Does the instrument qualify as a regulated security where it is offered?
+Retention of account history may conflict with local privacy requirements.
+The grant agreement leaves the recipient's obligations ambiguous.
+No independent opinion establishes that the screening process is lawful.
+A court may interpret early redemption as a breach of the original agreement.
+Is a gateway operator required to register with the authorities?
+Consumer rules could prohibit the proposed sales practice.
+A lawyer should review the notice before the next release.
+# Alternatives and opportunity cost
+Could a temporary contract replace an indefinite provider renewal?
+Weigh a wallet notice against a network-wide pause.
+Would a smaller regional service work just as well?
+Compare leasing equipment with purchasing new machines.
+A rebate offers another way to reach the same result as a fee cut.
+What work will the team have to abandon to meet this deadline?
+Reallocate the grant to monitoring or leave it unused.
+An optional screening service might suffice instead of a mandatory restriction.
+Evaluate gradual redemption alongside the immediate maturity payout.
+If the gateway fails, use the direct route as a fallback.
+Would existing customers be better served by fixing the current tool?
+The same engineers could build recovery tools rather than deliver this upgrade.
+# Benefit to the Internet Computer
+Keeping unrelated operators online makes censorship more difficult.
+A plain-language wallet prompt reduces the chance of an accidental deposit.
+Shared infrastructure helps community projects stay online as traffic grows.
+Geographic diversity keeps applications reachable through local outages.
+Public access to records lets outsiders verify the treatment of each project.
+The goal is to preserve a user's freedom to leave a service.
+Publishing the grant criteria improves confidence in the process.
+An explanation of screening limits can help people choose safely.
+A predictable payout process strengthens user trust in governance.
+An independent gateway improves resilience for the whole network.
+Broad availability makes the system more useful for first-time customers.
+A readable release history supports oversight by developers.

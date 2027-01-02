@@ -1,0 +1,12 @@
+type Row = vec int;
+type Grid = vec Row;
+service : {
+  challenge: (x: Row) -> (Grid) query;
+  checkpoint: () -> (record {
+                       proof: opt blob;
+                       wire: text;
+                     }) query;
+  classify: (x: Row) -> (int) query;
+  distances: (x: Row) -> (Row) query;
+  supply: (year: nat) -> (Grid) query;
+}
