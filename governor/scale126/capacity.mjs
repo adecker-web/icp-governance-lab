@@ -49,7 +49,8 @@ if(!pocket){
  try{
   const pic=await PocketIc.create(server.getUrl());
   try{
-   const canisterId=await pic.createCanister({cycles:50000000000000n});
+   // The 11,200 fixture exceeded the 3 GiB default on install. Simulator only.
+   const canisterId=await pic.createCanister({cycles:50000000000000n,...(width===11200?{wasmMemoryLimit:4294967296n}:{})});
    await pic.installCode({canisterId,wasm:code});
    const {calls,cost}=await run(async n=>{
     const arg=Buffer.alloc(4);arg.writeUInt32LE(n);
