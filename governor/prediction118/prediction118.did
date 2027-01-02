@@ -1,0 +1,12 @@
+type Row = vec int;
+type Grid = vec Row;
+service : {
+  backtest: () -> (Grid) query;
+  checkpoint: () -> (record {
+                       proof: opt blob;
+                       wire: text;
+                     }) query;
+  errors: (index: nat, value: int) -> (Row) query;
+  matches: (index: nat) -> (Grid) query;
+  predictions: () -> (Grid) query;
+}

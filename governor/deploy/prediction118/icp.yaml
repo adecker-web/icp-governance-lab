@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-prediction118
+    build:
+      steps:
+        - type: pre-built
+          path: prediction118.wasm

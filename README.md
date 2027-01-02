@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 118 · What will holders and providers do next?
+
+[Check January forecasts](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?prediction118) · [Forecast CSV](governor/prediction118/forecasts.csv) · [Method and tests](governor/prediction118/) · [Read-only Training Lab](https://dashboard.internetcomputer.org/canister/qm32i-oqaaa-aaaeo-qabsa-cai)
+
+The Lab recorded 18 forecasts for January 8, 15 and 29, 2027. Across 252 historical tests, it beat both the unchanged value and the 28-day trend on average in 6 of 18 comparisons. The dashboard checks published observations on demand from January 10, 17 and 31 UTC. The trial and existing forecast ledger remain unchanged.
+
 ## Phase 117 · Would ending staking still lower supply?
 
 [Try the response calculator](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?behavior117) · [Evidence and results](governor/behavior117/) · [Read-only Training Lab](https://dashboard.internetcomputer.org/canister/qz4lf-pyaaa-aaaeo-qabrq-cai)
