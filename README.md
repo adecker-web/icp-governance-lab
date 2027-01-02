@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 119 · When should the model switch?
+
+[Compare five methods](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?adaptive119) · [Forecast CSV](governor/adaptive119/forecasts.csv) · [Method and tests](governor/adaptive119/) · [Read-only Training Lab](https://dashboard.internetcomputer.org/canister/ql244-diaaa-aaaeo-qabsq-cai)
+
+The selector had lower historical mean absolute error than Phase 118 in 8 of 18 comparisons, tied in 1 and had higher error in 9. Phase 118 remains the reference. Both sets of January forecasts stay fixed while the dashboard compares them against the same observations on demand. The trial and existing forecast ledger remain unchanged.
+
 ## Phase 118 · What will holders and providers do next?
 
 [Check January forecasts](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?prediction118) · [Forecast CSV](governor/prediction118/forecasts.csv) · [Method and tests](governor/prediction118/) · [Read-only Training Lab](https://dashboard.internetcomputer.org/canister/qm32i-oqaaa-aaaeo-qabsa-cai)

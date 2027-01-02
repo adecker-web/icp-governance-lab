@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-adaptive119
+    build:
+      steps:
+        - type: pre-built
+          path: adaptive119.wasm

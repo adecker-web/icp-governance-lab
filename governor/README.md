@@ -6,6 +6,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 119 · When should the model switch?
+
+[Compare five methods](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?adaptive119) · [Forecast CSV](adaptive119/forecasts.csv) · [Method and tests](adaptive119/) · [Read-only Training Lab](https://dashboard.internetcomputer.org/canister/ql244-diaaa-aaaeo-qabsq-cai)
+
+The selector had lower historical mean absolute error than Phase 118 in 8 of 18 comparisons, tied in 1 and had higher error in 9. Phase 118 remains the reference. Both sets of January forecasts stay fixed while the dashboard compares them against the same observations on demand. The trial and existing forecast ledger remain unchanged.
+
 ## Phase 118 · What will holders and providers do next?
 
 [Check January forecasts](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?prediction118) · [Forecast CSV](prediction118/forecasts.csv) · [Method and tests](prediction118/) · [Read-only Training Lab](https://dashboard.internetcomputer.org/canister/qm32i-oqaaa-aaaeo-qabsa-cai)
