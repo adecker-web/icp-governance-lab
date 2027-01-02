@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-dissent110
+    build:
+      steps:
+        - type: pre-built
+          path: dissent110.wasm
