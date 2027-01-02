@@ -5,7 +5,7 @@ import {save,hash} from './io.mjs';
 import records from './records.json' with {type:'json'};
 import fixed from './lock.json' with {type:'json'};
 import {predict} from './model.mjs';
-const mode=process.argv[2]??'saved',opening=mode==='collect'?null:JSON.parse(readFileSync('mix108/opening.json'));
+const mode=process.argv[2]??'saved',opening=mode==='collect'?null:JSON.parse(readFileSync(new URL('./opening.json',import.meta.url)));
 assert.ok(['collect','saved','live'].includes(mode));
 const lab=mode==='saved'?null:await live(opening?.id??process.argv[3]);
 const c=lab?.receipt??opening;
@@ -14,6 +14,7 @@ if(opening){
  assert.equal(c.id,opening.id);assert.equal(c.wire,opening.wire);
 }
 console.log('Checked Lab',await verify(c));
+await assert.rejects(verify(JSON.parse(readFileSync(new URL('../mix108/opening.json',import.meta.url)))),/Wrong Lab program/);
 await assert.rejects(verify({...c,wire:c.wire+'0'}));
 await assert.rejects(verify({...c,code:c.proof}));
 const example=[0,0,8100,5700,0,39,9,27,7032,2,1,5,0];

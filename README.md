@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 109 · Which forecasts deserve a second look?
+
+[Compare review rules](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?recall109) · [Study and evidence](governor/recall109/) · [Offline language model experiment](governor/recall109/README.md#offline-language-model-experiment) · [Read-only ledger](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)
+
+Across 46 checks on 23 historical releases, majority review flagged five correct forecasts and missed all five false alarms. Combining minority warnings with similar past mistakes flagged all five errors and six correct calls. That combination was chosen after scoring and needs fresh evidence. Only the original majority rule joins the read-only comparison. The current governor and 90-day trial are unchanged.
+
 ## Phase 108 · Reading a rollout in progress
 
 [Explore subnet evidence](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?mix108) · [Study and results](governor/mix108/) · [Offline experiments](governor/mix108/README.md#offline-experiments-after-scoring) · [Read-only ledger](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)
