@@ -130,3 +130,21 @@ for(const [i,adapter] of json('risk127/adapter').records.entries()){
  assert(partial[i].peak<timers[i].peak);
 }
 console.log('v8 passed · 120 upgrades, 33 held-out pairs, 32 same-target pairs, 31 forecasts, 548 stress checks, 8 prior unsafe approvals deferred and 111 gaps held');
+
+// Post-score sensitivity diagnostic. Preserve the registered digest order in
+// the certified results. Bound every possible selection among equal scores.
+function ties(rows,k){
+ const cards=rows.flatMap(t=>[0,1].map(j=>[t[7+2*k+j],j]));
+ const places=Math.floor(cards.length/4);
+ const cut=cards.map(([v])=>v).sort((a,b)=>b-a)[places-1];
+ const ahead=cards.filter(([v])=>v>cut),equal=cards.filter(([v])=>v===cut);
+ const hits=xs=>xs.filter(([,swap])=>swap).length;
+ const free=places-ahead.length,good=hits(ahead),possible=hits(equal);
+ return [ahead.length,good,equal.length,possible,free,
+  good+Math.max(0,free-(equal.length-possible)),good+Math.min(free,possible)];
+}
+assert.deepEqual(ties(results.files,1),[0,0,20,17,16,13,16]);
+assert.deepEqual(ties(results.files,3),[15,13,1,1,1,14,14]);
+assert.deepEqual(ties(results.extra,1),[15,12,3,1,1,12,13]);
+assert.deepEqual(ties(results.extra,3),[15,9,1,1,1,10,10]);
+console.log('v8 sensitivity · ties alone allow 13–16 word-overlap hits versus 14 for the reader. Same-target range 12–13 versus 10.');

@@ -32,7 +32,9 @@ For each original we kept the program, commit words and interface changes fixed 
 | Reader without interface | 18 | 14 | 0 | 56.3% | 9 | 7 |
 | Reader with interface | 17 | 15 | 0 | 53.1% | 10 | 6 |
 
-We summed paired score differences within each source revision. The full reader beat word overlap in 3 groups, lost in 7 and tied in 9. The program checks cannot distinguish a swap. Their queue placement comes entirely from sorting tied inputs by a fixed 32-bit digest. There were no digest ties. Scores rank evidence and have no probability interpretation.
+We summed paired score differences within each source revision. The full reader beat word overlap in 3 groups, lost in 7 and tied in 9. The program checks cannot distinguish a swap. Their queue placement comes entirely from sorting tied inputs by a fixed 32-bit digest. The digest keys were unique. The underlying scores can tie. Scores rank evidence and have no probability interpretation.
+
+**How much does tie-breaking matter?** In a [follow-up check](../../benchmarks/v8/replay.mjs), 20 notes shared the highest word-overlap risk score, including 17 swaps and three originals. Choosing 16 among those ties could catch **13 to 16** swaps. The registered digest order yielded 13. The reader selected 14 without a tie at the cutoff. Its one-case lead depends on tie order. In the same-canister comparison, every possible ordering gave word overlap 12 or 13 hits, ahead of the reader's 10. This diagnostic was added after scoring and leaves the certified results unchanged.
 
 [Gen 2](../gen51/) supplies 576 hidden values per note. We froze the 30-layer backbone, changed only six output rows and trained rank-four adapters on the earlier target labels. The four-bit output improved from 9 to 10 correct canister names out of 33. The eight-bit output improved from 8 to 10. The action field supplies all 33 directly. A [separate structured suggestion test](claims.mjs) accepts just the source digest and proposed canister name. With the four-bit reader, nine names matched with complete release checks. The other 24 were held. It cannot issue an approval or parse arbitrary policy.
 
