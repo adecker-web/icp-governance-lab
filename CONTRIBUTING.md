@@ -10,9 +10,9 @@ Use a clean checkout. Record `git rev-parse HEAD`, your platform, command and co
 docker build -t governance-bench . && docker run --rm --network none --read-only --tmpfs /tmp:exec,size=2g governance-bench
 ~~~
 
-The build downloads public packages. The non-root run uses no network, credentials or host mounts. It runs `make bench-native`, including [v1](benchmarks/v1/), [v2](benchmarks/v2/), [v3](benchmarks/v3/) and [v4](benchmarks/v4/), the C++ trainer and demo Wasm. To skip compilation, append `make bench` to the Docker command. The image pins the Node and Ubuntu base digests and Zig 0.14.1 wheel hashes. It checks Node 24, Python 3.12 and GCC 14. Ubuntu package updates can change patch versions. CI exercises Linux x86-64. Arm64 wheels are included in the hash list but have no CI run.
+The build downloads public packages. The non-root run uses no network, credentials or host mounts. It runs `make bench-native`, including [v1](benchmarks/v1/), [v2](benchmarks/v2/), [v3](benchmarks/v3/), [v4](benchmarks/v4/) and [v5](benchmarks/v5/), the C++ trainer and demo Wasm. To skip compilation, append `make bench` to the Docker command. The image pins the Node and Ubuntu base digests and Zig 0.14.1 wheel hashes. It checks Node 24, Python 3.12 and GCC 14. Ubuntu package updates can change patch versions. CI exercises Linux x86-64. Arm64 wheels are included in the hash list but have no CI run.
 
-Alternatively, run `make bench` locally with Make, Python 3.12 and Node 24. Run `CXX=g++-14 make bench-native` with Zig 0.14.1 on PATH. See [Lab verification](governor/blind122/#reproduce-and-challenge) for the separate Lean, Motoko and certificate checks.
+Alternatively, run `make bench` locally with Make, Python 3.12 and Node 24. Run `CXX=g++-14 make bench-native` with Zig 0.14.1 on PATH. See [Lab verification](governor/rebuild124/#reproduce-and-challenge) for the separate Lean, Motoko and certificate checks.
 
 ## Submit a counterexample
 
@@ -55,6 +55,12 @@ Begin with [the offline replay and full build](governor/trace123/#reproduce-and-
 To compare another installation, use a clean checkout with its own mappings. Build the [read-only module](governor/trace123/trace123.did) and check its [expected digest](governor/trace123/manifest.json). Bundle it with `(cd deploy/trace123 && icp project bundle --output ../../build/123/replica.tar.gz)`. This step makes no deployment. A volunteer who operates an isolated copy on their own infrastructure can compare it with `node trace123/peer.mjs "$PEER_ID"` using the new canister ID. Record the exact revision, UTC time, controller overlap, missing evidence and relationships affecting independence. A matching build is evidence of reproduction. Independent judgment also needs a separate implementation and separately selected cases.
 
 An especially useful challenge would be a fresh, pre-decision comparison between the proposed bytes, publisher manifest and an independent build from source. Avoid placing credentials, private keys or binary downloads in a contribution.
+
+## Verify a Phase 124 replica
+
+[Rebuild SNS Root](governor/rebuild124/#rebuild-sns-root) in a disposable environment. Save the revision, target, compressed length, both digests and elapsed time. Compare both filings and report failed builds too. For a separate data check, follow [the Lab instructions](governor/rebuild124/#reproduce-and-challenge) and run `bash rebuild124/verify.sh --live` under `governor/`.
+
+For an independently operated mirror, build the [read-only Lab](governor/rebuild124/rebuild124.did) in a fresh checkout. Verify the [expected module hash](governor/rebuild124/manifest.json) before installing the module under your own identity in a new project with your own subnet and mappings. Run `node rebuild124/peer.mjs <your-canister-id>` under `governor/` to compare certified records and controller overlap. Disclose any shared ownership or infrastructure. Matching outputs and distinct keys cannot establish independent control on their own.
 
 ## Keep the phase history together
 

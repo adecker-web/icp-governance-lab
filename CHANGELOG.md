@@ -5,36 +5,43 @@
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
 <!-- phase-index -->
-## Phases 1–123
+## Phases 1–124
 
 Jump to any phase. The newest results appear first.
 
-[123](#phase-123) · [122](#phase-122) · [121](#phase-121) · [120](#phase-120) · [119](#phase-119) · [118](#phase-118) · [117](#phase-117) · [116](#phase-116) · [115](#phase-115) · [114](#phase-114)
+[124](#phase-124) · [123](#phase-123) · [122](#phase-122) · [121](#phase-121) · [120](#phase-120) · [119](#phase-119) · [118](#phase-118) · [117](#phase-117) · [116](#phase-116) · [115](#phase-115)
 
-[113](#phase-113) · [112](#phase-112) · [111](#phase-111) · [110](#phase-110) · [109](#phase-109) · [108](#phase-108) · [107](#phase-107) · [106](#phase-106) · [105](#phase-105) · [104](#phase-104)
+[114](#phase-114) · [113](#phase-113) · [112](#phase-112) · [111](#phase-111) · [110](#phase-110) · [109](#phase-109) · [108](#phase-108) · [107](#phase-107) · [106](#phase-106) · [105](#phase-105)
 
-[103](#phase-103) · [102](#phase-102) · [101](#phase-101) · [100](#phase-100) · [99](#phase-99) · [98](#phase-98) · [97](#phase-97) · [96](#phase-96) · [95](#phase-95) · [94](#phase-94)
+[104](#phase-104) · [103](#phase-103) · [102](#phase-102) · [101](#phase-101) · [100](#phase-100) · [99](#phase-99) · [98](#phase-98) · [97](#phase-97) · [96](#phase-96) · [95](#phase-95)
 
-[93](#phase-93) · [92](#phase-92) · [91](#phase-91) · [90](#phase-90) · [89](#phase-89) · [88](#phase-88) · [87](#phase-87) · [86](#phase-86) · [85](#phase-85) · [84](#phase-84)
+[94](#phase-94) · [93](#phase-93) · [92](#phase-92) · [91](#phase-91) · [90](#phase-90) · [89](#phase-89) · [88](#phase-88) · [87](#phase-87) · [86](#phase-86) · [85](#phase-85)
 
-[83](#phase-83) · [82](#phase-82) · [81](#phase-81) · [80](#phase-80) · [79](#phase-79) · [78](#phase-78) · [77](#phase-77) · [76](#phase-76) · [75](#phase-75) · [74](#phase-74)
+[84](#phase-84) · [83](#phase-83) · [82](#phase-82) · [81](#phase-81) · [80](#phase-80) · [79](#phase-79) · [78](#phase-78) · [77](#phase-77) · [76](#phase-76) · [75](#phase-75)
 
-[73](#phase-73) · [72](#phase-72) · [71](#phase-71) · [70](#phase-70) · [69](#phase-69) · [68](#phase-68) · [67](#phase-67) · [66](#phase-66) · [65](#phase-65) · [64](#phase-64)
+[74](#phase-74) · [73](#phase-73) · [72](#phase-72) · [71](#phase-71) · [70](#phase-70) · [69](#phase-69) · [68](#phase-68) · [67](#phase-67) · [66](#phase-66) · [65](#phase-65)
 
-[63](#phase-63) · [62](#phase-62) · [61](#phase-61) · [60](#phase-60) · [59](#phase-59) · [58](#phase-58) · [57](#phase-57) · [56](#phase-56) · [55](#phase-55) · [54](#phase-54)
+[64](#phase-64) · [63](#phase-63) · [62](#phase-62) · [61](#phase-61) · [60](#phase-60) · [59](#phase-59) · [58](#phase-58) · [57](#phase-57) · [56](#phase-56) · [55](#phase-55)
 
-[53](#phase-53) · [52](#phase-52) · [51](#phase-51) · [50](#phase-50) · [49](#phase-49) · [48](#phase-48) · [47](#phase-47) · [46](#phase-46) · [45](#phase-45) · [44](#phase-44)
+[54](#phase-54) · [53](#phase-53) · [52](#phase-52) · [51](#phase-51) · [50](#phase-50) · [49](#phase-49) · [48](#phase-48) · [47](#phase-47) · [46](#phase-46) · [45](#phase-45)
 
-[43](#phase-43) · [42](#phase-42) · [41](#phase-41) · [40](#phase-40) · [39](#phase-39) · [38](#phase-38) · [37](#phase-37) · [36](#phase-36) · [35](#phase-35) · [34](#phase-34)
+[44](#phase-44) · [43](#phase-43) · [42](#phase-42) · [41](#phase-41) · [40](#phase-40) · [39](#phase-39) · [38](#phase-38) · [37](#phase-37) · [36](#phase-36) · [35](#phase-35)
 
-[33](#phase-33) · [32](#phase-32) · [31](#phase-31) · [30](#phase-30) · [29](#phase-29) · [28](#phase-28) · [27](#phase-27) · [26](#phase-26) · [25](#phase-25) · [24](#phase-24)
+[34](#phase-34) · [33](#phase-33) · [32](#phase-32) · [31](#phase-31) · [30](#phase-30) · [29](#phase-29) · [28](#phase-28) · [27](#phase-27) · [26](#phase-26) · [25](#phase-25)
 
-[23](#phase-23) · [22](#phase-22) · [21](#phase-21) · [20](#phase-20) · [19](#phase-19) · [18](#phase-18) · [17](#phase-17) · [16](#phase-16) · [15](#phase-15) · [14](#phase-14)
+[24](#phase-24) · [23](#phase-23) · [22](#phase-22) · [21](#phase-21) · [20](#phase-20) · [19](#phase-19) · [18](#phase-18) · [17](#phase-17) · [16](#phase-16) · [15](#phase-15)
 
-[13](#phase-13) · [12](#phase-12) · [11](#phase-11) · [10](#phase-10) · [9](#phase-9) · [8](#phase-8) · [7](#phase-7) · [6](#phase-6) · [5](#phase-5) · [4](#phase-4)
+[14](#phase-14) · [13](#phase-13) · [12](#phase-12) · [11](#phase-11) · [10](#phase-10) · [9](#phase-9) · [8](#phase-8) · [7](#phase-7) · [6](#phase-6) · [5](#phase-5)
 
-[3](#phase-3) · [2](#phase-2) · [1](#phase-1)
+[4](#phase-4) · [3](#phase-3) · [2](#phase-2) · [1](#phase-1)
 <!-- /phase-index -->
+
+<a name="phase-124"></a>
+## Phase 124 · Rebuilding SNS Root
+
+[Dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?rebuild124) · [Methods and results](governor/rebuild124/) · [Source checks](benchmarks/v5/) · [Build log](https://github.com/adecker-web/icp-governance-lab/actions/runs/53317602065) · [Read-only Lab](https://dashboard.internetcomputer.org/canister/rguys-maaaa-aaaeo-qabva-cai)
+
+A clean build of SNS Root at 2407385 matched #137920 and conflicted with #137919. The reviewer recovered 50 of 73 filed binaries. Filtering one conflicting training record raised role identification from 30 to 36 of 36 in a follow-up with six distinct method sets. The public NNS scan found zero open proposals. The study remains retrospective.
 
 <a name="phase-123"></a>
 ## Phase 123 · From proposal to running code

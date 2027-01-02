@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-rebuild124
+    build:
+      steps:
+        - type: pre-built
+          path: rebuild124.wasm

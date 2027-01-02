@@ -5550,3 +5550,21 @@ main.p123{max-width:1210px;padding-top:clamp(26px,4.2vw,56px);padding-bottom:54p
 .p123 .links123{margin-top:17px;font-size:14px}
 @media(max-width:850px){.p123 .trail123{grid-template-columns:repeat(2,minmax(0,1fr))}.p123 .measures123{grid-template-columns:repeat(2,minmax(0,1fr))}.p123 .head123{align-items:start;flex-direction:column}}
 @media(max-width:640px){.p123 .two123,.p123 .choose123{grid-template-columns:minmax(0,1fr);gap:8px}.p123 #matrix123{grid-template-columns:1.4fr 1fr 1.75fr 1.2fr 1fr 1fr;font-size:10px;gap:3px}.p123 #matrix123 button{min-height:40px}.p123 .measures123{padding:17px}.p123 .trail123{gap:5px}.p123 .trail123>div{padding:8px}.p123 select{font-size:14px}.p123 .legend123{gap:5px 10px;font-size:11px}}
+
+/* Phase 124 · Source reconstruction */
+.history124{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;margin:4px 0 17px;font-size:14px;font-weight:630}
+.history124 a{padding:5px 0}
+.history124 a:first-child{margin-right:auto}
+.p124 .trail123{grid-template-columns:repeat(4,minmax(0,1fr))}
+.p124 .conflict124{color:#943e1e}
+.p124 .bar124{display:grid;grid-template-columns:minmax(145px,220px) 1fr 62px;gap:14px;align-items:center;margin:16px 0;font-size:14px}
+.p124 .bar124 div{border-radius:5px;background:#eff3ef;height:12px}
+.p124 .bar124 i{display:block;background:#206d53;height:100%;border-radius:5px}
+.p124 .bar124:nth-child(3) i{background:repeating-linear-gradient(-45deg,#8db3a2 0 4px,#407864 4px 8px)}
+.p124 #explain124{border-left:3px solid var(--accent);padding:14px;background:var(--paper);font-size:15px}
+@media(max-width:650px){
+ .p124 .trail123{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .p124 .bar124{grid-template-columns:1fr auto;gap:7px}
+ .p124 .bar124 div{grid-area:2/1/3/3}
+ .history124 a:first-child{width:100%}
+}

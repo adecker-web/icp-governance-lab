@@ -19,6 +19,10 @@
 !governor/trace123/*.lean
 !governor/trace123/*.mo
 !governor/trace123/*.py
+!governor/rebuild124/*.lean
+!governor/rebuild124/*.mo
+!governor/rebuild124/*.py
+!governor/rebuild124/source.sh
 governor/build
 governor/deploy
 governor/node_modules

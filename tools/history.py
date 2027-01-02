@@ -58,6 +58,9 @@ def main():
     latest = max(map(int, re.findall(r"<b>Phase (\d+)", dashboard)))
     if latest != head or set(pages) != set(range(120, head + 1)):
         raise ValueError("Dashboard, research guides and README disagree on released phases")
+    if (f"[All phases 1–{head}](../CHANGELOG.md)" not in (ROOT / "governor/README.md").read_text()
+            or f'CHANGELOG.md">All phases 1–{head} ' not in dashboard):
+        raise ValueError("Update the history links on the dashboard and in the governor guide")
     archived = history(log.read_text(), head)
     for n, path in pages.items():
         section = archived.split(f'<a name="phase-{n}"></a>\n')[1].split('\n## ')[0]

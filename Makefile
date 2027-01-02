@@ -37,9 +37,11 @@ bench:
 	node benchmarks/v2/replay.mjs
 	node benchmarks/v3/replay.mjs
 	node benchmarks/v4/replay.mjs
+	node benchmarks/v5/replay.mjs
 
 bench-native:
 	python3 benchmarks/v1/bench.py --native
 	node benchmarks/v2/replay.mjs
 	node benchmarks/v3/replay.mjs
 	node benchmarks/v4/replay.mjs
+	node benchmarks/v5/replay.mjs

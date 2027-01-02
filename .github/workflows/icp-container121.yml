@@ -15,6 +15,7 @@ on:
       - 'governor/reason121/**'
       - 'governor/blind122/**'
       - 'governor/trace123/**'
+      - 'governor/rebuild124/**'
       - 'src/**'
       - 'tools/**'
       - 'builds/**'

@@ -6,6 +6,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 124 · Rebuilding SNS Root
+
+[All phases 1–124](../CHANGELOG.md) · [Compare the filings](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?rebuild124) · [Build and results](rebuild124/) · [Source checks](../benchmarks/v5/) · [Phase 121 claim tests](reason121/)
+
+The Lab now compares the proposed program with a source build. Of the two SNS Root filings naming the same revision, only #137920 matched. The 90-day trial remains separate.
+
 ## Phase 123 · From proposal to running code
 
 [Trace the software](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?trace123) · [Methods and results](trace123/) · [Release benchmark](../benchmarks/v4/)
@@ -26,7 +32,7 @@ Two historical tests covered 1,722 public NNS filings. The first learned fallbac
 | Understanding requests | [Registry changes](proof112/) · [Motions](policy113/) · [Economic evidence](policy114/) |
 | Forecasting | [Public ledger](forecast63/) · [Release timing](dissent110/) · [Phase 118](prediction118/) · [Phase 119](adaptive119/) · [Phase 120](ensemble120/) |
 | Transition | [Recovery](integrated68/) · [Provider costs](effects116/) · [Holder and provider response](behavior117/) |
-| Testing | [Original suite](../benchmarks/v1/) · [Claim tests](../benchmarks/v2/) · [Action tests](../benchmarks/v3/) · [Phase 120 reproduction](ensemble120/README.md#reproduce-the-results) · [Project history](../CHANGELOG.md) |
+| Testing | [Original suite](../benchmarks/v1/) · [Claim tests](../benchmarks/v2/) · [Action tests](../benchmarks/v3/) · [Software traces](../benchmarks/v4/) · [Source checks](../benchmarks/v5/) · [Phase 120 reproduction](ensemble120/README.md#reproduce-the-results) · [Project history](../CHANGELOG.md) |
 
 ## Phase 4 — Prospective trial
 
