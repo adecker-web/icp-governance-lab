@@ -1,0 +1,114 @@
+{
+ "141307":{
+  "name":"SNS separation and service fees",
+  "short":"SNS design study",
+  "scope":"Study whether a separate SNS service layer, clearer standards and a fee model would serve the network. Keep implementation subject to a later review.",
+  "limit":"The motion sets no fee, moves no treasury funds and does not split the interface. The study still takes staff time.",
+  "axes":[
+   "A fee could recover infrastructure costs or drive projects away. Compare new demand and avoided costs with lost usage. A transfer between ICP holders alone adds no network value.",
+   "Price the interface work separately from changes to governance. Publish a cost model, an owner and a deadline before committing engineering time.",
+   "Large projects could absorb a flat fee more easily than small teams. Check who sets the rate and who receives it.",
+   "The motion supplies no jurisdictional analysis. Review any future fee terms and the responsibilities presented to users.",
+   "Compare clearer labels on the existing interface, a separate interface without fees, and usage-based pricing. Keep the current system as a baseline.",
+   "Clearer accountability may help users distinguish project decisions from protocol decisions. Support stops at research and public review."
+  ]
+ },
+ "143662":{
+  "name":"DOXA swap disclosures",
+  "short":"Swap safeguards",
+  "scope":"Request disclosure of the basis for US participation. Seek a pause or restriction only where lawful and technically possible. If parameters cannot change, disclose the limitation and warn users.",
+  "limit":"This advisory motion neither blocks a contribution nor decides legality. A later warning alone would not prove a restriction took effect.",
+  "axes":[
+   "Compare the potential losses avoided by informed participants with delays, compliance work and lost participation. The text supplies no probability or loss estimate.",
+   "Check the live swap parameters and who can change them. Test whether a warning reaches users on every relevant interface.",
+   "A sponsor may benefit from proceeding quickly. A broad restriction may also exclude eligible participants or shift activity to less visible channels.",
+   "Qualified advice and its scope still need review. The request for disclosure establishes neither a violation nor regulatory clearance.",
+   "Compare a pause, a limited eligibility check and an explicit warning. A warning is weaker but may be available even when swap settings are fixed.",
+   "A visible warning may reduce confusion between a governance vote and project endorsement. Any intervention still needs authority and evidence."
+  ]
+ },
+ "144151":{
+  "name":"Retiring ckDOGE",
+  "short":"ckDOGE wind-down",
+  "scope":"The plan would stop minting, keep withdrawals open for three months and move residual backing to a claims process.",
+  "limit":"Custody and redemption terms require a separate review. Each canister change requires a later proposal.",
+  "axes":[
+   "Compare maintenance savings with claim handling, custody and stranded balances.",
+   "Rehearse the withdrawal window, reconciliation and shutdown sequence before moving backing.",
+   "Late claimants may lose access. A single custodian would carry significant responsibility.",
+   "Check authority to hold residual assets and handle unclaimed balances.",
+   "Compare an extended withdrawal window with a separate claims custodian.",
+   "Maintenance savings must be weighed against the reliability of redemption promises."
+  ]
+ },
+ "144944":{
+  "name":"Renewing Gen1 node providers",
+  "short":"Gen1 renewals",
+  "scope":"Renew a specified set of providers for 24 months at existing rates, then use separate proposals for the operational changes.",
+  "limit":"This is a material allocation of rewards. Check each operator and its term before endorsing it.",
+  "axes":[
+   "Multiply each renewed node count by its rate and term. Compare the total with replacement costs and utilization.",
+   "Verify expiration dates, spare capacity and offboarding dependencies.",
+   "Check shared ownership and whether incumbents gain a disproportionate advantage.",
+   "Review existing commitments and notice terms before changing provider status.",
+   "Compare shorter renewals, a competitive allocation and selective retirement.",
+   "Preserving capacity may support reliability. Check that concentration stays acceptable."
+  ]
+ },
+ "143190":{
+  "name":"Revised subnet topology",
+  "short":"Subnet topology",
+  "scope":"Set a consolidated target of 42 subnets and 612 nodes. The operative text points to a fuller plan in the summary.",
+  "limit":"The short request alone cannot establish that a particular migration is safe.",
+  "axes":[
+   "Compare lower operating costs with the cost of migration and lost spare capacity.",
+   "Test each migration under regional outages and peak application demand.",
+   "Measure provider and data-center concentration before and after each move.",
+   "Check any placement commitments for affected applications.",
+   "Compare staged consolidation with leaving high-load subnets unchanged.",
+   "Require evidence that lower capacity preserves resilience and availability."
+  ]
+ },
+ "142724":{
+  "name":"Provider response penalties",
+  "short":"Provider penalties",
+  "scope":"Reduce rewards by half for three months for providers that missed both incident response tests.",
+  "limit":"Verify delivery of both tests and provide a route to challenge errors before applying penalties.",
+  "axes":[
+   "Estimate the reward reduction and the cost of losing providers.",
+   "Check timestamps, delivery evidence and independent response logs for each test.",
+   "Wrong contact details could penalize responsive operators. Check for selective enforcement.",
+   "Review applicable notice, remedy and appeal terms.",
+   "Compare retraining and a supervised retest with an immediate penalty.",
+   "A reliable escalation process matters. Evidence of actual nonresponse should come first."
+  ]
+ },
+ "142304":{
+  "name":"Bitcoin SV header verification",
+  "short":"BSV integration",
+  "scope":"Endorse a dedicated subnet and APIs for checking Bitcoin SV headers. Later proposals would implement the direction.",
+  "limit":"A dedicated network resource calls for a demand estimate and a technical evaluation.",
+  "axes":[
+   "Estimate recurring subnet costs and credible application demand.",
+   "Test chain reorganizations, latency, resource use and failure recovery.",
+   "Check whether a small group of users benefits while the network absorbs the expense.",
+   "Identify operational responsibilities and any relevant service restrictions.",
+   "Compare a limited prototype and an independently funded service with dedicated capacity.",
+   "Additional interoperability has value only if the demand justifies the ongoing workload."
+  ]
+ },
+ "142135":{
+  "name":"Developer forum transition",
+  "short":"Forum archive",
+  "scope":"Consider moving or archiving the developer forum to improve community discussion.",
+  "limit":"The operative text is only a headline. Read the full migration plan before endorsing a transition.",
+  "axes":[
+   "Estimate migration, moderation and archival costs alongside the value of searchable history.",
+   "Test redirects, exported posts, search and account continuity.",
+   "A new discussion venue could exclude existing contributors. Check moderation independence.",
+   "Review retention, consent and access rights for archived material.",
+   "Compare better moderation, a read-only archive and a new forum.",
+   "Protect open technical debate and access to past governance evidence."
+  ]
+ }
+}

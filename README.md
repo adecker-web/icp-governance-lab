@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 113 · Which motions deserve support?
+
+[Review eight motions](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?policy113) · [Method and test results](governor/policy113/) · [Read-only Training Lab](https://dashboard.internetcomputer.org/canister/vme24-syaaa-aaaeo-qabpq-cai)
+
+The reviewer supported studying SNS separation and fees under #141307 and requesting conditional safeguards for the DOXA swap under #143662. It deferred six other motions. All seven changes to the safeguards moved support to deferral. The language reader classified 13 of 24 held-out sentences correctly and missed all four economics examples. The study remains advisory. The 90-day trial, forecasts and voting permissions are unchanged.
+
 ## Phase 112 · What does a yes vote change?
 
 [Compare motions, settings and upgrades](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?proof112) · [Study and evidence](governor/proof112/) · [Wording test](governor/proof112/wording.json) · [Read-only ledger](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)

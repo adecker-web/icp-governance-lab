@@ -1,0 +1,30 @@
+# Costs and value
+Forecast the annual expense of keeping archived blocks online.
+More token rewards could erode the value of existing holdings.
+Metered traffic could offset the operator budget shortfall.
+Project the net burn from a higher per-message fee.
+# Practical feasibility
+A staging rehearsal must demonstrate that backups restore correctly.
+An old replica cannot decode the proposed format.
+How quickly can node software be rolled back?
+Measure peak memory before updating the canister.
+# Conflicts and distribution
+An auditor's employer is bidding for the same contract.
+Tiny teams could be displaced by a privileged incumbent.
+The decision maker should report ownership in the winning firm.
+Smaller holders would bear most of the downside.
+# Regulatory uncertainty
+Eligibility for residents abroad needs a legal opinion.
+A permit may be necessary in each country.
+Local counsel should clarify the unresolved statutory question.
+Membership conveys no assurance of regulatory approval.
+# Alternatives and opportunity cost
+A limited trial may be preferable to a global launch.
+Consider delaying the redesign to fund a different initiative.
+If integration stalls, an export tool offers a second path.
+Assess whether an opt-in setting would suffice instead.
+# Benefit to the Internet Computer
+Accessible documentation could strengthen community confidence.
+A visible risk notice empowers participants to choose wisely.
+Keeping independent clients viable improves decentralization.
+Better explanations of protocol decisions promote public accountability.

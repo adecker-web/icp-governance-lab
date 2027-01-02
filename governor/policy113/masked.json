@@ -1,0 +1,80 @@
+[
+  {
+    "key": "067ca61676d31b2604fecaa02250258686d4ac08c876d024fbf4acca262cca96",
+    "clauses": [
+      "Transitioning or Archiving the protocol sponsor Forum to Improve Community Health and Focus on Protocol Development"
+    ]
+  },
+  {
+    "key": "0796ca908ba2b7ae3829048766133de8a3bec64209b35684d4ce147570b9b5ba",
+    "clauses": [
+      "Adopt the direction of a native, headers-only Bitcoin SV (BSV) integration on the Internet Computer - a dedicated BSV subnet that validates proof-of-work and serves longest-chain block headers via new bsv_*",
+      "management-canister APIs, enabling canisters to verify BSV transactions trustlessly through SPV (Bitcoin whitepaper 8), to be implemented via subsequent scoped NNS proposals."
+    ]
+  },
+  {
+    "key": "0c05834dc096f7d76d1532b9ef7dc1c835875870d543d87e612ecdb5cc71de5e",
+    "clauses": [
+      "Renew Gen1 (type1.1) node providers as discussed in the forum thread \"The way forward for Gen1 nodes\":",
+      "Renew the following node providers for 24 months from the end of each provider's current remuneration schedule, with this number of nodes rewarded for the mainnet: listed providers.",
+      "Of every rack of 14 nodes, 12 are renewed for the mainnet.",
+      "The renewed providers are encouraged to onboard the other 2 as cloud-engine nodes",
+      "these are not renewed for the mainnet.",
+      "Reward rates stay at today's type1.1 levels.",
+      "When their current remuneration schedule ends, Gen1 nodes of non-protocol sponsor node providers that are renewed neither by this motion nor by a later motion proposal are offboarded,",
+      "together with the node operators and node providers left without nodes.",
+      "The renewals and offboardings are carried out by separate NNS proposals."
+    ]
+  },
+  {
+    "key": "148f95aa3a95ee98def9a7943087f196b94e9855f2e0b70a36fc35de0428fbe3",
+    "clauses": [
+      "The Network Nervous System (NNS) adopts the following position:",
+      "Before persons located in the United States are invited or permitted to contribute ICP to the project decentralization swap,",
+      "the project Foundation should publish a meaningful summary of advice from qualified US counsel establishing the legal basis for that participation.",
+      "Until that disclosure is available, the NNS requests that protocol sponsor Foundation, the project Foundation,",
+      "and the responsible NNS/SNS maintainers urgently identify and use any lawful and technically available mechanism to pause the swap or restrict US participation.",
+      "If the executed SNS parameters cannot now be modified, that limitation should be disclosed immediately.",
+      "The NNS dapp and project-controlled interfaces should then display a prominent warning that US eligibility has not been publicly established and that adoption of NNS reference was not regulatory approval,",
+      "legal certification, a security audit, or an endorsement of the project or its financial products.",
+      "This Motion is non-binding.",
+      "It records the NNS community's requested response and does not itself determine whether any person or entity has violated the law."
+    ]
+  },
+  {
+    "key": "2316bc834741883455309f9a97490dcf929128ab9fbdd4e9d106b7ca281ac3ce",
+    "clauses": [
+      "Retire the Internet Computer's Dogecoin integration (the Dogecoin canister and the Dogecoin adapter) and the ckDOGE token (the ckDOGE minter and the ckDOGE ledger suite),",
+      "following the wind-down plan in the summary of this proposal: stop new ckDOGE minting, keep ckDOGE-to-DOGE withdrawals open for three months,",
+      "then move the remaining DOGE backing to a protocol sponsor Foundation wallet so that remaining balances can be claimed for twelve months, and finally stop the retired canisters.",
+      "Each step that changes a canister is carried out by a separate NNS proposal."
+    ]
+  },
+  {
+    "key": "23246d6663cdadd385d729dde3b6e8c11fbc8b12a081a185e541c42c59fc7ca6",
+    "clauses": [
+      "This motion asks the NNS community to support a structured design process to evaluate whether the Service Nervous System (SNS) should evolve into a more clearly separate governance-service layer from the NNS product",
+      "surface and the ICP base-layer governance brand.",
+      "The design process should examine:",
+      "product and interface separation between NNS and SNS,",
+      "whether SNS projects should operate under explicit standards, responsibilities, and lifecycle rules,",
+      "whether projects using the SNS framework should be subject to an ICP-denominated service-fee model,",
+      "public cost models for supporting SNS infrastructure,",
+      "and follow-up implementation options for later governance review.",
+      "This motion does not itself impose fees, force mergers, confiscate treasury, or execute immediate technical changes.",
+      "It requests formal exploration and community review of these ideas."
+    ]
+  },
+  {
+    "key": "f2bf4aebd150496adc9b9dc2bb62dbbee8da2d4520d549eb6e2c1af38182afb7",
+    "clauses": [
+      "This motion proposes that node providers who did not respond to either of the two incident response smoke tests be subject to a 50% reduction of node rewards for a period of three months."
+    ]
+  },
+  {
+    "key": "fae5d971f7a5cc7eadbea11fc37a0263df78f9ab7c0a134b1cf1dc5611ff8dac",
+    "clauses": [
+      "This motion proposes to replace the current subnet target topology with the revised and consolidated target topology set out in the summary, comprising 42 subnets and 612 nodes."
+    ]
+  }
+]

@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-policy113
+    build:
+      steps:
+        - type: pre-built
+          path: policy113.wasm

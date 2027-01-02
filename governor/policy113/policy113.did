@@ -1,0 +1,10 @@
+type V = vec nat;
+service : {
+  breakEven: (x: V) -> (V) query;
+  checkpoint: () -> (record {
+                       proof: opt blob;
+                       wire: text;
+                     }) query;
+  distances: (x: V) -> (V) query;
+  review: (i: nat) -> (V) query;
+}

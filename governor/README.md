@@ -6,6 +6,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 113 · Which motions deserve support?
+
+[Review eight motions](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?policy113) · [Method and test results](policy113/) · [Read-only Training Lab](https://dashboard.internetcomputer.org/canister/vme24-syaaa-aaaeo-qabpq-cai)
+
+The reviewer supported studying SNS separation and fees under #141307 and requesting conditional safeguards for the DOXA swap under #143662. It deferred six other motions. All seven changes to the safeguards moved support to deferral. The language reader classified 13 of 24 held-out sentences correctly and missed all four economics examples. The study remains advisory. The 90-day trial, forecasts and voting permissions are unchanged.
+
 ## Phase 112 · What does a yes vote change?
 
 [Compare motions, settings and upgrades](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?proof112) · [Study and evidence](proof112/) · [Wording test](proof112/wording.json) · [Read-only ledger](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)

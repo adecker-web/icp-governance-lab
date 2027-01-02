@@ -1,0 +1,66 @@
+# Costs and value
+Estimate the cost of maintaining a subnet over five years.
+Compute the extra ICP issuance for rewards and compare it with burn.
+How much revenue would a transaction fee generate?
+A lower price could increase demand but shrink the operating budget.
+Publish a cost model for storage at different traffic levels.
+Who pays the recurring expense if usage falls?
+Charge fees only if the savings exceed collection costs.
+A new reward schedule may dilute holders in the long term.
+Calculate the break-even volume for the service.
+Account for the impact on ICP demand and network spending.
+# Practical feasibility
+A separate upgrade proposal is required to install the new interface.
+Verify that the adapter supports the required operations before rollout.
+Test the migration on a small subnet with a rollback path.
+The parameter may be immutable after initialization.
+Publish reproducible performance measurements on the target hardware.
+Check whether maintainers can change the configuration in time.
+Describe the implementation steps and operational dependencies.
+The service needs enough capacity to support the planned workload.
+Require a working recovery procedure before deployment.
+Check compatibility with the current version of the protocol.
+# Conflicts and distribution
+The vendor selecting the winner also owns a competing bid.
+Large operators could crowd out smaller independent providers.
+Require disclosure of related parties and financial interests.
+An insider can exploit an exception to earn exclusive rewards.
+The sponsor benefits directly from choosing its own contractor.
+Reviewers with a conflict of interest must recuse themselves.
+Who would lose access when the minimum deposit increases?
+Examine the consequences for participants excluded by the rules.
+One provider group would control most of the new machines.
+Compare the burden on small projects with that on incumbents.
+# Regulatory uncertainty
+Obtain qualified counsel on the applicable law.
+A court could interpret the licensing rules differently.
+Document eligibility restrictions in each affected jurisdiction.
+Regulatory clearance remains unverified.
+An audit cannot establish legal compliance.
+The disclosure may be insufficient under local requirements.
+Seek independent legal advice before accepting contributions.
+Do participants need authorization from the regulator?
+Check which rules apply to cross-border transfers.
+The legal status of the offering is uncertain.
+# Alternatives and opportunity cost
+Compare a temporary pilot with leaving the system unchanged.
+Evaluate a smaller alternative before replacing the entire product.
+If migration is impossible, retain the existing interface instead.
+Compare competing proposals for the same engineering time.
+Consider a fallback option when the preferred solution fails.
+Examine whether a voluntary standard could achieve the same goal.
+We could maintain both versions or retire the older one.
+Contrast a warning with a mandatory restriction.
+Consider the opportunity cost of delaying other work.
+Review several implementation options before choosing a path.
+# Benefit to the Internet Computer
+Public reporting helps the community assess service quality.
+Clear notices help users make informed decisions.
+A transparent process can improve trust in network governance.
+Preserve open access to the protocol for independent developers.
+The goal is to improve resilience across the Internet Computer.
+Separate responsibilities so users can identify the accountable service.
+Protect participants by explaining material risks before they act.
+Independent public review helps preserve network integrity.
+Reduce confusion about who governs each service.
+The network should remain usable during regional outages.
