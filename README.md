@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 108 · Reading a rollout in progress
+
+[Explore subnet evidence](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?mix108) · [Study and results](governor/mix108/) · [Offline experiments](governor/mix108/README.md#offline-experiments-after-scoring) · [Read-only ledger](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)
+
+Across 46 historical checks on 23 releases, next-day Brier loss fell 15.94% against the schedule. False alarms fell from seven to five with zero misses. We knew the outcomes when designing the safeguard. Only one release triggered it, and equal weighting with the safeguard scored slightly better. Phase 108 joins the read-only comparison. The 90-day trial and language reviewer are unchanged.
+
 ## Phase 107 · When will a release deploy?
 
 [Explore 48-hour forecasts](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?timing107) · [Method and results](governor/timing107/) · [Mathematical tests and smaller adapter](governor/timing107/EXPERIMENTS.md) · [Read-only ledger](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)
