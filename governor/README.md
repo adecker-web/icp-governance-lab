@@ -6,6 +6,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 110 · Learning from disagreement
+
+[Replay a correction](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?dissent110) · [Study and evidence](dissent110/) · [Sensitivity tests](dissent110/README.md#where-the-method-failed) · [Read-only ledger](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)
+
+Across 46 historical checks on 23 releases, Phase 110 reduced Brier loss by 13.17% against Phase 108. False alarms fell from five to four with zero misses. The correction depended on two earlier mistakes and lost support when either was removed. Phase 110 joins the 20-release comparison for research only. The existing governor, language model and 90-day trial are unchanged.
+
 ## Phase 109 · Which forecasts deserve a second look?
 
 [Compare review rules](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?recall109) · [Study and evidence](recall109/) · [Offline language model experiment](recall109/README.md#offline-language-model-experiment) · [Read-only ledger](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)

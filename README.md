@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 110 · Learning from disagreement
+
+[Replay a correction](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?dissent110) · [Study and evidence](governor/dissent110/) · [Sensitivity tests](governor/dissent110/README.md#where-the-method-failed) · [Read-only ledger](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)
+
+Across 46 historical checks on 23 releases, Phase 110 reduced Brier loss by 13.17% against Phase 108. False alarms fell from five to four with zero misses. The correction depended on two earlier mistakes and lost support when either was removed. Phase 110 joins the 20-release comparison for research only. The existing governor, language model and 90-day trial are unchanged.
+
 ## Phase 109 · Which forecasts deserve a second look?
 
 [Compare review rules](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?recall109) · [Study and evidence](governor/recall109/) · [Offline language model experiment](governor/recall109/README.md#offline-language-model-experiment) · [Read-only ledger](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)
