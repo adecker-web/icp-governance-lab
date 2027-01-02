@@ -1,0 +1,43 @@
+name: Phase 125 adapter in PocketIC
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/icp-kernels125.yml'
+      - 'governor/watch125/kernel*'
+      - 'governor/watch125/host.mjs'
+      - 'benchmarks/zig.txt'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Compare eight configurations and check stable state through upgrades
+        working-directory: governor
+        run: |
+          set -euo pipefail
+          npm ci --ignore-scripts --no-fund --no-audit
+          python3 -m pip install --only-binary=:all: --require-hashes --no-deps --no-cache-dir --target "$RUNNER_TEMP/compiler" -r ../benchmarks/zig.txt
+          export PATH="$RUNNER_TEMP/compiler/ziglang:$PATH"
+          mkdir -p build/125
+          curl -fsSL --retry 3 https://github.com/dfinity/pocketic/releases/download/16.0.0/pocket-ic-x86_64-linux.gz -o build/125/pic.gz
+          echo "268ba79ec7fe9a563a575adf4983c69627093cce2711d142e476cdc7ad04249e  build/125/pic.gz" | sha256sum -c -
+          gzip -dc build/125/pic.gz > build/125/pocket-ic
+          chmod +x build/125/pocket-ic
+          bash watch125/kernels.sh --host
+          if [[ -f watch125/kernels.json ]]; then
+            node watch125/kernels.mjs --verify
+          else
+            node watch125/kernels.mjs
+          fi
+          echo "KERNEL125 $(cat build/125/kernels.json)"
