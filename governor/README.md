@@ -6,9 +6,17 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 129 · Matching notes to changes
+
+[All phases 1–129](../CHANGELOG.md) · [Dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?reader129) · [Results](reader129/) · [Reproduce or supply a challenge](../benchmarks/v10/) · [Protocol](../benchmarks/v10/PROTOCOL.md)
+
+**The new reader found 40 swapped notes in 46 reviews on the harder NNS test**, up from 31 and level with word overlap. On 87 later Git changes, it flagged 30 swaps in 43 reviews. The trained text matcher flagged 28. Different tie orderings could reverse that lead. Neither advancement criterion passed.
+
+In a separate historical replay, 109 of 173 upgrades were followed by a different program on the same canister within 14 days. Using that canister’s own history predicted replacement better than adding word coverage. The live reviewer and forecasts stayed unchanged.
+
 ## Phase 128 · Code changes and payments
 
-[All phases 1–128](../CHANGELOG.md) · [Dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?impact128) · [Results](impact128/) · [Reproduction](../benchmarks/v9/) · [Protocol](../benchmarks/v9/PROTOCOL.md)
+[Dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?impact128) · [Results](impact128/) · [Reproduction](../benchmarks/v9/) · [Protocol](../benchmarks/v9/PROTOCOL.md)
 
 A provider list kept its size while swapping one name for another. The NNS corrected the list 17 hours and 46 minutes before the first affected payout. All 615 payments we checked matched the ledger. Keeping the earlier list would have shifted more than 18,000 ICP in each direction, with an estimated net increase of 828.29–828.30 ICP.
 

@@ -10,7 +10,7 @@ Use a clean checkout. Record `git rev-parse HEAD`, your platform, command and co
 docker build -t governance-bench . && docker run --rm --network none --read-only --tmpfs /tmp:exec,size=2g governance-bench
 ~~~
 
-The build downloads public packages. The non-root run uses no network, credentials or host mounts. It runs `make bench-native`, including [v1](benchmarks/v1/), [v2](benchmarks/v2/), [v3](benchmarks/v3/), [v4](benchmarks/v4/), [v5](benchmarks/v5/), [v6](benchmarks/v6/), [v7](benchmarks/v7/), [v8](benchmarks/v8/) and [v9](benchmarks/v9/), the C++ trainer and demo Wasm. To skip compilation, append `make bench` to the Docker command. The image pins the Node and Ubuntu base digests and Zig 0.14.1 wheel hashes. It checks Node 24, Python 3.12 and GCC 14. Ubuntu package updates can change patch versions. CI exercises Linux x86-64. Arm64 wheels are included in the hash list but have no CI run.
+The build downloads public packages. The non-root run uses no network, credentials or host mounts. It runs `make bench-native`, including [v1](benchmarks/v1/), [v2](benchmarks/v2/), [v3](benchmarks/v3/), [v4](benchmarks/v4/), [v5](benchmarks/v5/), [v6](benchmarks/v6/), [v7](benchmarks/v7/), [v8](benchmarks/v8/), [v9](benchmarks/v9/) and [v10](benchmarks/v10/), the C++ trainer and demo Wasm. To skip compilation, append `make bench` to the Docker command. The image pins the Node and Ubuntu base digests and Zig 0.14.1 wheel hashes. It checks Node 24, Python 3.12 and GCC 14. Ubuntu package updates can change patch versions. CI exercises Linux x86-64. Arm64 wheels are included in the hash list but have no CI run.
 
 Alternatively, run `make bench` locally with Make, Python 3.12 and Node 24. Run `CXX=g++-14 make bench-native` with Zig 0.14.1 on PATH. See [Lab verification](governor/rebuild124/#reproduce-and-challenge) for the separate Lean, Motoko and certificate checks.
 
@@ -67,6 +67,10 @@ For an independently operated mirror, build the [read-only Lab](governor/rebuild
 Use the [v6 guide](benchmarks/v6/) and [public evidence history](https://github.com/adecker-web/icp-governance-lab/commits/phase125-evidence/). Compare the recorded action with your own NNS read, build the same role and revision on a disposable runner and record when the report became visible to you. Report missed or late cases too. Do not modify the evidence branch, old forecasts or locked examples.
 
 To compare an independently controlled Lab, rebuild the [query-only module](governor/watch125/watch125.did), check the [manifest](governor/watch125/manifest.json) and use a new project under your own identity. From `governor/`, run `node watch125/peer.mjs <your-canister-id>`. Disclose shared ownership and infrastructure even if controller keys differ.
+
+## Independently challenge Phase 129
+
+Use the [v10 procedure](benchmarks/v10/) to commit to an answer sheet before sending public examples to a reviewer. Keep the answers private until predictions are timestamped and locked. Report both the queue results and the effect of tied scores. Disclose common control and prior access to descriptions. Synthetic cases used in local tests do not count as independent review.
 
 ## Check Phase 128 or supply an independent challenge
 

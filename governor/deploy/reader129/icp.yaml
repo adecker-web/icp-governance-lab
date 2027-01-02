@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-reader129
+    build:
+      steps:
+        - type: pre-built
+          path: reader129.wasm

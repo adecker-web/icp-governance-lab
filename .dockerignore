@@ -27,6 +27,8 @@
 !governor/scale126/*
 !governor/risk127/*
 !governor/impact128/*
+!governor/reader129/*
+!governor/tests/reader129-challenge.mjs
 !governor/specialist/*.hpp
 !governor/specialist/weights.S
 !governor/specialist/pack.py
@@ -44,3 +46,4 @@ governor/node_modules
 !.github/workflows/icp-adapter126.yml
 !.github/workflows/icp-timer127.yml
 !.github/workflows/icp-source128.yml
+!.github/workflows/icp-reader129.yml

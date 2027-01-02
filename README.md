@@ -2,6 +2,7 @@
 
 [![Governance benchmarks](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-bench.yml/badge.svg?branch=main)](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-bench.yml)
 [![Offline Docker benchmark](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-container121.yml/badge.svg?branch=main)](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-container121.yml)
+[![Phase 129 Lean and Wasm](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-lab129.yml/badge.svg?branch=main)](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-lab129.yml)
 [![Phase 128 Lean and Wasm](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-impact128.yml/badge.svg?branch=main)](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-impact128.yml)
 [![Phase 127 Lean and Wasm](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-risk127.yml/badge.svg?branch=main)](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-risk127.yml)
 [![Timer recovery](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-timer127.yml/badge.svg?branch=main)](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-timer127.yml)
@@ -11,8 +12,16 @@ Can a reviewer explain and verify an Internet Computer proposal before the Netwo
 [Dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [90-day comparison](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?trial) · [Phase 120 readiness review](governor/ensemble120/STATUS.md) · [Handover requirements](MISSION.md) · [Contribute](CONTRIBUTING.md)
 
 <!-- phase-index -->
-[**All phases 1–128**](CHANGELOG.md) · [Phase 128](governor/impact128/) · [Phase 127](governor/risk127/) · [Phase 126](governor/scale126/) · [Phase 125](governor/watch125/) · [Phase 124](governor/rebuild124/) · [Phase 123](governor/trace123/) · [Phase 122](governor/blind122/) · [Phase 121](governor/reason121/) · [Phase 120](governor/ensemble120/)
+[**All phases 1–129**](CHANGELOG.md) · [Phase 129](governor/reader129/) · [Phase 128](governor/impact128/) · [Phase 127](governor/risk127/) · [Phase 126](governor/scale126/) · [Phase 125](governor/watch125/) · [Phase 124](governor/rebuild124/) · [Phase 123](governor/trace123/) · [Phase 122](governor/blind122/) · [Phase 121](governor/reason121/) · [Phase 120](governor/ensemble120/)
 <!-- /phase-index -->
+
+## Phase 129 · Matching notes to changes
+
+[Dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?reader129) · [Results](governor/reader129/) · [Reproduce or supply a challenge](benchmarks/v10/) · [Protocol](benchmarks/v10/PROTOCOL.md)
+
+**The new reader found 40 swapped notes in 46 reviews on the harder NNS test**, up from 31 and level with word overlap. On 87 later Git changes, it flagged 30 swaps in 43 reviews. The trained text matcher flagged 28. Different tie orderings could reverse that lead. Neither advancement criterion passed.
+
+In a separate historical replay, 109 of 173 upgrades were followed by a different program on the same canister within 14 days. Using that canister’s own history predicted replacement better than adding word coverage. The live reviewer and forecasts stayed unchanged.
 
 ## Phase 128 · Code changes and payments
 

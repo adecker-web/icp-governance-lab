@@ -45,6 +45,8 @@ bench:
 	node benchmarks/v8/replay.mjs
 	node benchmarks/v9/replay.mjs
 	cd governor && python3 impact128/audit.py
+	node benchmarks/v10/replay.mjs
+	cd governor && python3 reader129/audit.py && node tests/reader129-challenge.mjs
 
 bench-native:
 	python3 benchmarks/v1/bench.py --native
@@ -59,3 +61,5 @@ bench-native:
 	node benchmarks/v8/replay.mjs
 	node benchmarks/v9/replay.mjs
 	cd governor && python3 impact128/audit.py
+	node benchmarks/v10/replay.mjs
+	cd governor && python3 reader129/audit.py && node tests/reader129-challenge.mjs
