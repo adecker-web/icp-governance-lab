@@ -1,0 +1,54 @@
+[
+  {
+    "id": 141307,
+    "observed": "Rejected",
+    "adopt": "Request a design study of SNS separation and fees.",
+    "reject": "Leave the proposed study without this mandate.",
+    "alternative": "Commission a cost audit before considering a fee.",
+    "evidence": {
+      "opened": 42,
+      "committed": 26,
+      "directFeeChange": 0
+    },
+    "missing": "The vote did not set a fee. A budget, payer list and retention effects remain unknown."
+  },
+  {
+    "id": 143662,
+    "observed": "Adopted",
+    "adopt": "Request disclosure and conditional safeguards. A pause requires a separate action.",
+    "reject": "Leave this specific disclosure request without an NNS mandate.",
+    "alternative": "Set a review deadline before launch and flag any schedule that cannot meet it.",
+    "evidence": {
+      "launch": [
+        137763,
+        345600,
+        0,
+        0,
+        207837
+      ],
+      "buyers": 42,
+      "gross": 190330108816
+    },
+    "missing": "The swap data cannot establish U.S. participation, compliance or losses prevented."
+  },
+  {
+    "id": 144944,
+    "observed": "Adopted",
+    "adopt": "Recommend 24 months for 288 mainnet nodes, subject to implementing proposals.",
+    "reject": "Leave renewal to other proposals. Rejection would not itself offboard the nodes.",
+    "alternative": "Renew for 12 months and reassess capacity before extending.",
+    "evidence": {
+      "full": [
+        6912,
+        43886016000,
+        45261504000
+      ],
+      "half": [
+        3456,
+        21943008000,
+        22630752000
+      ]
+    },
+    "missing": "Historical payments cannot establish future renewal spending. Replacement costs and capacity value remain open."
+  }
+]

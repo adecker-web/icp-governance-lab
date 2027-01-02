@@ -1,0 +1,11 @@
+type Row = vec nat;
+type Grid = vec Row;
+service : {
+  checkpoint: () -> (record {
+                       proof: opt blob;
+                       wire: text;
+                     }) query;
+  forecast: () -> (Grid) query;
+  project: (floor: nat, cut: nat) -> (Grid) query;
+  timing: (seconds: nat) -> (Row) query;
+}

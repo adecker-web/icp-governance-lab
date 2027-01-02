@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 116 · How much did two reward rules change issuance?
+
+[Replay the policies](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?effects116) · [Method and results](governor/effects116/) · [Read-only Training Lab](https://dashboard.internetcomputer.org/canister/q65nr-caaaa-aaaeo-qabra-cai)
+
+The Lab matched all 1,239 provider reward entries for 2026 to distinct ledger mints, including 295 zero amounts. Holding the work, providers, performance and exchange quotes fixed, removing both the higher exchange floor and temporary reductions would have added about 1,064,658 ICP to July–December issuance. The analysis also compares three motions and checks whether the DOXA vote preceded the launch.
+
 ## Phase 115 · What can the records prove?
 
 [Explore the three motions](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?evidence115) · [Methods and results](governor/evidence115/) · [Read-only Training Lab](https://dashboard.internetcomputer.org/canister/qx6gn-uiaaa-aaaeo-qabqq-cai)

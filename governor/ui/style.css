@@ -5172,3 +5172,66 @@ main.p72{max-width:1260px;padding-bottom:48px}
  .p115 .box47 table :is(td,th){padding:6px 1px;font-size:10.5px}
  .p115 .chooser115 button{padding:8px 3px;font-size:12px}
 }
+
+/* Phase 116 · Controlled policy comparisons */
+.p116{font-variant-numeric:tabular-nums}
+.p116 .overview116,.p116 .pair116,.p116 .inputs116,.p116 #options116,.p116 .presets116{display:grid;gap:20px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.p116 .overview116{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);margin:12px 0 21px;align-items:center}
+.p116 .box47 #result116{font-size:clamp(29px,3.35vw,46px);line-height:1.1;color:#134d3d;letter-spacing:-.045em;margin:0 0 12px;overflow-wrap:anywhere}
+.p116 .box47 #intro116{margin-bottom:25px}
+.p116 #bars116>div>div,.p116 .verify116,.p116 .header116,.p116 .links116{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 14px}
+.p116 #bars116>div>div{margin:0 0 7px;font-weight:530}
+.p116 #bars116 b{font-size:17px}
+.p116 #bars116 svg{display:block;border-radius:4px;background:#edf1ee;margin-bottom:20px}
+.p116 .box47 .note116,.p116 .verify116 span,.p116 .links116 span{font-size:13px;line-height:1.48;color:var(--muted)}
+.p116 .pane116{border:1px solid #dbe9e0;padding:clamp(15px,2vw,23px);border-radius:13px;background:#f2f7f3}
+.p116 .box47 .pane116 p{font-size:14px;line-height:1.5;margin:9px 0 15px}
+.p116 .box47 .pane116 p.note116{font-size:12.5px;margin:10px 0 5px}
+.p116 .presets116,.p116 #options116{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.p116 .presets116{margin-bottom:16px}
+.p116 .presets116 button{color:#225b4d;background:white;border:1px solid #bdd5ca;border-radius:7px;text-align:center;font-size:13px;padding:10px 3px}
+.p116 .presets116 button[aria-pressed=true]{color:white;background:#154e40;border-color:#154e40}
+.p116 .inputs116{gap:14px;align-items:end}
+.p116 .inputs116 strong{padding:7px 0;font-size:16px}
+.p116 .box47 select,.p116 .box47 input{width:100%;display:block;padding:9px 11px;color:var(--ink);background:white;border:1px solid #adc9bc;border-radius:7px;font-size:15px;font-weight:570;min-width:0;margin-top:5px}
+.p116 .verify116,.p116 .links116{justify-content:flex-start;margin:12px 0 0}
+.p116 .verify116 button{background:#fff;border:1px solid #adccbc;color:#165744;padding:9px 13px;font-size:14px;border-radius:8px}
+.p116 .box47 .notice116{padding:13px 17px;border-left:3px solid #c28534;background:#fff9ee;font-size:14px;color:#61441c;border-radius:0 8px 8px 0;margin:16px 0 0}
+.p116 .notice116 b{margin-right:6px}
+.p116 details{margin-top:16px}
+.p116 table :is(td,th):not(:first-child){text-align:right}
+.p116 .pair116{margin-top:19px;gap:22px}
+.p116 .pair116 article,.p116 #options116>div{border:1px solid var(--line);border-radius:10px;padding:17px 20px}
+.p116 .pair116 strong{display:block;margin:10px 0 6px;font-size:clamp(24px,2.3vw,31px);letter-spacing:-.04em}
+.p116 .pair116 article p,.p116 #options116 p{margin:6px 0 0;font-size:14px}
+.p116 #options116{margin:16px 0;gap:14px}
+.p116 #options116 .selected116{border-color:#91b8a7;background:#eff7f2}
+.p116 #view115{display:inline-block;margin-top:16px}
+.p116 #deadline116{margin:14px 0 10px}
+.p116 #deadline116 .inputs116{max-width:580px}
+@media(max-width:960px){
+ .p116 .overview116{grid-template-columns:100%;gap:15px}
+ .p116 .header116 label{max-width:100%}
+ .p116 #options116>div,.p116 .pair116 article{padding:14px}
+}
+@media(max-width:690px){
+ .p116 .hero h1{font-size:30px}
+ .p116 .header116 label{width:100%}
+ .p116 #options116,.p116 .pair116{grid-template-columns:100%;gap:10px}
+ .p116 .pane116{padding:12px}
+ .p116 .presets116,.p116 .inputs116{gap:5px}
+ .p116 .inputs116 label{font-size:11px}
+ .p116 .presets116 button{font-size:12px}
+ .p116 #bars116 b{font-size:15px}
+ .p116 #bars116>div>div{font-size:13px}
+ .p116 #deadline116 .inputs116{grid-template-columns:100%}
+ .p116 .box47 .notice116{padding:12px}
+ .p116 #motion116{font-size:14px}
+ .p116 .box47 table :is(th,td){font-size:11px;padding:8px 2px}
+}
+@media(max-width:380px){
+ .p116 .inputs116{grid-template-columns:100%}
+ .p116 .presets116 button{font-size:11px;padding:10px 0}
+ .p116 #motion116{font-size:13px}
+ .p116 .box47 table :is(th,td){font-size:10px}
+}

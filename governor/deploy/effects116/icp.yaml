@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-effects116
+    build:
+      steps:
+        - type: pre-built
+          path: effects116.wasm
