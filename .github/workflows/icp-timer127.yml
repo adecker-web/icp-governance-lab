@@ -37,6 +37,13 @@ jobs:
           CXX=g++-14 bash risk127/fit.sh
           node risk127/score.mjs --wasm
           node risk127/timer-test.mjs
+          node risk127/timer-test.mjs --split
+          if test -f risk127/partial.json; then
+            node risk127/timer.mjs --split --verify
+          else
+            node risk127/timer.mjs --split
+          fi
+          echo "PARTIAL127 $(cat build/127/partial.json)"
           if test -f risk127/timers.json; then
             node risk127/timer.mjs --verify
           else
@@ -45,5 +52,5 @@ jobs:
           echo "TIMER127 $(cat build/127/timers.json)"
           git diff --exit-code
           echo "### Phase 127 · timer training" >> "$GITHUB_STEP_SUMMARY"
-          wc -c build/127/fit build/127/fit.wasm build/127/timer.wasm >> "$GITHUB_STEP_SUMMARY"
-          node -e 'for(const t of require("./build/127/timers.json"))console.log(t.bits+" bit · "+t.calls+" epochs · "+t.peak+" peak and "+t.total+" total instructions before checkpoint writes. 3 upgrades passed.")' >> "$GITHUB_STEP_SUMMARY"
+          wc -c build/127/fit build/127/fit.wasm build/127/timer.wasm build/127/partial.wasm >> "$GITHUB_STEP_SUMMARY"
+          node -e 'for(const t of [...require("./build/127/timers.json"),...require("./build/127/partial.json")])console.log(t.bits+" bit · "+t.calls+" timers · "+t.peak+" peak and "+t.total+" total instructions before checkpoint writes. "+t.upgrades.length+" upgrades passed.")' >> "$GITHUB_STEP_SUMMARY"

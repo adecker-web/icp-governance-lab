@@ -11,3 +11,4 @@ zig c++ "${wasm[@]}" "${common[@]}" build/127/adapter.cpp -o build/127/fit.wasm
 node risk127/train.mjs
 if [[ -e risk127/adapter.json ]];then cmp risk127/adapter.json build/127/adapter.json;fi
 zig c++ "${wasm[@]}" "${common[@]}" -Ibuild/127 risk127/timer.cpp -o build/127/timer.wasm
+zig c++ "${wasm[@]}" "${common[@]}" -DSPLIT -Ibuild/127 risk127/timer.cpp -o build/127/partial.wasm
