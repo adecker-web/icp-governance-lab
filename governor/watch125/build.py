@@ -11,6 +11,7 @@ import tempfile
 import time
 
 BAZEL = {
+    "9.3.3": "24f30faa845410547a4fdeaa8d083e2eb9e95438b996ca76a0102ff8ef171334",
     "7.6.1": "ac6249d1192aea9feaf49dfee2ab50c38cee2454b00cf29bbec985a11795c025",
     "8.6.0": "9860da9c9386bbc023feed8f43af3105d338727d77b644fa6aeca45a4a11957c",
     "9.2.0": "7668a95db1250f12c40407251e4e203b4ec8bf39bc495d2f485b2d8c99048694",
@@ -48,6 +49,24 @@ def inspect_output(role):
                 module=sha(module), service=sha((Path("rs") / package / service).read_bytes()))
 
 
+def distribution(folder):
+    # The 2025 rules use a single URL for pigz. Supply a byte-identical archive
+    # to Bazel's distdir. The upstream digest check is still mandatory.
+    directory = Path(folder) / "distdir"
+    directory.mkdir()
+    name = "pigz-2.8.tar.gz"
+    expected = "eb872b4f0e1f0ebe59c9f7bd8c506c4204893ba6a8492de31df416f0d5170fd0"
+    for host in ("sources.buildroot.net", "distfiles.macports.org", "zlib.net"):
+        path = directory / name
+        result = subprocess.run(["curl", "--proto", "=https", "-fsSL", "--max-time", "30",
+                                 f"https://{host}/pigz/{name}", "-o", path])
+        if result.returncode == 0 and sha(path.read_bytes()) == expected:
+            print("Verified", name, expected, host, flush=True)
+            break
+        path.unlink(missing_ok=True)
+    return directory
+
+
 def build(revision, roles):
     selected = targets(revision, roles)
     version = Path(".bazelversion").read_text().strip()
@@ -67,10 +86,11 @@ def build(revision, roles):
         if sha(binary.read_bytes()) != BAZEL[version]:
             raise ValueError("Bazel digest mismatch")
         binary.chmod(0o700)
+        dist = distribution(folder)
         env = dict(VERSION=revision, PATH=folder + ":" + os.environ["PATH"],
                    HOME=os.environ["HOME"], USER=os.environ.get("USER", "runner"), LANG="C.UTF-8")
         subprocess.run([binary, "--nosystem_rc", "--nohome_rc", "build", "--config=local", "--config=stamped",
-                        "--jobs=4", "--show_timestamps", "--color=no", "--curses=no",
+                        f"--distdir={dist}", "--jobs=4", "--show_timestamps", "--color=no", "--curses=no",
                         "--progress_report_interval=30", *selected], env=env, check=True)
     clean()
     files = [inspect_output(role) for role in roles]
