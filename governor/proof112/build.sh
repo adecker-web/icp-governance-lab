@@ -1,6 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
 mkdir -p build/112
+# The Phase 111 forecaster imports Paths.mo, which reads the generated Phase 80 data.
+node paths80/compile.mjs
 node proof112/train.mjs
 cmp build/112/lock.json proof112/lock.json
 cmp build/112/evidence.json proof112/evidence.json
