@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-trace123
+    build:
+      steps:
+        - type: pre-built
+          path: trace123.wasm

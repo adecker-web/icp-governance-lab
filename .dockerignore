@@ -16,6 +16,9 @@
 !governor/blind122/*.lean
 !governor/blind122/*.mo
 !governor/blind122/*.py
+!governor/trace123/*.lean
+!governor/trace123/*.mo
+!governor/trace123/*.py
 governor/build
 governor/deploy
 governor/node_modules

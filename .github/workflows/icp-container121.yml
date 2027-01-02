@@ -14,6 +14,7 @@ on:
       - 'governor/*/*.csv'
       - 'governor/reason121/**'
       - 'governor/blind122/**'
+      - 'governor/trace123/**'
       - 'src/**'
       - 'tools/**'
       - 'builds/**'

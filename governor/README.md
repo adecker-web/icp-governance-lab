@@ -6,6 +6,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 123 · From proposal to running code
+
+[Trace the software](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?trace123) · [Methods and results](trace123/) · [Release benchmark](../benchmarks/v4/)
+
+The deployment audit matched 34 of 35 visible module hashes to published files by role and digest. Another 15 sampled certificates returned no hash. The strongest counterexample involves identical titles, actions and target roles but different binaries. The Lab stays advisory.
+
 ## Phase 122 · Same title, different actions
 
 [Explore the filings](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?blind122) · [Results and limitations](blind122/) · [Independent review](../CONTRIBUTING.md) · [Earlier field checks](reason121/) · [January forecasts](ensemble120/)

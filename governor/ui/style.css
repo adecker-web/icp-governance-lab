@@ -5508,3 +5508,45 @@ main.p72{max-width:1260px;padding-bottom:48px}
  .p122 .tabs122 button{padding:7px 10px;font-size:14px}
  .p122 .nav122{gap:5px;font-size:13px}
 }
+
+/* Phase 123 · From proposal to running code */
+main.p123{max-width:1210px;padding-top:clamp(26px,4.2vw,56px);padding-bottom:54px;overflow-wrap:anywhere}
+.p123 .head123,.p123 .cap123,.p123 .links123,.p123 .legend123{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.p123 h1{font-size:clamp(34px,4vw,58px);letter-spacing:-.05em;margin:8px 0;line-height:1.08}
+.p123 h2,.p123 h3{margin:6px 0 15px;line-height:1.22;letter-spacing:-.03em;font-size:clamp(21px,2vw,28px)}
+.p123 h3{font-size:clamp(20px,1.8vw,24px);margin:16px 0 6px}
+.p123 p{color:#485f58;margin:10px 0;max-width:85ch;line-height:1.55}
+.p123 .head123 p{font-size:17px}
+.p123 .verify123,.p123 small,.p123 .legend123{font-size:13px;color:var(--muted)}
+.p123 #health{font-weight:650;margin-left:6px;color:var(--ink)}
+.p123 small,.p123 code{display:block;margin:4px 0}
+.p123 code{font:13px/1.6 ui-monospace,monospace;word-break:break-word}
+.p123 .sheet123{background:white;border:1px solid var(--line);border-radius:19px;padding:clamp(17px,2.5vw,32px);margin-top:21px;scroll-margin-top:80px}
+.p123 .cap123{font-weight:730;text-transform:uppercase;letter-spacing:.09em;font-size:12px;color:var(--accent)}
+.p123 .two123,.p123 .choose123,.p123 .measures123,.p123 .trail123{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.p123 article{border:0;border-radius:14px;padding:clamp(15px,2vw,23px);display:flex;flex-direction:column;align-items:stretch}
+.p123 .no123{background:#fdf1ea}.p123 .no123 .cap123,.p123 .no123 a,.p123 .no123 button{color:#943e1e}
+.p123 .yes123{background:#e5f5ec}
+.p123 article button{margin-top:auto;padding-top:10px;align-self:start;font-size:14px}
+.p123 .note123{max-width:none;margin:18px 0 0;font-size:14px}
+.p123 .measures123{grid-template-columns:repeat(4,minmax(0,1fr));background:#163e34;color:white;border-radius:17px;padding:24px;margin-top:20px}
+.p123 .measures123 b{display:block;font-size:clamp(23px,2.8vw,36px);letter-spacing:-.04em;line-height:1.18}
+.p123 .measures123 span{color:#d5e7df;font-size:13px}
+.p123 label{font-size:13px;font-weight:600;display:block;min-width:0}
+.p123 select{display:block;border:1px solid #bacbc2;background:white;padding:11px;font-size:15px;color:var(--ink);border-radius:9px;margin:4px 0 15px;width:100%;max-width:100%;min-width:0}
+.p123 a{font-weight:640}.p123 .trail123{grid-template-columns:repeat(5,minmax(0,1fr));margin-top:15px}
+.p123 .trail123>div{padding:12px;background:var(--paper);border-radius:10px;font-size:14px}
+.p123 .trail123 small,.p123 #hash123 small{font-size:12px;font-weight:650}
+.p123 details{margin:16px 0 0;border-top:1px solid var(--line);padding-top:14px}
+.p123 summary{font-size:14px;color:var(--accent);font-weight:650}
+.p123 #hash123 small{margin-top:14px}
+.p123 #matrix123{display:grid;grid-template-columns:1.15fr repeat(5,minmax(0,1fr));gap:4px;align-items:center;text-align:center;font-size:13px;margin:18px auto 12px}
+.p123 #matrix123 span{color:var(--muted);font-weight:600}
+.p123 #matrix123 button{padding:0;text-align:center;color:#63766f;background:#f0f3f1;border-radius:6px;min-height:34px;font-size:15px;line-height:1}
+.p123 #matrix123 .fill123{background:#d4eee0;color:#146a49}
+.p123 #matrix123 button[aria-pressed=true]{background:#154f3f;color:white}
+.p123 .legend123,.p123 .links123{justify-content:flex-start;gap:8px 18px}
+.p123 #target123{border-left:3px solid var(--accent);margin-top:16px;padding:12px 15px;background:var(--paper)}
+.p123 .links123{margin-top:17px;font-size:14px}
+@media(max-width:850px){.p123 .trail123{grid-template-columns:repeat(2,minmax(0,1fr))}.p123 .measures123{grid-template-columns:repeat(2,minmax(0,1fr))}.p123 .head123{align-items:start;flex-direction:column}}
+@media(max-width:640px){.p123 .two123,.p123 .choose123{grid-template-columns:minmax(0,1fr);gap:8px}.p123 #matrix123{grid-template-columns:1.4fr 1fr 1.75fr 1.2fr 1fr 1fr;font-size:10px;gap:3px}.p123 #matrix123 button{min-height:40px}.p123 .measures123{padding:17px}.p123 .trail123{gap:5px}.p123 .trail123>div{padding:8px}.p123 select{font-size:14px}.p123 .legend123{gap:5px 10px;font-size:11px}}

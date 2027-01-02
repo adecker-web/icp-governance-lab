@@ -1,0 +1,12 @@
+type Row = vec int;
+type Grid = vec Row;
+service : {
+  checkpoint: () -> (record {
+                       proof: opt blob;
+                       wire: text;
+                     }) query;
+  compare: (n: int, b: int, p: int, executed: int) -> (Row) query;
+  example: (k: nat, i: nat) -> (Row) query;
+  reviews: (k: nat) -> (Grid) query;
+  scores: () -> (Grid) query;
+}

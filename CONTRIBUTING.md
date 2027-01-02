@@ -10,7 +10,7 @@ Use a clean checkout. Record `git rev-parse HEAD`, your platform, command and co
 docker build -t governance-bench . && docker run --rm --network none --read-only --tmpfs /tmp:exec,size=2g governance-bench
 ~~~
 
-The build downloads public packages. The non-root run uses no network, credentials or host mounts. It runs `make bench-native`, including [v1](benchmarks/v1/), [v2](benchmarks/v2/) and [v3](benchmarks/v3/), the C++ trainer and demo Wasm. To skip compilation, append `make bench` to the Docker command. The image pins the Node and Ubuntu base digests and Zig 0.14.1 wheel hashes. It checks Node 24, Python 3.12 and GCC 14. Ubuntu package updates can change patch versions. CI exercises Linux x86-64. Arm64 wheels are included in the hash list but have no CI run.
+The build downloads public packages. The non-root run uses no network, credentials or host mounts. It runs `make bench-native`, including [v1](benchmarks/v1/), [v2](benchmarks/v2/), [v3](benchmarks/v3/) and [v4](benchmarks/v4/), the C++ trainer and demo Wasm. To skip compilation, append `make bench` to the Docker command. The image pins the Node and Ubuntu base digests and Zig 0.14.1 wheel hashes. It checks Node 24, Python 3.12 and GCC 14. Ubuntu package updates can change patch versions. CI exercises Linux x86-64. Arm64 wheels are included in the hash list but have no CI run.
 
 Alternatively, run `make bench` locally with Make, Python 3.12 and Node 24. Run `CXX=g++-14 make bench-native` with Zig 0.14.1 on PATH. See [Lab verification](governor/blind122/#reproduce-and-challenge) for the separate Lean, Motoko and certificate checks.
 
@@ -47,3 +47,11 @@ Verify the module digest against [manifest.json](governor/blind122/manifest.json
 To participate as an outside operator, install that exact bundle on your own resources using fresh mappings and controllers under your control. Set `PEER_ID` to the newly assigned canister ID. Run `node blind122/peer.mjs "$PEER_ID"`. The verifier checks the certified module before calling the checkpoint query. A different module, result, stale certificate or missing controller record fails verification. Share the commit, ID, output, time and any control or funding links. Reproduction of one program by separate operators provides infrastructure evidence. Independent judgment needs separately developed reviewers and tests.
 
 For a fresh test, retain the typed actions and outcomes separately, publish the selection protocol, commit the title predictions, then reveal the key. Include counterexamples where intent and action disagree. Keep the original test editions and trial untouched.
+
+## Verify a Phase 123 replica
+
+Begin with [the offline replay and full build](governor/trace123/#reproduce-and-challenge). For an independent evidence check, re-fetch the three NNS payloads and two publisher artifacts using `node trace123/compare.mjs --verify` from `governor/`. Record discrepancies and any unavailable NNS history. Run `node trace123/peer.mjs` for SSGI's current controller overlap.
+
+To compare another installation, use a clean checkout with its own mappings. Build the [read-only module](governor/trace123/trace123.did) and check its [expected digest](governor/trace123/manifest.json). Bundle it with `(cd deploy/trace123 && icp project bundle --output ../../build/123/replica.tar.gz)`. This step makes no deployment. A volunteer who operates an isolated copy on their own infrastructure can compare it with `node trace123/peer.mjs "$PEER_ID"` using the new canister ID. Record the exact revision, UTC time, controller overlap, missing evidence and relationships affecting independence. A matching build is evidence of reproduction. Independent judgment also needs a separate implementation and separately selected cases.
+
+An especially useful challenge would be a fresh, pre-decision comparison between the proposed bytes, publisher manifest and an independent build from source. Avoid placing credentials, private keys or binary downloads in a contribution.

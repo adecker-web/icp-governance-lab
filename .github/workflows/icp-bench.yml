@@ -8,6 +8,7 @@ on:
       - 'governor/ensemble120/**'
       - 'governor/reason121/**'
       - 'governor/blind122/**'
+      - 'governor/trace123/**'
       - 'governor/**/model.mjs'
       - 'src/**'
       - 'data/**'
