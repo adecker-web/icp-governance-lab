@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 111 · Checking the governor against the proposed change
+
+[Try a rollout review](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?counsel111) · [Study and evidence](governor/counsel111/) · [Participation self-play](governor/counsel111/selfplay.json) · [Read-only ledger](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)
+
+A new language readout missed 36 of 96 simulated conflicts. A separate exact comparison caught 32 altered rollout descriptions in a follow-up test limited to one format. The Lab also replayed 210 registry requests, evaluated 30-day ICP burn forecasts and checked 1,272 histories per release forecast. Phase 111 scored 0.07961 Brier loss against Phase 110’s 0.07764. The candidate stays in research with no voting authority.
+
 ## Phase 110 · Learning from disagreement
 
 [Replay a correction](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?dissent110) · [Study and evidence](governor/dissent110/) · [Sensitivity tests](governor/dissent110/README.md#where-the-method-failed) · [Read-only ledger](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)
