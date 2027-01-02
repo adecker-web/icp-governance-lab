@@ -2,6 +2,7 @@
 
 [![Governance benchmarks](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-bench.yml/badge.svg?branch=main)](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-bench.yml)
 [![Offline Docker benchmark](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-container121.yml/badge.svg?branch=main)](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-container121.yml)
+[![Phase 128 Lean and Wasm](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-impact128.yml/badge.svg?branch=main)](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-impact128.yml)
 [![Phase 127 Lean and Wasm](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-risk127.yml/badge.svg?branch=main)](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-risk127.yml)
 [![Timer recovery](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-timer127.yml/badge.svg?branch=main)](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-timer127.yml)
 
@@ -10,8 +11,16 @@ Can a reviewer explain and verify an Internet Computer proposal before the Netwo
 [Dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [90-day comparison](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?trial) · [Phase 120 readiness review](governor/ensemble120/STATUS.md) · [Handover requirements](MISSION.md) · [Contribute](CONTRIBUTING.md)
 
 <!-- phase-index -->
-[**All phases 1–127**](CHANGELOG.md) · [Phase 127](governor/risk127/) · [Phase 126](governor/scale126/) · [Phase 125](governor/watch125/) · [Phase 124](governor/rebuild124/) · [Phase 123](governor/trace123/) · [Phase 122](governor/blind122/) · [Phase 121](governor/reason121/) · [Phase 120](governor/ensemble120/)
+[**All phases 1–128**](CHANGELOG.md) · [Phase 128](governor/impact128/) · [Phase 127](governor/risk127/) · [Phase 126](governor/scale126/) · [Phase 125](governor/watch125/) · [Phase 124](governor/rebuild124/) · [Phase 123](governor/trace123/) · [Phase 122](governor/blind122/) · [Phase 121](governor/reason121/) · [Phase 120](governor/ensemble120/)
 <!-- /phase-index -->
+
+## Phase 128 · Code changes and payments
+
+[Dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?impact128) · [Results](governor/impact128/) · [Reproduction](benchmarks/v9/) · [Protocol](benchmarks/v9/PROTOCOL.md)
+
+A provider list kept its size while swapping one name for another. The NNS corrected the list 17 hours and 46 minutes before the first affected payout. All 615 payments we checked matched the ledger. Keeping the earlier list would have shifted more than 18,000 ICP in each direction, with an estimated net increase of 828.29–828.30 ICP.
+
+Six program upgrades kept identical service definitions. All 20 isolated upstream tests passed, and three failed when we restored earlier behavior. One configured subnet left actual SNS rotation unresolved. On 92 historical note pairs with 46 review slots, word overlap found 43 simulated swaps and the frozen reader found 39. The reader stays advisory.
 
 ## Phase 127 · Checking release notes
 

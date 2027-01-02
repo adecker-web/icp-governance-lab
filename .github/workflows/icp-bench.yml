@@ -18,6 +18,8 @@ on:
       - 'governor/watch125/**'
       - 'governor/scale126/**'
       - 'governor/risk127/**'
+      - 'governor/impact128/**'
+      - '.github/workflows/icp-source128.yml'
       - '.github/workflows/icp-timer127.yml'
       - 'governor/**/model.mjs'
       - 'src/**'

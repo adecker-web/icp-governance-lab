@@ -5,36 +5,47 @@
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
 <!-- phase-index -->
-## Phases 1–127
+## Phases 1–128
 
 Jump to any phase. The newest results appear first.
 
-[127](#phase-127) · [126](#phase-126) · [125](#phase-125) · [124](#phase-124) · [123](#phase-123) · [122](#phase-122) · [121](#phase-121) · [120](#phase-120) · [119](#phase-119) · [118](#phase-118)
+[128](#phase-128) · [127](#phase-127) · [126](#phase-126) · [125](#phase-125) · [124](#phase-124) · [123](#phase-123) · [122](#phase-122) · [121](#phase-121) · [120](#phase-120) · [119](#phase-119)
 
-[117](#phase-117) · [116](#phase-116) · [115](#phase-115) · [114](#phase-114) · [113](#phase-113) · [112](#phase-112) · [111](#phase-111) · [110](#phase-110) · [109](#phase-109) · [108](#phase-108)
+[118](#phase-118) · [117](#phase-117) · [116](#phase-116) · [115](#phase-115) · [114](#phase-114) · [113](#phase-113) · [112](#phase-112) · [111](#phase-111) · [110](#phase-110) · [109](#phase-109)
 
-[107](#phase-107) · [106](#phase-106) · [105](#phase-105) · [104](#phase-104) · [103](#phase-103) · [102](#phase-102) · [101](#phase-101) · [100](#phase-100) · [99](#phase-99) · [98](#phase-98)
+[108](#phase-108) · [107](#phase-107) · [106](#phase-106) · [105](#phase-105) · [104](#phase-104) · [103](#phase-103) · [102](#phase-102) · [101](#phase-101) · [100](#phase-100) · [99](#phase-99)
 
-[97](#phase-97) · [96](#phase-96) · [95](#phase-95) · [94](#phase-94) · [93](#phase-93) · [92](#phase-92) · [91](#phase-91) · [90](#phase-90) · [89](#phase-89) · [88](#phase-88)
+[98](#phase-98) · [97](#phase-97) · [96](#phase-96) · [95](#phase-95) · [94](#phase-94) · [93](#phase-93) · [92](#phase-92) · [91](#phase-91) · [90](#phase-90) · [89](#phase-89)
 
-[87](#phase-87) · [86](#phase-86) · [85](#phase-85) · [84](#phase-84) · [83](#phase-83) · [82](#phase-82) · [81](#phase-81) · [80](#phase-80) · [79](#phase-79) · [78](#phase-78)
+[88](#phase-88) · [87](#phase-87) · [86](#phase-86) · [85](#phase-85) · [84](#phase-84) · [83](#phase-83) · [82](#phase-82) · [81](#phase-81) · [80](#phase-80) · [79](#phase-79)
 
-[77](#phase-77) · [76](#phase-76) · [75](#phase-75) · [74](#phase-74) · [73](#phase-73) · [72](#phase-72) · [71](#phase-71) · [70](#phase-70) · [69](#phase-69) · [68](#phase-68)
+[78](#phase-78) · [77](#phase-77) · [76](#phase-76) · [75](#phase-75) · [74](#phase-74) · [73](#phase-73) · [72](#phase-72) · [71](#phase-71) · [70](#phase-70) · [69](#phase-69)
 
-[67](#phase-67) · [66](#phase-66) · [65](#phase-65) · [64](#phase-64) · [63](#phase-63) · [62](#phase-62) · [61](#phase-61) · [60](#phase-60) · [59](#phase-59) · [58](#phase-58)
+[68](#phase-68) · [67](#phase-67) · [66](#phase-66) · [65](#phase-65) · [64](#phase-64) · [63](#phase-63) · [62](#phase-62) · [61](#phase-61) · [60](#phase-60) · [59](#phase-59)
 
-[57](#phase-57) · [56](#phase-56) · [55](#phase-55) · [54](#phase-54) · [53](#phase-53) · [52](#phase-52) · [51](#phase-51) · [50](#phase-50) · [49](#phase-49) · [48](#phase-48)
+[58](#phase-58) · [57](#phase-57) · [56](#phase-56) · [55](#phase-55) · [54](#phase-54) · [53](#phase-53) · [52](#phase-52) · [51](#phase-51) · [50](#phase-50) · [49](#phase-49)
 
-[47](#phase-47) · [46](#phase-46) · [45](#phase-45) · [44](#phase-44) · [43](#phase-43) · [42](#phase-42) · [41](#phase-41) · [40](#phase-40) · [39](#phase-39) · [38](#phase-38)
+[48](#phase-48) · [47](#phase-47) · [46](#phase-46) · [45](#phase-45) · [44](#phase-44) · [43](#phase-43) · [42](#phase-42) · [41](#phase-41) · [40](#phase-40) · [39](#phase-39)
 
-[37](#phase-37) · [36](#phase-36) · [35](#phase-35) · [34](#phase-34) · [33](#phase-33) · [32](#phase-32) · [31](#phase-31) · [30](#phase-30) · [29](#phase-29) · [28](#phase-28)
+[38](#phase-38) · [37](#phase-37) · [36](#phase-36) · [35](#phase-35) · [34](#phase-34) · [33](#phase-33) · [32](#phase-32) · [31](#phase-31) · [30](#phase-30) · [29](#phase-29)
 
-[27](#phase-27) · [26](#phase-26) · [25](#phase-25) · [24](#phase-24) · [23](#phase-23) · [22](#phase-22) · [21](#phase-21) · [20](#phase-20) · [19](#phase-19) · [18](#phase-18)
+[28](#phase-28) · [27](#phase-27) · [26](#phase-26) · [25](#phase-25) · [24](#phase-24) · [23](#phase-23) · [22](#phase-22) · [21](#phase-21) · [20](#phase-20) · [19](#phase-19)
 
-[17](#phase-17) · [16](#phase-16) · [15](#phase-15) · [14](#phase-14) · [13](#phase-13) · [12](#phase-12) · [11](#phase-11) · [10](#phase-10) · [9](#phase-9) · [8](#phase-8)
+[18](#phase-18) · [17](#phase-17) · [16](#phase-16) · [15](#phase-15) · [14](#phase-14) · [13](#phase-13) · [12](#phase-12) · [11](#phase-11) · [10](#phase-10) · [9](#phase-9)
 
-[7](#phase-7) · [6](#phase-6) · [5](#phase-5) · [4](#phase-4) · [3](#phase-3) · [2](#phase-2) · [1](#phase-1)
+[8](#phase-8) · [7](#phase-7) · [6](#phase-6) · [5](#phase-5) · [4](#phase-4) · [3](#phase-3) · [2](#phase-2) · [1](#phase-1)
 <!-- /phase-index -->
+
+<a name="phase-128"></a>
+## Phase 128 · Code changes and payments
+
+[Dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?impact128) · [Results](governor/impact128/) · [Reproduction](benchmarks/v9/) · [Protocol](benchmarks/v9/PROTOCOL.md)
+
+A provider list kept its size while swapping one name for another. The NNS corrected the list 17 hours and 46 minutes before the first affected payout. All 615 payments we checked matched the ledger. Keeping the earlier list would have shifted more than 18,000 ICP in each direction, with an estimated net increase of 828.29–828.30 ICP.
+
+Six program upgrades kept identical service definitions. All 20 isolated upstream tests passed, and three failed when we restored earlier behavior. One configured subnet left actual SNS rotation unresolved. On 92 historical note pairs with 46 review slots, word overlap found 43 simulated swaps and the frozen reader found 39. The reader stays advisory.
+
+[Certified read-only Lab](https://dashboard.internetcomputer.org/canister/r2qcd-3aaaa-aaaeo-qabxa-cai) · [Upstream test results](https://github.com/adecker-web/icp-governance-lab/actions/runs/53338302591)
 
 <a name="phase-127"></a>
 ## Phase 127 · Checking release notes

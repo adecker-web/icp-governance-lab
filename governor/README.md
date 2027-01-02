@@ -6,9 +6,17 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 128 · Code changes and payments
+
+[All phases 1–128](../CHANGELOG.md) · [Dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?impact128) · [Results](impact128/) · [Reproduction](../benchmarks/v9/) · [Protocol](../benchmarks/v9/PROTOCOL.md)
+
+A provider list kept its size while swapping one name for another. The NNS corrected the list 17 hours and 46 minutes before the first affected payout. All 615 payments we checked matched the ledger. Keeping the earlier list would have shifted more than 18,000 ICP in each direction, with an estimated net increase of 828.29–828.30 ICP.
+
+Six program upgrades kept identical service definitions. All 20 isolated upstream tests passed, and three failed when we restored earlier behavior. One configured subnet left actual SNS rotation unresolved. On 92 historical note pairs with 46 review slots, word overlap found 43 simulated swaps and the frozen reader found 39. The reader stays advisory.
+
 ## Phase 127 · Checking release notes
 
-[All phases 1–127](../CHANGELOG.md) · [Dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?risk127) · [Methods and results](risk127/) · [Implementation audit](risk127/AUDIT.md) · [Reproduce](../benchmarks/v8/)
+[Dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?risk127) · [Methods and results](risk127/) · [Implementation audit](risk127/AUDIT.md) · [Reproduce](../benchmarks/v8/)
 
 The read-only Lab compares swapped descriptions, checks interface changes and separates policy motions from executable actions. Word overlap won more pairs than the reader. The two simulator adapters resumed mid-update. The trial remains unchanged.
 
