@@ -1,0 +1,36 @@
+name: Offline Docker benchmark
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/icp-container121.yml'
+      - 'Dockerfile'
+      - '.dockerignore'
+      - 'Makefile'
+      - 'trainer.did'
+      - 'benchmarks/**'
+      - 'governor/*/*.mjs'
+      - 'governor/*/*.json'
+      - 'governor/*/*.csv'
+      - 'src/**'
+      - 'tools/**'
+      - 'builds/**'
+      - 'tests/**'
+      - 'data/**'
+      - 'reports/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  container:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Build the benchmark image and replay offline
+        run: |
+          set -euo pipefail
+          docker build -t governance-bench .
+          docker run --rm --network none --read-only --tmpfs /tmp:exec,size=2g governance-bench
