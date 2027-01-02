@@ -1,0 +1,62 @@
+name: Phase 126 Lean and Wasm
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/icp-scale126.yml'
+      - 'governor/scale126/**'
+      - 'governor/tests/Scale126.mo'
+      - 'governor/tests/scale126*'
+      - 'governor/watch125/**'
+      - 'governor/specialist/**'
+      - 'governor/gen51/*.json'
+      - 'governor/trace123/**'
+      - 'src/model.hpp'
+      - 'data/lm-train.json'
+      - '.github/workflows/icp-adapter126.yml'
+      - '.github/workflows/icp-capacity126.yml'
+      - 'governor/rebuild124/**'
+      - 'governor/integrated68/*.json'
+      - 'governor/challenge69/regression.json'
+      - 'benchmarks/v5/**'
+      - 'governor/rapid/Receipt.mo'
+      - 'governor/challenge69/control.mjs'
+      - 'governor/ui/**'
+      - 'governor/package*.json'
+      - 'benchmarks/v7/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Restore Lean 4.19, Motoko 2.3.1 and the SDK
+        working-directory: governor
+        run: |
+          set -euo pipefail
+          (
+            cd "$RUNNER_TEMP"
+            curl --retry 3 -fsSL https://github.com/leanprover/lean4/releases/download/v4.19.0/lean-4.19.0-linux.tar.zst -o lean.tar.zst
+            echo "6fe3ce97a58f44e2b3567d455b994eacec5bfe9ae7774f2a573444480ba813fe  lean.tar.zst" | sha256sum -c -
+            tar --zstd -xf lean.tar.zst
+          )
+          echo "$RUNNER_TEMP/lean-4.19.0-linux/bin" >> "$GITHUB_PATH"
+          npm ci --ignore-scripts --no-fund --no-audit
+          bash forecast63/deps.sh
+          python3 rapid/deps.py
+      - name: Check Lean, rebuild Wasm, replay the certificate and test the dashboard
+        working-directory: governor
+        run: |
+          set -euo pipefail
+          bash scale126/verify.sh
+          git diff --exit-code
+          echo "Phase 126 proof and replay checks passed on $GITHUB_SHA" >> "$GITHUB_STEP_SUMMARY"

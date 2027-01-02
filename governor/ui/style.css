@@ -5581,3 +5581,11 @@ main.p123{max-width:1210px;padding-top:clamp(26px,4.2vw,56px);padding-bottom:54p
 .p125 thead,.p125 tbody tr:last-child{background:#eef6f1}
 .p125 #cost125 p{display:flex;justify-content:space-between;gap:8px 24px;flex-wrap:wrap;border-bottom:1px solid #dce6e0;padding:10px 0;max-width:none}
 .p125 #cost125 span{font-variant-numeric:tabular-nums}
+/* Phase 126 · training evidence */
+.p126 #chart126{margin:18px 0 24px;font-size:clamp(13px,1.7vw,16px)}
+.p126 #chart126 div{display:grid;grid-template-columns:minmax(9em,15em) 1fr 4em;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid var(--line)}
+.p126 #chart126 b{text-align:right;font-variant-numeric:tabular-nums}
+.p126 meter{width:100%;min-width:0;height:22px;accent-color:var(--accent)}
+.p126 meter::-webkit-meter-optimum-value{background:#177556}
+.p126 #controls126{margin-top:15px}
+.p126 #risk126,.p126 #decision126{font-weight:650;color:var(--accent);line-height:1.7;font-variant-numeric:tabular-nums}

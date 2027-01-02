@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-scale126
+    build:
+      steps:
+        - type: pre-built
+          path: scale126.wasm

@@ -16,6 +16,7 @@ on:
       - 'governor/trace123/**'
       - 'governor/rebuild124/**'
       - 'governor/watch125/**'
+      - 'governor/scale126/**'
       - 'governor/**/model.mjs'
       - 'src/**'
       - 'data/**'

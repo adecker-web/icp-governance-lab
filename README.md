@@ -2,19 +2,23 @@
 
 [![Governance benchmarks](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-bench.yml/badge.svg?branch=main)](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-bench.yml)
 [![Offline Docker benchmark](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-container121.yml/badge.svg?branch=main)](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-container121.yml)
-[![Phase 125 Lean and Wasm](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-watch125-verify.yml/badge.svg?branch=main)](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-watch125-verify.yml)
+[![Phase 126 Lean and Wasm](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-scale126.yml/badge.svg?branch=main)](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-scale126.yml)
 
 Can a reviewer explain and verify an Internet Computer proposal before the Network Nervous System (NNS) decides it? SSGI is testing whether independent AI reviewers could eventually replace stake-weighted governance and end governance staking. Today the Lab provides **one advisory reviewer with no voting power**.
 
 [Dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [90-day comparison](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?trial) · [Phase 120 readiness review](governor/ensemble120/STATUS.md) · [Handover requirements](MISSION.md) · [Contribute](CONTRIBUTING.md)
 
 <!-- phase-index -->
-[**All phases 1–125**](CHANGELOG.md) · [Phase 125](governor/watch125/) · [Phase 124](governor/rebuild124/) · [Phase 123](governor/trace123/) · [Phase 122](governor/blind122/) · [Phase 121](governor/reason121/) · [Phase 120](governor/ensemble120/)
+[**All phases 1–126**](CHANGELOG.md) · [Phase 126](governor/scale126/) · [Phase 125](governor/watch125/) · [Phase 124](governor/rebuild124/) · [Phase 123](governor/trace123/) · [Phase 122](governor/blind122/) · [Phase 121](governor/reason121/) · [Phase 120](governor/ensemble120/)
 <!-- /phase-index -->
 
-## Phase 125 · Hourly NNS verification
+## Phase 126 · Training beyond one call
 
-[Latest report](https://github.com/adecker-web/icp-governance-lab/blob/phase125-evidence/latest.json) · [Explore the builds](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?watch125) · [Methods](governor/watch125/) · [Training tests](governor/watch125/TRAINING.md) · [January forecasts](governor/ensemble120/)
+[Explore the tests](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?scale126) · [Methods and results](governor/scale126/) · [Reproduce](benchmarks/v7/) · [Hourly verifier](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?watch125) · [January forecasts](governor/ensemble120/)
+
+**A billion parameters fit across 79 calls in PocketIC.** Two updates reproduced the original training equations. The first installation exceeded 3 GiB, so the larger simulator fixture used a 4 GiB limit. The production model stayed unchanged.
+
+In a separate test, four small adapters each identified 10 of 22 later components. The most common answer got 9. The action field gave all 22 directly. Adding a language veto missed 12 extra valid cases in a synthetic replay. We kept the reader advisory.
 
 **Two proposals asked for the same SNS Root program.** [#137919](https://dashboard.internetcomputer.org/proposal/137919) carried an older Governance program. [#137920](https://dashboard.internetcomputer.org/proposal/137920) matched the [clean Root build](governor/rebuild124/). Phase 125 reproduced eight more filings across six components. All ten proposals were already closed.
 
@@ -24,7 +28,7 @@ Can a reviewer explain and verify an Internet Computer proposal before the Netwo
 
 | Question | Finding | Limits |
 | --- | --- | --- |
-| How large a model fit the trainer? | [555,263,128 parameters](reports/scaling.csv) completed two single-example updates. | The next width hit the per-message instruction limit on this workload. Training a useful model at that size remains untested. |
+| How large a model fit a single training call? | [555,263,128 parameters](reports/scaling.csv) completed two single-example updates. | The next width hit the instruction limit. Splitting the work reached [1,026,480,000](governor/scale126/measurements.json) in a simulator. Both are capacity tests. |
 | Did the small Transformer anticipate decisions? | [70 of 108](reports/evaluation.json) for a 163,968-parameter model. Naive Bayes got 73. | Predicting the vote cannot establish that the decision benefits ICP. |
 | Do technical checks help? | [Gen 2](governor/integrated68/) got 42/124 alone, 101/124 with checks and 104/124 using rules alone. | The combined reviewer made 8 unsafe approvals, down from 20 with rules alone. |
 | Can it verify a change? | [98 field predictions](governor/proof112/) matched recorded writes. Another 111 lacked direct evidence. | A field match covers one effect. Motions require [separate policy review](governor/policy113/). |
@@ -55,7 +59,7 @@ The diagram separates the live trial from research replays. C++ and WebAssembly 
 
 ## Quickstart
 
-Run all six frozen editions offline with Make, Node 24 and Python 3.12. Add GCC 14 and Zig 0.14.1 for `make bench-native`.
+Run all seven frozen editions offline with Make, Node 24 and Python 3.12. Add GCC 14 and Zig 0.14.1 for `make bench-native`.
 
 ~~~sh
 make bench
@@ -67,7 +71,7 @@ Or build a Linux container from the repository root and run the C++ and Wasm che
 docker build -t governance-bench . && docker run --rm --network none governance-bench
 ~~~
 
-[Historical suite](benchmarks/v1/) · [Claim tests](benchmarks/v2/) · [Action tests](benchmarks/v3/) · [Software traces](benchmarks/v4/) · [Source checks](benchmarks/v5/) · [Hourly verification](benchmarks/v6/) · [Independent reviewer guide](CONTRIBUTING.md) · [Lean and Motoko reproduction](governor/rebuild124/#reproduce-and-challenge)
+[Historical suite](benchmarks/v1/) · [Claim tests](benchmarks/v2/) · [Action tests](benchmarks/v3/) · [Software traces](benchmarks/v4/) · [Source checks](benchmarks/v5/) · [Hourly verification](benchmarks/v6/) · [Scale and safety](benchmarks/v7/) · [Independent reviewer guide](CONTRIBUTING.md) · [Lean and Motoko reproduction](governor/rebuild124/#reproduce-and-challenge)
 
 The badges show the latest applicable workflow runs on main. A passing test reproduces the known errors too.
 
