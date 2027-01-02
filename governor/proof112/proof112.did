@@ -1,0 +1,12 @@
+type V = vec nat;
+type Matrix = vec V;
+service : {
+  check: (ids: V, receipts: vec Matrix) -> (V) query;
+  checkpoint: () -> (record {
+                       proof: opt blob;
+                       wire: text;
+                     }) query;
+  generate: (ids: V) -> (vec Matrix) query;
+  mandate: (id: nat) -> (V) query;
+  predict: (rows: Matrix) -> (Matrix) query;
+}

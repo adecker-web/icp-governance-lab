@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-proof112
+    build:
+      steps:
+        - type: pre-built
+          path: proof112.wasm
