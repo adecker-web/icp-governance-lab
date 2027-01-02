@@ -1,0 +1,79 @@
+[
+  {
+    "id": 141307,
+    "family": "Motion",
+    "action": "Motion",
+    "target": "SNS services",
+    "unit": "flag",
+    "x": 0,
+    "y": 1,
+    "digest": "d3fba0e800714912050df27f7f44c4355ba4d486b35d7b98f2545516b216ebeb",
+    "note": "The motion requests a study. Imposing a fee would require a later decision."
+  },
+  {
+    "id": 143662,
+    "family": "Motion",
+    "action": "Motion",
+    "target": "DOXA swap",
+    "unit": "flag",
+    "x": 0,
+    "y": 1,
+    "digest": "412f7139e00d058d1bb2c863f8e7e68ee2bb529fc8f0b485a7886bce04ec67a7",
+    "note": "The motion requests protection and a fallback warning. Adoption alone could not restrict participation."
+  },
+  {
+    "id": 144151,
+    "family": "Motion",
+    "action": "Motion",
+    "target": "ckDOGE",
+    "unit": "months",
+    "x": 3,
+    "y": 1,
+    "digest": "a1be83e7909fe70cfc5b1da8973e1485a7831b57e66e696c5d8e24a30afcc482",
+    "note": "The requested withdrawal window starts when minting stops. The separate 12-month claim period follows the snapshot."
+  },
+  {
+    "id": 143733,
+    "family": "Upgrade",
+    "action": "InstallCode",
+    "target": "qoctq-giaaa-aaaaa-aaaea-cai",
+    "unit": "sha256",
+    "x": "8f65959b5a7fc4abcd82775d476be62c0abd8e2a9880c80ce58c234a9b57050f",
+    "y": 1,
+    "digest": "42b65c32bd7340ae03c4105e89b152eccbdf400a603a4c37f821ffc5ac3d36f7",
+    "note": "Compare the entire module hash in the filing. A match leaves the binary build and displayed behavior unverified."
+  },
+  {
+    "id": 144030,
+    "family": "Settings",
+    "action": "UpdateCanisterSettings",
+    "target": "mxzaz-hqaaa-aaaar-qaada-cai",
+    "unit": "bytes",
+    "x": 10,
+    "y": 1073741824,
+    "digest": "25be60f4cf228b70021fa287ad353d48c69573c697a1e51650ecd10c6674e404",
+    "note": "The filing sets a 10 GiB allocation for the ckBTC ledger. Current memory use requires a separate observation."
+  },
+  {
+    "id": 145763,
+    "family": "Registry",
+    "action": "UpdateStandardEngineReplicaVersion",
+    "target": "9d7a33f0c51d4e5a6d2cc6832e20944fd85abc24",
+    "unit": "bp",
+    "x": 80,
+    "y": 100,
+    "digest": "7e22a806fd57dfcc1c2563374781054c9678eb001eff48322170c660209d8b0d",
+    "note": "The requested rollout increased from 60% to 80% for this replica version. A subsequent proposal requested 100%."
+  },
+  {
+    "id": 144944,
+    "family": "Economics",
+    "action": "Motion",
+    "target": "Gen1 mainnet",
+    "unit": "node-months",
+    "x": 288,
+    "y": 24,
+    "digest": "984a7d2eb51d85253d43c979be707131b10fd09a993ff4f846f372bef800a107",
+    "note": "Nine providers, 288 mainnet nodes over 24 months. Exclude 48 optional nodes. This is a proposed quantity, with no payment implied."
+  }
+]

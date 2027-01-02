@@ -6,6 +6,7 @@ on:
       - '.github/workflows/icp-bench.yml'
       - 'benchmarks/**'
       - 'governor/ensemble120/**'
+      - 'governor/reason121/**'
       - 'governor/**/model.mjs'
       - 'src/**'
       - 'data/**'

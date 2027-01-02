@@ -1,0 +1,13 @@
+{
+  "initial": ["immediate fee", "automatic exclusion", "withdrawal window", "module hash", "memory allocation", "rollout progress", "mainnet capacity"],
+  "development": ["direct charge", "instant restriction", "redemption period", "wasm digest", "ram reservation", "deployment percentage", "renewal volume"],
+  "fields": [
+    [["immediate", "direct", "automatic"], ["fee", "charge", "levy"]],
+    [["automatic", "instant", "direct"], ["exclusion", "restriction", "ban"]],
+    [["withdrawal", "redemption", "redeeming"], ["window", "period", "duration"]],
+    [["module", "wasm", "binary"], ["hash", "digest", "checksum"]],
+    [["memory", "ram", "ledger memory"], ["allocation", "reservation", "quota"]],
+    [["rollout", "deployment", "replica rollout"], ["progress", "percentage", "share"]],
+    [["mainnet", "renewal", "mainnet renewal"], ["capacity", "volume", "quantity"]]
+  ]
+}

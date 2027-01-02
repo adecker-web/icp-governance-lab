@@ -11,6 +11,8 @@
 !governor/*/*.mjs
 !governor/*/*.json
 !governor/*/*.csv
+!governor/reason121/*.lean
+!governor/reason121/*.mo
 governor/build
 governor/deploy
 governor/node_modules

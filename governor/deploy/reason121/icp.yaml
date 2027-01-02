@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-reason121
+    build:
+      steps:
+        - type: pre-built
+          path: reason121.wasm

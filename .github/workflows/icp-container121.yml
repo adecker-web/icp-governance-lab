@@ -12,6 +12,7 @@ on:
       - 'governor/*/*.mjs'
       - 'governor/*/*.json'
       - 'governor/*/*.csv'
+      - 'governor/reason121/**'
       - 'src/**'
       - 'tools/**'
       - 'builds/**'

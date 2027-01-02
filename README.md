@@ -1,14 +1,18 @@
 # ICP Governance Lab
 
+[![Governance benchmarks](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-bench.yml/badge.svg?branch=main)](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-bench.yml)
+[![Offline Docker benchmark](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-container121.yml/badge.svg?branch=main)](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-container121.yml)
+[![Phase 121 Lean and Wasm](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-reason121.yml/badge.svg?branch=main)](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-reason121.yml)
+
 Can a reviewer explain and verify an Internet Computer proposal before the Network Nervous System (NNS) decides it? SSGI is testing whether independent AI reviewers could eventually replace stake-weighted governance and end governance staking. Today the Lab provides **one advisory reviewer with no voting power**.
 
-[Dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [90-day comparison](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?trial) · [Training and readiness](governor/ensemble120/STATUS.md) · [Handover requirements](MISSION.md) · [Phases 1–119](CHANGELOG.md)
+[Dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [90-day comparison](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?trial) · [Phase 120 readiness review](governor/ensemble120/STATUS.md) · [Handover requirements](MISSION.md) · [Phases 1–119](CHANGELOG.md) · [Contribute](CONTRIBUTING.md)
 
-## Phase 120 · Can five forecasts beat one?
+## Phase 121 · Can the reviewer verify a claim?
 
-[Compare forecasts](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?ensemble120) · [January CSV](governor/ensemble120/forecasts.csv) · [Methods and limitations](governor/ensemble120/) · [Certified record](governor/ensemble120/opening.json)
+[Try a case](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?reason121) · [Results and errors](governor/reason121/) · [Certified record](governor/reason121/opening.json) · [January forecasts from Phase 120](governor/ensemble120/)
 
-The Lab combined five estimates for six holder and provider measures over 7, 14 and 28 days. The blend had lower historical mean absolute error than Phase 118 in 10 of 18 comparisons. A simple median beat the blend in 10. **Phase 118 remains the reference.** The dashboard scores the three fixed forecast sets against the same observations on demand from January 10, 17 and 31, 2027 UTC.
+Seven corrections helped the reader identify **26 of 35 supported claims**, up from 18. Rules alone found 28. Both checked methods made zero false confirmations on 385 variations of seven filings. Omitting the wording check produced 52. The test covers individual fields and leaves performance on new proposals open.
 
 ## What the evidence shows
 
@@ -41,13 +45,21 @@ The diagram separates the live trial from research replays. C++ and WebAssembly 
 
 ## Quickstart
 
-From the repository root with Node 24, Python 3.12 and Make, run the frozen examples offline.
+Run both frozen editions offline with Make, Node 24 and Python 3.12. Add GCC 14 and Zig 0.14.1 for `make bench-native`.
 
 ~~~sh
 make bench
 ~~~
 
-Add GCC 14 and Zig 0.14.1 for `make bench-native`. See the [versioned benchmark suite](benchmarks/v1/) for scope and the [Training Lab instructions](governor/ensemble120/README.md#reproduce-the-results) for the full canister build. A passing run reproduces published mistakes as well as successes.
+Or build a Linux container from the repository root and run the C++ and Wasm checks offline.
+
+~~~sh
+docker build -t governance-bench . && docker run --rm --network none governance-bench
+~~~
+
+[Historical suite](benchmarks/v1/) · [Claim tests](benchmarks/v2/) · [Independent reviewer guide](CONTRIBUTING.md) · [Lean and Motoko reproduction](governor/reason121/#reproduce-the-lab)
+
+The badges show the latest applicable workflow runs on main. A passing test reproduces the known errors too.
 
 ## Project guide
 

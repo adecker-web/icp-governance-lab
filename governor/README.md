@@ -6,11 +6,11 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
-## Phase 120 · Can five forecasts beat one?
+## Phase 121 · Can the reviewer verify a claim?
 
-[Compare all three phases](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?ensemble120) · [Forecasts](ensemble120/forecasts.csv) · [Methods](ensemble120/) · [Training and readiness](ensemble120/STATUS.md) · [Earlier phases](HISTORY.md)
+[Explore the cases](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?reason121) · [Results and limitations](reason121/) · [Independent review](../CONTRIBUTING.md) · [January forecasts](ensemble120/) · [Earlier phases](HISTORY.md)
 
-Five methods contribute to 18 holder and provider forecasts. The blend beat Phase 118 in 10 of 18 comparisons and tied Phase 119 on the number of comparisons won. A simple median did better than the blend in 10. The [original trial](trial/) remains separate.
+The corrected reader and deterministic checks found 26 of 35 supported claims. Checks alone found 28. Both deferred cases with missing or conflicting evidence. These controlled tests of seven filings remain separate from the [90-day trial](trial/).
 
 ## Find an experiment
 
@@ -18,9 +18,9 @@ Five methods contribute to 18 holder and provider forecasts. The blend beat Phas
 | --- | --- |
 | Advisory review | [Original model](sgm/) · [Gen 2 training](gen51/) · [Integrated review](integrated68/) |
 | Understanding requests | [Registry changes](proof112/) · [Motions](policy113/) · [Economic evidence](policy114/) |
-| Forecasting | [Public ledger](forecast63/) · [Release timing](dissent110/) · [Phase 118](prediction118/) · [Phase 119](adaptive119/) |
+| Forecasting | [Public ledger](forecast63/) · [Release timing](dissent110/) · [Phase 118](prediction118/) · [Phase 119](adaptive119/) · [Phase 120](ensemble120/) |
 | Transition | [Recovery](integrated68/) · [Provider costs](effects116/) · [Holder and provider response](behavior117/) |
-| Testing | [Frozen suite](../benchmarks/v1/) · [Phase 120 reproduction](ensemble120/README.md#reproduce-the-results) · [Project history](../CHANGELOG.md) |
+| Testing | [Original suite](../benchmarks/v1/) · [Claim tests](../benchmarks/v2/) · [Phase 120 reproduction](ensemble120/README.md#reproduce-the-results) · [Project history](../CHANGELOG.md) |
 
 ## Phase 4 — Prospective trial
 

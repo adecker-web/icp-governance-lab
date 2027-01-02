@@ -1,0 +1,12 @@
+{
+  "input": {
+    "id": 144030,
+    "source": {
+      "id": 144030,
+      "digest": "25be60f4cf228b70021fa287ad353d48c69573c697a1e51650ecd10c6674e404"
+    },
+    "claim": "mxzaz-hqaaa-aaaar-qaada-cai | memory allocation = 10000000000 bytes"
+  },
+  "expected": "Contradiction",
+  "rationale": "Proposal 144030 allocates 10 GiB. Decimal gigabytes understate the requested allocation by 737418240 bytes."
+}
