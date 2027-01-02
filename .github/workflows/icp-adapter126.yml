@@ -1,0 +1,39 @@
+name: Phase 126 adapter training
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/icp-adapter126.yml'
+      - 'governor/scale126/fit*'
+      - 'governor/scale126/train.mjs'
+      - 'governor/scale126/inputs.mjs'
+      - 'governor/scale126/*.json'
+      - 'governor/watch125/changes.mjs'
+      - 'governor/rebuild124/programs.json'
+      - 'governor/rebuild124/results.json'
+      - 'governor/specialist/*.hpp'
+      - 'benchmarks/zig.txt'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Refit four projections from frozen hidden states and check all weights
+        working-directory: governor
+        run: |
+          set -euo pipefail
+          python3 -m pip install --only-binary=:all: --require-hashes --no-deps --no-cache-dir --target "$RUNNER_TEMP/compiler" -r ../benchmarks/zig.txt
+          export PATH="$RUNNER_TEMP/compiler/ziglang:$PATH"
+          CXX=g++-14 bash scale126/fit.sh
+          if [[ -f scale126/score.mjs ]];then node scale126/score.mjs --wasm;fi
+          git diff --exit-code
