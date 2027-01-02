@@ -202,13 +202,21 @@ jobs:
           set -euo pipefail
           if [ "${{ steps.check.outputs.due }}" = '0' ]; then node mix108/forward.mjs smoke; fi
           node mix108/forward.mjs prepare
+      - name: Prepare the read-only Phase 109 comparison
+        if: steps.check.outputs.due != '0' || github.event_name != 'schedule'
+        continue-on-error: true
+        timeout-minutes: 1
+        run: |
+          set -euo pipefail
+          if [ "${{ steps.check.outputs.due }}" = '0' ]; then node recall109/forward.mjs smoke; fi
+          node recall109/forward.mjs prepare
       - name: Append new forecasts on the data branch
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           gh auth setup-git
-          python3 stall89/publish.py publish --experts90 --trust91 --intent92 --adoption93 --context94 --calibrate95 --revise96 --compete97 --survival98 --adaptive99 --bounded100 --evidence101 --paired102 --direction103 --joint104 --transfer105 --event106 --timing107 --mix108
+          python3 stall89/publish.py publish --experts90 --trust91 --intent92 --adoption93 --context94 --calibrate95 --revise96 --compete97 --survival98 --adaptive99 --bounded100 --evidence101 --paired102 --direction103 --joint104 --transfer105 --event106 --timing107 --mix108 --recall109
       - name: Confirm publication window
         run: date -u +%FT%TZ
       - name: Watch Phase 106 competing deployments
@@ -244,6 +252,15 @@ jobs:
           set -euo pipefail
           if [ "${{ steps.monitor.outputs.sampled }}" != 'true' ]; then python3 -S intent92/fetch.py; fi
           node mix108/watch.mjs
+
+      - name: Check Phase 109 review requests
+        if: steps.monitor.outputs.sampled == 'true' || github.event_name != 'schedule'
+        continue-on-error: true
+        timeout-minutes: 3
+        run: |
+          set -euo pipefail
+          if [ "${{ steps.monitor.outputs.sampled }}" != 'true' ]; then python3 -S intent92/fetch.py; fi
+          node recall109/watch.mjs
 
   finish:
     needs: forecast
