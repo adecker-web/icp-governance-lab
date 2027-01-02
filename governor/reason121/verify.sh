@@ -17,6 +17,7 @@ bash tests/reason121-wasi.sh
 node tests/reason121-local.mjs
 python3 reason121/audit.py
 node tests/reason121.mjs
+node tests/reason121-nns.mjs
 node tests/reason121-ui.mjs
 node tests/ensemble120-ui.mjs
 node tests/adaptive119-ui.mjs
@@ -24,6 +25,7 @@ node tests/prediction118-ui.mjs
 node build-ui.mjs
 if [[ "$#" == 1 && "$1" == --live ]];then
  node reason121/sources.mjs --refresh
+ node reason121/nns.mjs
  node ensemble120/control.mjs
 fi
 if (( $# ));then node reason121/live.mjs;fi

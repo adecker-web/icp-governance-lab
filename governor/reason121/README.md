@@ -25,6 +25,12 @@ The unchecked comparison retains source, target, unit and value checks. Omitting
 
 The two extra reader misses came from ties on “automatic fee” and “direct exclusion.” Both methods missed “instant service cost,” “immediate participation block,” “time to redeem,” “release fingerprint,” “reserved space,” “update fraction” and “contracted node time.” Each missed phrase affected a matching and a conflicting value. Reserve future testing for separately authored claims on new filings. Do not count fixes to these public examples as new evidence of generalization.
 
+## Direct source checks
+
+On January 2, 2027 the [direct NNS comparison](nns.mjs) matched the selected fields of all four motions, the settings request and the registry rollout. The direct query returned no record for upgrade #143733. Its module hash comes from the [public archive](https://ic-api.internetcomputer.org/api/v3/proposals/143733). All seven records matched that archive. The checks compare the specific fields listed in the adapter. A signed query response is separate from the experiment certificate.
+
+Run `node reason121/nns.mjs` from `governor/` after setup to list the matched and absent IDs. Any mismatch or query failure stops the command. Use `--require-all` to return exit 2 when any record is absent. Historical availability can change.
+
 ## Evidence and computation
 
 The [source adapter](sources.mjs) uses archived NNS records from Phase 112 and checks selected fields against the public ICP Dashboard archive on request. The named proposals are real. The test claims are synthetic. The two policy flags encode human interpretations of the motion and summary. A request to study fees or seek a restriction cannot impose either by itself. The economic calculation uses 288 proposed mainnet nodes for 24 months, excluding optional nodes. It says nothing about realized spending.
@@ -46,6 +52,6 @@ python3 rapid/deps.py
 bash reason121/verify.sh
 ~~~
 
-The first three commands fetch dependencies including Motoko 2.3.1. The final command works offline after setup. Append `--lab` to query the deployed record. Append `--live` instead to also compare the seven archive records and check the department controllers. Neither option writes to ICP. Source availability can change.
+The first three commands fetch dependencies including Motoko 2.3.1. The final command works offline after setup. Append `--lab` to query the deployed record. Append `--live` instead to also compare the seven archive records, query the NNS directly and check the department controllers. Neither option writes to ICP. Source availability can change.
 
 The [lock](lock.json) records the protocol commit and input hashes. The [manifest](manifest.json) binds that lock, the Wasm and the output. The generated `build/121/cases.json` contains input cases, indices and keys. The [result](results.json) rows contain initial and corrected field guesses, the four findings in table order and a reason code. Findings are 0 for defer, 1 for contradiction and 2 for match. Summary rows give total, exact, supported, supported found, false confirmations, contradictions and deferrals. A release commit provides the version boundary.
