@@ -1,0 +1,32 @@
+import assert from 'node:assert/strict';
+import {design,calibration,labels,choose,fit,features,rule,predict,normalize} from './reader.mjs';
+import {grade,counts,operation} from './score.mjs';
+import train from '../../benchmarks/v3/train-titles.json' with {type:'json'};
+import dev from '../../benchmarks/v3/development-titles.json' with {type:'json'};
+import {readFileSync as read} from 'node:fs';
+for(const [rows,start,end,n] of [[train,134001,135200,847],[dev,135201,135800,467]]){
+ assert.equal(rows.length,n);
+ assert(rows.every(([id,t],i)=>id>=start&&id<=end&&typeof t==='string'&&(!i||id>rows[i-1][0])));
+}
+assert.equal(design.misses.length,44);assert.equal(design.templates,105);
+assert.equal(design.corrected,141);
+assert.deepEqual(design.learned,[75,40,1]);
+assert.equal(design.repair,217);assert.equal(design.validation,250);
+assert.deepEqual(choose([1,99,0],[55,5]),0);
+assert.deepEqual(choose([1,75,40],design.learned),1);
+assert.deepEqual(fit([]),[101,40,0]);
+assert.equal(rule('Remove 5 Fake Node Providers'),0);
+assert.equal(rule('Remove Node Provider Example'),labels.indexOf('AddOrRemoveNodeProvider'));
+assert.equal(normalize('Update subnet tdb26 to replica version 35f3948'),normalize('Update subnet 4zbus to replica version abcdeff'));
+assert.deepEqual(predict(features('')), [0,0,0,0]);
+const scored=calibration.map((v,i)=>[i+1,...v.slice(0,9),...predict(v),v[9]]);
+assert.deepEqual(counts(scored).slice(0,4).map(r=>r.slice(3)),[[243,0,7],[170,0,80],[171,0,79],[244,0,6]]);
+const rows=scored.map(r=>r.slice(0,14));
+const key=scored.map(r=>[r[0],labels[r[14]],null]);
+assert.deepEqual(grade(rows,key),scored);
+assert.throws(()=>grade(rows,key.toReversed()));
+assert.throws(()=>grade(rows,key.slice(1)));
+for(const a of [[1,'ManageNeuron',null],[1,'ExecuteNnsFunction',null],[1,'Motion','stray']])assert.throws(()=>operation(a));
+assert.equal(grade([rows[0]],[[1,'UnseenAction',null]])[0][14],-1);
+assert(!read('blind122/reader.mjs','utf8').includes('exam-'));
+console.log('847 early titles, 217 correction cases, 250 validation cases. Threshold and key checks passed.');
