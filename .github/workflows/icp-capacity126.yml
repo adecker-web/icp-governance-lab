@@ -1,0 +1,45 @@
+name: Phase 126 split trainer in PocketIC
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/icp-capacity126.yml'
+      - 'governor/scale126/capacity*'
+      - 'src/model.hpp'
+      - 'data/lm-train.json'
+      - 'benchmarks/zig.txt'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        width: [8256, 11200]
+    env:
+      WIDTH: ${{ matrix.width }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Compare native SGD, local Wasm and ordered PocketIC calls
+        working-directory: governor
+        run: |
+          set -euo pipefail
+          npm ci --ignore-scripts --no-fund --no-audit
+          python3 -m pip install --only-binary=:all: --require-hashes --no-deps --no-cache-dir --target "$RUNNER_TEMP/compiler" -r ../benchmarks/zig.txt
+          export PATH="$RUNNER_TEMP/compiler/ziglang:$PATH"
+          mkdir -p build/126
+          curl -fsSL --retry 3 https://github.com/dfinity/pocketic/releases/download/16.0.0/pocket-ic-x86_64-linux.gz -o build/126/pic.gz
+          echo "268ba79ec7fe9a563a575adf4983c69627093cce2711d142e476cdc7ad04249e  build/126/pic.gz" | sha256sum -c -
+          gzip -dc build/126/pic.gz > build/126/pocket-ic
+          chmod +x build/126/pocket-ic
+          CXX=g++-14 python3 scale126/capacity.py "$WIDTH"
+          node scale126/capacity.mjs "$WIDTH" --pic
