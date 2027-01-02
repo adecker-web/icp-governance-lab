@@ -1,0 +1,45 @@
+name: Phase 125 historical source builds
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/icp-replay125.yml'
+      - 'governor/watch125/build.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 65
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - revision: '1377da9b6cec9d1b050864a44540311ae4be77d0'
+            roles: '124'
+          - revision: '83923a194d39835e8a7d9549f9f0831b962a60c2'
+            roles: '356'
+          - revision: '00e4d8e3ee6081c1862e6119d63cffa76bd4af3d'
+            roles: '12'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          path: lab
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: dfinity/ic
+          ref: ${{ matrix.revision }}
+          persist-credentials: false
+          path: upstream
+      - name: Compile the pinned canisters from source
+        working-directory: upstream
+        env:
+          REVISION: ${{ matrix.revision }}
+          ROLES: ${{ matrix.roles }}
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends libclang-18-dev libunwind-dev liblmdb-dev protobuf-compiler lld libusb-1.0-0-dev
+          python3 -I ../lab/governor/watch125/build.py "$REVISION" "$ROLES"
