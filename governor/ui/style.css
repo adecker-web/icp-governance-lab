@@ -5235,3 +5235,66 @@ main.p72{max-width:1260px;padding-bottom:48px}
  .p116 #motion116{font-size:13px}
  .p116 .box47 table :is(th,td){font-size:10px}
 }
+
+/* Phase 117 */
+.p117 .split117,.p117 .pair117,.p117 .filter117{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.p117 .split117{grid-template-columns:minmax(0,1.28fr) minmax(362px,1fr);gap:clamp(24px,3.8vw,54px);align-items:start}
+.p117 #change117{font-size:clamp(30px,3.2vw,46px);letter-spacing:-.046em;margin:6px 0}
+.p117 .box47 #transition117{margin:6px 0 20px}
+.p117 .keys117,.p117 .range117,.p117 .links117,.p117 .verify117{display:flex;align-items:center;gap:8px 18px;flex-wrap:wrap;font-size:13px}
+.p117 .keys117 span:before{content:'';display:inline-block;width:10px;height:10px;border-radius:2px;background:#12755c;margin-right:6px}
+.p117 .keys117 span+span:before{background:#b55d2b}
+.p117 .keys117 small{margin-left:auto;font-size:12px;color:var(--muted)}
+.p117 #chart117 svg{width:100%;display:block;margin:6px auto 0;fill:var(--muted);font-size:13px}
+.p117 .range117 input{flex:1;min-width:110px;accent-color:var(--accent)}
+.p117 .band117{display:grid;gap:3px;font-size:14px;margin:15px 0 0;padding:13px 16px;border-radius:8px;background:#eaf5ef;color:#17483b}
+.p117 .controls117{background:#f6f9f7;border-radius:13px;padding:clamp(15px,1.8vw,24px);border:1px solid #dfe9e3}
+.p117 .controls117 h3{font-size:20px;letter-spacing:-.03em}
+.p117 .controls117 p,.p117 .pair117 p{font-size:14px;margin:6px 0 12px}
+.p117 .box47 label{font-size:14px;font-weight:610;color:#254e44}
+.p117 #presets117{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:14px 0}
+.p117 .box47 button{background:white;border:1px solid #adccbc;color:#165744;padding:9px 12px;font-size:14px;border-radius:8px;text-align:center}
+.p117 .box47 button[aria-pressed=true]{background:#105641;color:white;border-color:#105641}
+.p117 .box47 select,.p117 .box47 input[type=number]{display:block;min-width:0;width:100%;background:white;color:var(--ink);font-size:15px;font-weight:540;border:1px solid #adc9bc;border-radius:7px;padding:7px 10px}
+.p117 .box47 select{margin:5px 0 8px}
+.p117 .box47 input[type=number]{text-align:right}
+.p117 #inputs117 label{display:grid;grid-template-columns:1fr 92px;gap:10px;padding:5px 0;align-items:center}
+.p117 .verify117{margin-top:10px;gap:8px 12px}
+.p117 .verify117 span{flex:1;min-width:120px}
+.p117 .threshold117{margin:22px 0 6px;padding:12px 16px;border-left:3px solid #b8713e;background:#fff7ed;color:#603f24;border-radius:0 8px 8px 0;font-size:14px}
+.p117 .threshold117 b{margin-right:7px}
+.p117 .filter117{margin:18px 0 10px}
+.p117 .pair117 article{padding:18px 20px;border-radius:12px;border:1px solid var(--line)}
+.p117 .pair117 strong{display:block;font-size:30px;letter-spacing:-.04em;margin-top:6px}
+.p117 .pair117 p{margin:8px 0 0}
+.p117 .box47 :is(#caution117,#receipt117){font-size:14px;color:var(--muted)}
+.p117 details,.p117 .links117{margin-top:15px}
+.p117 .box47 table :is(th,td):not(:first-child){text-align:right}
+.p117 .box47 table{font-variant-numeric:tabular-nums}
+@media(max-width:990px){
+ .p117 .split117{grid-template-columns:100%}
+ .p117 #chart117 svg{max-width:570px}
+ .p117 .keys117 small{margin-left:0}
+}
+@media(max-width:680px){
+ .p117 .hero h1{font-size:30px}
+ .p117 .pair117,.p117 .filter117{grid-template-columns:100%;gap:9px}
+ .p117 .pair117 article{padding:14px}
+ .p117 .box47 table :is(th,td){font-size:11px;padding:8px 2px}
+ .p117 .box47 button{font-size:13px;padding:10px 4px}
+ .p117 .box47 #verify117{padding:9px 12px}
+ .p117 .box47 label{font-size:13px}
+ .p117 .box47 select,.p117 .box47 input[type=number]{font-size:16px}
+ .p117 .keys117{gap:6px 12px}
+ .p117 #inputs117 label{grid-template-columns:1fr 80px}
+ .p117 .threshold117 b{display:block;margin-bottom:5px}
+}
+@media(max-width:380px){
+ .p117 .box47 table :is(th,td){font-size:10px}
+ .p117 .box47 button{font-size:12px}
+ .p117 .controls117{padding:11px}
+ .p117 .box47{padding:13px}
+}
+.p117 .box47 #offer117{font-size:13px;line-height:1.45}
+.p117 .band117 b{font-weight:550}
+.p117 #allLimit117{display:block;margin-top:4px}

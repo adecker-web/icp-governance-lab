@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 117 · Would ending staking still lower supply?
+
+[Try the response calculator](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?behavior117) · [Evidence and results](governor/behavior117/) · [Read-only Training Lab](https://dashboard.internetcomputer.org/canister/qz4lf-pyaaa-aaaeo-qabrq-cai)
+
+Ending new staking rewards immediately leaves less modeled supply than continued staking in all eight cases from year 6 through year 20. Earlier payouts, higher replacement costs and lower demand delay that point to year 10 in one illustration and year 19 in a more severe one. All 19 providers in the first readiness group recorded positive base rewards for 150 days. The observed data cannot tell us which response to ending staking is most likely.
+
 ## Phase 116 · How much did two reward rules change issuance?
 
 [Replay the policies](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?effects116) · [Method and results](governor/effects116/) · [Read-only Training Lab](https://dashboard.internetcomputer.org/canister/q65nr-caaaa-aaaeo-qabra-cai)

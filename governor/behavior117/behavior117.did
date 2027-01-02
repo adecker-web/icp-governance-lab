@@ -1,0 +1,12 @@
+type Row = vec int;
+type Grid = vec Row;
+service : {
+  checkpoint: () -> (record {
+                       proof: opt blob;
+                       wire: text;
+                     }) query;
+  compare: (x: Row) -> (Grid) query;
+  holders: () -> (Grid) query;
+  providers: () -> (Grid) query;
+  simulate: (x: Row) -> (Grid) query;
+}

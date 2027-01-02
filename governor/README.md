@@ -6,6 +6,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 117 · Would ending staking still lower supply?
+
+[Try the response calculator](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?behavior117) · [Evidence and results](behavior117/) · [Read-only Training Lab](https://dashboard.internetcomputer.org/canister/qz4lf-pyaaa-aaaeo-qabrq-cai)
+
+Ending new staking rewards immediately leaves less modeled supply than continued staking in all eight cases from year 6 through year 20. Earlier payouts, higher replacement costs and lower demand delay that point to year 10 in one illustration and year 19 in a more severe one. All 19 providers in the first readiness group recorded positive base rewards for 150 days. The observed data cannot tell us which response to ending staking is most likely.
+
 ## Phase 116 · How much did two reward rules change issuance?
 
 [Replay the policies](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?effects116) · [Method and results](effects116/) · [Read-only Training Lab](https://dashboard.internetcomputer.org/canister/q65nr-caaaa-aaaeo-qabra-cai)
