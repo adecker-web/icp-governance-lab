@@ -1,0 +1,11 @@
+import {readFileSync as read,writeFileSync as write} from 'node:fs';
+import assert from 'node:assert/strict';
+import {names,revise} from './revision.mjs';
+import {hash} from '../proof112/io.mjs';
+const root='build/122/';
+const titles=JSON.parse(read(root+'repeat-titles.json'));
+assert(titles.length&&titles.length<=1000);
+assert(titles.every(([id,t],i)=>id>=138001&&id<=139000&&typeof t==='string'&&(i===0||id>titles[i-1][0])));
+const body=JSON.stringify({titles:hash(JSON.stringify(titles)),names,predictions:revise(titles)})+'\n';
+write(root+'repeat-predictions.json',body);
+console.log('Second window predictions',titles.length,hash(body));
