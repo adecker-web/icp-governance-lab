@@ -1,0 +1,42 @@
+[
+  {
+    "rev": "f8ed7058fec7919727fbe5a41ff955795048486b",
+    "path": "rs/node_rewards/canister/src/canister/mod.rs",
+    "sha256": "1981b6e8256e2891351bfc1e321615df0bde4370ce4a40d1f52ee7b30e9c9684"
+  },
+  {
+    "rev": "6590c85f0688693e0b3a93d89f47ca4b99c2bd76",
+    "path": "rs/node_rewards/canister/src/canister/mod.rs",
+    "sha256": "e0c2d46c351f74e209590c2431767a1d77b5c0f2b35f6bcf409b9e85419598bd"
+  },
+  {
+    "rev": "fc79106bd7662b690ccfce113ce66008fb17eb0a",
+    "path": "rs/node_rewards/canister/src/canister/mod.rs",
+    "sha256": "3faa0c2652c08084d9c2c568bb4d3aeb8500223884abe1436d4dee7586571a2a"
+  },
+  {
+    "rev": "5ec6c4cd04236a30930f57463a272b41ec093127",
+    "path": "rs/node_rewards/canister/src/canister/mod.rs",
+    "sha256": "6a5e17f301daab4114722db9fd4137372ebdf273dbb06d78a7dfe1c99d21b769"
+  },
+  {
+    "rev": "0e0e15dbf24b6a0d9a1b7bba459d087eb5cd7125",
+    "path": "rs/node_rewards/canister/src/canister/mod.rs",
+    "sha256": "ee4dc0f9fe655de9df5602b3749ee226793dbe003557fc9a19a747655714af5e"
+  },
+  {
+    "rev": "87617d5fda3b2c8ec0919293a5f1e3a068b07f43",
+    "path": "rs/node_rewards/canister/src/canister/mod.rs",
+    "sha256": "9d8008f1f97fac65a824504d4a9ab9552ad6b9c4f102e84b5225ad51f3464060"
+  },
+  {
+    "rev": "00054dfbe14b9dba1e1b516839c66aadda04a78b",
+    "path": "rs/nns/sns-wasm/src/sns_wasm.rs",
+    "sha256": "1a7562bd4d15026ab620ee9a655f9eb3288e1fe084c2f0d119264c6a7c03393c"
+  },
+  {
+    "rev": "8aa4680e378f3248e7e7b9b8237915aded999bd9",
+    "path": "rs/nns/sns-wasm/src/sns_wasm.rs",
+    "sha256": "1b70bf6a79ce2e0448bb9cb547acc51b3fb935c9778f9786b0a6757466fbef00"
+  }
+]
