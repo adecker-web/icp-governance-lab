@@ -18,6 +18,8 @@ on:
       - 'governor/rebuild124/**'
       - 'governor/watch125/**'
       - 'governor/scale126/**'
+      - 'governor/risk127/**'
+      - '.github/workflows/icp-timer127.yml'
       - 'src/**'
       - 'tools/**'
       - 'builds/**'

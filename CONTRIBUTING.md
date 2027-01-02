@@ -10,7 +10,7 @@ Use a clean checkout. Record `git rev-parse HEAD`, your platform, command and co
 docker build -t governance-bench . && docker run --rm --network none --read-only --tmpfs /tmp:exec,size=2g governance-bench
 ~~~
 
-The build downloads public packages. The non-root run uses no network, credentials or host mounts. It runs `make bench-native`, including [v1](benchmarks/v1/), [v2](benchmarks/v2/), [v3](benchmarks/v3/), [v4](benchmarks/v4/), [v5](benchmarks/v5/) and [v6](benchmarks/v6/), the C++ trainer and demo Wasm. To skip compilation, append `make bench` to the Docker command. The image pins the Node and Ubuntu base digests and Zig 0.14.1 wheel hashes. It checks Node 24, Python 3.12 and GCC 14. Ubuntu package updates can change patch versions. CI exercises Linux x86-64. Arm64 wheels are included in the hash list but have no CI run.
+The build downloads public packages. The non-root run uses no network, credentials or host mounts. It runs `make bench-native`, including [v1](benchmarks/v1/), [v2](benchmarks/v2/), [v3](benchmarks/v3/), [v4](benchmarks/v4/), [v5](benchmarks/v5/), [v6](benchmarks/v6/), [v7](benchmarks/v7/) and [v8](benchmarks/v8/), the C++ trainer and demo Wasm. To skip compilation, append `make bench` to the Docker command. The image pins the Node and Ubuntu base digests and Zig 0.14.1 wheel hashes. It checks Node 24, Python 3.12 and GCC 14. Ubuntu package updates can change patch versions. CI exercises Linux x86-64. Arm64 wheels are included in the hash list but have no CI run.
 
 Alternatively, run `make bench` locally with Make, Python 3.12 and Node 24. Run `CXX=g++-14 make bench-native` with Zig 0.14.1 on PATH. See [Lab verification](governor/rebuild124/#reproduce-and-challenge) for the separate Lean, Motoko and certificate checks.
 
@@ -67,6 +67,12 @@ For an independently operated mirror, build the [read-only Lab](governor/rebuild
 Use the [v6 guide](benchmarks/v6/) and [public evidence history](https://github.com/adecker-web/icp-governance-lab/commits/phase125-evidence/). Compare the recorded action with your own NNS read, build the same role and revision on a disposable runner and record when the report became visible to you. Report missed or late cases too. Do not modify the evidence branch, old forecasts or locked examples.
 
 To compare an independently controlled Lab, rebuild the [query-only module](governor/watch125/watch125.did), check the [manifest](governor/watch125/manifest.json) and use a new project under your own identity. From `governor/`, run `node watch125/peer.mjs <your-canister-id>`. Disclose shared ownership and infrastructure even if controller keys differ.
+
+## Verify a Phase 127 replica
+
+Follow the [v8 replay](benchmarks/v8/) from a clean checkout. Compare the [release digests](governor/risk127/manifest.json) and the [query interface](governor/risk127/risk127.did). From `governor/`, run `node risk127/peer.mjs` to verify SSGI's Lab and compare the seven department controllers. Operators with their own resources and independent mappings can install the identical query-only Wasm in their own project and pass their canister ID as an extra argument. The comparison checks code, certified data, timestamps and controller overlap. It does not establish beneficial ownership.
+
+For an outside challenge, collect public, later release notes and source evidence before labeling. Keep notes and requested programs separate from the answer key. Commit the collection criteria and expected evaluation budget before scoring. Report the word overlap baseline, both kinds of ranking error, tied cases and all missing sources. Keep challenges outside the frozen edition until another reviewer has checked them. The [signature test](governor/tests/risk127-attest.mjs) uses temporary keys only.
 
 ## Keep the phase history together
 

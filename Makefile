@@ -42,6 +42,7 @@ bench:
 	python3 -I -B benchmarks/v6/post.py
 	python3 -I -B benchmarks/v6/build.py
 	node benchmarks/v7/replay.mjs
+	node benchmarks/v8/replay.mjs
 
 bench-native:
 	python3 benchmarks/v1/bench.py --native
@@ -53,3 +54,4 @@ bench-native:
 	python3 -I -B benchmarks/v6/post.py
 	python3 -I -B benchmarks/v6/build.py
 	node benchmarks/v7/replay.mjs
+	node benchmarks/v8/replay.mjs

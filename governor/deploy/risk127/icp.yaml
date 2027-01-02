@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-risk127
+    build:
+      steps:
+        - type: pre-built
+          path: risk127.wasm

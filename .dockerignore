@@ -25,6 +25,7 @@
 !governor/rebuild124/source.sh
 !governor/watch125/*
 !governor/scale126/*
+!governor/risk127/*
 !governor/specialist/*.hpp
 !governor/specialist/weights.S
 !governor/specialist/pack.py
@@ -40,3 +41,4 @@ governor/node_modules
 !.github/workflows/icp-kernels125.yml
 !.github/workflows/icp-capacity126.yml
 !.github/workflows/icp-adapter126.yml
+!.github/workflows/icp-timer127.yml
