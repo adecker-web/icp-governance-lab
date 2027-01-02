@@ -55,3 +55,7 @@ Begin with [the offline replay and full build](governor/trace123/#reproduce-and-
 To compare another installation, use a clean checkout with its own mappings. Build the [read-only module](governor/trace123/trace123.did) and check its [expected digest](governor/trace123/manifest.json). Bundle it with `(cd deploy/trace123 && icp project bundle --output ../../build/123/replica.tar.gz)`. This step makes no deployment. A volunteer who operates an isolated copy on their own infrastructure can compare it with `node trace123/peer.mjs "$PEER_ID"` using the new canister ID. Record the exact revision, UTC time, controller overlap, missing evidence and relationships affecting independence. A matching build is evidence of reproduction. Independent judgment also needs a separate implementation and separately selected cases.
 
 An especially useful challenge would be a fresh, pre-decision comparison between the proposed bytes, publisher manifest and an independent build from source. Avoid placing credentials, private keys or binary downloads in a contribution.
+
+## Keep the phase history together
+
+For each new phase, add the guide under `governor/`, link its page on the dashboard and feature it in the root README. Add its heading, links and result above the previous phase in [the complete history](CHANGELOG.md). From the repository root run `python3 tools/history.py --write` to rebuild the numbered links, then `python3 tools/history.py` to check every phase. The benchmark workflow runs this check on GitHub.

@@ -6,7 +6,11 @@
 
 Can a reviewer explain and verify an Internet Computer proposal before the Network Nervous System (NNS) decides it? SSGI is testing whether independent AI reviewers could eventually replace stake-weighted governance and end governance staking. Today the Lab provides **one advisory reviewer with no voting power**.
 
-[Dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [90-day comparison](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?trial) · [Phase 120 readiness review](governor/ensemble120/STATUS.md) · [Handover requirements](MISSION.md) · [Phases 1–119](CHANGELOG.md) · [Contribute](CONTRIBUTING.md)
+[Dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [90-day comparison](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?trial) · [Phase 120 readiness review](governor/ensemble120/STATUS.md) · [Handover requirements](MISSION.md) · [Contribute](CONTRIBUTING.md)
+
+<!-- phase-index -->
+[**All phases 1–123**](CHANGELOG.md) · [Phase 123](governor/trace123/) · [Phase 122](governor/blind122/) · [Phase 121](governor/reason121/) · [Phase 120](governor/ensemble120/)
+<!-- /phase-index -->
 
 ## Phase 123 · From proposal to running code
 
