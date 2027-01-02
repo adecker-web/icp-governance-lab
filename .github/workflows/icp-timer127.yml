@@ -1,0 +1,49 @@
+name: Phase 127 timer training in PocketIC
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/icp-timer127.yml'
+      - 'governor/risk127/**'
+      - 'governor/scale126/fit.cpp'
+      - 'benchmarks/zig.txt'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Refit adapter and check automatic recovery at both output precisions
+        working-directory: governor
+        run: |
+          set -euo pipefail
+          npm ci --ignore-scripts --no-fund --no-audit
+          python3 -m pip install --only-binary=:all: --require-hashes --no-deps --no-cache-dir --target "$RUNNER_TEMP/compiler" -r ../benchmarks/zig.txt
+          export PATH="$RUNNER_TEMP/compiler/ziglang:$PATH"
+          mkdir -p build/127
+          curl -fsSL --retry 3 https://github.com/dfinity/pocketic/releases/download/16.0.0/pocket-ic-x86_64-linux.gz -o build/127/pic.gz
+          echo "268ba79ec7fe9a563a575adf4983c69627093cce2711d142e476cdc7ad04249e  build/127/pic.gz" | sha256sum -c -
+          gzip -dc build/127/pic.gz > build/127/pocket-ic
+          chmod +x build/127/pocket-ic
+          CXX=g++-14 bash risk127/fit.sh
+          node risk127/score.mjs --wasm
+          node risk127/timer-test.mjs
+          if test -f risk127/timers.json; then
+            node risk127/timer.mjs --verify
+          else
+            node risk127/timer.mjs
+          fi
+          echo "TIMER127 $(cat build/127/timers.json)"
+          git diff --exit-code
+          echo "### Phase 127 · timer training" >> "$GITHUB_STEP_SUMMARY"
+          wc -c build/127/fit build/127/fit.wasm build/127/timer.wasm >> "$GITHUB_STEP_SUMMARY"
+          node -e 'for(const t of require("./build/127/timers.json"))console.log(t.bits+" bit · "+t.calls+" epochs · "+t.peak+" peak and "+t.total+" total instructions before checkpoint writes. 3 upgrades passed.")' >> "$GITHUB_STEP_SUMMARY"
