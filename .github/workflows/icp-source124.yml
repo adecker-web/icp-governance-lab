@@ -1,0 +1,35 @@
+name: Phase 124 SNS Root source build
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/icp-source124.yml'
+      - 'governor/rebuild124/source.sh'
+      - 'governor/rebuild124/check_root.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reconstruct:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          path: lab
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: dfinity/ic
+          ref: 2407385056dbcd1d5eb15b84a9c0cd5f511ff997
+          persist-credentials: false
+          path: upstream
+      - name: Build the stamped Root target from a clean checkout
+        working-directory: upstream
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends libclang-18-dev libunwind-dev liblmdb-dev protobuf-compiler lld libusb-1.0-0-dev
+          bash ../lab/governor/rebuild124/source.sh
+      - name: Compare locally built gzip to both NNS filings
+        run: python3 lab/governor/rebuild124/check_root.py upstream/bazel-bin/rs/sns/root/sns-root-canister.wasm.gz
