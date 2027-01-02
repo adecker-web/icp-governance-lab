@@ -40,11 +40,23 @@ const check=w=>{
 // Keep all GitHub reads path-restricted. Reject extra origins, wildcards
 // and duplicate directives even when the required URLs are present.
 const headers=read('ui/_headers','utf8');
-const directives=[...headers.matchAll(/\bconnect-src\s+([^;\n]+)/gi)];
-assert.equal(directives.length,1);
 const docket='https://raw.githubusercontent.com/adecker-web/icp-governance-lab/b5a03bdb4e89e9b9aaa870f2ae734a117a844820/governor/meaning70/register.json';
 const directory='https://raw.githubusercontent.com/adecker-web/icp-governance-lab/main/governor/integrated68/calls/';
-assert.deepEqual(directives[0][1].trim().split(/\s+/),['https://icp-api.io',feed,docket,directory]);
+// Phase 118 added five exact archive fields for delayed outcome checks.
+// Keep this independent of both the application URL builder and the deployed headers.
+const archive='https://ic-api.internetcomputer.org/api/v3/governance-metrics/governance_';
+const metrics=['total_locked_e8s','dissolved_neurons_e8s','total_staked_e8s',
+ 'total_maturity_e8s_equivalent','total_staked_maturity_e8s_equivalent'].map(k=>archive+k);
+function checkSources(text){
+ const directives=[...text.matchAll(/\bconnect-src\s+([^;\n]+)/gi)];
+ assert.equal(directives.length,1);
+ assert.deepEqual(directives[0][1].trim().split(/\s+/),['https://icp-api.io',...metrics,feed,docket,directory]);
+}
+checkSources(headers);
+for(const other of ['*','https://ic-api.internetcomputer.org',archive+'other',metrics[0]+' https://example.org']){
+ assert.throws(()=>checkSources(headers.replace(metrics[0],other)));
+}
+assert.throws(()=>checkSources(headers+'; connect-src *;'));
 const win=page();
 let reads=0;
 await startOutlook64(win.document,win,null,null,async()=>({data,rows}),async(wire,index,x)=>{
