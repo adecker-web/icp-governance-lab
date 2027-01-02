@@ -6,6 +6,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 112 · What does a yes vote change?
+
+[Compare motions, settings and upgrades](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?proof112) · [Study and evidence](proof112/) · [Wording test](proof112/wording.json) · [Read-only ledger](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)
+
+The Lab separates a policy request from the action that implements it. For 216 registry requests, the checker confirmed 98 field changes, all matching observed writes. It held 111 for missing direct evidence, flagged five invalid changes and found two conditional results. The trained reader classified only 101 of 216 reworded titles on its first try. Phase 112 also fell short of Phase 110 on release timing. It remains in research with no voting authority.
+
 ## Phase 111 · Checking the governor against the proposed change
 
 [Try a rollout review](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?counsel111) · [Study and evidence](counsel111/) · [Participation self-play](counsel111/selfplay.json) · [Read-only ledger](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)

@@ -4,6 +4,12 @@
 
 [**Open the public dashboard**](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [Governor source and build instructions](governor/) · [First 208 reviews](governor/reports/initial-reviews.csv) · [Offline review exercise](docs/review-pilot.html)
 
+## Phase 112 · What does a yes vote change?
+
+[Compare motions, settings and upgrades](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?proof112) · [Study and evidence](governor/proof112/) · [Wording test](governor/proof112/wording.json) · [Read-only ledger](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)
+
+The Lab separates a policy request from the action that implements it. For 216 registry requests, the checker confirmed 98 field changes, all matching observed writes. It held 111 for missing direct evidence, flagged five invalid changes and found two conditional results. The trained reader classified only 101 of 216 reworded titles on its first try. Phase 112 also fell short of Phase 110 on release timing. It remains in research with no voting authority.
+
 ## Phase 111 · Checking the governor against the proposed change
 
 [Try a rollout review](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?counsel111) · [Study and evidence](governor/counsel111/) · [Participation self-play](governor/counsel111/selfplay.json) · [Read-only ledger](https://github.com/adecker-web/icp-governance-lab/tree/phase89-forecasts)
