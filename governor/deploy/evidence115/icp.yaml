@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-evidence115
+    build:
+      steps:
+        - type: pre-built
+          path: evidence115.wasm

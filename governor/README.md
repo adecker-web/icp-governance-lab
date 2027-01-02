@@ -6,6 +6,12 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 115 · What can the records prove?
+
+[Explore the three motions](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?evidence115) · [Methods and results](evidence115/) · [Read-only Training Lab](https://dashboard.internetcomputer.org/canister/qx6gn-uiaaa-aaaeo-qabqq-cai)
+
+The reviewer checked the scope of an SNS fee study, reconciled 42 DOXA contributions and matched 108 provider payments to distinct ICP ledger mints. Across 81 retrospective forecasts the adaptive model tied the last payment, with an average absolute error of 1,771.48 ICP per provider. Five of eight motions still lack a supported research method. The trial and forecast ledger remain separate.
+
 ## Phase 114 · When does the economic case hold?
 
 [Challenge staking and policy scenarios](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?policy114) · [Method and results](policy114/) · [Read-only Training Lab](https://dashboard.internetcomputer.org/canister/qq7az-zqaaa-aaaeo-qabqa-cai)

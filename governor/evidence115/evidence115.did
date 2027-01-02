@@ -1,0 +1,10 @@
+type Row = vec nat;
+service : {
+  checkpoint: () -> (record {
+                       proof: opt blob;
+                       wire: text;
+                     }) query;
+  fee: (costE8: nat, collectionBps: nat) -> (Row) query;
+  month: (m: nat) -> (Row) query;
+  price: (months: nat, rate: nat, floor: nat) -> (Row) query;
+}

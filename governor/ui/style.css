@@ -5113,3 +5113,62 @@ main.p72{max-width:1260px;padding-bottom:48px}
 .p114 #evidence114{padding:14px 16px;border-radius:10px;margin:16px 0 24px;border:1px solid var(--line)}
 .p114 #evidence114 li{margin:6px 0}
 .p114 #excerpts114:empty{display:none}
+
+/* Phase 115 · Read-only economic records */
+.p115 {font-variant-numeric:tabular-nums}
+.p115 .chooser115,.p115 .split115,.p115 #inputs115{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px}
+.p115 .chooser115{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin-bottom:25px;background:#f2f6f4;padding:5px;border-radius:12px}
+.p115 .chooser115 button{display:flex;gap:5px;justify-content:space-between;flex-wrap:wrap;align-items:center;padding:12px 16px;color:#3c5950;border-radius:9px;line-height:1.3}
+.p115 .chooser115 button span{font:12px monospace;letter-spacing:.02em}
+.p115 .chooser115 button[aria-pressed=true]{background:#124e40;color:white}
+.p115 .casehead115,.p115 .confirm115,.p115 .keys115,.p115 .select115,.p115 .links115{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.p115 .casehead115{justify-content:space-between;gap:8px}
+.p115 .box47 .casehead115 h2{margin-bottom:0}
+.p115 .split115{margin:12px 0 22px;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:start}
+.p115 .card115{padding:22px;background:#f3f8f5;border:1px solid #d9e6df;border-radius:12px}
+.p115 .measure115{display:grid;padding:10px 0 11px}
+.p115 .measure115 strong{color:#0d5d46;font-size:clamp(23px,2.45vw,36px);letter-spacing:-.04em;line-height:1.26;overflow-wrap:anywhere}
+.p115 .measure115 span,.p115 .box47 .explain115,.p115 .confirm115 span{color:#526a61;font-size:13px;margin-top:5px}
+.p115 .limit115{background:#fff9ee;border-left:3px solid #c28534;padding:15px 18px;color:#61441c;font-size:14px;border-radius:0 8px 8px 0}
+.p115 #inputs115{gap:14px;align-items:end}
+.p115 .box47 label{display:block}
+.p115 input,.p115 select{display:block;background:white;color:var(--ink);margin:5px 0 12px;padding:9px 12px;border:1px solid #b9cfc3;border-radius:7px;width:100%;font-size:15px;font-weight:570;min-width:0}
+.p115 input:invalid{border-color:#ac512f}
+.p115 #answer115{margin-top:10px;overflow-wrap:anywhere}
+.p115 #answer115>div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:3px 10px;font-size:14px;padding:8px 0;border-top:1px solid #d6e4da}
+.p115 .confirm115 button{background:var(--accent);color:white;padding:10px 15px;border-radius:8px;margin-top:7px;font-size:14px}
+.p115 .keys115{font-size:13px;font-weight:600;margin:13px 0 0;gap:6px 15px}
+.p115 .keys115 span:before{display:inline-block;content:'';width:19px;vertical-align:middle;border-top:3px solid #0d6b54;margin-right:6px}
+.p115 .keys115 span+span:before{border-color:#a95025;border-top-style:dashed}
+.p115 .keys115 small{font-size:12px;color:var(--muted);font-weight:500}
+.p115 #graph115 svg{display:block;width:100%;fill:#526a61;font-size:14px}
+.p115 .box47 table :is(td,th):not(:first-child){text-align:right}
+.p115 .chosen115 td{color:#0b5e48;background:#e8f4ec;font-weight:650}
+.p115 .plot115{margin-top:23px}
+.p115 #detail115{border-top:1px solid var(--line);padding-top:16px}
+.p115 .select115{margin-top:12px}
+.p115 .links115{gap:8px 23px}
+@media(max-width:960px){
+ .p115 .split115{grid-template-columns:100%;gap:19px}
+ .p115 .chooser115 button{flex-direction:column;align-items:start;justify-content:start}
+ .p115 .plot115>div:first-child{max-width:620px}
+}
+@media(max-width:620px){
+ .p115 .chooser115{padding:4px;gap:3px;margin-bottom:19px}
+ .p115 .chooser115 button{padding:9px 6px;font-size:13px;justify-content:space-between}
+ .p115 .chooser115 button span{font-size:11px}
+ .p115 .card115{padding:13px}
+ .p115 .hero h1{font-size:30px}
+ .p115 #inputs115{gap:9px}
+ .p115 #inputs115 label{font-size:11px}
+ .p115 .keys115 small{flex-basis:100%}
+ .p115 #graph115 svg{font-size:18px}
+ .p115 .box47 .select115 p{margin-top:0}
+ .p115 #blocks115{font-size:11px}
+ .p115 .confirm115{gap:5px 9px}
+}
+@media(max-width:380px){
+ .p115 #inputs115{grid-template-columns:minmax(0,1fr);gap:0}
+ .p115 .box47 table :is(td,th){padding:6px 1px;font-size:10.5px}
+ .p115 .chooser115 button{padding:8px 3px;font-size:12px}
+}
