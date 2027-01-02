@@ -5417,3 +5417,18 @@ main.p72{max-width:1260px;padding-bottom:48px}
  .p119 .compare119 b{font-size:13px}
  .p119 .compare119{font-size:12px}
 }
+
+/* Phase 120 */
+.p120 #prediction120{font-size:clamp(31px,3.6vw,49px);letter-spacing:-.048em;margin:7px 0 0;line-height:1.13}
+.p120 #unit120,.p120 #match120{color:var(--muted);font-size:14px;margin:4px 0 0}
+.p120 #range120{margin-top:14px;font-size:clamp(14px,2vw,17px);color:#155642;font-weight:640;letter-spacing:-.015em}
+.p120 #control120{padding-top:13px;margin-top:15px;border-top:1px solid #487564}
+.p120 .box47 #caution120{color:#cfe7d7;font-size:13px;margin-bottom:0}
+.p120 #controlPick120{max-width:440px;height:48px}
+.p120 .box47 label{display:block;margin-top:8px}
+.p120 .box47 #change120{font-size:14px;margin:8px 0 0}
+.p120 .box47 details{overflow-x:auto}
+.p120 #table119>div>*{font-variant-numeric:tabular-nums}
+.p120 #table119>div>b{font-weight:400}
+.p120 #table119>div>span:first-of-type{font-weight:650;color:#185642}
+@media(max-width:420px){.p120 #prediction120{font-size:27px}.p120 .box47 #table119>div{font-size:11px}}

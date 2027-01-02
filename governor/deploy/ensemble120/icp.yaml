@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-ensemble120
+    build:
+      steps:
+        - type: pre-built
+          path: ensemble120.wasm

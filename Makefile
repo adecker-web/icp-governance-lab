@@ -30,3 +30,10 @@ wasm-test: demo
 
 clean:
 	rm -f build/native build/policy build/replay build/trainer.wasm build/dataset.hpp build/replay.txt
+
+.PHONY: bench bench-native
+bench:
+	python3 benchmarks/v1/bench.py
+
+bench-native:
+	python3 benchmarks/v1/bench.py --native

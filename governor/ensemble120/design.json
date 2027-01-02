@@ -1,0 +1,10 @@
+{
+  "methods": ["Unchanged", "28-day trend", "Half trend", "Median weekly change", "Phase 118"],
+  "comparisons": ["Phase 120", "Phase 118", "Phase 119", "Equal weights", "Median of five", "Unchanged", "28-day trend", "No pattern weighting"],
+  "pool": "Use Phase 119's weekly origins and states. Include up to 12 latest non-overlapping completed periods for the same measure and horizon. Wait two days after each target. Give double weight to matching patterns.",
+  "priorPeriods": 4,
+  "scoring": "Begin with 16 points for each method, equivalent to four periods with every comparison tied. In each period compare absolute errors against each of four rivals. Award two points per win, one per tie and zero per loss. Weight each method in proportion to its accumulated points. Round the blended level once, half up to the published unit.",
+  "range": "Use all available earlier weekly ensemble errors at the two-day delay. Use ordered rank ceil(0.8*(n+1)) for the empirical radius. Limit the lower bound to zero.",
+  "primary": "Compare mean absolute error with Phase 118 by measure and horizon on the same 252 tests. Count lower, equal and higher cells separately. Also compare Phase 119, equal weights, median, no change, full trend and the same rank weights without a pattern bonus.",
+  "forward": "Keep all 18 predictions fixed. Score both earlier releases and every control on the same January observations. Only use this comparison for research. No automatic promotion."
+}

@@ -1,0 +1,42 @@
+name: Governance benchmarks
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/icp-bench.yml'
+      - 'benchmarks/**'
+      - 'governor/ensemble120/**'
+      - 'governor/**/model.mjs'
+      - 'src/**'
+      - 'data/**'
+      - 'tests/**'
+      - 'tools/**'
+      - 'Makefile'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Replay fixed cases and test the C++ trainer
+        env:
+          CXX: g++-14
+        run: |
+          set -euo pipefail
+          python3 -c 'import sys;assert sys.version_info[:2]==(3,12)'
+          python3 -m pip install --only-binary=:all: --no-deps --target "$RUNNER_TEMP/compiler" ziglang==0.14.1
+          export PATH="$RUNNER_TEMP/compiler/ziglang:$PATH"
+          node --version
+          zig version
+          "$CXX" --version
+          make bench-native
+          git diff --exit-code
