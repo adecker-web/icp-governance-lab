@@ -91,7 +91,7 @@ export function monitor(files,pool,read,now,onFrame){
   const scheduled=p105(l105,f105);
   const row=frame(index,base,stream,scheduled,now);
   const issued=infer(fixed,row),record=issued.at(-1);
-  onFrame?.(index,row,issued,scheduled,now);
+  onFrame?.(index,row,issued,scheduled,now,pool);
   result.push({record,decisionAt:row.checks.at(-1).asOf,variants:row.e.children.map(v=>v[0])});
  }
  return result;
