@@ -13,6 +13,9 @@
 !governor/*/*.csv
 !governor/reason121/*.lean
 !governor/reason121/*.mo
+!governor/blind122/*.lean
+!governor/blind122/*.mo
+!governor/blind122/*.py
 governor/build
 governor/deploy
 governor/node_modules

@@ -6,11 +6,11 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
-## Phase 121 · Can the reviewer verify a claim?
+## Phase 122 · Same title, different actions
 
-[Explore the cases](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?reason121) · [Results and limitations](reason121/) · [Independent review](../CONTRIBUTING.md) · [January forecasts](ensemble120/) · [Earlier phases](HISTORY.md)
+[Explore the filings](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?blind122) · [Results and limitations](blind122/) · [Independent review](../CONTRIBUTING.md) · [Earlier field checks](reason121/) · [January forecasts](ensemble120/)
 
-The corrected reader and deterministic checks found 26 of 35 supported claims. Checks alone found 28. Both deferred cases with missing or conflicting evidence. These controlled tests of seven filings remain separate from the [90-day trial](trial/).
+Two historical tests covered 1,722 public NNS filings. The first learned fallback added nine mistakes. In the follow-up, revised rules made zero incorrect assertions and deferred 82 of 893 cases. Adding learned memory gave one error. The [90-day trial](trial/) continues separately.
 
 ## Find an experiment
 
@@ -20,7 +20,7 @@ The corrected reader and deterministic checks found 26 of 35 supported claims. C
 | Understanding requests | [Registry changes](proof112/) · [Motions](policy113/) · [Economic evidence](policy114/) |
 | Forecasting | [Public ledger](forecast63/) · [Release timing](dissent110/) · [Phase 118](prediction118/) · [Phase 119](adaptive119/) · [Phase 120](ensemble120/) |
 | Transition | [Recovery](integrated68/) · [Provider costs](effects116/) · [Holder and provider response](behavior117/) |
-| Testing | [Original suite](../benchmarks/v1/) · [Claim tests](../benchmarks/v2/) · [Phase 120 reproduction](ensemble120/README.md#reproduce-the-results) · [Project history](../CHANGELOG.md) |
+| Testing | [Original suite](../benchmarks/v1/) · [Claim tests](../benchmarks/v2/) · [Action tests](../benchmarks/v3/) · [Phase 120 reproduction](ensemble120/README.md#reproduce-the-results) · [Project history](../CHANGELOG.md) |
 
 ## Phase 4 — Prospective trial
 

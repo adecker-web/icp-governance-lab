@@ -5470,3 +5470,41 @@ main.p72{max-width:1260px;padding-bottom:48px}
  .p121 .box47 table th:first-child{width:27%}
  .p121 .box47 table :is(td,th){font-size:clamp(10px,2.7vw,12px);padding:8px 1px}
 }
+
+/* Phase 122 */
+.p122 .top122,.p122 .nav122{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.p122 .tabs122{display:flex;gap:6px}
+.p122 .tabs122 button[aria-pressed=true]{background:#145640;color:white;border-color:#145640}
+.p122 .box47 #headline122{margin:15px 0 20px;letter-spacing:-.035em}
+.p122 .pair122,.p122 .controls122,.p122 .readings122{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.p122 .pair122 article{padding:clamp(16px,2vw,24px);border-radius:14px;background:#ecf4ee;color:#164939}
+.p122 .pair122 article:last-child{background:#113e32;color:white}
+.p122 .pair122 h3,.p122 #title122{font-size:clamp(20px,2vw,26px);letter-spacing:-.03em;margin:14px 0 7px;color:inherit;overflow-wrap:anywhere}
+.p122 .pair122 article p{color:inherit;margin:0 0 16px}
+.p122 .pair122 article:last-child a,.p122 .pair122 article:last-child code{color:#b1eccd}
+.p122 .pair122 code{color:#356952;overflow-wrap:anywhere;background:none;font-size:13px}
+.p122 .controls122 label{min-width:0}
+.p122 .box47 .controls122 select{display:block;width:100%;height:46px;margin:7px 0;font-size:16px}
+.p122 #scores122>div{display:grid;grid-template-columns:1fr 1.3fr 1.5fr;gap:14px;align-items:center;border-top:1px solid var(--line);padding:14px 0;font-size:14px}
+.p122 .bar122,.p122 .nums122{display:flex;gap:0}
+.p122 .bar122{border-radius:5px;overflow:hidden;height:11px}
+.p122 .bar122 i:first-child{background:#1e7459}
+.p122 .bar122 i:nth-child(2){background:#c65a22}
+.p122 .bar122 i:last-child{background:#d3deda}
+.p122 .nums122{justify-content:space-between;gap:6px;font-size:13px;font-variant-numeric:tabular-nums;color:#365f51}
+.p122 .nums122 span:nth-child(2){color:#a0401a}
+.p122 .nav122{margin:9px 0 18px;color:#315949}
+.p122 .nav122 button{min-width:50px}
+.p122 .box47 summary{margin-bottom:14px}
+.p122 .readings122{margin-top:14px;color:var(--muted);font-size:13px}
+.p122 .readings122 strong{display:block;font-size:16px;color:#174d3e;overflow-wrap:anywhere;margin-top:4px}
+@media(max-width:950px){
+ .p122 #scores122>div{grid-template-columns:1fr;gap:8px}
+ .p122 .nums122{justify-content:flex-start;gap:16px}
+}
+@media(max-width:680px){
+ .p122 .pair122,.p122 .controls122,.p122 .readings122{grid-template-columns:100%;gap:10px}
+ .p122 .nums122{justify-content:space-between;gap:3px;font-size:12px}
+ .p122 .tabs122 button{padding:7px 10px;font-size:14px}
+ .p122 .nav122{gap:5px;font-size:13px}
+}

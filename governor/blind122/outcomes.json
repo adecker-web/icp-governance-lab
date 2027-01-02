@@ -1,0 +1,26 @@
+[
+  [
+    137001,
+    "Register Known Neuron: Motoko News",
+    "Motion",
+    "EXECUTED"
+  ],
+  [
+    137083,
+    "Register Known Neuron: Motoko News",
+    "RegisterKnownNeuron",
+    "REJECTED"
+  ],
+  [
+    134921,
+    "Proposal to modify firewall rules",
+    "UpdateFirewallRules",
+    "EXECUTED"
+  ],
+  [
+    138846,
+    "Proposal to modify firewall rules",
+    "AddFirewallRules",
+    "EXECUTED"
+  ]
+]

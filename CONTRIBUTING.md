@@ -10,9 +10,9 @@ Use a clean checkout. Record `git rev-parse HEAD`, your platform, command and co
 docker build -t governance-bench . && docker run --rm --network none --read-only --tmpfs /tmp:exec,size=2g governance-bench
 ~~~
 
-The build downloads public packages. The non-root run uses no network, credentials or host mounts. It runs `make bench-native`, including [v1](benchmarks/v1/) and [v2](benchmarks/v2/), the C++ trainer and demo Wasm. To skip compilation, append `make bench` to the Docker command. The image pins the Node and Ubuntu base digests and Zig 0.14.1 wheel hashes. It checks Node 24, Python 3.12 and GCC 14. Ubuntu package updates can change patch versions. CI exercises Linux x86-64. Arm64 wheels are included in the hash list but have no CI run.
+The build downloads public packages. The non-root run uses no network, credentials or host mounts. It runs `make bench-native`, including [v1](benchmarks/v1/), [v2](benchmarks/v2/) and [v3](benchmarks/v3/), the C++ trainer and demo Wasm. To skip compilation, append `make bench` to the Docker command. The image pins the Node and Ubuntu base digests and Zig 0.14.1 wheel hashes. It checks Node 24, Python 3.12 and GCC 14. Ubuntu package updates can change patch versions. CI exercises Linux x86-64. Arm64 wheels are included in the hash list but have no CI run.
 
-Alternatively, run `make bench` locally with Make, Python 3.12 and Node 24. Run `CXX=g++-14 make bench-native` with Zig 0.14.1 on PATH. See [Lab verification](governor/reason121/#reproduce-the-lab) for the separate Lean, Motoko and certificate checks.
+Alternatively, run `make bench` locally with Make, Python 3.12 and Node 24. Run `CXX=g++-14 make bench-native` with Zig 0.14.1 on PATH. See [Lab verification](governor/blind122/#reproduce-and-challenge) for the separate Lean, Motoko and certificate checks.
 
 ## Submit a counterexample
 
@@ -23,10 +23,27 @@ Alternatively, run `make bench` locally with Make, Python 3.12 and Node 24. Run 
 
 ## Run independently
 
-First reproduce the released [read-only Lab](governor/reason121/). To operate your own proposal observer, follow the [observer toolchain and deployment guide](governor/README.md#reproduce-the-release) in a separate checkout. Use your own engine, credentials, controllers and fresh canister mappings. Verify the destination and resource cost before each deployment.
+First reproduce the released [read-only Lab](governor/blind122/). To operate your own proposal observer, follow the [observer toolchain and deployment guide](governor/README.md#reproduce-the-release) in a separate checkout. Use your own engine, credentials, controllers and fresh canister mappings. Verify the destination and resource cost before each deployment.
 
 - In `governor/`, build `make router`. Bundle with `(cd deploy/router && icp project bundle --output ../../build/router.tar.gz)`. Install that bundle under your own control and set `MODEL_ID` to the resulting router ID.
 - Run `make observer` and `(cd deploy/observer && icp project bundle --output ../../build/observer.tar.gz)`. Inspect the Candid interface and bundled module before installation. The observer makes scheduled public reads. Its [trial dates](governor/src/Trial.mo) are fixed. For a new study, declare a distinct period in your fork before collecting any outcomes.
 - Record your canister IDs, module hashes, operator, controllers, funding links, dates, missing data and any code changes. Share time-stamped predictions before resolution. Keep your series separate from SSGI’s trial and ledger. Never grant the observer a neuron, hot key or voting permission.
 
 The [controller check](governor/ensemble120/control.mjs) groups SSGI’s seven departments under one shared controller. Different keys alone cannot establish independent ownership. Disclose shared operators, funding or upgrade authority when comparing observers.
+
+
+## Verify a Phase 122 replica
+
+The quickest independent check is the [offline reproduction](governor/blind122/#reproduce-and-challenge). To compare a separately controlled installation, follow these steps in a clean checkout with a pinned commit. Run the commands from `governor/` after the offline build passes.
+
+~~~sh
+sha256sum deploy/blind122/blind122.wasm
+(cd deploy/blind122 && icp project bundle --output ../../build/blind122.tar.gz)
+node blind122/peer.mjs
+~~~
+
+Verify the module digest against [manifest.json](governor/blind122/manifest.json). The bundle has one read-only Lab. Building it performs no deployment. The last command checks SSGI’s certified module, results and controller overlap with its seven departments.
+
+To participate as an outside operator, install that exact bundle on your own resources using fresh mappings and controllers under your control. Set `PEER_ID` to the newly assigned canister ID. Run `node blind122/peer.mjs "$PEER_ID"`. The verifier checks the certified module before calling the checkpoint query. A different module, result, stale certificate or missing controller record fails verification. Share the commit, ID, output, time and any control or funding links. Reproduction of one program by separate operators provides infrastructure evidence. Independent judgment needs separately developed reviewers and tests.
+
+For a fresh test, retain the typed actions and outcomes separately, publish the selection protocol, commit the title predictions, then reveal the key. Include counterexamples where intent and action disagree. Keep the original test editions and trial untouched.

@@ -1,0 +1,12 @@
+type Row = vec int;
+type Grid = vec Row;
+service : {
+  calibration: () -> (Row) query;
+  checkpoint: () -> (record {
+                       proof: opt blob;
+                       wire: text;
+                     }) query;
+  example: (window: nat, index: nat) -> (Row) query;
+  reviews: (window: nat) -> (Grid) query;
+  scores: () -> (Grid) query;
+}
