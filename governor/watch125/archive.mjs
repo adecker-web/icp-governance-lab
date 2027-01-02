@@ -1,0 +1,20 @@
+import assert from 'node:assert/strict';
+import {readFileSync as read,writeFileSync as write,mkdirSync} from 'node:fs';
+import {network} from './nns.mjs';
+import {batch} from '../trace123/service.mjs';
+import {supported} from './gate.mjs';
+import programs from '../rebuild124/programs.json' with {type:'json'};
+const api=await network();
+const ids=[137686,137687,137688,137689,137690,137691,144846,144847,137919,137920];
+const data=await batch(ids,async id=>{
+ const x=await api.read(id),y=programs.find(v=>v.id===id);
+ assert(supported(x),JSON.stringify(x));
+ assert(x.decided>x.opened&&x.deadline>x.opened);
+ assert.equal(x.digest,y.digest);assert.equal(x.module,y.module);
+ return x;
+},3);
+mkdirSync('build/125',{recursive:true});
+write('build/125/history.json',JSON.stringify(data)+'\n');
+if(process.argv.includes('--verify'))assert.deepEqual(data,JSON.parse(read('watch125/history.json')));
+console.log(data.map(x=>[x.id,x.role,x.status,x.decided-x.opened]));
+console.log(await api.open());

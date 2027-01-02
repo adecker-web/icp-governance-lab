@@ -1,0 +1,120 @@
+name: Phase 125 hourly NNS verification
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/icp-watch125.yml'
+      - 'governor/watch125/observe.mjs'
+      - 'governor/watch125/procedure.mjs'
+      - 'governor/watch125/nns.mjs'
+      - 'governor/watch125/gate.mjs'
+      - 'governor/watch125/report.mjs'
+      - 'governor/watch125/post.py'
+      - 'governor/watch125/build.py'
+  schedule:
+    - cron: '27 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: phase125-public-evidence
+  cancel-in-progress: false
+jobs:
+  scan:
+    if: github.repository == 'adecker-web/icp-governance-lab' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    outputs:
+      scan: ${{ steps.read.outputs.scan }}
+      parent: ${{ steps.read.outputs.parent }}
+      revision: ${{ steps.read.outputs.revision }}
+      roles: ${{ steps.read.outputs.roles }}
+    defaults:
+      run:
+        working-directory: governor
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - run: npm ci --ignore-scripts --no-audit --no-fund --omit=dev
+      - id: read
+        run: node watch125/observe.mjs
+  build:
+    needs: scan
+    if: needs.scan.outputs.revision != ''
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    outputs:
+      result: ${{ steps.compile.outputs.result }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          path: lab
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: dfinity/ic
+          ref: ${{ needs.scan.outputs.revision }}
+          persist-credentials: false
+          path: upstream
+      - name: Compile the pinned canisters from source
+        id: compile
+        working-directory: upstream
+        env:
+          REVISION: ${{ needs.scan.outputs.revision }}
+          ROLES: ${{ needs.scan.outputs.roles }}
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends libclang-18-dev libunwind-dev liblmdb-dev protobuf-compiler lld libusb-1.0-0-dev
+          python3 -I ../lab/governor/watch125/build.py "$REVISION" "$ROLES"
+  publish:
+    needs: [scan, build]
+    if: ${{ !cancelled() && needs.scan.result == 'success' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    permissions:
+      contents: write
+    defaults:
+      run:
+        working-directory: governor
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - run: npm ci --ignore-scripts --no-audit --no-fund --omit=dev
+      - id: prepare
+        env:
+          SCAN: ${{ needs.scan.outputs.scan }}
+          BUILD: ${{ needs.build.outputs.result }}
+          JOB: ${{ needs.build.result }}
+          PARENT: ${{ needs.scan.outputs.parent }}
+        run: node watch125/report.mjs prepare
+      - id: evidence
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PARENT: ${{ needs.scan.outputs.parent }}
+        run: python3 -I watch125/post.py
+      - name: Read public evidence and check open status again
+        env:
+          COMMIT: ${{ steps.evidence.outputs.commit }}
+        run: node watch125/report.mjs readback
+      - id: receipt
+        if: steps.prepare.outputs.selected == 'yes'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PARENT: ${{ steps.evidence.outputs.commit }}
+        run: python3 -I watch125/post.py
+      - name: Verify publication of the follow-up
+        if: steps.prepare.outputs.selected == 'yes'
+        env:
+          COMMIT: ${{ steps.receipt.outputs.commit }}
+        run: node watch125/report.mjs receipt
