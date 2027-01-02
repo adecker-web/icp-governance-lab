@@ -51,6 +51,12 @@ export async function observe(api,reference,index={},clock=Date.now){
  const candidates=rows.some(r=>supported(r.proposal));
  const lookup=candidates?await reference():new Map();
  const prior=candidates?await api.latest().catch(()=>null):null;
+ if(api.difference&&prior)for(const row of rows){
+  const p=row.proposal;
+  if(supported(p)&&replace(p,prior)){
+   row.methods=await api.difference(p,prior[p.role-1]).catch(()=>null);
+  }
+ }
  const end=clock();
  requireTrue(end>=started);
  const task=select(rows,lookup,index,end);

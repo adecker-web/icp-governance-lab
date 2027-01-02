@@ -1,0 +1,6 @@
+canisters:
+  - name: governance-watch125
+    build:
+      steps:
+        - type: pre-built
+          path: watch125.wasm

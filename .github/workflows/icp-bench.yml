@@ -15,6 +15,7 @@ on:
       - 'governor/blind122/**'
       - 'governor/trace123/**'
       - 'governor/rebuild124/**'
+      - 'governor/watch125/**'
       - 'governor/**/model.mjs'
       - 'src/**'
       - 'data/**'

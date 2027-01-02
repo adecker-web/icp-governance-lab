@@ -23,6 +23,7 @@
 !governor/rebuild124/*.mo
 !governor/rebuild124/*.py
 !governor/rebuild124/source.sh
+!governor/watch125/*
 governor/build
 governor/deploy
 governor/node_modules
@@ -30,3 +31,6 @@ governor/node_modules
 **/__pycache__
 **/*.key
 **/*.pem
+!.github/workflows/icp-watch125.yml
+!.github/workflows/icp-replay125.yml
+!.github/workflows/icp-kernels125.yml

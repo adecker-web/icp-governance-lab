@@ -5568,3 +5568,16 @@ main.p123{max-width:1210px;padding-top:clamp(26px,4.2vw,56px);padding-bottom:54p
  .p124 .bar124 div{grid-area:2/1/3/3}
  .history124 a:first-child{width:100%}
 }
+
+/* Phase 125 · Report and source replay */
+.p125 #refresh125{padding:8px 13px;border:1px solid #b9d4c9;border-radius:30px;color:#155142;font-size:14px}
+.p125 #refresh125:disabled{opacity:.6}
+.p125 .methods125{background:#eff3f6}
+.p125 .table125{overflow:auto}
+.p125 table{width:100%;border-collapse:collapse;font-size:clamp(13px,2vw,16px);margin:18px 0}
+.p125 th,.p125 td{border-bottom:1px solid #dce6e0;text-align:right;padding:10px 6px;font-variant-numeric:tabular-nums}
+.p125 th:first-child{text-align:left}
+.p125 tbody th{font-weight:500}
+.p125 thead,.p125 tbody tr:last-child{background:#eef6f1}
+.p125 #cost125 p{display:flex;justify-content:space-between;gap:8px 24px;flex-wrap:wrap;border-bottom:1px solid #dce6e0;padding:10px 0;max-width:none}
+.p125 #cost125 span{font-variant-numeric:tabular-nums}

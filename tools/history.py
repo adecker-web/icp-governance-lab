@@ -67,7 +67,7 @@ def main():
         if f"({path})" not in section or f'/?{path.split("/")[1]}' not in section:
             raise ValueError(f"Link phase {n} to its guide and dashboard")
     links = [f"[**All phases 1–{head}**](CHANGELOG.md)"]
-    links.extend(f"[Phase {n}]({pages[n]})" for n in range(head, max(head - 5, 119), -1))
+    links.extend(f"[Phase {n}]({pages[n]})" for n in range(head, max(head - 10, 119), -1))
     for path, content in ((log, archived), (front, render(doc, " · ".join(links)))):
         if write:
             path.write_text(content)

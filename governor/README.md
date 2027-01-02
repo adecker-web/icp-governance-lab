@@ -6,9 +6,15 @@
 
 The question is whether an observer can make an evidence-based recommendation **before** the Network Nervous System (NNS) settles a proposal. This research deployment runs on SSGI’s Standard Cloud Engine. The NNS observer accepts queries only. The separate Phase 39 worker accepts an objection to a disposable test ledger. It has no ballot, neuron, wallet, proposal submission or external language model integration.
 
+## Phase 125 · Hourly NNS verification
+
+[All phases 1–125](../CHANGELOG.md) · [Dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?watch125) · [Results](watch125/) · [Training tests](watch125/TRAINING.md) · [Reproduce](../benchmarks/v6/)
+
+Three source builds matched eight closed filings. Hourly checks now seek a public comparison while voting is still open. Reports stay separate from the trial and forecast ledger.
+
 ## Phase 124 · Rebuilding SNS Root
 
-[All phases 1–124](../CHANGELOG.md) · [Compare the filings](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?rebuild124) · [Build and results](rebuild124/) · [Source checks](../benchmarks/v5/) · [Phase 121 claim tests](reason121/)
+[Compare the filings](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?rebuild124) · [Build and results](rebuild124/) · [Source checks](../benchmarks/v5/) · [Phase 121 claim tests](reason121/)
 
 The Lab now compares the proposed program with a source build. Of the two SNS Root filings naming the same revision, only #137920 matched. The 90-day trial remains separate.
 

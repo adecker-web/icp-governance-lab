@@ -2,21 +2,23 @@
 
 [![Governance benchmarks](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-bench.yml/badge.svg?branch=main)](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-bench.yml)
 [![Offline Docker benchmark](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-container121.yml/badge.svg?branch=main)](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-container121.yml)
-[![Phase 124 Lean and Wasm](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-rebuild124.yml/badge.svg?branch=main)](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-rebuild124.yml)
+[![Phase 125 Lean and Wasm](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-watch125-verify.yml/badge.svg?branch=main)](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-watch125-verify.yml)
 
 Can a reviewer explain and verify an Internet Computer proposal before the Network Nervous System (NNS) decides it? SSGI is testing whether independent AI reviewers could eventually replace stake-weighted governance and end governance staking. Today the Lab provides **one advisory reviewer with no voting power**.
 
 [Dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/) · [90-day comparison](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?trial) · [Phase 120 readiness review](governor/ensemble120/STATUS.md) · [Handover requirements](MISSION.md) · [Contribute](CONTRIBUTING.md)
 
 <!-- phase-index -->
-[**All phases 1–124**](CHANGELOG.md) · [Phase 124](governor/rebuild124/) · [Phase 123](governor/trace123/) · [Phase 122](governor/blind122/) · [Phase 121](governor/reason121/) · [Phase 120](governor/ensemble120/)
+[**All phases 1–125**](CHANGELOG.md) · [Phase 125](governor/watch125/) · [Phase 124](governor/rebuild124/) · [Phase 123](governor/trace123/) · [Phase 122](governor/blind122/) · [Phase 121](governor/reason121/) · [Phase 120](governor/ensemble120/)
 <!-- /phase-index -->
 
-## Phase 124 · Rebuilding SNS Root
+## Phase 125 · Hourly NNS verification
 
-[Compare the files](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?rebuild124) · [Build log](https://github.com/adecker-web/icp-governance-lab/actions/runs/53317602065) · [Methods and results](governor/rebuild124/) · [Reproduce the test](benchmarks/v5/) · [January forecasts](governor/ensemble120/)
+[Latest report](https://github.com/adecker-web/icp-governance-lab/blob/phase125-evidence/latest.json) · [Explore the builds](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?watch125) · [Methods](governor/watch125/) · [Training tests](governor/watch125/TRAINING.md) · [January forecasts](governor/ensemble120/)
 
-Two proposals requested the same program. A clean build from the named source matched [#137920](https://dashboard.internetcomputer.org/proposal/137920). [#137919](https://dashboard.internetcomputer.org/proposal/137919) carried an earlier Governance file. Both votes had closed before this test. The January 2 scan found no open proposals to check in time.
+**Two proposals asked for the same SNS Root program.** [#137919](https://dashboard.internetcomputer.org/proposal/137919) carried an older Governance program. [#137920](https://dashboard.internetcomputer.org/proposal/137920) matched the [clean Root build](governor/rebuild124/). Phase 125 reproduced eight more filings across six components. All ten proposals were already closed.
+
+[Hourly checks](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-watch125.yml) now look for eligible open filings. The opening scan found none. A timely result requires public evidence followed by a fresh observation of the same proposal still open.
 
 ## What the evidence shows
 
@@ -27,6 +29,10 @@ Two proposals requested the same program. A clean build from the named source ma
 | Do technical checks help? | [Gen 2](governor/integrated68/) got 42/124 alone, 101/124 with checks and 104/124 using rules alone. | The combined reviewer made 8 unsafe approvals, down from 20 with rules alone. |
 | Can it verify a change? | [98 field predictions](governor/proof112/) matched recorded writes. Another 111 lacked direct evidence. | A field match covers one effect. Motions require [separate policy review](governor/policy113/). |
 | Did the release forecasts improve? | [Phase 110](governor/dissent110/) lowered Brier loss from 0.08941 to 0.07764 against Phase 108. | The 46 comparisons came from just 23 historical releases. Lower is better. |
+
+[![Accuracy, unsafe approvals and missed valid requests on 124 simulated decisions](governor/watch125/benchmark.svg)](governor/watch125/TRAINING.md)
+
+The Phase 125 veto stopped all eight earlier unsafe approvals on replay and delayed four more valid requests. Phase 69 without its learned alert still got five more decisions right at the same safety and coverage counts.
 
 ## How the parts fit
 
@@ -49,7 +55,7 @@ The diagram separates the live trial from research replays. C++ and WebAssembly 
 
 ## Quickstart
 
-Run all five frozen editions offline with Make, Node 24 and Python 3.12. Add GCC 14 and Zig 0.14.1 for `make bench-native`.
+Run all six frozen editions offline with Make, Node 24 and Python 3.12. Add GCC 14 and Zig 0.14.1 for `make bench-native`.
 
 ~~~sh
 make bench
@@ -61,7 +67,7 @@ Or build a Linux container from the repository root and run the C++ and Wasm che
 docker build -t governance-bench . && docker run --rm --network none governance-bench
 ~~~
 
-[Historical suite](benchmarks/v1/) · [Claim tests](benchmarks/v2/) · [Action tests](benchmarks/v3/) · [Software traces](benchmarks/v4/) · [Source checks](benchmarks/v5/) · [Independent reviewer guide](CONTRIBUTING.md) · [Lean and Motoko reproduction](governor/rebuild124/#reproduce-and-challenge)
+[Historical suite](benchmarks/v1/) · [Claim tests](benchmarks/v2/) · [Action tests](benchmarks/v3/) · [Software traces](benchmarks/v4/) · [Source checks](benchmarks/v5/) · [Hourly verification](benchmarks/v6/) · [Independent reviewer guide](CONTRIBUTING.md) · [Lean and Motoko reproduction](governor/rebuild124/#reproduce-and-challenge)
 
 The badges show the latest applicable workflow runs on main. A passing test reproduces the known errors too.
 

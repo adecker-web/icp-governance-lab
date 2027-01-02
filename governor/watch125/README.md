@@ -1,0 +1,37 @@
+# Phase 125 · Hourly NNS verification
+
+[Dashboard](https://r5xd5-ziaaa-aaack-qaaiq-cai.icp.net/?watch125) · [Latest public report](https://github.com/adecker-web/icp-governance-lab/blob/phase125-evidence/latest.json) · [Run history](https://github.com/adecker-web/icp-governance-lab/actions/workflows/icp-watch125.yml) · [Protocol and replay](../../benchmarks/v6/) · [Training tests](TRAINING.md) · [All phases](../../CHANGELOG.md)
+
+**Can we publish a source comparison while a proposal is still open?** The [first scan](https://github.com/adecker-web/icp-governance-lab/blob/42784cf47eaf38d7884ea305e6581fe60b15575e/latest.json) on January 2, 2027 at 16:15 UTC found zero open filings. The latest proposal was #145778. The [first scheduled run](https://github.com/adecker-web/icp-governance-lab/actions/runs/53325216028) also published a [zero-case report](https://github.com/adecker-web/icp-governance-lab/blob/db03235b139c95a6f6d7148cb0c85b80a11db16c/latest.json) at 16:32 UTC. The live question remains open. The [Lab](https://dashboard.internetcomputer.org/canister/rbv6g-byaaa-aaaeo-qabvq-cai) certifies the fixed replay, including the opening observation. Later reports live on a dedicated GitHub branch. SSGI contributes one advisory review and has no voting authority.
+
+## What the fresh builds showed
+
+The [protocol](../../benchmarks/v6/PROTOCOL.md) specified eight targets before compilation. We recovered the raw NNS action, checked the requested component and commit, and separately built the named file. All eight agreed on compressed length, compressed and uncompressed SHA-256, embedded revision and service description. All had already been decided.
+
+| Filings | Components | Clean build time | Time to decision | Starts fitting a 30-minute window |
+| --- | --- | ---: | ---: | ---: |
+| [137686](https://dashboard.internetcomputer.org/proposal/137686)–137688 | Swap, Governance, Root | [755 s](https://github.com/adecker-web/icp-governance-lab/actions/runs/53322305968/job/165133653772) | 68.1–68.2 h | 445 / 3,600 |
+| [137689](https://dashboard.internetcomputer.org/proposal/137689)–137691 | Index, Ledger, Archive | [568 s](https://github.com/adecker-web/icp-governance-lab/actions/runs/53322305968/job/165133654035) | 68.2–68.3 h | 632 / 3,600 |
+| [144846](https://dashboard.internetcomputer.org/proposal/144846)–144847 | Root, Governance | [854 s](https://github.com/adecker-web/icp-governance-lab/actions/runs/53322305968/job/165133654168) | 72.1 h | 346 / 3,600 |
+
+Times cover one group per revision from tool download through output inspection. The [first attempt](https://github.com/adecker-web/icp-governance-lab/actions/runs/53321950727) stopped on a dependency checksum error in the ledger group. The repeat supplied the same pigz archive through a digest-checked mirror. No checksum requirement was relaxed. The other [two first attempts](pilot.json) took 750 and 1,250 seconds and reproduced the same five files. The table uses the entire [repeat](builds.json), including the slower 755-second result.
+
+For each filing we compared the earlier of decision and deadline with an isolated build after every possible integer wait from 0 to 3,599 seconds. With an assumed 600 seconds for other work, all 28,800 simulated starts fit the recorded windows. None fit 15 minutes. At 30 minutes, only 9.6% to 17.6% fit depending on the revision. These are simulated offsets on eight correlated filings. A real queue, another revision, network failures or a delayed runner can consume the margin. A scan may miss a proposal entirely.
+
+**Controls.** The separate [Phase 124 build](../rebuild124/) matched #137920. Placing #137919 at the same position in the version sequence would have copied a Governance digest into the Root slot. Across 25 changed or incomplete inputs per new filing, the verifier returned 64 conflicts and 136 unavailable results. It returned zero matches. A missing build cannot clear a proposal.
+
+## Reading an hourly report
+
+1. The [workflow](../../.github/workflows/icp-watch125.yml) requests a scan at minute 27 of each UTC hour, with a run on changes to the collector. The [reader](nns.mjs) uses signature-checked IC queries, paginates open filings and reads each proposal by ID. Missing evidence, motions and unrelated functions remain separate. The timestamp measures an observation, with no claim of continuous coverage.
+2. The [selector](procedure.mjs) checks the title, action, role, commit links and file. The revision must also be the tip of an eligible named reference in DFINITY's IC repository at observation time. This conservative check can miss legitimate releases. One revision runs per scan, grouping requested roles. Previously unattempted work comes first, then the earliest deadline.
+3. An isolated runner checks out the exact revision and runs [fixed targets](build.py). It receives no publishing token. It never runs commands from a filing or instantiates the submitted Wasm. DFINITY source and its build dependencies are trusted inputs. Runners and network access can affect results.
+4. A separate job writes one JSON report on [phase125-evidence](https://github.com/adecker-web/icp-governance-lab/commits/phase125-evidence/) using fast-forward updates. Each commit retains a snapshot. For selected filings it reads the file back anonymously at that commit, then requests a fresh observation of the same proposal. The follow-up records the first commit, the readback time, the recheck and the per-ID index. A crash before the receipt leaves the timing unconfirmed.
+5. To count a timely comparison, require a successful build and a receipt with `verified` true. Read the verdict separately. Conflicts can be timely findings. A fresh query must have a later signed timestamp than public readback. Both observations must show the same content open, strictly before both deadlines. Count each proposal ID once. A GitHub timestamp and a node-signed query depend on their respective clocks. The public projection cannot independently replay the full signed response.
+
+The [six-component projection](gate.mjs) distinguishes a change, a repeated hash and a skipped update. The [method comparison](changes.mjs) checks for added and removed exports and exact name mentions. It uses the current default version for open filings and the preceding recorded step for executed historical cases. In nine observed transitions, four service descriptions changed. Only #144846 added named methods. Its summary named both `take_canister_snapshot` and `load_canister_snapshot`. The check cannot establish authorization, type compatibility, implementation behavior or actual installation.
+
+## Evidence and limits
+
+The [read-only Lab](watch125.did) computes the timing and score tables from fixed inputs. Its [opening certificate](opening.json) binds the [checkpoint and Wasm](manifest.json). The [lock](lock.json) lists source and data hashes. The [Lean proofs](Rules.lean) cover deadline arithmetic and veto conditions under explicit assumptions. They do not establish the truth of an input or prove the implementation safe. The GitHub publisher, Lab and seven departments do not constitute independent observers.
+
+See [training and safety tests](TRAINING.md) for the earlier eight unsafe approvals, an 8-bit adapter, SIMD, interruption recovery and what to test next. This phase leaves the live comparison, prior forecasts, ledger, controllers and voting permissions unchanged.

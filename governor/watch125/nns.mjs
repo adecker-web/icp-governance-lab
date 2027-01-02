@@ -4,6 +4,7 @@ import {Actor} from '@icp-sdk/core/agent';
 import {IDL as I} from '@icp-sdk/core/candid';
 import {connect,retry} from '../trace123/service.mjs';
 import {inspect} from '../rebuild124/inspect.mjs';
+import {methods as diff} from './changes.mjs';
 import {request} from './gate.mjs';
 import catalog from '../grounded76/index.json' with {type:'json'};
 import {hash} from '../proof112/io.mjs';
@@ -22,7 +23,7 @@ const q=(a,r)=>F([a],[r],['query']);
 const number=n=>{const v=Number(n);assert(Number.isSafeInteger(v));return v};
 const header=r=>({id:number(r.id[0].id),status:r.status,opened:number(r.proposal_timestamp_seconds),
  decided:number(r.decided_timestamp_seconds),deadline:number(r.deadline_timestamp_seconds[0]??0n)});
-export function project(r){
+export function project(r,remember=()=>{}){
  const h=header(r),p=r.proposal[0],a=p?.action[0];
  if(!a)return {...h,kind:'unavailable'};
  if(!a.ExecuteNnsFunction)return {...h,kind:Object.keys(a)[0]};
@@ -35,7 +36,9 @@ export function project(r){
   const [v]=I.decode([input],payload),w=v.wasm[0],role=w.canister_type;
   const spec=request(title,p.summary,role);
   if(!spec)return {...key,kind:'ambiguous'};
-  const {digest,module,revision,bytes,service,exports:methods}=inspect(Buffer.from(w.wasm));
+  const binary=inspect(Buffer.from(w.wasm));
+  const {digest,module,revision,bytes,service,exports:methods}=binary;
+  remember(binary,p.summary);
   return {...key,kind:'sns',role,...spec,origin:w.proposal_id.length?number(w.proposal_id[0]):null,
    skip:v.skip_update_latest_version[0]??false,declared:Buffer.from(v.hash).toString('hex'),
    digest,module,bytes,service,embedded:revision==null?null:/^[a-f0-9]{40}$/.test(revision)?revision:"invalid",methods:methods.length};
@@ -73,6 +76,19 @@ export async function network(){
   const data=Object.fromEntries(await retry(()=>s.get_latest_sns_version_pretty(null)));
   return ['Root','Governance','Ledger','Swap','Ledger Archive','Ledger Index'].map(k=>data[k]);
  }
+ const descriptions=new WeakMap();
+ async function difference(p,prior){
+  const {binary,summary}=descriptions.get(p);
+  const {wasm:[old]}=await retry(()=>s.get_wasm({hash:Buffer.from(prior,'hex')}));
+  assert.equal(old.canister_type,p.role);
+  const before=inspect(Buffer.from(old.wasm));
+  assert.equal(before.digest,prior);
+  const delta=diff(before,binary,summary);
+  const names=[...delta.added,...delta.removed];
+  // Bound names and report size even when a proposal carries arbitrary Wasm.
+  const safe=names.length<=64&&names.every(x=>/^canister_(query|composite_query|update) [a-zA-Z_][a-zA-Z0-9_]{0,95}$/.test(x));
+  return safe?{prior,...delta}:{prior,addedCount:delta.added.length,removedCount:delta.removed.length,namesOmitted:true};
+ }
  async function stamped(key){
   const cid=Principal.fromText('rrkah-fqaaa-aaaaa-aaaaq-cai');
   const response=await retry(()=>agent.query(cid,{methodName:'get_proposal_info',arg:I.encode([N],[BigInt(key)]),
@@ -84,7 +100,10 @@ export async function network(){
   const [[r]]=I.decode([O(record)],response.reply.arg);
   if(!r)return null;
   assert.equal(header(r).id,key);
-  return {signed,arrived,proposal:project(r)};
+  let detail;
+  const proposal=project(r,(binary,summary)=>{detail={binary,summary}});
+  if(detail)descriptions.set(proposal,detail);
+  return {signed,arrived,proposal};
  }
- return {read,open,latest,stamped};
+ return {read,open,latest,stamped,difference};
 }
